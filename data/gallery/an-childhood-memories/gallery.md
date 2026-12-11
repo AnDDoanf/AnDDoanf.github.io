@@ -8,10 +8,10 @@ style: polaroid
 location: Vietnam
 latitude: 16.0
 longitude: 108.0
-mapOffsetX: -22
-mapOffsetY: 18
-labelX: 35
-labelY: 88
+mapOffsetX: 58
+mapOffsetY: 44
+labelX: 92
+labelY: 76
 columns: 7
 ---
 

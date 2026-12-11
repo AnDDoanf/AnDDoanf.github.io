@@ -103,8 +103,8 @@ function getFloatingLabelPositions(locations, pan, viewport) {
 
   const panDeltaX = pan.x;
   const panDeltaY = pan.y;
-  const labelWidth = viewport.width <= 768 ? 112 : 166;
-  const labelHeight = viewport.width <= 768 ? 52 : 58;
+  const labelWidth = viewport.width <= 768 ? 128 : 192;
+  const labelHeight = viewport.width <= 768 ? 64 : 72;
   const halfWidth = labelWidth / 2;
   const halfHeight = labelHeight / 2;
   const edgeGap = 12;
@@ -511,8 +511,8 @@ export default function GalleryPageClient({ galleries }) {
               style={{
                 left: `${labelPosition.x}px`,
                 top: `${labelPosition.y}px`,
-                "--gallery-label-float-x": `${18 + (index % 4) * 5}px`,
-                "--gallery-label-float-y": `${12 + (index % 3) * 4}px`,
+                "--gallery-label-float-x": `${6 + (index % 4) * 2}px`,
+                "--gallery-label-float-y": `${4 + (index % 3) * 2}px`,
                 "--gallery-label-float-duration": `${4.2 + (index % 3) * 0.65}s`,
                 "--gallery-label-float-delay": `${index * -0.85}s`,
               }}
@@ -528,8 +528,8 @@ export default function GalleryPageClient({ galleries }) {
                 onPointerUp={endLabelDrag}
                 onPointerCancel={endLabelDrag}
               >
-                <span className="gallery-map-label-location">{gallery.location}</span>
                 <span className="gallery-map-label-title">{gallery.title}</span>
+                <span className="gallery-map-label-location">{gallery.location}</span>
               </Link>
             </div>
           );

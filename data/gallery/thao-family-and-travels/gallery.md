@@ -1,20 +1,20 @@
 ---
-title: Thảo's Family & Travels
-description: Family gatherings, celebrations, daily life, and journeys across Vietnam and the United States.
+title: Thảo's Family & Vietnam Travels
+description: Family gatherings, celebrations, daily life, and journeys across Vietnam.
 type: images
 source: mapping
 cover: 2026-12-10_15-56-28.jpg
 style: editorial
-location: Vietnam & United States
-latitude: 37.0902
-longitude: -95.7129
-mapOffsetX: 0
-mapOffsetY: 0
-labelX: 15
-labelY: 78
+location: Vietnam
+latitude: 16.0
+longitude: 108.0
+mapOffsetX: -58
+mapOffsetY: 42
+labelX: 78
+labelY: 76
 columns: 8
 ---
 
 ## Family Across Years and Places
 
-An extended family archive spanning weddings, birthdays, ordinary days, reunions, and trips from Vũng Tàu to the United States.
+An extended family archive spanning weddings, birthdays, ordinary days, reunions, and trips around Vietnam, including Vũng Tàu.

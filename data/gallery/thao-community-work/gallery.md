@@ -8,10 +8,10 @@ style: framed
 location: Southeast Asia
 latitude: 13.0
 longitude: 105.0
-mapOffsetX: 22
-mapOffsetY: -2
-labelX: 82
-labelY: 78
+mapOffsetX: 76
+mapOffsetY: 68
+labelX: 85
+labelY: 90
 columns: 6
 ---
 

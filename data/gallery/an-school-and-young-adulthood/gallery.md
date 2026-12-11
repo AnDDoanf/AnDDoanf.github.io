@@ -8,10 +8,10 @@ style: editorial
 location: Hanoi, Vietnam
 latitude: 21.0285
 longitude: 105.8542
-mapOffsetX: 18
-mapOffsetY: -12
-labelX: 94
-labelY: 48
+mapOffsetX: 24
+mapOffsetY: -38
+labelX: 92
+labelY: 40
 columns: 6
 ---
 

@@ -7,10 +7,10 @@ cover: 2026-08-08_13-52-22.jpg
 location: Hai Phong, Vietnam
 latitude: 20.8830967
 longitude: 106.6790381
-mapOffsetX: -25
-mapOffsetY: 0
-labelX: 82
-labelY: 70
+mapOffsetX: 34
+mapOffsetY: 2
+labelX: 92
+labelY: 58
 ---
 
 ## A Simple Starter

@@ -8,10 +8,10 @@ style: framed
 location: Vietnam
 latitude: 16.0
 longitude: 108.0
-mapOffsetX: 16
-mapOffsetY: 12
-labelX: 80
-labelY: 42
+mapOffsetX: 54
+mapOffsetY: -24
+labelX: 78
+labelY: 40
 columns: 5
 ---
 

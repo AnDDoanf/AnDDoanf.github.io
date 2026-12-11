@@ -8,8 +8,8 @@ style: editorial
 location: Europe
 latitude: 50.1109
 longitude: 8.6821
-labelX: 14
-labelY: 55
+labelX: 52
+labelY: 16
 ---
 
 ## Tam's Europe Canvas

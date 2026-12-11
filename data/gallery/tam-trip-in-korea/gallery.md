@@ -10,8 +10,8 @@ latitude: 36.5
 longitude: 127.8
 mapOffsetX: 8
 mapOffsetY: -4
-labelX: 78
-labelY: 18
+labelX: 85
+labelY: 12
 columns: 6
 ---
 

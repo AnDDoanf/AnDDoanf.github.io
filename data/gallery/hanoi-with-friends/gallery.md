@@ -7,10 +7,10 @@ cover: 2025-05-31_21-05-14.jpg
 location: Hanoi, Vietnam
 latitude: 21.0265472
 longitude: 105.8109361
-mapOffsetX: -30
-mapOffsetY: 0
-labelX: 82
-labelY: 70
+mapOffsetX: -38
+mapOffsetY: 4
+labelX: 78
+labelY: 58
 ---
 
 ## A Simple Starter
