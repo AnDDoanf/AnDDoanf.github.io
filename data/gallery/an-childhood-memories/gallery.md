@@ -5,9 +5,9 @@ type: images
 source: mapping
 cover: 2026-12-10_15-52-51.jpg
 style: polaroid
-location: Vietnam
-latitude: 16.0
-longitude: 108.0
+location: Can Tho
+latitude: 10.0452
+longitude: 105.7469
 mapOffsetX: 58
 mapOffsetY: 44
 labelX: 92

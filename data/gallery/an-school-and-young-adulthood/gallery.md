@@ -5,7 +5,7 @@ type: images
 source: mapping
 cover: 2026-12-10_15-49-04_01.jpg
 style: editorial
-location: Hanoi, Vietnam
+location: Hanoi
 latitude: 21.0285
 longitude: 105.8542
 mapOffsetX: 24

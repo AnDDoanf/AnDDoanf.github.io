@@ -4,7 +4,7 @@ description: A small starter gallery showing the cleaner reading flow for images
 type: images
 style: framed
 cover: 2026-08-08_13-52-22.jpg
-location: Hai Phong, Vietnam
+location: Hai Phong
 latitude: 20.8830967
 longitude: 106.6790381
 mapOffsetX: 34

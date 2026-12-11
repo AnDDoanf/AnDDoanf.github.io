@@ -4,7 +4,7 @@ description: A small starter gallery showing the cleaner reading flow for images
 type: images
 style: framed
 cover: 2025-05-31_21-05-14.jpg
-location: Hanoi, Vietnam
+location: Hanoi
 latitude: 21.0265472
 longitude: 105.8109361
 mapOffsetX: -38

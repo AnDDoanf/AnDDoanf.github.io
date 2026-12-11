@@ -115,7 +115,13 @@
     "resetCanvas": "Đặt lại khung ảnh",
     "openMedia": "Mở {name}",
     "closeImage": "Đóng ảnh",
-    "openInDrive": "Xem video trên Google Drive"
+    "openInDrive": "Xem video trên Google Drive",
+    "locationsAriaLabel": "Các địa điểm bộ sưu tập",
+    "locationMemoriesCountSingular": "{count} kỷ niệm",
+    "locationMemoriesCountPlural": "{count} kỷ niệm",
+    "openLocation": "Xem các kỷ niệm tại {location} ({count})",
+    "closeLocationList": "Đóng danh sách kỷ niệm",
+    "unknownLocation": "Khác"
   },
   "portfolio": {
     "intro": "Giới thiệu",

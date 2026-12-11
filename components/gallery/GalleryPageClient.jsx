@@ -1,15 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 import { useI18n } from "@/components/i18n/I18nProvider";
 
 const FALLBACK_POINTS = [
-  { mapX: 35, mapY: 43, labelX: 9, labelY: 19 },
-  { mapX: 65, mapY: 48, labelX: 82, labelY: 24 },
-  { mapX: 44, mapY: 64, labelX: 13, labelY: 78 },
-  { mapX: 72, mapY: 66, labelX: 84, labelY: 78 },
+  { mapX: 35, mapY: 43, labelX: 16, labelY: 22 },
+  { mapX: 65, mapY: 48, labelX: 78, labelY: 24 },
+  { mapX: 44, mapY: 64, labelX: 22, labelY: 74 },
+  { mapX: 72, mapY: 66, labelX: 78, labelY: 74 },
 ];
 const MAP_WIDTH = 2400;
 const MAP_HEIGHT = 1100;
@@ -17,14 +17,13 @@ const MAP_ART_MAX_WIDTH = 1120;
 const MAP_ART_ASPECT_RATIO = 1025 / 483;
 const MAP_ART_VERTICAL_OFFSET = 0.44;
 const MAP_ART_MAX_VIEWPORT_HEIGHT = 0.67;
-const LABEL_DRAG_GAP = 40;
+const LABEL_DRAG_GAP = 20;
 const MAP_GEO_BOUNDS = {
-  west: -180,
-  east: 180,
-  // The artwork omits Antarctica, so its vertical projection spans roughly 88°N to 40°S.
-  north: 88,
-  south: -40,
-  // Longitude spans the full SVG viewBox; the apparent margins are ocean, not projection padding.
+  west: -172,
+  east: 188,
+  // The dotted world map SVG uses a Miller cylindrical projection spanning ~83°N to 56°S.
+  north: 83,
+  south: -56,
   svgLeft: 0,
   svgRight: 1,
   svgTop: 0,
@@ -47,13 +46,19 @@ function clampPercent(value, fallback) {
   return Math.min(96, Math.max(4, value));
 }
 
+function millerY(latitude) {
+  const radians = (latitude * Math.PI) / 180;
+  return 1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * radians));
+}
+
 function projectCoordinates(latitude, longitude) {
   const boundedLatitude = Math.min(MAP_GEO_BOUNDS.north, Math.max(MAP_GEO_BOUNDS.south, latitude));
   const boundedLongitude = Math.min(MAP_GEO_BOUNDS.east, Math.max(MAP_GEO_BOUNDS.west, longitude));
   const longitudeRatio = (boundedLongitude - MAP_GEO_BOUNDS.west)
     / (MAP_GEO_BOUNDS.east - MAP_GEO_BOUNDS.west);
-  const latitudeRatio = (MAP_GEO_BOUNDS.north - boundedLatitude)
-    / (MAP_GEO_BOUNDS.north - MAP_GEO_BOUNDS.south);
+  const northY = millerY(MAP_GEO_BOUNDS.north);
+  const southY = millerY(MAP_GEO_BOUNDS.south);
+  const latitudeRatio = (northY - millerY(boundedLatitude)) / (northY - southY);
 
   return {
     mapX: (MAP_GEO_BOUNDS.svgLeft
@@ -80,7 +85,7 @@ function getPinWorldPosition(point, artSize) {
   };
 }
 
-function getPoint(gallery, index) {
+function getGalleryPoint(gallery, index) {
   const fallback = FALLBACK_POINTS[index % FALLBACK_POINTS.length];
   const hasCoordinates = Number.isFinite(gallery.latitude) && Number.isFinite(gallery.longitude);
   const projected = hasCoordinates
@@ -96,19 +101,80 @@ function getPoint(gallery, index) {
   };
 }
 
-function getFloatingLabelPositions(locations, pan, viewport) {
+function groupGalleriesByLocation(galleries, fallbackLocation) {
+  const groupsMap = new Map();
+
+  galleries.forEach((gallery, index) => {
+    const rawLocation = typeof gallery.location === "string" ? gallery.location.trim() : "";
+    const displayLocation = rawLocation || fallbackLocation;
+    const key = displayLocation.toLowerCase();
+
+    if (!groupsMap.has(key)) {
+      groupsMap.set(key, {
+        id: key,
+        location: displayLocation,
+        galleries: [],
+        sumMapX: 0,
+        sumMapY: 0,
+        sumOffsetX: 0,
+        sumOffsetY: 0,
+        sumLabelX: 0,
+        sumLabelY: 0,
+      });
+    }
+
+    const group = groupsMap.get(key);
+    const point = getGalleryPoint(gallery, index);
+    group.galleries.push(gallery);
+    group.sumMapX += point.mapX;
+    group.sumMapY += point.mapY;
+    group.sumOffsetX += point.mapOffsetX;
+    group.sumOffsetY += point.mapOffsetY;
+    group.sumLabelX += point.labelX;
+    group.sumLabelY += point.labelY;
+  });
+
+  return Array.from(groupsMap.values())
+    .map((group) => {
+      const count = group.galleries.length;
+      return {
+        id: group.id,
+        location: group.location,
+        galleries: group.galleries,
+        point: {
+          mapX: group.sumMapX / count,
+          mapY: group.sumMapY / count,
+          mapOffsetX: 0,
+          mapOffsetY: 0,
+          labelX: clampPercent(group.sumLabelX / count, 50),
+          labelY: clampPercent(group.sumLabelY / count, 50),
+        },
+      };
+    })
+    .sort((left, right) => {
+      if (right.galleries.length !== left.galleries.length) {
+        return right.galleries.length - left.galleries.length;
+      }
+      return left.location.localeCompare(right.location);
+    });
+}
+
+function getFloatingLabelPositions(locationGroups, pan, viewport) {
   if (!viewport.width || !viewport.height) {
-    return locations.map(() => ({ x: 0, y: 0 }));
+    return locationGroups.map(() => ({ x: 0, y: 0 }));
   }
 
+  const isCompact = viewport.width <= 768;
   const panDeltaX = pan.x;
   const panDeltaY = pan.y;
-  const labelWidth = viewport.width <= 768 ? 128 : 192;
-  const labelHeight = viewport.width <= 768 ? 64 : 72;
+  const labelWidth = isCompact ? 116 : 152;
+  const labelHeight = isCompact ? 34 : 40;
   const halfWidth = labelWidth / 2;
   const halfHeight = labelHeight / 2;
-  const edgeGap = 12;
-  const collisionGap = 40;
+  const edgeGap = isCompact ? 12 : 18;
+  const topGap = isCompact ? 16 : 22;
+  const bottomGap = isCompact ? 56 : 56;
+  const collisionGap = isCompact ? 16 : 26;
   const placed = [];
 
   function clamp(value, min, max) {
@@ -122,24 +188,23 @@ function getFloatingLabelPositions(locations, pan, viewport) {
     ));
   }
 
-  return locations.map(({ point }, index) => {
-    const isCompact = viewport.width <= 768;
+  return locationGroups.map(({ point }, index) => {
     const rangeX = Math.min(
-      isCompact ? 110 : 260,
-      Math.max(isCompact ? 64 : 120, viewport.width * (0.11 + (index % 3) * 0.018)),
+      isCompact ? 110 : 240,
+      Math.max(isCompact ? 64 : 120, viewport.width * (0.12 + (index % 3) * 0.02)),
     );
     const rangeY = Math.min(
-      isCompact ? 90 : 180,
-      Math.max(isCompact ? 48 : 80, viewport.height * (0.09 + (index % 2) * 0.025)),
+      isCompact ? 96 : 180,
+      Math.max(isCompact ? 56 : 84, viewport.height * (0.1 + (index % 2) * 0.025)),
     );
     const factorX = 0.34 + ((index * 37) % 5) * 0.055;
     const factorY = 0.3 + ((index * 29) % 5) * 0.05;
     const baseX = (point.labelX / 100) * viewport.width;
     const baseY = (point.labelY / 100) * viewport.height;
     const viewportMinX = halfWidth + edgeGap;
-    const viewportMaxX = viewport.width - halfWidth - edgeGap;
-    const viewportMinY = halfHeight + edgeGap;
-    const viewportMaxY = viewport.height - halfHeight - edgeGap;
+    const viewportMaxX = Math.max(viewportMinX, viewport.width - halfWidth - edgeGap);
+    const viewportMinY = halfHeight + topGap;
+    const viewportMaxY = Math.max(viewportMinY, viewport.height - halfHeight - bottomGap);
     const minX = Math.max(viewportMinX, baseX - rangeX);
     const maxX = Math.min(viewportMaxX, baseX + rangeX);
     const minY = Math.max(viewportMinY, baseY - rangeY);
@@ -150,13 +215,13 @@ function getFloatingLabelPositions(locations, pan, viewport) {
     };
     const candidates = [target];
 
-    for (let radius = 20; radius <= Math.max(rangeX, rangeY) * 2; radius += 20) {
-      const steps = Math.max(8, Math.ceil((Math.PI * 2 * radius) / 28));
+    for (let radius = 18; radius <= Math.max(rangeX, rangeY) * 2.4; radius += 18) {
+      const steps = Math.max(8, Math.ceil((Math.PI * 2 * radius) / 26));
       for (let step = 0; step < steps; step += 1) {
         const angle = (step / steps) * Math.PI * 2;
         candidates.push({
-          x: clamp(target.x + Math.cos(angle) * radius, minX, maxX),
-          y: clamp(target.y + Math.sin(angle) * radius, minY, maxY),
+          x: clamp(target.x + Math.cos(angle) * radius, viewportMinX, viewportMaxX),
+          y: clamp(target.y + Math.sin(angle) * radius, viewportMinY, viewportMaxY),
         });
       }
     }
@@ -243,27 +308,58 @@ export default function GalleryPageClient({ galleries }) {
   const [mapSize, setMapSize] = useState({ width: 0, height: 0 });
   const [isDragging, setIsDragging] = useState(false);
   const [draggedLabel, setDraggedLabel] = useState(null);
-  const locations = galleries.map((gallery, index) => ({
-    ...gallery,
-    point: getPoint(gallery, index),
-  }));
-  const floatingLabels = getFloatingLabelPositions(locations, pan, mapSize);
-  const displayedLabels = locations.map(({ slug }, index) => (
-    labelPositions[slug] ?? floatingLabels[index]
+  const [selectedLocationId, setSelectedLocationId] = useState(null);
+  const [hoveredLocationId, setHoveredLocationId] = useState(null);
+
+  const locationGroups = useMemo(
+    () => groupGalleriesByLocation(galleries, t("gallery.unknownLocation")),
+    [galleries, t],
+  );
+
+  const selectedGroup = useMemo(
+    () => locationGroups.find((group) => group.id === selectedLocationId) ?? null,
+    [locationGroups, selectedLocationId],
+  );
+
+  const activeLocationId = selectedLocationId ?? hoveredLocationId;
+  const floatingLabels = getFloatingLabelPositions(locationGroups, pan, mapSize);
+  const displayedLabels = locationGroups.map(({ id }, index) => (
+    labelPositions[id] ?? floatingLabels[index]
   ));
   const mapArtSize = getMapArtSize(mapSize.height);
+
+  useEffect(() => {
+    if (!selectedGroup) return undefined;
+
+    function handleKeyDown(event) {
+      if (event.key === "Escape") {
+        setSelectedLocationId(null);
+      }
+    }
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [selectedGroup]);
 
   useEffect(() => {
     const map = mapRef.current;
     const svg = connectorsRef.current;
     if (!map || !svg) return undefined;
-    const labels = new Map(Array.from(map.querySelectorAll(".gallery-map-label"))
-      .map(node => [node.dataset.gallerySlug, node]));
-    const pins = new Map(Array.from(map.querySelectorAll(".gallery-map-pin"))
-      .map(node => [node.dataset.gallerySlug, node]));
-    const connections = Array.from(svg.querySelectorAll("line")).map(line => ({
-      line, label: labels.get(line.dataset.gallerySlug), pin: pins.get(line.dataset.gallerySlug),
-    })).filter(({ label, pin }) => label && pin);
+    const labels = new Map(
+      Array.from(map.querySelectorAll(".gallery-map-label"))
+        .map((node) => [node.dataset.locationId, node]),
+    );
+    const pins = new Map(
+      Array.from(map.querySelectorAll(".gallery-map-pin"))
+        .map((node) => [node.dataset.locationId, node]),
+    );
+    const connections = Array.from(svg.querySelectorAll("line"))
+      .map((line) => ({
+        line,
+        label: labels.get(line.dataset.locationId),
+        pin: pins.get(line.dataset.locationId),
+      }))
+      .filter(({ label, pin }) => label && pin);
     let frame;
 
     function updateConnectors() {
@@ -291,7 +387,7 @@ export default function GalleryPageClient({ galleries }) {
 
     frame = requestAnimationFrame(updateConnectors);
     return () => cancelAnimationFrame(frame);
-  }, [galleries]);
+  }, [locationGroups]);
 
   useEffect(() => {
     const node = mapRef.current;
@@ -312,7 +408,7 @@ export default function GalleryPageClient({ galleries }) {
   function handlePointerDown(event) {
     if (event.button !== 0) return;
     movedRef.current = false;
-    if (event.target.closest("a")) return;
+    if (event.target.closest("button, a")) return;
     dragRef.current = {
       pointerId: event.pointerId,
       clientX: event.clientX,
@@ -344,11 +440,7 @@ export default function GalleryPageClient({ galleries }) {
     setIsDragging(false);
   }
 
-  function handleLocationClick(event) {
-    if (movedRef.current) event.preventDefault();
-  }
-
-  function handleLabelPointerDown(event, slug) {
+  function handleLabelPointerDown(event, locationId) {
     if (event.button !== 0) return;
     const mapNode = mapRef.current;
     if (!mapNode) return;
@@ -363,7 +455,7 @@ export default function GalleryPageClient({ galleries }) {
       y: labelRect.top - mapRect.top + labelRect.height / 2,
     };
     const others = Array.from(mapNode.querySelectorAll(".gallery-map-label"))
-      .filter((node) => node.dataset.gallerySlug !== slug)
+      .filter((node) => node.dataset.locationId !== locationId)
       .map((node) => {
         const rect = node.getBoundingClientRect();
         return {
@@ -376,7 +468,7 @@ export default function GalleryPageClient({ galleries }) {
 
     labelDragRef.current = {
       pointerId: event.pointerId,
-      slug,
+      locationId,
       startClientX: event.clientX,
       startClientY: event.clientY,
       clientX: event.clientX,
@@ -385,9 +477,9 @@ export default function GalleryPageClient({ galleries }) {
       dimensions: { width: labelRect.width, height: labelRect.height },
       others,
     };
-    setLabelPositions((current) => ({ ...current, [slug]: currentPosition }));
+    setLabelPositions((current) => ({ ...current, [locationId]: currentPosition }));
     event.currentTarget.setPointerCapture(event.pointerId);
-    setDraggedLabel(slug);
+    setDraggedLabel(locationId);
   }
 
   function handleLabelPointerMove(event) {
@@ -418,7 +510,7 @@ export default function GalleryPageClient({ galleries }) {
     drag.clientX = event.clientX;
     drag.clientY = event.clientY;
     drag.currentPosition = nextPosition;
-    setLabelPositions((current) => ({ ...current, [drag.slug]: nextPosition }));
+    setLabelPositions((current) => ({ ...current, [drag.locationId]: nextPosition }));
   }
 
   function endLabelDrag(event) {
@@ -428,12 +520,39 @@ export default function GalleryPageClient({ galleries }) {
     setDraggedLabel(null);
   }
 
-  if (locations.length === 0) {
+  function handleLocationSelect(locationId) {
+    if (movedRef.current) return;
+    setSelectedLocationId((current) => (current === locationId ? null : locationId));
+  }
+
+  function formatMemoryCount(count) {
+    return t(
+      count === 1
+        ? "gallery.locationMemoriesCountSingular"
+        : "gallery.locationMemoriesCountPlural",
+      { count },
+    );
+  }
+
+  function formatItemMeta(gallery) {
+    if (gallery.type === "pdf") {
+      return t("gallery.photobook");
+    }
+    const unit = gallery.imageCount === 1
+      ? t("gallery.imageSingular")
+      : t("gallery.imagePlural");
+    return `${gallery.imageCount} ${unit}`;
+  }
+
+  if (locationGroups.length === 0) {
     return <p className="gallery-empty">{t("gallery.empty")}</p>;
   }
 
   return (
-    <section className="gallery-map-page" aria-labelledby="gallery-map-title">
+    <section
+      className="gallery-map-page"
+      aria-label={t("gallery.locationsAriaLabel")}
+    >
       <div
         ref={mapRef}
         className={`gallery-map ${isDragging ? "is-dragging" : ""} ${mapSize.width ? "is-ready" : ""}`}
@@ -462,20 +581,26 @@ export default function GalleryPageClient({ galleries }) {
               draggable="false"
             />
 
-            {locations.map((gallery) => {
-              const { point } = gallery;
+            {locationGroups.map((group) => {
+              const { point } = group;
+              const isActive = activeLocationId === group.id;
               return (
-                <Link
-                  key={gallery.slug}
-                  href={`/gallery/${gallery.slug}`}
-                  className="gallery-map-pin"
-                  data-gallery-slug={gallery.slug}
+                <button
+                  key={group.id}
+                  type="button"
+                  className={`gallery-map-pin ${isActive ? "is-active" : ""}`}
+                  data-location-id={group.id}
                   style={{
                     left: `calc(${point.mapX}% + ${point.mapOffsetX}px)`,
                     top: `calc(${point.mapY}% + ${point.mapOffsetY}px)`,
                   }}
-                  aria-label={t("gallery.openGallery", { title: gallery.title })}
-                  onClick={handleLocationClick}
+                  aria-label={t("gallery.openLocation", {
+                    location: group.location,
+                    count: group.galleries.length,
+                  })}
+                  onClick={() => handleLocationSelect(group.id)}
+                  onMouseEnter={() => setHoveredLocationId(group.id)}
+                  onMouseLeave={() => setHoveredLocationId((current) => (current === group.id ? null : current))}
                 />
               );
             })}
@@ -483,13 +608,14 @@ export default function GalleryPageClient({ galleries }) {
         </div>
 
         <svg ref={connectorsRef} className="gallery-map-connectors" aria-hidden="true">
-          {locations.map(({ slug, point }, index) => {
+          {locationGroups.map(({ id, point }, index) => {
             const labelPosition = displayedLabels[index];
             const pin = getPinWorldPosition(point, mapArtSize);
             return (
               <line
-                key={slug}
-                data-gallery-slug={slug}
+                key={id}
+                data-location-id={id}
+                className={activeLocationId === id ? "is-active" : ""}
                 x1={(mapSize.width - MAP_WIDTH) / 2 + pan.x + pin.x}
                 y1={(mapSize.height - MAP_HEIGHT) / 2 + pan.y + pin.y}
                 x2={labelPosition.x}
@@ -499,15 +625,16 @@ export default function GalleryPageClient({ galleries }) {
           })}
         </svg>
 
-        {locations.map((gallery, index) => {
-          const { point } = gallery;
+        {locationGroups.map((group, index) => {
+          const { point } = group;
           const pin = getPinWorldPosition(point, mapArtSize);
           const pinScreenX = (mapSize.width - MAP_WIDTH) / 2 + pan.x + pin.x;
           const labelPosition = displayedLabels[index];
+          const isSelected = selectedLocationId === group.id;
           return (
             <div
-              key={gallery.slug}
-              className={`gallery-map-label-anchor ${draggedLabel === gallery.slug ? "is-dragging" : ""}`}
+              key={group.id}
+              className={`gallery-map-label-anchor ${draggedLabel === group.id ? "is-dragging" : ""}`}
               style={{
                 left: `${labelPosition.x}px`,
                 top: `${labelPosition.y}px`,
@@ -517,20 +644,32 @@ export default function GalleryPageClient({ galleries }) {
                 "--gallery-label-float-delay": `${index * -0.85}s`,
               }}
             >
-              <Link
-                href={`/gallery/${gallery.slug}`}
-                className={`gallery-map-label ${labelPosition.x < pinScreenX ? "is-left" : "is-right"}`}
-                data-gallery-slug={gallery.slug}
-                onClick={handleLocationClick}
+              <button
+                type="button"
+                className={`gallery-map-label ${labelPosition.x < pinScreenX ? "is-left" : "is-right"} ${isSelected ? "is-selected" : ""}`}
+                data-location-id={group.id}
+                aria-expanded={isSelected}
+                aria-haspopup="dialog"
+                aria-label={t("gallery.openLocation", {
+                  location: group.location,
+                  count: group.galleries.length,
+                })}
+                onClick={() => handleLocationSelect(group.id)}
                 onDragStart={(event) => event.preventDefault()}
-                onPointerDown={(event) => handleLabelPointerDown(event, gallery.slug)}
+                onPointerDown={(event) => handleLabelPointerDown(event, group.id)}
                 onPointerMove={handleLabelPointerMove}
                 onPointerUp={endLabelDrag}
                 onPointerCancel={endLabelDrag}
+                onMouseEnter={() => setHoveredLocationId(group.id)}
+                onMouseLeave={() => setHoveredLocationId((current) => (current === group.id ? null : current))}
+                onFocus={() => setHoveredLocationId(group.id)}
+                onBlur={() => setHoveredLocationId((current) => (current === group.id ? null : current))}
               >
-                <span className="gallery-map-label-title">{gallery.title}</span>
-                <span className="gallery-map-label-location">{gallery.location}</span>
-              </Link>
+                <span className="gallery-map-label-title">{group.location}</span>
+                <span className="gallery-map-label-count" aria-hidden="true">
+                  {group.galleries.length}
+                </span>
+              </button>
             </div>
           );
         })}
@@ -539,6 +678,85 @@ export default function GalleryPageClient({ galleries }) {
           <span /> {t("gallery.dragToExplore")}
         </div>
       </div>
+
+      {selectedGroup && (
+        <div
+          className="gallery-location-overlay"
+          role="presentation"
+          onClick={(event) => {
+            if (event.target === event.currentTarget) {
+              setSelectedLocationId(null);
+            }
+          }}
+        >
+          <div
+            className="gallery-location-sheet"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="gallery-location-sheet-title"
+          >
+            <div className="gallery-location-sheet-handle" aria-hidden="true" />
+
+            <header className="gallery-location-sheet-header">
+              <div className="gallery-location-sheet-heading">
+                <span className="gallery-location-sheet-kicker">
+                  <i className="bi bi-geo-alt-fill" aria-hidden="true" />
+                  {formatMemoryCount(selectedGroup.galleries.length)}
+                </span>
+                <h2 id="gallery-location-sheet-title">{selectedGroup.location}</h2>
+              </div>
+
+              <button
+                type="button"
+                className="gallery-location-sheet-close"
+                aria-label={t("gallery.closeLocationList")}
+                onClick={() => setSelectedLocationId(null)}
+              >
+                <i className="bi bi-x-lg" aria-hidden="true" />
+              </button>
+            </header>
+
+            <ul className="gallery-location-list">
+              {selectedGroup.galleries.map((gallery) => (
+                <li key={gallery.slug}>
+                  <Link
+                    href={`/gallery/${gallery.slug}`}
+                    className="gallery-location-item"
+                  >
+                    <div className="gallery-location-item-thumb">
+                      {gallery.coverSrc ? (
+                        <img
+                          src={gallery.coverSrc}
+                          alt={gallery.coverAlt || gallery.title}
+                          loading="lazy"
+                        />
+                      ) : (
+                        <span className="gallery-location-item-thumb-fallback" aria-hidden="true">
+                          <i className="bi bi-book" />
+                        </span>
+                      )}
+                    </div>
+
+                    <div className="gallery-location-item-body">
+                      <span className="gallery-location-item-title">{gallery.title}</span>
+                      {gallery.description && (
+                        <p className="gallery-location-item-desc">{gallery.description}</p>
+                      )}
+                      <span className="gallery-location-item-meta">
+                        {formatItemMeta(gallery)}
+                      </span>
+                    </div>
+
+                    <span className="gallery-location-item-arrow" aria-hidden="true">
+                      <i className="bi bi-arrow-right" />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

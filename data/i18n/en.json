@@ -115,7 +115,13 @@
     "zoomOut": "Zoom out",
     "resetCanvas": "Reset canvas",
     "openMedia": "Open {name}",
-    "closeImage": "Close image"
+    "closeImage": "Close image",
+    "locationsAriaLabel": "Gallery locations",
+    "locationMemoriesCountSingular": "{count} memory",
+    "locationMemoriesCountPlural": "{count} memories",
+    "openLocation": "Show memories in {location} ({count})",
+    "closeLocationList": "Close location memories",
+    "unknownLocation": "Other"
   },
   "portfolio": {
     "intro": "Intro",
