@@ -13,7 +13,7 @@ I see You in a mother carrying her child,
 And in a father lessoning his.  
 
 I see You in my brothers and sisters in Christ,  
-When they join together in worship and pray.  
+When they join together in worship.  
 I see You deep in their joyful eyes.  
 
 I see you in the morning, evening and night,  
