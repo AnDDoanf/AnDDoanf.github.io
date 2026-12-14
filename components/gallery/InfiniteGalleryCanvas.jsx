@@ -1,9 +1,13 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 
 import { useI18n } from "@/components/i18n/I18nProvider";
+import {
+  getIsMobileViewport,
+  subscribeToMobileViewport,
+} from "@/components/ui/navState";
 
 const MEDIA_MAX_WIDTH = 420;
 const MEDIA_MAX_HEIGHT = 350;
@@ -11,9 +15,10 @@ const FRAME_HORIZONTAL_SPACE = 24;
 const FRAME_VERTICAL_SPACE = 42;
 const COLUMN_GAP = 32;
 const ROW_GAP = 38;
-const MIN_SCALE = 0.65;
-const MAX_SCALE = 1.8;
+const MIN_SCALE = 0.25;
+const MAX_SCALE = 2.5;
 const DEFAULT_SCALE = 1.1;
+const MOBILE_DEFAULT_SCALE = 0.75;
 const PDF_CACHE_LIMIT = 12;
 const PDF_RENDER_WIDTH = 900;
 
@@ -78,6 +83,11 @@ function buildTiles(images, viewport, view, preferredColumns) {
 
 export default function InfiniteGalleryCanvas({ gallery }) {
   const { t } = useI18n();
+  const isMobileViewport = useSyncExternalStore(
+    subscribeToMobileViewport,
+    getIsMobileViewport,
+    () => false,
+  );
   const cachedPdfPages = useMemo(() => (
     gallery.type === "pdf"
       ? gallery.images.filter((image) => /[\\/]/.test(image.name))
@@ -109,6 +119,14 @@ export default function InfiniteGalleryCanvas({ gallery }) {
   const [mediaStatus, setMediaStatus] = useState(
     gallery.type === "pdf" && cachedPdfPages.length === 0 ? "loading" : "ready",
   );
+
+  useEffect(() => {
+    setView({
+      x: 20,
+      y: 20,
+      scale: isMobileViewport ? MOBILE_DEFAULT_SCALE : DEFAULT_SCALE,
+    });
+  }, [isMobileViewport]);
 
   useEffect(() => {
     if (gallery.type !== "pdf") {
@@ -311,7 +329,11 @@ export default function InfiniteGalleryCanvas({ gallery }) {
   }
 
   function resetView() {
-    setView({ x: 20, y: 20, scale: DEFAULT_SCALE });
+    setView({
+      x: 20,
+      y: 20,
+      scale: isMobileViewport ? MOBILE_DEFAULT_SCALE : DEFAULT_SCALE,
+    });
   }
 
   function openLightbox(image) {
