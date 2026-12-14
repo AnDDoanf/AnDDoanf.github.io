@@ -419,6 +419,12 @@
     padding-bottom: 2rem;
   }
 
+  .poem-content {
+    overflow-y: visible;
+    overscroll-behavior: auto;
+    scrollbar-gutter: auto;
+  }
+
   .poem-controls {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
