@@ -540,11 +540,12 @@
   .poem-toc {
     position: absolute;
     top: 4.8rem;
+    bottom: 1rem;
     left: 0.75rem;
     right: 0.75rem;
     z-index: 20;
     height: auto;
-    max-height: min(24rem, 60vh);
+    max-height: none;
     display: none;
     box-shadow: var(--poem-toc-shadow);
     background: var(--surface);
@@ -560,8 +561,10 @@
   .poem-toc ul {
     display: flex;
     flex-direction: column;
+    min-height: 0;
     overflow-y: auto;
-    max-height: calc(min(24rem, 60vh) - 5rem);
+    max-height: none;
+    padding-bottom: 0.5rem;
     grid-template-columns: none;
   }
 
