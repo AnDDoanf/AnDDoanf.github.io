@@ -1154,6 +1154,36 @@
       "mediaType": "image",
       "sourcePath": "HINH AN/HSGS/IMG_E1828.JPG",
       "timestampSource": "driveModified"
+    },
+    {
+      "name": "2026-12-12_15-23-38.jpg",
+      "displayName": "2026-12-12 15:23:38",
+      "src": "https://drive.google.com/thumbnail?id=10g9XzRFZRVCrHJDPxAcrq2aa9XOuBz7p&sz=w1600",
+      "thumbnailSrc": "https://drive.google.com/thumbnail?id=10g9XzRFZRVCrHJDPxAcrq2aa9XOuBz7p&sz=w600",
+      "originalUrl": "https://drive.google.com/file/d/10g9XzRFZRVCrHJDPxAcrq2aa9XOuBz7p/view",
+      "mediaType": "image",
+      "sourcePath": "DSC_0077.JPG",
+      "timestampSource": "exif"
+    },
+    {
+      "name": "2026-12-12_15-23-38_01.jpg",
+      "displayName": "2026-12-12 15:23:38",
+      "src": "https://drive.google.com/thumbnail?id=1lwk6ztBlVWDOD_BseNWHHPe7kv8SS2bR&sz=w1600",
+      "thumbnailSrc": "https://drive.google.com/thumbnail?id=1lwk6ztBlVWDOD_BseNWHHPe7kv8SS2bR&sz=w600",
+      "originalUrl": "https://drive.google.com/file/d/1lwk6ztBlVWDOD_BseNWHHPe7kv8SS2bR/view",
+      "mediaType": "image",
+      "sourcePath": "DSC_0078.JPG",
+      "timestampSource": "exif"
+    },
+    {
+      "name": "2026-12-12_15-23-38_02.jpg",
+      "displayName": "2026-12-12 15:23:38",
+      "src": "https://drive.google.com/thumbnail?id=1BnWGujdndHz3oP-fCi_8A9sNp1uxyPyK&sz=w1600",
+      "thumbnailSrc": "https://drive.google.com/thumbnail?id=1BnWGujdndHz3oP-fCi_8A9sNp1uxyPyK&sz=w600",
+      "originalUrl": "https://drive.google.com/file/d/1BnWGujdndHz3oP-fCi_8A9sNp1uxyPyK/view",
+      "mediaType": "image",
+      "sourcePath": "DSC_0079.JPG",
+      "timestampSource": "exif"
     }
   ]
 }
