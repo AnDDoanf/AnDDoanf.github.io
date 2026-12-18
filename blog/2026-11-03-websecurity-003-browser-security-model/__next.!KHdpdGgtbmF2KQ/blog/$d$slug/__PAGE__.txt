@@ -1,0 +1,263 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+47:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+48:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+49:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+4a:"$Sreact.suspense"
+4:T389c,
+## 1. Introduction
+
+A browser opens documents from unrelated organizations inside one application. Its security model must allow useful links, images, and integrations while preventing one page from freely inspecting another page's private state.
+
+The model combines isolation, controlled sharing, and user permissions. Developers need to understand those boundaries because an application can accidentally weaken them or place too much trust in them.
+
+## 2. Fundamentals
+
+### Origins identify web contexts
+
+For ordinary HTTP URLs, an origin is the combination of scheme, hostname, and effective port. `https://app.example` and `https://api.example` have different origins. Different paths under `https://app.example` share an origin.
+
+Origins influence access to documents and storage. Browser process isolation adds implementation protections, but a process boundary and a web origin are different concepts. Application code should rely on specified web policies rather than assumptions about browser process placement.
+
+### A page can delegate considerable authority
+
+A script loaded into a page normally executes with that page's origin privileges, even when the script file comes from a third-party host. A compromised analytics script may therefore interact with the application's DOM and origin-accessible data.
+
+Browser permissions gate capabilities such as location or camera access. Secure contexts are required for many powerful APIs. Those gates do not decide whether a signed-in user may delete a project; that remains an application policy.
+
+### Isolation has several layers
+
+The same-origin policy limits cross-origin reads and document access. Content Security Policy restricts selected resource and execution behaviors. An iframe's `sandbox` attribute can remove capabilities from embedded content. These mechanisms address different risks and need intentional configuration.
+
+### Separate execution authority from download location
+
+Consider a page that loads `https://cdn.example.net/widget.js`. The script's network location helps identify its supplier, but its execution authority comes from the page into which it is included. Once executed as ordinary page script, it can interact with that document and make requests as that page, within the platform's rules.
+
+An iframe is different because it establishes a document context. A cross-origin frame normally retains its own origin and is restricted from directly reading the parent document. This is why a hosted payment form in a carefully designed frame can create a meaningful boundary, while embedding an arbitrary payment-related script directly into the page grants much broader page authority.
+
+The boundary still needs an application protocol. If the frame tells the parent that payment succeeded, the parent should not treat that message alone as financial proof. The backend must confirm the transaction with the payment system. Browser isolation narrows access; it does not establish the truth of every message crossing the boundary.
+
+### Match each browser control to its job
+
+| Control | What it contributes | What still needs application enforcement |
+| --- | --- | --- |
+| Same-origin policy | Limits selected cross-origin reads and document access | Authorization and request-intent checks |
+| CORS | Deliberately enables selected cross-origin response reads | Caller permissions and data minimization |
+| CSP | Restricts configured script, resource, framing, and other behaviors | Safe rendering and trusted application logic |
+| iframe sandbox | Removes capabilities from embedded documents | A safe message protocol and appropriate origin placement |
+| Permissions Policy | Delegates or disables selected powerful browser features | User consent and business authorization |
+| HttpOnly cookies | Prevents direct script access to cookie values | XSS prevention and protection against authenticated misuse |
+| Secure contexts | Gates many powerful APIs on an appropriate context | Trust in the code using those APIs |
+
+These controls compose, but they are not interchangeable. A page can have a restrictive CORS policy while executing an unsafe first-party script. A camera permission prompt can work correctly while an unrelated API lacks ownership checks.
+
+### Browser profiles, storage, and untrusted content
+
+Origin isolation is not a promise that the person using a shared browser profile cannot inspect its local data. DevTools, extensions with granted permissions, or local account access may expose information beyond the threat model of an unrelated web page. Decide whether persistent client storage fits the sensitivity of the data and the expected device environment.
+
+User-uploaded HTML deserves particular attention. Serving it from the application's own origin can grant it the same browser authority as application documents if it is rendered as active content. Prefer a separate untrusted-content origin, appropriate content types, restrictive embedding, and download behavior where needed. A file extension alone does not define how the browser interprets a response.
+
+## 3. Vulnerability
+
+Cross-site scripting is dangerous because injected code runs within the victim application's trusted context. The browser sees code executing as that origin; it cannot infer which business operations the developer intended to permit.
+
+Another common mistake is assuming iframe embedding makes arbitrary content safe. An unsandboxed same-origin frame can have broad access to its parent. Even a sandbox can become ineffective for a particular design if powerful permissions are restored without considering their combined effect.
+
+## 4. Attack scenario
+
+A project dashboard displays a user-provided description as executable HTML. An attacker stores script content in their own project, then shares the project with another user. If the browser executes that content, it can issue same-origin requests with the viewer's session.
+
+An HttpOnly cookie may prevent direct cookie reads, but it does not stop the injected code from making authenticated requests. Rendering the description as text avoids creating the execution opportunity.
+
+## 5. Technical demonstration
+
+Run the [local lab](/assets/websecurity/websecurity-lab.mjs):
+
+```sh
+node websecurity-lab.mjs
+```
+
+Open `http://127.0.0.1:8080` and click **Read a cross-origin iframe**. The frame at port 8081 loads visually, but accessing its document from port 8080 produces a security error. Loading and reading are separate permissions.
+
+Now examine this safe rendering pattern in the Console:
+
+```js
+const message = document.createElement("p");
+message.textContent = "<strong>This stays text</strong>";
+document.body.append(message);
+```
+
+The markup appears literally because `textContent` creates text rather than interpreting HTML. By contrast, assigning untrusted values to `innerHTML` invokes an HTML parser and needs a different security strategy. This demonstration uses harmless text; it does not require executing an attack payload.
+
+### Observe where iframe isolation changes
+
+On the lab's port 8080 homepage, the existing frame loads from port 8081. In the Console, inspect its source without attempting to read its document:
+
+```js
+const frame = document.querySelector("#other");
+console.log(frame.src);
+```
+
+The URL is available because the iframe element belongs to the parent document. Accessing `frame.contentWindow.document` crosses into the child document and is blocked when the origins differ. This distinction explains why seeing an embedded URL does not mean the parent can read its contents.
+
+Change the source to a same-origin page and wait for its load event:
+
+```js
+await new Promise((resolve) => {
+  frame.addEventListener("load", resolve, { once: true });
+  frame.src = "/frame";
+});
+console.log(frame.contentWindow.document.body.textContent);
+```
+
+Expect the synthetic frame content to be readable. Both documents now share scheme, host, and port. A different path did not create an isolation boundary.
+
+Next remove the frame's origin authority with a sandbox:
+
+```js
+frame.setAttribute("sandbox", "");
+await new Promise((resolve) => {
+  frame.addEventListener("load", resolve, { once: true });
+  frame.src = "/frame?sandbox-demo=1";
+});
+try {
+  console.log(frame.contentWindow.document.body.textContent);
+} catch (error) {
+  console.log(error.name);
+}
+```
+
+Expect a security error. An empty sandbox gives the new document an opaque origin and removes several other capabilities. The restriction applies to the newly loaded document; simply changing attributes is not a reliable way to reason about an already running document without considering navigation.
+
+For same-origin embedded content, combining `allow-scripts` and `allow-same-origin` can allow a cooperating child to remove its own sandbox attribute and navigate into a less restricted context. Do not restore permissions mechanically until the frame works; choose each permission from an explicit use case and isolate hostile content on a separate origin.
+
+### Why safe text rendering works
+
+`textContent` does not attempt to decide whether a string looks malicious. It avoids interpreting the string as HTML in the first place. This is a stronger design than maintaining a list of suspicious substrings. For a framework component, ordinary escaped text interpolation often provides the same benefit, while raw-HTML escape hatches need separate review.
+
+When rich content is required, define the permitted markup and sanitize it with an appropriate maintained library. Keep URL validation and navigation rules in view: an apparently harmless link can still carry a destination the application should not trust.
+
+### Observe a Content Security Policy enforcement decision
+
+The lab also serves `http://127.0.0.1:8080/csp-demo`. Open it in a new tab and inspect its response header. The page receives a fresh random nonce and a policy whose script rule names that nonce:
+
+```http
+Content-Security-Policy: default-src 'self'; script-src 'nonce-UNIQUE_VALUE'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'
+```
+
+`UNIQUE_VALUE` is explanatory; the real response contains a newly generated value matched by the approved script element. One paragraph should change to **Approved script ran**, while the other remains **Unapproved script did not run**. The Console should report that the unapproved inline script was blocked.
+
+The example demonstrates browser enforcement in addition to safe rendering. It does not make untrusted HTML safe to insert freely. An attacker might still inject misleading content, dangerous links, or elements that affect application behavior without executing that blocked script. A nonce should be unpredictable, associated with the intended response, and placed only on scripts the server intends to approve.
+
+Inspect the lab source: the nonce is generated per response and placed in both the header and approved script tag. The response is marked no-store to avoid casually reusing this teaching response. Production caching and nonce strategies need deliberate coordination. Do not copy a fixed nonce string into a template or add a nonce automatically to every script found in untrusted content.
+
+## 6. Impact
+
+A broken browser trust boundary can expose visible data, alter interface actions, or perform operations through the current user's session. Third-party scripts can increase that exposure across many pages. The effective impact depends on session privileges and server controls, not just browser storage contents.
+
+## 7. Prevention
+
+Render untrusted text with safe APIs and use maintained sanitization only when rich HTML is required. Limit third-party scripts, deploy a tested CSP, and isolate untrusted applications on separate origins. Add iframe sandbox permissions individually and review how the embedded content communicates with its parent.
+
+## 8. Detection and testing
+
+Inventory scripts, frames, powerful API permissions, and unsafe rendering sinks. Use DevTools to inspect resource origins and policy violations. Review both allowed and blocked interactions; a security error can demonstrate a working boundary, while a resource loading successfully says little about script read access.
+
+### Review a feature by the authority it grants
+
+For every new script, frame, or browser permission, write down the supplier, execution origin, accessible data, and messages accepted by other components. Then ask how revocation works. Removing a third-party script from the next deployment may stop future execution, but it cannot undo data already read during an earlier session.
+
+A useful verification record includes the parent origin, frame origin, sandbox flags, CSP response headers, action attempted, and actual result. "The frame loaded" and "the frame could read the parent's DOM" are different observations and should never be collapsed into one test result.
+
+Repeat relevant experiments in supported browsers and privacy configurations. Browser features may partition storage, restrict third-party cookies, or alter popup relationships. If a privacy feature happens to block a dangerous request in one browser, the application still needs its own intended control in every supported environment.
+
+## 9. Checklist
+
+- [ ] Identify which documents and scripts share an origin.
+- [ ] Render user content through appropriate safe APIs.
+- [ ] Review third-party script authority.
+- [ ] Restrict iframe capabilities to the intended use.
+- [ ] Apply server authorization to actions initiated by the browser.
+- [ ] Verify important browser behavior in supported browser versions.
+
+## 10. References
+
+- [MDN: Same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy) — document and resource boundaries.
+- [HTML Standard: Sandboxing](https://html.spec.whatwg.org/multipage/browsers.html#sandboxing) — iframe capability restrictions.
+- [OWASP: DOM-based XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html) — safe browser rendering.
+- [OWASP: Content Security Policy](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html) — nonce-based execution restrictions and deployment considerations.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP](/blog/2026-11-10-websecurity-002-how-the-web-works) | [Next: WebSecurity#004: Same-Origin Policy (SOP)](/blog/2026-11-10-websecurity-004-same-origin-policy)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#003: Understanding the Browser Security Model","date":"$D2026-11-03T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"A browser opens documents from unrelated organizations inside one application. Its security model must allow useful links, images, and integrations while preventing one page from freely inspecting another page's private state."}],"\n",["$","p","p-1",{"children":"The model combines isolation, controlled sharing, and user permissions. Developers need to understand those boundaries because an application can accidentally weaken them or place too much trust in them."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","h3","h3-0",{"id":"origins-identify-web-contexts","children":"Origins identify web contexts"}],"\n",["$","p","p-2",{"children":["For ordinary HTTP URLs, an origin is the combination of scheme, hostname, and effective port. ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://app.example","position":{"start":{"line":12,"column":95,"offset":603},"end":{"line":12,"column":116,"offset":624}}}],"position":{"start":{"line":12,"column":95,"offset":603},"end":{"line":12,"column":116,"offset":624}}},"children":"https://app.example"}]," and ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://api.example","position":{"start":{"line":12,"column":121,"offset":629},"end":{"line":12,"column":142,"offset":650}}}],"position":{"start":{"line":12,"column":121,"offset":629},"end":{"line":12,"column":142,"offset":650}}},"children":"https://api.example"}]," have different origins. Different paths under ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://app.example","position":{"start":{"line":12,"column":189,"offset":697},"end":{"line":12,"column":210,"offset":718}}}],"position":{"start":{"line":12,"column":189,"offset":697},"end":{"line":12,"column":210,"offset":718}}},"children":"https://app.example"}]," share an origin."]}],"\n",["$","p","p-3",{"children":"Origins influence access to documents and storage. Browser process isolation adds implementation protections, but a process boundary and a web origin are different concepts. Application code should rely on specified web policies rather than assumptions about browser process placement."}],"\n",["$","h3","h3-1",{"id":"a-page-can-delegate-considerable-authority","children":"A page can delegate considerable authority"}],"\n",["$","p","p-4",{"children":"A script loaded into a page normally executes with that page's origin privileges, even when the script file comes from a third-party host. A compromised analytics script may therefore interact with the application's DOM and origin-accessible data."}],"\n",["$","p","p-5",{"children":"Browser permissions gate capabilities such as location or camera access. Secure contexts are required for many powerful APIs. Those gates do not decide whether a signed-in user may delete a project; that remains an application policy."}],"\n",["$","h3","h3-2",{"id":"isolation-has-several-layers","children":"Isolation has several layers"}],"\n",["$","p","p-6",{"children":["The same-origin policy limits cross-origin reads and document access. Content Security Policy restricts selected resource and execution behaviors. An iframe's ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"sandbox","position":{"start":{"line":24,"column":160,"offset":1750},"end":{"line":24,"column":169,"offset":1759}}}],"position":{"start":{"line":24,"column":160,"offset":1750},"end":{"line":24,"column":169,"offset":1759}}},"children":"sandbox"}]," attribute can remove capabilities from embedded content. These mechanisms address different risks and need intentional configuration."]}],"\n",["$","h3","h3-3",{"id":"separate-execution-authority-from-download-location","children":"Separate execution authority from download location"}],"\n",["$","p","p-7",{"children":["Consider a page that loads ","$Lc",". The script's network location helps identify its supplier, but its execution authority comes from the page into which it is included. Once executed as ordinary page script, it can interact with that document and make requests as that page, within the platform's rules."]}],"\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46"]}]
+6:["$","$L47",null,{"previousPost":{"title":"WebSecurity#004: Same-Origin Policy (SOP)","date":"Nov 4, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-04-websecurity-004-same-origin-policy","excerpt":"Learn how origins restrict browser reads, why cross-origin requests can still happen, and where SOP needs supporting controls.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#004: Same-Origin Policy (SOP) cover image","primaryTag":"programming","dateIso":"2026-11-03"},"nextPost":{"title":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP","date":"Nov 2, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-02-websecurity-002-how-the-web-works","excerpt":"Follow a browser request through DNS, transport, TLS, and HTTP to understand where security controls belong.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP cover image","primaryTag":"programming","dateIso":"2026-11-01"},"hrefBase":"/blog"}]
+7:["$","$L48",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Origins identify web contexts","id":"origins-identify-web-contexts","level":3},{"text":"A page can delegate considerable authority","id":"a-page-can-delegate-considerable-authority","level":3},{"text":"Isolation has several layers","id":"isolation-has-several-layers","level":3},{"text":"Separate execution authority from download location","id":"separate-execution-authority-from-download-location","level":3},{"text":"Match each browser control to its job","id":"match-each-browser-control-to-its-job","level":3},{"text":"Browser profiles, storage, and untrusted content","id":"browser-profiles-storage-and-untrusted-content","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Observe where iframe isolation changes","id":"observe-where-iframe-isolation-changes","level":3},{"text":"Why safe text rendering works","id":"why-safe-text-rendering-works","level":3},{"text":"Observe a Content Security Policy enforcement decision","id":"observe-a-content-security-policy-enforcement-decision","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"Review a feature by the authority it grants","id":"review-a-feature-by-the-authority-it-grants","level":3},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L49",null,{"children":["$","$4a",null,{"name":"Next.MetadataOutlet","children":"$@4b"}]}]
+c:["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://cdn.example.net/widget.js","position":{"start":{"line":28,"column":28,"offset":1979},"end":{"line":28,"column":63,"offset":2014}}}],"position":{"start":{"line":28,"column":28,"offset":1979},"end":{"line":28,"column":63,"offset":2014}}},"children":"https://cdn.example.net/widget.js"}]
+d:["$","p","p-8",{"children":"An iframe is different because it establishes a document context. A cross-origin frame normally retains its own origin and is restricted from directly reading the parent document. This is why a hosted payment form in a carefully designed frame can create a meaningful boundary, while embedding an arbitrary payment-related script directly into the page grants much broader page authority."}]
+e:["$","p","p-9",{"children":"The boundary still needs an application protocol. If the frame tells the parent that payment succeeded, the parent should not treat that message alone as financial proof. The backend must confirm the transaction with the payment system. Browser isolation narrows access; it does not establish the truth of every message crossing the boundary."}]
+f:["$","h3","h3-4",{"id":"match-each-browser-control-to-its-job","children":"Match each browser control to its job"}]
+10:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Control"}],["$","th","th-1",{"children":"What it contributes"}],["$","th","th-2",{"children":"What still needs application enforcement"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Same-origin policy"}],["$","td","td-1",{"children":"Limits selected cross-origin reads and document access"}],["$","td","td-2",{"children":"Authorization and request-intent checks"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"CORS"}],["$","td","td-1",{"children":"Deliberately enables selected cross-origin response reads"}],["$","td","td-2",{"children":"Caller permissions and data minimization"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"CSP"}],["$","td","td-1",{"children":"Restricts configured script, resource, framing, and other behaviors"}],["$","td","td-2",{"children":"Safe rendering and trusted application logic"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"iframe sandbox"}],["$","td","td-1",{"children":"Removes capabilities from embedded documents"}],["$","td","td-2",{"children":"A safe message protocol and appropriate origin placement"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Permissions Policy"}],["$","td","td-1",{"children":"Delegates or disables selected powerful browser features"}],["$","td","td-2",{"children":"User consent and business authorization"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"HttpOnly cookies"}],["$","td","td-1",{"children":"Prevents direct script access to cookie values"}],["$","td","td-2",{"children":"XSS prevention and protection against authenticated misuse"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Secure contexts"}],["$","td","td-1",{"children":"Gates many powerful APIs on an appropriate context"}],["$","td","td-2",{"children":"Trust in the code using those APIs"}]]}]]}]]}]
+11:["$","p","p-10",{"children":"These controls compose, but they are not interchangeable. A page can have a restrictive CORS policy while executing an unsafe first-party script. A camera permission prompt can work correctly while an unrelated API lacks ownership checks."}]
+12:["$","h3","h3-5",{"id":"browser-profiles-storage-and-untrusted-content","children":"Browser profiles, storage, and untrusted content"}]
+13:["$","p","p-11",{"children":"Origin isolation is not a promise that the person using a shared browser profile cannot inspect its local data. DevTools, extensions with granted permissions, or local account access may expose information beyond the threat model of an unrelated web page. Decide whether persistent client storage fits the sensitivity of the data and the expected device environment."}]
+14:["$","p","p-12",{"children":"User-uploaded HTML deserves particular attention. Serving it from the application's own origin can grant it the same browser authority as application documents if it is rendered as active content. Prefer a separate untrusted-content origin, appropriate content types, restrictive embedding, and download behavior where needed. A file extension alone does not define how the browser interprets a response."}]
+15:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+16:["$","p","p-13",{"children":"Cross-site scripting is dangerous because injected code runs within the victim application's trusted context. The browser sees code executing as that origin; it cannot infer which business operations the developer intended to permit."}]
+17:["$","p","p-14",{"children":"Another common mistake is assuming iframe embedding makes arbitrary content safe. An unsandboxed same-origin frame can have broad access to its parent. Even a sandbox can become ineffective for a particular design if powerful permissions are restored without considering their combined effect."}]
+18:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+19:["$","p","p-15",{"children":"A project dashboard displays a user-provided description as executable HTML. An attacker stores script content in their own project, then shares the project with another user. If the browser executes that content, it can issue same-origin requests with the viewer's session."}]
+1a:["$","p","p-16",{"children":"An HttpOnly cookie may prevent direct cookie reads, but it does not stop the injected code from making authenticated requests. Rendering the description as text avoids creating the execution opportunity."}]
+1b:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+1c:["$","p","p-17",{"children":["Run the ",["$","a","a-0",{"href":"/assets/websecurity/websecurity-lab.mjs","children":"local lab"}],":"]}]
+1d:["$","$Lb","pre-0,code-0",{"className":"language-sh","node":{"type":"element","tagName":"code","properties":{"className":["language-sh"]},"children":[{"type":"text","value":"node websecurity-lab.mjs\n"}],"position":{"start":{"line":70,"column":1,"offset":6227},"end":{"line":72,"column":4,"offset":6261}}},"children":"node websecurity-lab.mjs\n"}]
+1e:["$","p","p-18",{"children":["Open ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"http://127.0.0.1:8080","position":{"start":{"line":74,"column":6,"offset":6268},"end":{"line":74,"column":29,"offset":6291}}}],"position":{"start":{"line":74,"column":6,"offset":6268},"end":{"line":74,"column":29,"offset":6291}}},"children":"http://127.0.0.1:8080"}]," and click ",["$","strong","strong-0",{"children":"Read a cross-origin iframe"}],". The frame at port 8081 loads visually, but accessing its document from port 8080 produces a security error. Loading and reading are separate permissions."]}]
+1f:["$","p","p-19",{"children":"Now examine this safe rendering pattern in the Console:"}]
+20:["$","$Lb","pre-1,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const message = document.createElement(\"p\");\nmessage.textContent = \"<strong>This stays text</strong>\";\ndocument.body.append(message);\n"}],"position":{"start":{"line":78,"column":1,"offset":6546},"end":{"line":82,"column":4,"offset":6689}}},"children":"const message = document.createElement(\"p\");\nmessage.textContent = \"<strong>This stays text</strong>\";\ndocument.body.append(message);\n"}]
+21:["$","p","p-20",{"children":["The markup appears literally because ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"textContent","position":{"start":{"line":84,"column":38,"offset":6728},"end":{"line":84,"column":51,"offset":6741}}}],"position":{"start":{"line":84,"column":38,"offset":6728},"end":{"line":84,"column":51,"offset":6741}}},"children":"textContent"}]," creates text rather than interpreting HTML. By contrast, assigning untrusted values to ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"innerHTML","position":{"start":{"line":84,"column":139,"offset":6829},"end":{"line":84,"column":150,"offset":6840}}}],"position":{"start":{"line":84,"column":139,"offset":6829},"end":{"line":84,"column":150,"offset":6840}}},"children":"innerHTML"}]," invokes an HTML parser and needs a different security strategy. This demonstration uses harmless text; it does not require executing an attack payload."]}]
+22:["$","h3","h3-6",{"id":"observe-where-iframe-isolation-changes","children":"Observe where iframe isolation changes"}]
+23:["$","p","p-21",{"children":"On the lab's port 8080 homepage, the existing frame loads from port 8081. In the Console, inspect its source without attempting to read its document:"}]
+24:["$","$Lb","pre-2,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const frame = document.querySelector(\"#other\");\nconsole.log(frame.src);\n"}],"position":{"start":{"line":90,"column":1,"offset":7189},"end":{"line":93,"column":4,"offset":7270}}},"children":"const frame = document.querySelector(\"#other\");\nconsole.log(frame.src);\n"}]
+25:["$","p","p-22",{"children":["The URL is available because the iframe element belongs to the parent document. Accessing ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"frame.contentWindow.document","position":{"start":{"line":95,"column":91,"offset":7362},"end":{"line":95,"column":121,"offset":7392}}}],"position":{"start":{"line":95,"column":91,"offset":7362},"end":{"line":95,"column":121,"offset":7392}}},"children":"frame.contentWindow.document"}]," crosses into the child document and is blocked when the origins differ. This distinction explains why seeing an embedded URL does not mean the parent can read its contents."]}]
+26:["$","p","p-23",{"children":"Change the source to a same-origin page and wait for its load event:"}]
+27:["$","$Lb","pre-3,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"await new Promise((resolve) => {\n  frame.addEventListener(\"load\", resolve, { once: true });\n  frame.src = \"/frame\";\n});\nconsole.log(frame.contentWindow.document.body.textContent);\n"}],"position":{"start":{"line":99,"column":1,"offset":7637},"end":{"line":105,"column":4,"offset":7826}}},"children":"await new Promise((resolve) => {\n  frame.addEventListener(\"load\", resolve, { once: true });\n  frame.src = \"/frame\";\n});\nconsole.log(frame.contentWindow.document.body.textContent);\n"}]
+28:["$","p","p-24",{"children":"Expect the synthetic frame content to be readable. Both documents now share scheme, host, and port. A different path did not create an isolation boundary."}]
+29:["$","p","p-25",{"children":"Next remove the frame's origin authority with a sandbox:"}]
+2a:["$","$Lb","pre-4,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"frame.setAttribute(\"sandbox\", \"\");\nawait new Promise((resolve) => {\n  frame.addEventListener(\"load\", resolve, { once: true });\n  frame.src = \"/frame?sandbox-demo=1\";\n});\ntry {\n  console.log(frame.contentWindow.document.body.textContent);\n} catch (error) {\n  console.log(error.name);\n}\n"}],"position":{"start":{"line":111,"column":1,"offset":8042},"end":{"line":122,"column":4,"offset":8336}}},"children":"frame.setAttribute(\"sandbox\", \"\");\nawait new Promise((resolve) => {\n  frame.addEventListener(\"load\", resolve, { once: true });\n  frame.src = \"/frame?sandbox-demo=1\";\n});\ntry {\n  console.log(frame.contentWindow.document.body.textContent);\n} catch (error) {\n  console.log(error.name);\n}\n"}]
+2b:["$","p","p-26",{"children":"Expect a security error. An empty sandbox gives the new document an opaque origin and removes several other capabilities. The restriction applies to the newly loaded document; simply changing attributes is not a reliable way to reason about an already running document without considering navigation."}]
+2c:["$","p","p-27",{"children":["For same-origin embedded content, combining ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"allow-scripts","position":{"start":{"line":126,"column":45,"offset":8684},"end":{"line":126,"column":60,"offset":8699}}}],"position":{"start":{"line":126,"column":45,"offset":8684},"end":{"line":126,"column":60,"offset":8699}}},"children":"allow-scripts"}]," and ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"allow-same-origin","position":{"start":{"line":126,"column":65,"offset":8704},"end":{"line":126,"column":84,"offset":8723}}}],"position":{"start":{"line":126,"column":65,"offset":8704},"end":{"line":126,"column":84,"offset":8723}}},"children":"allow-same-origin"}]," can allow a cooperating child to remove its own sandbox attribute and navigate into a less restricted context. Do not restore permissions mechanically until the frame works; choose each permission from an explicit use case and isolate hostile content on a separate origin."]}]
+2d:["$","h3","h3-7",{"id":"why-safe-text-rendering-works","children":"Why safe text rendering works"}]
+2e:["$","p","p-28",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"textContent","position":{"start":{"line":130,"column":1,"offset":9033},"end":{"line":130,"column":14,"offset":9046}}}],"position":{"start":{"line":130,"column":1,"offset":9033},"end":{"line":130,"column":14,"offset":9046}}},"children":"textContent"}]," does not attempt to decide whether a string looks malicious. It avoids interpreting the string as HTML in the first place. This is a stronger design than maintaining a list of suspicious substrings. For a framework component, ordinary escaped text interpolation often provides the same benefit, while raw-HTML escape hatches need separate review."]}]
+2f:["$","p","p-29",{"children":"When rich content is required, define the permitted markup and sanitize it with an appropriate maintained library. Keep URL validation and navigation rules in view: an apparently harmless link can still carry a destination the application should not trust."}]
+30:["$","h3","h3-8",{"id":"observe-a-content-security-policy-enforcement-decision","children":"Observe a Content Security Policy enforcement decision"}]
+31:["$","p","p-30",{"children":["The lab also serves ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"http://127.0.0.1:8080/csp-demo","position":{"start":{"line":136,"column":21,"offset":9733},"end":{"line":136,"column":53,"offset":9765}}}],"position":{"start":{"line":136,"column":21,"offset":9733},"end":{"line":136,"column":53,"offset":9765}}},"children":"http://127.0.0.1:8080/csp-demo"}],". Open it in a new tab and inspect its response header. The page receives a fresh random nonce and a policy whose script rule names that nonce:"]}]
+32:["$","$Lb","pre-5,code-0",{"className":"language-http","node":{"type":"element","tagName":"code","properties":{"className":["language-http"]},"children":[{"type":"text","value":"Content-Security-Policy: default-src 'self'; script-src 'nonce-UNIQUE_VALUE'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'\n"}],"position":{"start":{"line":138,"column":1,"offset":9910},"end":{"line":140,"column":4,"offset":10058}}},"children":"Content-Security-Policy: default-src 'self'; script-src 'nonce-UNIQUE_VALUE'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'\n"}]
+33:["$","p","p-31",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"UNIQUE_VALUE","position":{"start":{"line":142,"column":1,"offset":10060},"end":{"line":142,"column":15,"offset":10074}}}],"position":{"start":{"line":142,"column":1,"offset":10060},"end":{"line":142,"column":15,"offset":10074}}},"children":"UNIQUE_VALUE"}]," is explanatory; the real response contains a newly generated value matched by the approved script element. One paragraph should change to ",["$","strong","strong-0",{"children":"Approved script ran"}],", while the other remains ",["$","strong","strong-1",{"children":"Unapproved script did not run"}],". The Console should report that the unapproved inline script was blocked."]}]
+34:["$","p","p-32",{"children":"The example demonstrates browser enforcement in addition to safe rendering. It does not make untrusted HTML safe to insert freely. An attacker might still inject misleading content, dangerous links, or elements that affect application behavior without executing that blocked script. A nonce should be unpredictable, associated with the intended response, and placed only on scripts the server intends to approve."}]
+35:["$","p","p-33",{"children":"Inspect the lab source: the nonce is generated per response and placed in both the header and approved script tag. The response is marked no-store to avoid casually reusing this teaching response. Production caching and nonce strategies need deliberate coordination. Do not copy a fixed nonce string into a template or add a nonce automatically to every script found in untrusted content."}]
+36:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+37:["$","p","p-34",{"children":"A broken browser trust boundary can expose visible data, alter interface actions, or perform operations through the current user's session. Third-party scripts can increase that exposure across many pages. The effective impact depends on session privileges and server controls, not just browser storage contents."}]
+38:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+39:["$","p","p-35",{"children":"Render untrusted text with safe APIs and use maintained sanitization only when rich HTML is required. Limit third-party scripts, deploy a tested CSP, and isolate untrusted applications on separate origins. Add iframe sandbox permissions individually and review how the embedded content communicates with its parent."}]
+3a:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+3b:["$","p","p-36",{"children":"Inventory scripts, frames, powerful API permissions, and unsafe rendering sinks. Use DevTools to inspect resource origins and policy violations. Review both allowed and blocked interactions; a security error can demonstrate a working boundary, while a resource loading successfully says little about script read access."}]
+3c:["$","h3","h3-9",{"id":"review-a-feature-by-the-authority-it-grants","children":"Review a feature by the authority it grants"}]
+3d:["$","p","p-37",{"children":"For every new script, frame, or browser permission, write down the supplier, execution origin, accessible data, and messages accepted by other components. Then ask how revocation works. Removing a third-party script from the next deployment may stop future execution, but it cannot undo data already read during an earlier session."}]
+3e:["$","p","p-38",{"children":"A useful verification record includes the parent origin, frame origin, sandbox flags, CSP response headers, action attempted, and actual result. \"The frame loaded\" and \"the frame could read the parent's DOM\" are different observations and should never be collapsed into one test result."}]
+3f:["$","p","p-39",{"children":"Repeat relevant experiments in supported browsers and privacy configurations. Browser features may partition storage, restrict third-party cookies, or alter popup relationships. If a privacy feature happens to block a dangerous request in one browser, the application still needs its own intended control in every supported environment."}]
+40:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+41:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Identify which documents and scripts share an origin."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Render user content through appropriate safe APIs."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Review third-party script authority."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Restrict iframe capabilities to the intended use."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Apply server authorization to actions initiated by the browser."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Verify important browser behavior in supported browser versions."]}],"\n"]}]
+42:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+43:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy","children":"MDN: Same-origin policy"}]," — document and resource boundaries."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://html.spec.whatwg.org/multipage/browsers.html#sandboxing","children":"HTML Standard: Sandboxing"}]," — iframe capability restrictions."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html","children":"OWASP: DOM-based XSS Prevention"}]," — safe browser rendering."]}],"\n",["$","li","li-3",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html","children":"OWASP: Content Security Policy"}]," — nonce-based execution restrictions and deployment considerations."]}],"\n"]}]
+44:["$","hr","hr-0",{}]
+45:["$","p","p-40",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+46:["$","p","p-41",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-002-how-the-web-works","children":"Previous: WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-004-same-origin-policy","children":"Next: WebSecurity#004: Same-Origin Policy (SOP)"}]]}]
+4b:null

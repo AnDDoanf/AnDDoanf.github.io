@@ -1,0 +1,430 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+6a:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+6b:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+6c:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+6d:"$Sreact.suspense"
+4:T1bf8,
+REST (Representational State Transfer) APIs are widely used for communication between systems such as web applications, mobile apps, and backend services. While many APIs successfully return JSON responses, professional REST API design focuses on **consistency, scalability, predictability, and clear communication between systems**.
+
+This article outlines 10 common REST API design issues and the corresponding best practices used in professional API development.
+
+---
+
+## 1. Resource-Based URL Design
+
+REST APIs should represent **resources**, not actions.
+
+🟥 **Incorrect Design**
+
+```
+GET /getUsers
+POST /createUser
+DELETE /deleteUser/5
+```
+
+These URLs include verbs that describe actions.
+
+🟩 **Correct Design**
+
+```
+GET /users
+POST /users
+DELETE /users/5
+```
+
+In REST architecture, the **HTTP method defines the action**, while the URL identifies the resource.
+
+| HTTP Method | Purpose                     |
+| ----------- | --------------------------- |
+| GET         | Retrieve resource data      |
+| POST        | Create a new resource       |
+| PUT / PATCH | Update an existing resource |
+| DELETE      | Remove a resource           |
+
+URLs should therefore represent **nouns (resources)** rather than verbs.
+
+---
+
+## 2. Proper Use of HTTP Status Codes
+
+HTTP status codes communicate the result of a request at the protocol level.
+
+🟥 **Incorrect Pattern**
+
+Returning "200 OK" for all responses, including errors.
+
+```
+HTTP 200 OK
+{
+  "status": "error",
+  "message": "User not found"
+}
+```
+
+🟩 **Recommended Status Codes**
+
+| Status Code               | Meaning                         |
+| ------------------------- | ------------------------------- |
+| 200 OK                    | Successful request              |
+| 201 Created               | Resource successfully created   |
+| 401 Unauthorized          | Authentication required         |
+| 403 Forbidden             | Authenticated but not permitted |
+| 404 Not Found             | Resource does not exist         |
+| 422 Unprocessable Entity  | Validation error                |
+| 500 Internal Server Error | Unexpected server error         |
+
+Using appropriate status codes allows clients to determine request outcomes before parsing the response body.
+
+---
+
+## 3. Consistent JSON Structure
+
+API responses should follow a **consistent naming convention**.
+
+🟥 **Example of Inconsistent Naming**
+
+Endpoint A:
+
+```
+{
+  "userName": "john"
+}
+```
+
+Endpoint B:
+
+```
+{
+  "username": "john"
+}
+```
+
+🟩 **Recommended Naming Standards**
+
+Choose a consistent format such as:
+
+**Snake case**
+
+```
+user_name
+created_at
+```
+
+or
+
+**Camel case**
+
+```
+userName
+createdAt
+```
+
+Consistency should be maintained across all endpoints.
+
+---
+
+## 4. API Versioning
+
+Versioning allows APIs to evolve without breaking existing clients.
+
+🟥 **Non-versioned Endpoint**
+
+```
+/api/users
+```
+
+Changes to the response structure may break applications depending on the endpoint.
+
+🟩 **Versioned Endpoint**
+
+```
+/api/v1/users
+```
+
+When updates are required:
+
+```
+/api/v2/users
+```
+
+Older clients can continue using previous versions while newer systems migrate to updated versions.
+
+---
+
+## 5. Pagination for Large Datasets
+
+Endpoints returning large datasets should implement pagination.
+
+🟥 **Non-paginated Request**
+
+```
+GET /users
+```
+
+Returning thousands of records in a single response can increase server load and response time.
+
+🟩 **Paginated Request**
+
+```
+GET /users?page=1&limit=10
+```
+
+**Example Response**
+
+```
+{
+  "data": [...],
+  "meta": {
+    "current_page": 1,
+    "total": 1000
+  }
+}
+```
+
+Pagination improves performance and reduces bandwidth usage.
+
+---
+
+## 6. Separation of Authentication and Authorization
+
+Authentication and authorization represent different security processes.
+
+| Concept        | Purpose                |
+| -------------- | ---------------------- |
+| Authentication | Verifies identity      |
+| Authorization  | Determines permissions |
+
+Authentication methods may include:
+
+* JSON Web Tokens (JWT)
+* OAuth
+* Token-based authentication systems
+
+Authorization determines whether an authenticated user has permission to perform specific actions.
+
+Both processes should be implemented independently and enforced on the server side.
+
+---
+
+## 7. Structured Error Responses
+
+Error responses should follow a consistent and structured format.
+
+🟥 **Unstructured Error Example**
+
+```
+{
+  "message": "Something went wrong"
+}
+```
+
+🟩 **Structured Error Example**
+
+```
+{
+  "error": {
+    "code": 404,
+    "message": "User not found"
+  }
+}
+```
+
+Structured errors allow client applications to handle responses programmatically and display appropriate messages.
+
+---
+
+## 8. Filtering and Sorting Using Query Parameters
+
+Filtering and sorting should be implemented through **query parameters** rather than creating multiple endpoints.
+
+🟥 **Non-Scalable Endpoint Design**
+
+```
+GET /getActiveUsersSortedByName
+```
+
+🟩 **Flexible Endpoint Design**
+
+```
+GET /users?status=active&sort=name
+```
+
+Additional examples:
+
+```
+GET /users?role=admin
+GET /users?sort=email
+GET /users?status=inactive
+```
+
+Query parameters allow one endpoint to support multiple filtering and sorting combinations.
+
+---
+
+## 9. Security Best Practices
+
+Security considerations should be included in API design.
+
+🟥 **Common vulnerabilities arise from:**
+
+* Lack of rate limiting
+* Missing input validation
+* Unencrypted connections
+* Exposure of sensitive data
+
+🟩 **Recommended practices include:**
+
+* Enforcing HTTPS
+* Validating all input fields
+* Implementing rate limiting
+* Avoiding exposure of sensitive information such as passwords or tokens
+
+Security mechanisms should be implemented at the server level.
+
+---
+
+## 10. API Design Independent of Database Structure
+
+API responses should not directly mirror database tables.
+
+🟥 **Database-Centric Approach**
+
+Designing API responses based on internal database schemas.
+
+🟩 **Client-Centric Approach**
+
+Designing responses based on client requirements, which may involve:
+
+* Combining multiple fields
+* Transforming data structures
+* Hiding internal database columns
+
+The database represents an **internal implementation**, while the API acts as a **public contract between systems**.
+
+---
+
+## Sum Up: Characteristics of Professional REST APIs
+
+Professional REST APIs generally include:
+
+1. Resource-based URL structures
+2. Consistent naming conventions
+3. Proper HTTP status codes
+4. Versioned endpoints
+5. Pagination for large datasets
+6. Query parameter filtering and sorting
+7. Authentication and authorization mechanisms
+8. Structured error responses
+9. Security controls
+10. Client-oriented response design
+
+These practices support scalable, predictable, and maintainable API systems.
+
+## Acknowledgement
+
+This blog is a learning note from StarCode Kh [video](https://www.youtube.com/watch?v=Z3uFzUCedpU&t=591s).
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#001 REST APIs","date":"$D2026-03-09T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["REST (Representational State Transfer) APIs are widely used for communication between systems such as web applications, mobile apps, and backend services. While many APIs successfully return JSON responses, professional REST API design focuses on ",["$","strong","strong-0",{"children":"consistency, scalability, predictability, and clear communication between systems"}],"."]}],"\n",["$","p","p-1",{"children":"This article outlines 10 common REST API design issues and the corresponding best practices used in professional API development."}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-resource-based-url-design","children":"1. Resource-Based URL Design"}],"\n",["$","p","p-2",{"children":["REST APIs should represent ",["$","strong","strong-0",{"children":"resources"}],", not actions."]}],"\n",["$","p","p-3",{"children":["🟥 ",["$","strong","strong-0",{"children":"Incorrect Design"}]]}],"\n",["$","$Lb","pre-0,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /getUsers\r\nPOST /createUser\r\nDELETE /deleteUser/5\n"}],"position":{"start":{"line":14,"column":1,"offset":599},"end":{"line":18,"column":4,"offset":662}}},"children":"GET /getUsers\r\nPOST /createUser\r\nDELETE /deleteUser/5\n"}],"\n",["$","p","p-4",{"children":"These URLs include verbs that describe actions."}],"\n",["$","p","p-5",{"children":["🟩 ",["$","strong","strong-0",{"children":"Correct Design"}]]}],"\n",["$","$Lb","pre-1,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /users\r\nPOST /users\r\nDELETE /users/5\n"}],"position":{"start":{"line":24,"column":1,"offset":742},"end":{"line":28,"column":4,"offset":792}}},"children":"GET /users\r\nPOST /users\r\nDELETE /users/5\n"}],"\n",["$","p","p-6",{"children":["In REST architecture, the ",["$","strong","strong-0",{"children":"HTTP method defines the action"}],", while the URL identifies the resource."]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"HTTP Method"}],["$","th","th-1",{"children":"Purpose"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"GET"}],["$","td","td-1",{"children":"Retrieve resource data"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"POST"}],["$","td","td-1",{"children":"Create a new resource"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"PUT / PATCH"}],["$","td","td-1",{"children":"Update an existing resource"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"DELETE"}],["$","td","td-1",{"children":"Remove a resource"}]]}]]}]]}],"\n",["$","p","p-7",{"children":["URLs should therefore represent ",["$","strong","strong-0",{"children":"nouns (resources)"}]," rather than verbs."]}],"\n",["$","hr","hr-1",{}],"\n",["$","h2","h2-1",{"id":"2-proper-use-of-http-status-codes","children":"2. Proper Use of HTTP Status Codes"}],"\n",["$","p","p-8",{"children":"HTTP status codes communicate the result of a request at the protocol level."}],"\n",["$","p","p-9",{"children":["🟥 ",["$","strong","strong-0",{"children":"Incorrect Pattern"}]]}],"\n",["$","p","p-10",{"children":"Returning \"200 OK\" for all responses, including errors."}],"\n",["$","$Lb","pre-2,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"HTTP 200 OK\r\n{\r\n  \"status\": \"error\",\r\n  \"message\": \"User not found\"\r\n}\n"}],"position":{"start":{"line":51,"column":1,"offset":1475},"end":{"line":57,"column":4,"offset":1555}}},"children":"HTTP 200 OK\r\n{\r\n  \"status\": \"error\",\r\n  \"message\": \"User not found\"\r\n}\n"}],"\n",["$","p","p-11",{"children":["🟩 ",["$","strong","strong-0",{"children":"Recommended Status Codes"}]]}],"\n",["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Status Code"}],["$","th","th-1",{"children":"Meaning"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"200 OK"}],["$","td","td-1",{"children":"Successful request"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"201 Created"}],["$","td","td-1",{"children":"Resource successfully created"}]]}],"$Lc","$Ld","$Le","$Lf","$L10"]}]]}],"\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69"]}]
+6:["$","$L6a",null,{"previousPost":{"title":"DumbPhobia#002 RBAC and ABAC methods","date":"Mar 23, 2026","category":"journal","categories":[],"tags":["frontend","system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-03-23-dumbphobia-2-rbac-and-abac-methods","excerpt":"Access control answers one question: can this user do this thing?","image":"/assets/post-covers/dumbphobia-rbac.jpg","imageAlt":"DumbPhobia#002 RBAC and ABAC methods cover image","primaryTag":"frontend","dateIso":"2026-03-22"},"nextPost":null,"hrefBase":"/blog"}]
+7:["$","$L6b",null,{"headings":[{"text":"1. Resource-Based URL Design","id":"1-resource-based-url-design","level":2},{"text":"2. Proper Use of HTTP Status Codes","id":"2-proper-use-of-http-status-codes","level":2},{"text":"3. Consistent JSON Structure","id":"3-consistent-json-structure","level":2},{"text":"4. API Versioning","id":"4-api-versioning","level":2},{"text":"5. Pagination for Large Datasets","id":"5-pagination-for-large-datasets","level":2},{"text":"6. Separation of Authentication and Authorization","id":"6-separation-of-authentication-and-authorization","level":2},{"text":"7. Structured Error Responses","id":"7-structured-error-responses","level":2},{"text":"8. Filtering and Sorting Using Query Parameters","id":"8-filtering-and-sorting-using-query-parameters","level":2},{"text":"9. Security Best Practices","id":"9-security-best-practices","level":2},{"text":"10. API Design Independent of Database Structure","id":"10-api-design-independent-of-database-structure","level":2},{"text":"Sum Up: Characteristics of Professional REST APIs","id":"sum-up-characteristics-of-professional-rest-apis","level":2},{"text":"Acknowledgement","id":"acknowledgement","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L6c",null,{"children":["$","$6d",null,{"name":"Next.MetadataOutlet","children":"$@6e"}]}]
+c:["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"401 Unauthorized"}],["$","td","td-1",{"children":"Authentication required"}]]}]
+d:["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"403 Forbidden"}],["$","td","td-1",{"children":"Authenticated but not permitted"}]]}]
+e:["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"404 Not Found"}],["$","td","td-1",{"children":"Resource does not exist"}]]}]
+f:["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"422 Unprocessable Entity"}],["$","td","td-1",{"children":"Validation error"}]]}]
+10:["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"500 Internal Server Error"}],["$","td","td-1",{"children":"Unexpected server error"}]]}]
+11:["$","p","p-12",{"children":"Using appropriate status codes allows clients to determine request outcomes before parsing the response body."}]
+12:["$","hr","hr-2",{}]
+13:["$","h2","h2-2",{"id":"3-consistent-json-structure","children":"3. Consistent JSON Structure"}]
+14:["$","p","p-13",{"children":["API responses should follow a ",["$","strong","strong-0",{"children":"consistent naming convention"}],"."]}]
+15:["$","p","p-14",{"children":["🟥 ",["$","strong","strong-0",{"children":"Example of Inconsistent Naming"}]]}]
+16:["$","p","p-15",{"children":"Endpoint A:"}]
+17:["$","$Lb","pre-3,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"{\r\n  \"userName\": \"john\"\r\n}\n"}],"position":{"start":{"line":83,"column":1,"offset":2459},"end":{"line":87,"column":4,"offset":2495}}},"children":"{\r\n  \"userName\": \"john\"\r\n}\n"}]
+18:["$","p","p-16",{"children":"Endpoint B:"}]
+19:["$","$Lb","pre-4,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"{\r\n  \"username\": \"john\"\r\n}\n"}],"position":{"start":{"line":91,"column":1,"offset":2514},"end":{"line":95,"column":4,"offset":2550}}},"children":"{\r\n  \"username\": \"john\"\r\n}\n"}]
+1a:["$","p","p-17",{"children":["🟩 ",["$","strong","strong-0",{"children":"Recommended Naming Standards"}]]}]
+1b:["$","p","p-18",{"children":"Choose a consistent format such as:"}]
+1c:["$","p","p-19",{"children":["$","strong","strong-0",{"children":"Snake case"}]}]
+1d:["$","$Lb","pre-5,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"user_name\r\ncreated_at\n"}],"position":{"start":{"line":103,"column":1,"offset":2650},"end":{"line":106,"column":4,"offset":2681}}},"children":"user_name\r\ncreated_at\n"}]
+1e:["$","p","p-20",{"children":"or"}]
+1f:["$","p","p-21",{"children":["$","strong","strong-0",{"children":"Camel case"}]}]
+20:["$","$Lb","pre-6,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"userName\r\ncreatedAt\n"}],"position":{"start":{"line":112,"column":1,"offset":2709},"end":{"line":115,"column":4,"offset":2738}}},"children":"userName\r\ncreatedAt\n"}]
+21:["$","p","p-22",{"children":"Consistency should be maintained across all endpoints."}]
+22:["$","hr","hr-3",{}]
+23:["$","h2","h2-3",{"id":"4-api-versioning","children":"4. API Versioning"}]
+24:["$","p","p-23",{"children":"Versioning allows APIs to evolve without breaking existing clients."}]
+25:["$","p","p-24",{"children":["🟥 ",["$","strong","strong-0",{"children":"Non-versioned Endpoint"}]]}]
+26:["$","$Lb","pre-7,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/api/users\n"}],"position":{"start":{"line":127,"column":1,"offset":2935},"end":{"line":129,"column":4,"offset":2955}}},"children":"/api/users\n"}]
+27:["$","p","p-25",{"children":"Changes to the response structure may break applications depending on the endpoint."}]
+28:["$","p","p-26",{"children":["🟩 ",["$","strong","strong-0",{"children":"Versioned Endpoint"}]]}]
+29:["$","$Lb","pre-8,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/api/v1/users\n"}],"position":{"start":{"line":135,"column":1,"offset":3075},"end":{"line":137,"column":4,"offset":3098}}},"children":"/api/v1/users\n"}]
+2a:["$","p","p-27",{"children":"When updates are required:"}]
+2b:["$","$Lb","pre-9,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/api/v2/users\n"}],"position":{"start":{"line":141,"column":1,"offset":3132},"end":{"line":143,"column":4,"offset":3155}}},"children":"/api/v2/users\n"}]
+2c:["$","p","p-28",{"children":"Older clients can continue using previous versions while newer systems migrate to updated versions."}]
+2d:["$","hr","hr-4",{}]
+2e:["$","h2","h2-4",{"id":"5-pagination-for-large-datasets","children":"5. Pagination for Large Datasets"}]
+2f:["$","p","p-29",{"children":"Endpoints returning large datasets should implement pagination."}]
+30:["$","p","p-30",{"children":["🟥 ",["$","strong","strong-0",{"children":"Non-paginated Request"}]]}]
+31:["$","$Lb","pre-10,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /users\n"}],"position":{"start":{"line":155,"column":1,"offset":3407},"end":{"line":157,"column":4,"offset":3427}}},"children":"GET /users\n"}]
+32:["$","p","p-31",{"children":"Returning thousands of records in a single response can increase server load and response time."}]
+33:["$","p","p-32",{"children":["🟩 ",["$","strong","strong-0",{"children":"Paginated Request"}]]}]
+34:["$","$Lb","pre-11,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /users?page=1&limit=10\n"}],"position":{"start":{"line":163,"column":1,"offset":3558},"end":{"line":165,"column":4,"offset":3594}}},"children":"GET /users?page=1&limit=10\n"}]
+35:["$","p","p-33",{"children":["$","strong","strong-0",{"children":"Example Response"}]}]
+36:["$","$Lb","pre-12,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"{\r\n  \"data\": [...],\r\n  \"meta\": {\r\n    \"current_page\": 1,\r\n    \"total\": 1000\r\n  }\r\n}\n"}],"position":{"start":{"line":169,"column":1,"offset":3622},"end":{"line":177,"column":4,"offset":3715}}},"children":"{\r\n  \"data\": [...],\r\n  \"meta\": {\r\n    \"current_page\": 1,\r\n    \"total\": 1000\r\n  }\r\n}\n"}]
+37:["$","p","p-34",{"children":"Pagination improves performance and reduces bandwidth usage."}]
+38:["$","hr","hr-5",{}]
+39:["$","h2","h2-5",{"id":"6-separation-of-authentication-and-authorization","children":"6. Separation of Authentication and Authorization"}]
+3a:["$","p","p-35",{"children":"Authentication and authorization represent different security processes."}]
+3b:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Concept"}],["$","th","th-1",{"children":"Purpose"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Authentication"}],["$","td","td-1",{"children":"Verifies identity"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Authorization"}],["$","td","td-1",{"children":"Determines permissions"}]]}]]}]]}]
+3c:["$","p","p-36",{"children":"Authentication methods may include:"}]
+3d:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"JSON Web Tokens (JWT)"}],"\n",["$","li","li-1",{"children":"OAuth"}],"\n",["$","li","li-2",{"children":"Token-based authentication systems"}],"\n"]}]
+3e:["$","p","p-37",{"children":"Authorization determines whether an authenticated user has permission to perform specific actions."}]
+3f:["$","p","p-38",{"children":"Both processes should be implemented independently and enforced on the server side."}]
+40:["$","hr","hr-6",{}]
+41:["$","h2","h2-6",{"id":"7-structured-error-responses","children":"7. Structured Error Responses"}]
+42:["$","p","p-39",{"children":"Error responses should follow a consistent and structured format."}]
+43:["$","p","p-40",{"children":["🟥 ",["$","strong","strong-0",{"children":"Unstructured Error Example"}]]}]
+44:["$","$Lb","pre-13,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"{\r\n  \"message\": \"Something went wrong\"\r\n}\n"}],"position":{"start":{"line":210,"column":1,"offset":4555},"end":{"line":214,"column":4,"offset":4606}}},"children":"{\r\n  \"message\": \"Something went wrong\"\r\n}\n"}]
+45:["$","p","p-41",{"children":["🟩 ",["$","strong","strong-0",{"children":"Structured Error Example"}]]}]
+46:["$","$Lb","pre-14,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"{\r\n  \"error\": {\r\n    \"code\": 404,\r\n    \"message\": \"User not found\"\r\n  }\r\n}\n"}],"position":{"start":{"line":218,"column":1,"offset":4645},"end":{"line":225,"column":4,"offset":4729}}},"children":"{\r\n  \"error\": {\r\n    \"code\": 404,\r\n    \"message\": \"User not found\"\r\n  }\r\n}\n"}]
+47:["$","p","p-42",{"children":"Structured errors allow client applications to handle responses programmatically and display appropriate messages."}]
+48:["$","hr","hr-7",{}]
+49:["$","h2","h2-7",{"id":"8-filtering-and-sorting-using-query-parameters","children":"8. Filtering and Sorting Using Query Parameters"}]
+4a:["$","p","p-43",{"children":["Filtering and sorting should be implemented through ",["$","strong","strong-0",{"children":"query parameters"}]," rather than creating multiple endpoints."]}]
+4b:["$","p","p-44",{"children":["🟥 ",["$","strong","strong-0",{"children":"Non-Scalable Endpoint Design"}]]}]
+4c:["$","$Lb","pre-15,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /getActiveUsersSortedByName\n"}],"position":{"start":{"line":237,"column":1,"offset":5068},"end":{"line":239,"column":4,"offset":5109}}},"children":"GET /getActiveUsersSortedByName\n"}]
+4d:["$","p","p-45",{"children":["🟩 ",["$","strong","strong-0",{"children":"Flexible Endpoint Design"}]]}]
+4e:["$","$Lb","pre-16,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /users?status=active&sort=name\n"}],"position":{"start":{"line":243,"column":1,"offset":5148},"end":{"line":245,"column":4,"offset":5192}}},"children":"GET /users?status=active&sort=name\n"}]
+4f:["$","p","p-46",{"children":"Additional examples:"}]
+50:["$","$Lb","pre-17,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /users?role=admin\r\nGET /users?sort=email\r\nGET /users?status=inactive\n"}],"position":{"start":{"line":249,"column":1,"offset":5220},"end":{"line":253,"column":4,"offset":5302}}},"children":"GET /users?role=admin\r\nGET /users?sort=email\r\nGET /users?status=inactive\n"}]
+51:["$","p","p-47",{"children":"Query parameters allow one endpoint to support multiple filtering and sorting combinations."}]
+52:["$","hr","hr-8",{}]
+53:["$","h2","h2-8",{"id":"9-security-best-practices","children":"9. Security Best Practices"}]
+54:["$","p","p-48",{"children":"Security considerations should be included in API design."}]
+55:["$","p","p-49",{"children":["🟥 ",["$","strong","strong-0",{"children":"Common vulnerabilities arise from:"}]]}]
+56:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Lack of rate limiting"}],"\n",["$","li","li-1",{"children":"Missing input validation"}],"\n",["$","li","li-2",{"children":"Unencrypted connections"}],"\n",["$","li","li-3",{"children":"Exposure of sensitive data"}],"\n"]}]
+57:["$","p","p-50",{"children":["🟩 ",["$","strong","strong-0",{"children":"Recommended practices include:"}]]}]
+58:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Enforcing HTTPS"}],"\n",["$","li","li-1",{"children":"Validating all input fields"}],"\n",["$","li","li-2",{"children":"Implementing rate limiting"}],"\n",["$","li","li-3",{"children":"Avoiding exposure of sensitive information such as passwords or tokens"}],"\n"]}]
+59:["$","p","p-51",{"children":"Security mechanisms should be implemented at the server level."}]
+5a:["$","hr","hr-9",{}]
+5b:["$","h2","h2-9",{"id":"10-api-design-independent-of-database-structure","children":"10. API Design Independent of Database Structure"}]
+5c:["$","p","p-52",{"children":"API responses should not directly mirror database tables."}]
+5d:["$","p","p-53",{"children":["🟥 ",["$","strong","strong-0",{"children":"Database-Centric Approach"}]]}]
+5e:["$","p","p-54",{"children":"Designing API responses based on internal database schemas."}]
+5f:["$","p","p-55",{"children":["🟩 ",["$","strong","strong-0",{"children":"Client-Centric Approach"}]]}]
+60:["$","p","p-56",{"children":"Designing responses based on client requirements, which may involve:"}]
+61:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Combining multiple fields"}],"\n",["$","li","li-1",{"children":"Transforming data structures"}],"\n",["$","li","li-2",{"children":"Hiding internal database columns"}],"\n"]}]
+62:["$","p","p-57",{"children":["The database represents an ",["$","strong","strong-0",{"children":"internal implementation"}],", while the API acts as a ",["$","strong","strong-1",{"children":"public contract between systems"}],"."]}]
+63:["$","hr","hr-10",{}]
+64:["$","h2","h2-10",{"id":"sum-up-characteristics-of-professional-rest-apis","children":"Sum Up: Characteristics of Professional REST APIs"}]
+65:["$","p","p-58",{"children":"Professional REST APIs generally include:"}]
+66:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":"Resource-based URL structures"}],"\n",["$","li","li-1",{"children":"Consistent naming conventions"}],"\n",["$","li","li-2",{"children":"Proper HTTP status codes"}],"\n",["$","li","li-3",{"children":"Versioned endpoints"}],"\n",["$","li","li-4",{"children":"Pagination for large datasets"}],"\n",["$","li","li-5",{"children":"Query parameter filtering and sorting"}],"\n",["$","li","li-6",{"children":"Authentication and authorization mechanisms"}],"\n",["$","li","li-7",{"children":"Structured error responses"}],"\n",["$","li","li-8",{"children":"Security controls"}],"\n",["$","li","li-9",{"children":"Client-oriented response design"}],"\n"]}]
+67:["$","p","p-59",{"children":"These practices support scalable, predictable, and maintainable API systems."}]
+68:["$","h2","h2-11",{"id":"acknowledgement","children":"Acknowledgement"}]
+69:["$","p","p-60",{"children":["This blog is a learning note from StarCode Kh ",["$","a","a-0",{"href":"https://www.youtube.com/watch?v=Z3uFzUCedpU&t=591s","children":"video"}],"."]}]
+6e:null

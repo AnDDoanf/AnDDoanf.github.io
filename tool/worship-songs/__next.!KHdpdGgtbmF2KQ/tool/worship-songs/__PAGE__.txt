@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[58758,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/ff1b8410038111d5.js","/_next/static/chunks/e1deae80a1c684fe.js","/_next/static/chunks/d47c614b8a804cf4.js"],"default"]
+3:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","section",null,{"className":"worship-songs-tool","aria-label":"Thánh Ca Hội Thánh","children":["$","$L2",null,{}]}],[["$","script","script-0",{"src":"/_next/static/chunks/ff1b8410038111d5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/e1deae80a1c684fe.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/d47c614b8a804cf4.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

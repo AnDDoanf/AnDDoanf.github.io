@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","article",null,{"className":"post-content poetry","children":[["$","h1",null,{"children":"Ba ơi, mình đi đâu?"}],[["$","p","p-0",{"children":["Ba ơi ba, mình đi đâu thế?",["$","br","br-0",{}],"\n","Mình đến nơi có đại dương xanh.",["$","br","br-1",{}],"\n","Ba ơi ba, mình đi đâu thế?",["$","br","br-2",{}],"\n","Đến nơi của dãy núi trong lành."]}],"\n",["$","p","p-1",{"children":["Con ba ơi, đừng lo con nhé",["$","br","br-0",{}],"\n","Vì ngày gian khổ sẽ qua nhanh.",["$","br","br-1",{}],"\n","Ngày cha con ta trên dương thế",["$","br","br-2",{}],"\n","Chỉ còn như tán lá trên cành."]}]]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
+4:null

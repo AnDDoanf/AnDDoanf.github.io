@@ -1,0 +1,287 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+54:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+55:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+56:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+57:"$Sreact.suspense"
+4:T5160,
+Sách Ca Thương (tiếng Hê-bơ-rơ là *Eikhah* - אֵיכָה, nghĩa là "Than ôi! Sao đành đoạn...!" hay *Kinot* - Điếu văn / Ca than) là cuốn sách thứ hai mươi lăm trong Kinh Thánh, thuộc phần Văn Thơ & Tiên Tri của Cựu Ước. Theo truyền thống Do Thái và Cơ Đốc giáo, sách được viết bởi Tiên tri Giê-rê-mi ngay sau khi ông tận mắt chứng kiến cảnh tượng kinh hoàng nhất lịch sử tuyển dân: thành thánh Giê-ru-sa-lem sụp đổ, Đền Thờ nguy nga của vua Sa-lô-môn bị thiêu rụi thành tro tàn và vương quốc Giu-đa bị xóa sổ vào năm 586 TCN bởi đế quốc Ba-by-lôn.
+
+Ca Thương không phải là một cuốn biên niên sử khô khan, mà là **một kiệt tác thi ca bi tráng đầy chất nghệ thuật và thần học**, gồm năm bài thơ than khóc tạo nên "không gian thánh" để con người đối diện với chấn thương tột cùng, xưng nhận tội lỗi và khóc than trước mặt Đức Chúa Trời. 
+
+Mạch chính xuyên suốt toàn bộ sách là: **Nỗi đau xé lòng trước sự phán xét công chính của Chúa trên tội lỗi bất phục của dân sự; sự thành thật nhìn thẳng vào bi kịch mà không trốn tránh; và sự bừng sáng kỳ diệu của niềm hy vọng nơi Lòng Nhân Từ không bao giờ dứt và Sự Thành Tín vĩ đại của Đức Chúa Trời ngay giữa đống tro tàn hoang phế.**
+
+Bài viết dưới đây tóm lược chi tiết năm bài ca của sách Ca Thương, phân tích cấu trúc thi ca Acrostic độc đáo, liên hệ với bức tranh cứu chuộc của Đấng Christ và rút ra những bài học tâm linh thực tiễn cho đời sống Cơ Đốc nhân, với các phân đoạn Kinh Thánh được trích dẫn theo **Kinh Thánh Bản Dịch Mới (NVB)**.
+
+---
+
+## 1. Bối cảnh lịch sử và Cấu trúc nghệ thuật chữ đầu độc đáo (Acrostic)
+
+Sách Ca Thương được sáng tác trong những ngày tháng đen tối nhất của lịch sử Do Thái sau cuộc vây hãm kéo dài mười tám tháng của quân Ba-by-lôn (588–586 TCN). Thành phố cạn kiệt lương thực, dịch bệnh hoành hành, trẻ thơ chết đói trên tay mẹ và cuối cùng tường thành bị chọc thủng. Toàn bộ giới quý tộc bị bắt giết hoặc lưu đày sang Ba-by-lôn, chỉ còn lại những người nghèo khổ nhất nơi đất hoang tàn.
+
+Hằng năm, vào ngày **Mùng 9 tháng Ab (Tisha B'Av)** trong lịch Do Thái, người Do Thái khắp nơi trên thế giới đều ăn chay và đọc toàn bộ sách Ca Thương để tưởng niệm ngày Đền Thờ thứ nhất (586 TCN) và Đền Thờ thứ hai (70 SCN) bị phá hủy.
+
+### Cấu trúc thi ca đỉnh cao (Cấu trúc Đối Xứng Đồng Tâm - Chiasm)
+Tác giả đã sử dụng thể loại **thơ chữ đầu (Acrostic)** — mỗi câu thơ bắt đầu bằng một chữ cái trong bảng mẫu tự Hê-bơ-rơ (gồm 22 chữ cái từ *Aleph* đến *Tav*):
+
+- **Chương 1 (22 câu)**: Acrostic đơn — 22 câu tương ứng với 22 mẫu tự Hê-bơ-rơ. Nỗi cô đơn và sự nhục nhã của "Thiếu nữ Si-ôn".
+- **Chương 2 (22 câu)**: Acrostic đơn — 22 câu. Cơn thịnh nộ công chính của Đức Chúa Trời giáng trên Giê-ru-sa-lem.
+- **Chương 3 (66 câu)**: **Triple Acrostic (Đỉnh cao thần học)** — 66 câu, mỗi chữ cái Hê-bơ-rơ được dùng cho 3 câu liên tiếp ($22 \times 3 = 66$). Tiếng than của người chịu khổ và tia sáng hy vọng rực rỡ nhất về Lòng Thành Tín của Chúa.
+- **Chương 4 (22 câu)**: Acrostic đơn — 22 câu. Nỗi kinh hoàng của nạn đói và sự sụp đổ của các giai tầng lãnh đạo.
+- **Chương 5 (22 câu)**: **Thơ tự do (Không theo Acrostic)** — Dù vẫn giữ đúng 22 câu (tượng trưng cho bảng chữ cái), nhưng trật tự mẫu tự bị phá vỡ hoàn toàn, phản ánh sự hỗn loạn tột cùng và tiếng kêu cầu còn dang dở chưa có lời đáp trọn vẹn.
+
+Cấu trúc Acrostic từ *Aleph* đến *Tav* (tương tự từ A đến Z) mang ý nghĩa thần học sâu sắc: tác giả muốn diễn tả **toàn bộ nỗi đau từ đầu đến cuối một cách trọn vẹn nhất**, bày tỏ rằng mọi góc khuất của sự sầu khổ đều được đưa ra ánh sáng trước mặt Chúa.
+
+---
+
+## 2. Bài ca thứ nhất: "Thiếu nữ Si-ôn" góa bụa và trơ trọi (Chương 1)
+
+Bài thơ mở đầu bằng một từ cảm thán đầy xót xa: *"Than ôi!"* (*'Eikhah*), vẽ nên bức tranh đối lập tàn khốc giữa quá khứ hoàng kim và hiện tại bi thảm của Giê-ru-sa-lem:
+
+> 'Than ôi! Thành phố xưa đông đúc dân cư, nay ngồi trơ trọi!  
+> Nàng xưa kia vĩ đại giữa các dân tộc, nay như người góa bụa!  
+> Nàng xưa kia là công chúa giữa các tỉnh thành, nay phải chịu cảnh lao dịch khổ sai!' — Ca Thương 1:1[^4]
+
+### Nhân cách hóa nỗi đau: "Thiếu nữ Si-ôn"
+Tác giả nhân cách hóa thành phố Giê-ru-sa-lem thành một góa phụ cô đơn (*Thiếu nữ Si-ôn*), ngồi khóc ròng trong đêm tối, nước mắt chảy đầm đìa trên má:
+- **Bị phản bội hoàn toàn**: Mọi "người tình" của nàng (các đồng minh chính trị ngoại bang như Ai Cập, Ê-đôm mà Giu-đa từng cậy nhờ thay vì tin cậy Chúa) nay đều trở mặt thành kẻ thù (1:2).
+- **Mất hết tôn nghiêm và vinh dự**: Dân sự bị bắt đi đày, các cổng thành hoang vắng, các thầy tế lễ thở dài, các thiếu nữ buồn rầu vì không còn ai đến dự các kỳ lễ hội thánh (1:4).
+- **Cụm từ then chốt được lặp lại**: *"Không có ai an ủi nàng!"* (1:2, 9, 16, 17, 21).
+
+### Nhận diện nguyên nhân gốc rễ: Tội lỗi phản nghịch
+Ca Thương không đổ lỗi cho số phận hay may rủi. Tác giả nhìn thẳng vào sự thật tâm linh:
+
+> 'Si-ôn đã phạm tội nặng nề, vì thế nàng trở nên ô uế...  
+> CHÚA là công chính, vì tôi đã phản nghịch mệnh lệnh Ngài!' — Ca Thương 1:8, 18[^4]
+
+Sự sụp đổ của Giê-ru-sa-lem không phải vì Đức Chúa Trời yếu thế trước các thần Ba-by-lôn, mà vì dân Ngài đã liên tục vi phạm giao ước, phớt lờ vô số lời cảnh báo của các tiên tri để thờ lạy tà thần và áp bức người nghèo.
+
+---
+
+## 3. Bài ca thứ hai: Cơn thịnh nộ công chính của Đức Chúa Trời (Chương 2)
+
+Nếu chương 1 nhìn thảm kịch từ góc độ nạn nhân đau đớn, thì chương 2 chuyển trọng tâm sang **chính Đức Chúa Trời với tư cách là Đấng Thi Hành Công Lý**. 
+
+Trong suốt chương này, từ "CHÚA" hoặc "Chúa" được lặp đi lặp lại hơn 30 lần để nhấn mạnh rằng Ba-by-lôn chỉ là cây gậy phán xét trong tay Ngài:
+
+> 'Chúa đã trở nên như một kẻ thù! Ngài đã nuốt chửng Y-sơ-ra-ên...  
+> Ngài đã dẹp bỏ Đền Tạm Ngài như một chòi canh trong vườn, Ngài đã phá hủy nơi hội họp của Ngài!' — Ca Thương 2:5–6[^4]
+
+### Sự sụp đổ của mọi điểm tựa tôn giáo giả tạo
+Chúa hủy phá mọi thứ mà dân sự từng tự hào và dùng làm "bùa hộ mệnh" để bao che cho đời sống tội lỗi:
+- **Đền Thờ và Bàn Thờ bị dứt bỏ**: Chúa gớm ghiếc những của lễ hình thức thiếu lòng vâng phục (2:7).
+- **Vua chúa và quan quyền bị truất phế**: Vương quyền nhà Đa-vít tưởng chừng bất khả xâm phạm nay bị sụp đổ (2:9).
+- **Luật pháp và khải tượng im bặt**: Các tiên tri không còn nhận được khải tượng nào từ nơi CHÚA (2:9).
+
+### Vạch trần sự dối trá của các tiên tri giả
+Giê-rê-mi chỉ trích gay gắt giới lãnh đạo tôn giáo đương thời — những kẻ đã ru ngủ dân sự bằng những lời bình an dối trá thay vì kêu gọi họ ăn năn:
+
+> 'Các khải tượng của các tiên tri ngươi chỉ là hư không và giả dối;  
+> Họ không vạch trần tội ác ngươi để phục hồi cảnh ngộ ngươi,  
+> Nhưng họ công bố cho ngươi những sứ điệp sai lạc và phỉnh gạt!' — Ca Thương 2:14[^4]
+
+### Lời kêu gọi đổ nước mắt trước bệ chân Chúa
+Trước tai họa khôn xiết, tác giả kêu gọi thành phố hãy ngừng than van với con người mà hãy hướng về Chúa:
+
+> 'Hãy khóc than cùng Chúa từ tận đáy lòng!...  
+> Hãy trỗi dậy kêu van trong đêm tối, ngay lúc bắt đầu canh gác ban đêm!  
+> Hãy đổ lòng ngươi ra như nước trước mặt Chúa! Hãy giơ tay lên hướng về Ngài để cầu nguyện cho mạng sống con cái ngươi!' — Ca Thương 2:18–19[^4]
+
+---
+
+## 4. Bài ca thứ ba: Tiếng than của người chịu khổ và Đỉnh cao Lòng Thành Tín (Chương 3)
+
+Chương 3 là **trái tim, đỉnh cao thần học và chiếc bản lề của toàn bộ cuốn sách**. Với cấu trúc 66 câu (Triple Acrostic), chương này mở đầu bằng lời tự sự của một cá nhân — người đại diện cho tuyển dân và là hình bóng của Đấng Tiên Tri Chịu Khổ:
+
+> 'Tôi là người đã nếm trải nỗi sầu khổ dưới ngọn roi thịnh nộ của Ngài!' — Ca Thương 3:1[^4]
+
+### Đi qua thung lũng tăm tối tột cùng (3:1–20)
+Người chịu khổ miêu tả trải nghiệm bị Chúa vây hãm như trong ngục tối:
+- Ngài khiến da thịt tôi hao mòn, bẻ gãy xương cốt tôi (3:4).
+- Ngài xây tường đá bao bọc lối đi tôi, bẻ cong các nẻo đường tôi (3:9).
+- Dù tôi kêu la cầu cứu, Ngài vẫn bưng tai không nghe lời cầu nguyện tôi (3:8).
+- Ngài giương cung nhắm tôi làm đích bắn cho mũi tên Ngài (3:12).
+- Tâm hồn tôi bị cướp mất bình an, tôi quên mất hạnh phúc là gì và thốt lên: *"Sức lực tôi đã tiêu tan, và hy vọng tôi nơi CHÚA cũng chẳng còn!"* (3:17–18).
+
+### Bước ngoặt đức tin vĩ đại: Nhớ lại bản tính của Chúa (3:21–24)
+Ngay khi tưởng chừng tuyệt vọng đã nuốt chửng linh hồn, một bước ngoặt nội tâm phi thường diễn ra. Người cầu nguyện **chủ động nhớ lại** điều cốt lõi:
+
+> **'Nhưng đây là điều tôi nhớ lại trong lòng, vì thế tôi có niềm hy vọng:**  
+> **Nhờ lòng nhân từ của CHÚA mà chúng ta không bị tuyệt diệt, vì lòng thương xót của Ngài chẳng bao giờ dứt!**  
+> **Mỗi buổi sáng, lòng thương xót ấy lại tươi mới; sự thành tín Ngài thật lớn lao thay!**  
+> **Linh hồn tôi tự nhủ: “CHÚA là phần cơ nghiệp của tôi, vì thế tôi hy vọng nơi Ngài!”'** — Ca Thương 3:21–24[^4]
+
+
+
+### Ba chiều kích ân điển nơi đống tro tàn:
+1. **Lòng Nhân Từ (*Chesed*)**: Tình yêu giao ước kiên định, bất biến của Đức Chúa Trời. Dân sự có thể thất tín, nhưng Chúa không bao giờ bội ước.
+2. **Lòng Thương Xót (*Rachamim*)**: Bắt nguồn từ từ ngữ chỉ "tử cung người mẹ", diễn tả tình cảm xót thương sâu sắc từ tận ruột gan của Chúa dành cho con cái Ngài. Lòng thương xót ấy "mỗi buổi sáng lại tươi mới".
+3. **Sự Thành Tín (*Emunah*)**: Lòng trung tín tuyệt đối của Đấng Giữ Lời Hứa.
+
+### Bài học về sự kiên nhẫn chờ đợi (3:25–33)
+Tác giả đúc kết thái độ thuộc linh đúng đắn giữa hoạn nạn:
+- Thật tốt cho người yên lặng chờ đợi ơn cứu rỗi của CHÚA (3:26).
+- Thật ích lợi cho con người khi mang ách lúc còn trẻ tuổi (3:27).
+- Ngài không hề vui lòng khi làm cho con cái loài người chịu đau buồn và khổ sở (3:33).
+
+---
+
+## 5. Bài ca thứ tư: Nỗi kinh hoàng của nạn công thành và Vàng ròng mất sắc (Chương 4)
+
+Chương 4 quay trở lại miêu tả sự tàn phá khủng khiếp của thành Giê-ru-sa-lem qua những hình ảnh tương phản đầy nhức nhối:
+
+> 'Than ôi! Vàng ròng nay đã mất sắc, vàng ròng tinh khiết đã đổi màu!  
+> Những viên đá thánh bị vứt vung vãi nơi mọi góc đường!' — Ca Thương 4:1[^4]
+
+### Những sự đảo lộn bi thảm:
+- **Con cái Si-ôn quý báu như vàng ròng**: Nay bị coi rẻ như những bình gốm đất vụn vỡ (4:2).
+- **Các hoàng tử từng mặc áo lụa đỏ son**: Nay phải bới tìm thức ăn nơi các đống rác (4:5).
+- **Thảm cảnh đói khát cùng cực**: Lưỡi con trẻ khát dính vào cuống họng, xin bánh không ai cho; thậm chí những người mẹ vốn có lòng từ ái vì cơn đói quằn quại đã phải nấu thịt chính con mình làm thức ăn (4:4, 10).
+
+### Trách nhiệm của giới lãnh đạo và Số phận của Ê-đôm
+- Thảm kịch này xảy ra vì tội lỗi của các tiên tri và sự gian ác của các thầy tế lễ — những người đã đổ máu người công chính ngay giữa lòng thành phố (4:13).
+- **Lời cảnh báo cho xứ Ê-đôm**: Dân Ê-đôm (anh em họ của Y-sơ-ra-ên) từng hùa theo quân thù và hả hê cười nhạo khi Giê-ru-sa-lem sụp đổ. Tác giả tuyên bố: Chén thịnh nộ của Chúa cũng sẽ truyền đến tay Ê-đôm, và tội lỗi của họ sẽ bị phơi bày trần trụi (4:21–22).
+
+---
+
+## 6. Bài ca thứ năm: Lời cầu nguyện tập thể và Tiếng kêu van mở (Chương 5)
+
+Chương cuối cùng chuyển đổi hoàn toàn đại từ xưng hô: từ "tôi" (cá nhân) sang **"chúng con" (cộng đồng)**. Đây là lời cầu nguyện tập thể tha thiết của những người tàn tật, nghèo khổ còn sót lại:
+
+> 'Lạy CHÚA, xin nhớ lại những gì đã xảy đến cho chúng con!  
+> Xin đoái xem và thấy nỗi sỉ nhục của chúng con!' — Ca Thương 5:1[^4]
+
+### Bản cáo trạng về nỗi nhục nhã của dân lưu đày:
+- Sản nghiệp bị giao cho người ngoại bang, nhà cửa lọt vào tay kẻ lạ (5:2).
+- Chúng con trở nên mồ côi không cha, mẹ chúng con như những góa phụ (5:3).
+- Phải trả tiền để uống chính nước của mình, phải mua củi đốt bằng giá đắt (5:4).
+- Kẻ làm nô lệ nay lại cai trị trên chúng con, không ai giải cứu chúng con khỏi tay chúng (5:8).
+- Vương miện đã rơi khỏi đầu chúng con; khốn nạn cho chúng con vì chúng con đã phạm tội! (5:16).
+
+### Lời tuyên xưng Vương Quyền Đời Đời và Lời Khẩn Cầu Phục Hồi
+Vượt lên trên mọi cảnh hoang tàn của mặt đất, cộng đồng ngước nhìn lên Ngai Thánh của Chúa:
+
+> 'Nhưng lạy CHÚA, Ngài ngự trị đời đời!  
+> Ngai Ngài còn từ đời nọ đến đời kia!  
+> **Lạy CHÚA, xin đem chúng con trở về với Ngài, thì chúng con sẽ trở về!  
+> Xin đổi mới những ngày của chúng con như thuở xưa!**' — Ca Thương 5:19, 21[^4]
+
+### Cái kết để mở đầy tính chân thực (5:22)
+Cuốn sách khép lại bằng một câu hỏi đầy trăn trở: *"Hay là Ngài đã hoàn toàn từ bỏ chúng con và nổi giận cùng chúng con đến tột cùng sao?"* (5:22).
+
+Kinh Thánh không vội vã đưa ra một cái kết có hậu giả tạo để an ủi hời hợt. Cuốn sách kết thúc trong sự căng thẳng giữa **đức tin nơi Lòng Thành Tín của Chúa** và **thực tại đau đớn vẫn đang tiếp diễn**. Điều này dạy chúng ta rằng đức tin thật không phải là sự chối bỏ thực tại, mà là sự kiên trì bám lấy Chúa ngay cả khi chưa nhìn thấy ánh bình minh giải cứu.
+
+---
+
+## 7. Sách Ca Thương trong bức tranh cứu chuộc và hình bóng Đấng Christ
+
+Ca Thương không phải là một nhánh cụt của lịch sử Do Thái, nhưng là một mắt xích thần học trọng yếu hướng thẳng về công cuộc cứu chuộc của Đức Chúa Jêsus Christ trong Tân Ước:
+
+1. **Chúa Giê-xu — "Người Mang Nỗi Sầu Khổ" (Man of Sorrows)**:
+   - Giê-rê-mi khóc thương Giê-ru-sa-lem sụp đổ $\rightarrow$ Chúa Giê-xu khóc thương thành Giê-ru-sa-lem vì họ khước từ Đấng Mê-si-a và không nhận biết kỳ giờ Ngài thăm viếng (Lu-ca 19:41–44).
+   - Người chịu khổ trong Ca Thương 3 bị sỉ nhục, đánh đập, nhổ râu và cô đơn $\rightarrow$ Chúa Giê-xu chịu sỉ nhục, đội mão gai, gánh lấy mọi nỗi đau và tội lỗi của nhân loại trên Thập Tự Giá (Ê-sai 53:3–5; Ma-thi-ơ 27:27–31).
+
+2. **Đấng Uống Cạn Chén Thịnh Nộ Thay Cho Nhân Loại**:
+   - Tại Đồi Gô-gô-tha, Chúa Giê-xu đã kêu lên: *"Đức Chúa Trời của Con, Đức Chúa Trời của Con, sao Ngài lìa bỏ Con?"* (Ma-thi-ơ 27:46). Ngài đã bước vào bóng tối tận cùng của Ca Thương — bị Đức Chúa Trời ngoảnh mặt — để cơn thịnh nộ công chính trên tội lỗi được thỏa đáp trọn vẹn, và để chúng ta nhận được lòng thương xót tươi mới mỗi ngày.
+
+3. **Từ Giê-ru-sa-lem Tro Tàn Đến Giê-ru-sa-lem Mới Huy Hoàng**:
+   - Ca Thương kết thúc trong tiếng khóc của thành Giê-ru-sa-lem bị thiêu rụi. Nhưng trong Khải Huyền, Chúa Giê-xu mở ra khải tượng về **Thành Thánh Giê-ru-sa-lem Mới** từ trời ngự xuống:
+   > 'Ngài sẽ lau ráo mọi giọt lệ nơi mắt họ; sẽ không còn sự chết, than khóc, kêu la hay đau đớn nữa, vì những sự thứ nhất đã qua rồi!' — Khải Huyền 21:4[^4]
+
+---
+
+## 8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay
+
+- **Thần học về sự than khóc (Lament) — Không gian chân thật với Chúa**: Cơ Đốc nhân thường lầm tưởng rằng có đức tin là lúc nào cũng phải cười vui và giấu kín nỗi đau. Sách Ca Thương khẳng định rằng than khóc, kêu van và nói thật về những tổn thương, hoài nghi trước mặt Chúa là một hành vi thờ phượng thánh khiết và trưởng thành.
+- **Neo giữ linh hồn vào Sự Thành Tín của Chúa giữa nghịch cảnh**: Khi mọi chỗ dựa trần gian (tiền bạc, sức khỏe, địa vị, mối quan hệ) sụp đổ như thành Giê-ru-sa-lem, bản tánh bất biến của Chúa (*Chesed*, *Rachamim*, *Emunah*) là nền tảng duy nhất không hề rúng động. Hãy nhắc nhở tâm linh mình mỗi sáng: *"Sự thành tín Ngài thật lớn lao thay!"*.
+- **Nhận thức tính nghiêm trọng của tội lỗi**: Tội lỗi luôn mang lại sự hủy phá, nhục nhã và đau đớn cho cá nhân và cộng đồng. Đừng bao giờ đùa giỡn với tội lỗi hay cậy vào các hình thức tôn giáo bề ngoài để tự lừa dối mình.
+- **Cầu xin Chúa chủ động kéo chúng ta trở về (Ca Thương 5:21)**: Bản tính con người sa ngã không thể tự mình quay đầu nếu không có ân điển Chúa hành động. Lời cầu nguyện *"Xin đem chúng con trở về với Ngài, thì chúng con sẽ trở về!"* là lời xưng nhận sự bất lực của bản ngã và trông cậy hoàn toàn vào quyền năng biến đổi của Đức Thánh Linh.
+
+---
+
+[^1]: Iain Provan (1991). *Lamentations* (The New Century Bible Commentary). Eerdmans.
+[^2]: Tremper Longman III (2008). *Jeremiah, Lamentations* (New International Biblical Commentary). Hendrickson Publishers.
+[^3]: BibleProject. *Lamentations Overview: The Sacred Space of Grief and the Faithful God*. https://bibleproject.com/explore/video/lamentations/
+[^4]: Mọi trích dẫn Kinh Thánh trong bài viết được trích từ **Kinh Thánh Bản Dịch Mới (NVB)**, Vietnamese Bible, Inc.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tóm lược Kinh Thánh sách thứ 25: Ca Thương","date":"$D2026-09-08T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["Sách Ca Thương (tiếng Hê-bơ-rơ là ",["$","em","em-0",{"children":"Eikhah"}]," - אֵיכָה, nghĩa là \"Than ôi! Sao đành đoạn...!\" hay ",["$","em","em-1",{"children":"Kinot"}]," - Điếu văn / Ca than) là cuốn sách thứ hai mươi lăm trong Kinh Thánh, thuộc phần Văn Thơ & Tiên Tri của Cựu Ước. Theo truyền thống Do Thái và Cơ Đốc giáo, sách được viết bởi Tiên tri Giê-rê-mi ngay sau khi ông tận mắt chứng kiến cảnh tượng kinh hoàng nhất lịch sử tuyển dân: thành thánh Giê-ru-sa-lem sụp đổ, Đền Thờ nguy nga của vua Sa-lô-môn bị thiêu rụi thành tro tàn và vương quốc Giu-đa bị xóa sổ vào năm 586 TCN bởi đế quốc Ba-by-lôn."]}],"\n",["$","p","p-1",{"children":["Ca Thương không phải là một cuốn biên niên sử khô khan, mà là ",["$","strong","strong-0",{"children":"một kiệt tác thi ca bi tráng đầy chất nghệ thuật và thần học"}],", gồm năm bài thơ than khóc tạo nên \"không gian thánh\" để con người đối diện với chấn thương tột cùng, xưng nhận tội lỗi và khóc than trước mặt Đức Chúa Trời."]}],"\n",["$","p","p-2",{"children":["Mạch chính xuyên suốt toàn bộ sách là: ",["$","strong","strong-0",{"children":"Nỗi đau xé lòng trước sự phán xét công chính của Chúa trên tội lỗi bất phục của dân sự; sự thành thật nhìn thẳng vào bi kịch mà không trốn tránh; và sự bừng sáng kỳ diệu của niềm hy vọng nơi Lòng Nhân Từ không bao giờ dứt và Sự Thành Tín vĩ đại của Đức Chúa Trời ngay giữa đống tro tàn hoang phế."}]]}],"\n",["$","p","p-3",{"children":["Bài viết dưới đây tóm lược chi tiết năm bài ca của sách Ca Thương, phân tích cấu trúc thi ca Acrostic độc đáo, liên hệ với bức tranh cứu chuộc của Đấng Christ và rút ra những bài học tâm linh thực tiễn cho đời sống Cơ Đốc nhân, với các phân đoạn Kinh Thánh được trích dẫn theo ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-b-i-c-nh-l-ch-s-v-c-u-tr-c-ngh-thu-t-ch-u-c-o-acrostic","children":"1. Bối cảnh lịch sử và Cấu trúc nghệ thuật chữ đầu độc đáo (Acrostic)"}],"\n",["$","p","p-4",{"children":"Sách Ca Thương được sáng tác trong những ngày tháng đen tối nhất của lịch sử Do Thái sau cuộc vây hãm kéo dài mười tám tháng của quân Ba-by-lôn (588–586 TCN). Thành phố cạn kiệt lương thực, dịch bệnh hoành hành, trẻ thơ chết đói trên tay mẹ và cuối cùng tường thành bị chọc thủng. Toàn bộ giới quý tộc bị bắt giết hoặc lưu đày sang Ba-by-lôn, chỉ còn lại những người nghèo khổ nhất nơi đất hoang tàn."}],"\n",["$","p","p-5",{"children":["Hằng năm, vào ngày ",["$","strong","strong-0",{"children":"Mùng 9 tháng Ab (Tisha B'Av)"}]," trong lịch Do Thái, người Do Thái khắp nơi trên thế giới đều ăn chay và đọc toàn bộ sách Ca Thương để tưởng niệm ngày Đền Thờ thứ nhất (586 TCN) và Đền Thờ thứ hai (70 SCN) bị phá hủy."]}],"\n",["$","h3","h3-0",{"id":"c-u-tr-c-thi-ca-nh-cao-c-u-tr-c-i-x-ng-ng-t-m-chiasm","children":"Cấu trúc thi ca đỉnh cao (Cấu trúc Đối Xứng Đồng Tâm - Chiasm)"}],"\n",["$","p","p-6",{"children":["Tác giả đã sử dụng thể loại ",["$","strong","strong-0",{"children":"thơ chữ đầu (Acrostic)"}]," — mỗi câu thơ bắt đầu bằng một chữ cái trong bảng mẫu tự Hê-bơ-rơ (gồm 22 chữ cái từ ",["$","em","em-0",{"children":"Aleph"}]," đến ",["$","em","em-1",{"children":"Tav"}],"):"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Chương 1 (22 câu)"}],": Acrostic đơn — 22 câu tương ứng với 22 mẫu tự Hê-bơ-rơ. Nỗi cô đơn và sự nhục nhã của \"Thiếu nữ Si-ôn\"."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Chương 2 (22 câu)"}],": Acrostic đơn — 22 câu. Cơn thịnh nộ công chính của Đức Chúa Trời giáng trên Giê-ru-sa-lem."]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n"]}],"\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53"]}]
+6:["$","$L54",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 26: Ê-xê-chi-ên","date":"Sep 9, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-09-tom-luoc-e-xe-chien","excerpt":"Sách Tiên Tri Ê-xê-chi-ên (tiếng Hê-bơ-rơ là Yechezqel - יְחֶזְקֵאל, nghĩa là \"Đức Chúa Trời Thêm Sức\" hay \"Đức Chúa...","image":"/assets/post-covers/ezekiel.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 26: Ê-xê-chi-ên cover image","primaryTag":"christianity","dateIso":"2026-09-08"},"nextPost":{"title":"Tóm lược Kinh Thánh sách thứ 24: Giê-rê-mi","date":"Sep 7, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-07-tom-luoc-gie-re-mi","excerpt":"Sách Tiên Tri Giê-rê-mi (tiếng Hê-bơ-rơ là Yirmeyahu - יִרְמְיָהוּ, nghĩa là \"CHÚA Nâng Cao\" hay \"CHÚA Thành Lập\") là...","image":"/assets/post-covers/jeremiah.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 24: Giê-rê-mi cover image","primaryTag":"christianity","dateIso":"2026-09-06"},"hrefBase":"/blog"}]
+7:["$","$L55",null,{"headings":[{"text":"1. Bối cảnh lịch sử và Cấu trúc nghệ thuật chữ đầu độc đáo (Acrostic)","id":"1-b-i-c-nh-l-ch-s-v-c-u-tr-c-ngh-thu-t-ch-u-c-o-acrostic","level":2},{"text":"Cấu trúc thi ca đỉnh cao (Cấu trúc Đối Xứng Đồng Tâm - Chiasm)","id":"c-u-tr-c-thi-ca-nh-cao-c-u-tr-c-i-x-ng-ng-t-m-chiasm","level":3},{"text":"2. Bài ca thứ nhất: \"Thiếu nữ Si-ôn\" góa bụa và trơ trọi (Chương 1)","id":"2-b-i-ca-th-nh-t-thi-u-n-si-n-g-a-b-a-v-tr-tr-i-ch-ng-1","level":2},{"text":"Nhân cách hóa nỗi đau: \"Thiếu nữ Si-ôn\"","id":"nh-n-c-ch-h-a-n-i-au-thi-u-n-si-n","level":3},{"text":"Nhận diện nguyên nhân gốc rễ: Tội lỗi phản nghịch","id":"nh-n-di-n-nguy-n-nh-n-g-c-r-t-i-l-i-ph-n-ngh-ch","level":3},{"text":"3. Bài ca thứ hai: Cơn thịnh nộ công chính của Đức Chúa Trời (Chương 2)","id":"3-b-i-ca-th-hai-c-n-th-nh-n-c-ng-ch-nh-c-a-c-ch-a-tr-i-ch-ng-2","level":2},{"text":"Sự sụp đổ của mọi điểm tựa tôn giáo giả tạo","id":"s-s-p-c-a-m-i-i-m-t-a-t-n-gi-o-gi-t-o","level":3},{"text":"Vạch trần sự dối trá của các tiên tri giả","id":"v-ch-tr-n-s-d-i-tr-c-a-c-c-ti-n-tri-gi","level":3},{"text":"Lời kêu gọi đổ nước mắt trước bệ chân Chúa","id":"l-i-k-u-g-i-n-c-m-t-tr-c-b-ch-n-ch-a","level":3},{"text":"4. Bài ca thứ ba: Tiếng than của người chịu khổ và Đỉnh cao Lòng Thành Tín (Chương 3)","id":"4-b-i-ca-th-ba-ti-ng-than-c-a-ng-i-ch-u-kh-v-nh-cao-l-ng-th-nh-t-n-ch-ng-3","level":2},{"text":"Đi qua thung lũng tăm tối tột cùng (3:1–20)","id":"i-qua-thung-l-ng-t-m-t-i-t-t-c-ng-3-1-20","level":3},{"text":"Bước ngoặt đức tin vĩ đại: Nhớ lại bản tính của Chúa (3:21–24)","id":"b-c-ngo-t-c-tin-v-i-nh-l-i-b-n-t-nh-c-a-ch-a-3-21-24","level":3},{"text":"Ba chiều kích ân điển nơi đống tro tàn:","id":"ba-chi-u-k-ch-n-i-n-n-i-ng-tro-t-n","level":3},{"text":"Bài học về sự kiên nhẫn chờ đợi (3:25–33)","id":"b-i-h-c-v-s-ki-n-nh-n-ch-i-3-25-33","level":3},{"text":"5. Bài ca thứ tư: Nỗi kinh hoàng của nạn công thành và Vàng ròng mất sắc (Chương 4)","id":"5-b-i-ca-th-t-n-i-kinh-ho-ng-c-a-n-n-c-ng-th-nh-v-v-ng-r-ng-m-t-s-c-ch-ng-4","level":2},{"text":"Những sự đảo lộn bi thảm:","id":"nh-ng-s-o-l-n-bi-th-m","level":3},{"text":"Trách nhiệm của giới lãnh đạo và Số phận của Ê-đôm","id":"tr-ch-nhi-m-c-a-gi-i-l-nh-o-v-s-ph-n-c-a-m","level":3},{"text":"6. Bài ca thứ năm: Lời cầu nguyện tập thể và Tiếng kêu van mở (Chương 5)","id":"6-b-i-ca-th-n-m-l-i-c-u-nguy-n-t-p-th-v-ti-ng-k-u-van-m-ch-ng-5","level":2},{"text":"Bản cáo trạng về nỗi nhục nhã của dân lưu đày:","id":"b-n-c-o-tr-ng-v-n-i-nh-c-nh-c-a-d-n-l-u-y","level":3},{"text":"Lời tuyên xưng Vương Quyền Đời Đời và Lời Khẩn Cầu Phục Hồi","id":"l-i-tuy-n-x-ng-v-ng-quy-n-i-i-v-l-i-kh-n-c-u-ph-c-h-i","level":3},{"text":"Cái kết để mở đầy tính chân thực (5:22)","id":"c-i-k-t-m-y-t-nh-ch-n-th-c-5-22","level":3},{"text":"7. Sách Ca Thương trong bức tranh cứu chuộc và hình bóng Đấng Christ","id":"7-s-ch-ca-th-ng-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","level":2},{"text":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay","id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L56",null,{"children":["$","$57",null,{"name":"Next.MetadataOutlet","children":"$@58"}]}]
+b:["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Chương 3 (66 câu)"}],": ",["$","strong","strong-1",{"children":"Triple Acrostic (Đỉnh cao thần học)"}]," — 66 câu, mỗi chữ cái Hê-bơ-rơ được dùng cho 3 câu liên tiếp (",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":[["$","mn","mn-0",{"children":"22"}],["$","mo","mo-0",{"children":"×"}],["$","mn","mn-1",{"children":"3"}],["$","mo","mo-1",{"children":"="}],["$","mn","mn-2",{"children":"66"}]]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"22 \\times 3 = 66"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":[["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.7278em","verticalAlign":"-0.0833em"}}],["$","span","span-1",{"className":"mord","children":"22"}],["$","span","span-2",{"className":"mspace","style":{"marginRight":"0.2222em"}}],["$","span","span-3",{"className":"mbin","children":"×"}],["$","span","span-4",{"className":"mspace","style":{"marginRight":"0.2222em"}}]]}],["$","span","span-1",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.6444em"}}],["$","span","span-1",{"className":"mord","children":"3"}],["$","span","span-2",{"className":"mspace","style":{"marginRight":"0.2778em"}}],["$","span","span-3",{"className":"mrel","children":"="}],["$","span","span-4",{"className":"mspace","style":{"marginRight":"0.2778em"}}]]}],["$","span","span-2",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.6444em"}}],["$","span","span-1",{"className":"mord","children":"66"}]]}]]}]]}],"). Tiếng than của người chịu khổ và tia sáng hy vọng rực rỡ nhất về Lòng Thành Tín của Chúa."]}]
+c:["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Chương 4 (22 câu)"}],": Acrostic đơn — 22 câu. Nỗi kinh hoàng của nạn đói và sự sụp đổ của các giai tầng lãnh đạo."]}]
+d:["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Chương 5 (22 câu)"}],": ",["$","strong","strong-1",{"children":"Thơ tự do (Không theo Acrostic)"}]," — Dù vẫn giữ đúng 22 câu (tượng trưng cho bảng chữ cái), nhưng trật tự mẫu tự bị phá vỡ hoàn toàn, phản ánh sự hỗn loạn tột cùng và tiếng kêu cầu còn dang dở chưa có lời đáp trọn vẹn."]}]
+e:["$","p","p-7",{"children":["Cấu trúc Acrostic từ ",["$","em","em-0",{"children":"Aleph"}]," đến ",["$","em","em-1",{"children":"Tav"}]," (tương tự từ A đến Z) mang ý nghĩa thần học sâu sắc: tác giả muốn diễn tả ",["$","strong","strong-0",{"children":"toàn bộ nỗi đau từ đầu đến cuối một cách trọn vẹn nhất"}],", bày tỏ rằng mọi góc khuất của sự sầu khổ đều được đưa ra ánh sáng trước mặt Chúa."]}]
+f:["$","hr","hr-1",{}]
+10:["$","h2","h2-1",{"id":"2-b-i-ca-th-nh-t-thi-u-n-si-n-g-a-b-a-v-tr-tr-i-ch-ng-1","children":"2. Bài ca thứ nhất: \"Thiếu nữ Si-ôn\" góa bụa và trơ trọi (Chương 1)"}]
+11:["$","p","p-8",{"children":["Bài thơ mở đầu bằng một từ cảm thán đầy xót xa: ",["$","em","em-0",{"children":"\"Than ôi!\""}]," (",["$","em","em-1",{"children":"'Eikhah"}],"), vẽ nên bức tranh đối lập tàn khốc giữa quá khứ hoàng kim và hiện tại bi thảm của Giê-ru-sa-lem:"]}]
+12:["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Than ôi! Thành phố xưa đông đúc dân cư, nay ngồi trơ trọi!",["$","br","br-0",{}],"\n","Nàng xưa kia vĩ đại giữa các dân tộc, nay như người góa bụa!",["$","br","br-1",{}],"\n","Nàng xưa kia là công chúa giữa các tỉnh thành, nay phải chịu cảnh lao dịch khổ sai!' — Ca Thương 1:1",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+13:["$","h3","h3-1",{"id":"nh-n-c-ch-h-a-n-i-au-thi-u-n-si-n","children":"Nhân cách hóa nỗi đau: \"Thiếu nữ Si-ôn\""}]
+14:["$","p","p-9",{"children":["Tác giả nhân cách hóa thành phố Giê-ru-sa-lem thành một góa phụ cô đơn (",["$","em","em-0",{"children":"Thiếu nữ Si-ôn"}],"), ngồi khóc ròng trong đêm tối, nước mắt chảy đầm đìa trên má:"]}]
+15:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Bị phản bội hoàn toàn"}],": Mọi \"người tình\" của nàng (các đồng minh chính trị ngoại bang như Ai Cập, Ê-đôm mà Giu-đa từng cậy nhờ thay vì tin cậy Chúa) nay đều trở mặt thành kẻ thù (1:2)."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Mất hết tôn nghiêm và vinh dự"}],": Dân sự bị bắt đi đày, các cổng thành hoang vắng, các thầy tế lễ thở dài, các thiếu nữ buồn rầu vì không còn ai đến dự các kỳ lễ hội thánh (1:4)."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Cụm từ then chốt được lặp lại"}],": ",["$","em","em-0",{"children":"\"Không có ai an ủi nàng!\""}]," (1:2, 9, 16, 17, 21)."]}],"\n"]}]
+16:["$","h3","h3-2",{"id":"nh-n-di-n-nguy-n-nh-n-g-c-r-t-i-l-i-ph-n-ngh-ch","children":"Nhận diện nguyên nhân gốc rễ: Tội lỗi phản nghịch"}]
+17:["$","p","p-10",{"children":"Ca Thương không đổ lỗi cho số phận hay may rủi. Tác giả nhìn thẳng vào sự thật tâm linh:"}]
+18:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":["'Si-ôn đã phạm tội nặng nề, vì thế nàng trở nên ô uế...",["$","br","br-0",{}],"\n","CHÚA là công chính, vì tôi đã phản nghịch mệnh lệnh Ngài!' — Ca Thương 1:8, 18",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-2","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+19:["$","p","p-11",{"children":"Sự sụp đổ của Giê-ru-sa-lem không phải vì Đức Chúa Trời yếu thế trước các thần Ba-by-lôn, mà vì dân Ngài đã liên tục vi phạm giao ước, phớt lờ vô số lời cảnh báo của các tiên tri để thờ lạy tà thần và áp bức người nghèo."}]
+1a:["$","hr","hr-2",{}]
+1b:["$","h2","h2-2",{"id":"3-b-i-ca-th-hai-c-n-th-nh-n-c-ng-ch-nh-c-a-c-ch-a-tr-i-ch-ng-2","children":"3. Bài ca thứ hai: Cơn thịnh nộ công chính của Đức Chúa Trời (Chương 2)"}]
+1c:["$","p","p-12",{"children":["Nếu chương 1 nhìn thảm kịch từ góc độ nạn nhân đau đớn, thì chương 2 chuyển trọng tâm sang ",["$","strong","strong-0",{"children":"chính Đức Chúa Trời với tư cách là Đấng Thi Hành Công Lý"}],"."]}]
+1d:["$","p","p-13",{"children":"Trong suốt chương này, từ \"CHÚA\" hoặc \"Chúa\" được lặp đi lặp lại hơn 30 lần để nhấn mạnh rằng Ba-by-lôn chỉ là cây gậy phán xét trong tay Ngài:"}]
+1e:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["'Chúa đã trở nên như một kẻ thù! Ngài đã nuốt chửng Y-sơ-ra-ên...",["$","br","br-0",{}],"\n","Ngài đã dẹp bỏ Đền Tạm Ngài như một chòi canh trong vườn, Ngài đã phá hủy nơi hội họp của Ngài!' — Ca Thương 2:5–6",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-3","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+1f:["$","h3","h3-3",{"id":"s-s-p-c-a-m-i-i-m-t-a-t-n-gi-o-gi-t-o","children":"Sự sụp đổ của mọi điểm tựa tôn giáo giả tạo"}]
+20:["$","p","p-14",{"children":"Chúa hủy phá mọi thứ mà dân sự từng tự hào và dùng làm \"bùa hộ mệnh\" để bao che cho đời sống tội lỗi:"}]
+21:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Đền Thờ và Bàn Thờ bị dứt bỏ"}],": Chúa gớm ghiếc những của lễ hình thức thiếu lòng vâng phục (2:7)."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Vua chúa và quan quyền bị truất phế"}],": Vương quyền nhà Đa-vít tưởng chừng bất khả xâm phạm nay bị sụp đổ (2:9)."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Luật pháp và khải tượng im bặt"}],": Các tiên tri không còn nhận được khải tượng nào từ nơi CHÚA (2:9)."]}],"\n"]}]
+22:["$","h3","h3-4",{"id":"v-ch-tr-n-s-d-i-tr-c-a-c-c-ti-n-tri-gi","children":"Vạch trần sự dối trá của các tiên tri giả"}]
+23:["$","p","p-15",{"children":"Giê-rê-mi chỉ trích gay gắt giới lãnh đạo tôn giáo đương thời — những kẻ đã ru ngủ dân sự bằng những lời bình an dối trá thay vì kêu gọi họ ăn năn:"}]
+24:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["'Các khải tượng của các tiên tri ngươi chỉ là hư không và giả dối;",["$","br","br-0",{}],"\n","Họ không vạch trần tội ác ngươi để phục hồi cảnh ngộ ngươi,",["$","br","br-1",{}],"\n","Nhưng họ công bố cho ngươi những sứ điệp sai lạc và phỉnh gạt!' — Ca Thương 2:14",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+25:["$","h3","h3-5",{"id":"l-i-k-u-g-i-n-c-m-t-tr-c-b-ch-n-ch-a","children":"Lời kêu gọi đổ nước mắt trước bệ chân Chúa"}]
+26:["$","p","p-16",{"children":"Trước tai họa khôn xiết, tác giả kêu gọi thành phố hãy ngừng than van với con người mà hãy hướng về Chúa:"}]
+27:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":["'Hãy khóc than cùng Chúa từ tận đáy lòng!...",["$","br","br-0",{}],"\n","Hãy trỗi dậy kêu van trong đêm tối, ngay lúc bắt đầu canh gác ban đêm!",["$","br","br-1",{}],"\n","Hãy đổ lòng ngươi ra như nước trước mặt Chúa! Hãy giơ tay lên hướng về Ngài để cầu nguyện cho mạng sống con cái ngươi!' — Ca Thương 2:18–19",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-5","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+28:["$","hr","hr-3",{}]
+29:["$","h2","h2-3",{"id":"4-b-i-ca-th-ba-ti-ng-than-c-a-ng-i-ch-u-kh-v-nh-cao-l-ng-th-nh-t-n-ch-ng-3","children":"4. Bài ca thứ ba: Tiếng than của người chịu khổ và Đỉnh cao Lòng Thành Tín (Chương 3)"}]
+2a:["$","p","p-17",{"children":["Chương 3 là ",["$","strong","strong-0",{"children":"trái tim, đỉnh cao thần học và chiếc bản lề của toàn bộ cuốn sách"}],". Với cấu trúc 66 câu (Triple Acrostic), chương này mở đầu bằng lời tự sự của một cá nhân — người đại diện cho tuyển dân và là hình bóng của Đấng Tiên Tri Chịu Khổ:"]}]
+2b:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":["'Tôi là người đã nếm trải nỗi sầu khổ dưới ngọn roi thịnh nộ của Ngài!' — Ca Thương 3:1",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-6","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+2c:["$","h3","h3-6",{"id":"i-qua-thung-l-ng-t-m-t-i-t-t-c-ng-3-1-20","children":"Đi qua thung lũng tăm tối tột cùng (3:1–20)"}]
+2d:["$","p","p-18",{"children":"Người chịu khổ miêu tả trải nghiệm bị Chúa vây hãm như trong ngục tối:"}]
+2e:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Ngài khiến da thịt tôi hao mòn, bẻ gãy xương cốt tôi (3:4)."}],"\n",["$","li","li-1",{"children":"Ngài xây tường đá bao bọc lối đi tôi, bẻ cong các nẻo đường tôi (3:9)."}],"\n",["$","li","li-2",{"children":"Dù tôi kêu la cầu cứu, Ngài vẫn bưng tai không nghe lời cầu nguyện tôi (3:8)."}],"\n",["$","li","li-3",{"children":"Ngài giương cung nhắm tôi làm đích bắn cho mũi tên Ngài (3:12)."}],"\n",["$","li","li-4",{"children":["Tâm hồn tôi bị cướp mất bình an, tôi quên mất hạnh phúc là gì và thốt lên: ",["$","em","em-0",{"children":"\"Sức lực tôi đã tiêu tan, và hy vọng tôi nơi CHÚA cũng chẳng còn!\""}]," (3:17–18)."]}],"\n"]}]
+2f:["$","h3","h3-7",{"id":"b-c-ngo-t-c-tin-v-i-nh-l-i-b-n-t-nh-c-a-ch-a-3-21-24","children":"Bước ngoặt đức tin vĩ đại: Nhớ lại bản tính của Chúa (3:21–24)"}]
+30:["$","p","p-19",{"children":["Ngay khi tưởng chừng tuyệt vọng đã nuốt chửng linh hồn, một bước ngoặt nội tâm phi thường diễn ra. Người cầu nguyện ",["$","strong","strong-0",{"children":"chủ động nhớ lại"}]," điều cốt lõi:"]}]
+31:["$","blockquote","blockquote-6",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"'Nhưng đây là điều tôi nhớ lại trong lòng, vì thế tôi có niềm hy vọng:"}],["$","br","br-0",{}],"\n",["$","strong","strong-1",{"children":"Nhờ lòng nhân từ của CHÚA mà chúng ta không bị tuyệt diệt, vì lòng thương xót của Ngài chẳng bao giờ dứt!"}],["$","br","br-1",{}],"\n",["$","strong","strong-2",{"children":"Mỗi buổi sáng, lòng thương xót ấy lại tươi mới; sự thành tín Ngài thật lớn lao thay!"}],["$","br","br-2",{}],"\n",["$","strong","strong-3",{"children":"Linh hồn tôi tự nhủ: “CHÚA là phần cơ nghiệp của tôi, vì thế tôi hy vọng nơi Ngài!”'"}]," — Ca Thương 3:21–24",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-7","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+32:["$","h3","h3-8",{"id":"ba-chi-u-k-ch-n-i-n-n-i-ng-tro-t-n","children":"Ba chiều kích ân điển nơi đống tro tàn:"}]
+33:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":["Lòng Nhân Từ (",["$","em","em-0",{"children":"Chesed"}],")"]}],": Tình yêu giao ước kiên định, bất biến của Đức Chúa Trời. Dân sự có thể thất tín, nhưng Chúa không bao giờ bội ước."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":["Lòng Thương Xót (",["$","em","em-0",{"children":"Rachamim"}],")"]}],": Bắt nguồn từ từ ngữ chỉ \"tử cung người mẹ\", diễn tả tình cảm xót thương sâu sắc từ tận ruột gan của Chúa dành cho con cái Ngài. Lòng thương xót ấy \"mỗi buổi sáng lại tươi mới\"."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":["Sự Thành Tín (",["$","em","em-0",{"children":"Emunah"}],")"]}],": Lòng trung tín tuyệt đối của Đấng Giữ Lời Hứa."]}],"\n"]}]
+34:["$","h3","h3-9",{"id":"b-i-h-c-v-s-ki-n-nh-n-ch-i-3-25-33","children":"Bài học về sự kiên nhẫn chờ đợi (3:25–33)"}]
+35:["$","p","p-20",{"children":"Tác giả đúc kết thái độ thuộc linh đúng đắn giữa hoạn nạn:"}]
+36:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Thật tốt cho người yên lặng chờ đợi ơn cứu rỗi của CHÚA (3:26)."}],"\n",["$","li","li-1",{"children":"Thật ích lợi cho con người khi mang ách lúc còn trẻ tuổi (3:27)."}],"\n",["$","li","li-2",{"children":"Ngài không hề vui lòng khi làm cho con cái loài người chịu đau buồn và khổ sở (3:33)."}],"\n"]}]
+37:["$","hr","hr-4",{}]
+38:["$","h2","h2-4",{"id":"5-b-i-ca-th-t-n-i-kinh-ho-ng-c-a-n-n-c-ng-th-nh-v-v-ng-r-ng-m-t-s-c-ch-ng-4","children":"5. Bài ca thứ tư: Nỗi kinh hoàng của nạn công thành và Vàng ròng mất sắc (Chương 4)"}]
+39:["$","p","p-21",{"children":"Chương 4 quay trở lại miêu tả sự tàn phá khủng khiếp của thành Giê-ru-sa-lem qua những hình ảnh tương phản đầy nhức nhối:"}]
+3a:["$","blockquote","blockquote-7",{"children":["\n",["$","p","p-0",{"children":["'Than ôi! Vàng ròng nay đã mất sắc, vàng ròng tinh khiết đã đổi màu!",["$","br","br-0",{}],"\n","Những viên đá thánh bị vứt vung vãi nơi mọi góc đường!' — Ca Thương 4:1",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-8","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+3b:["$","h3","h3-10",{"id":"nh-ng-s-o-l-n-bi-th-m","children":"Những sự đảo lộn bi thảm:"}]
+3c:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Con cái Si-ôn quý báu như vàng ròng"}],": Nay bị coi rẻ như những bình gốm đất vụn vỡ (4:2)."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Các hoàng tử từng mặc áo lụa đỏ son"}],": Nay phải bới tìm thức ăn nơi các đống rác (4:5)."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Thảm cảnh đói khát cùng cực"}],": Lưỡi con trẻ khát dính vào cuống họng, xin bánh không ai cho; thậm chí những người mẹ vốn có lòng từ ái vì cơn đói quằn quại đã phải nấu thịt chính con mình làm thức ăn (4:4, 10)."]}],"\n"]}]
+3d:["$","h3","h3-11",{"id":"tr-ch-nhi-m-c-a-gi-i-l-nh-o-v-s-ph-n-c-a-m","children":"Trách nhiệm của giới lãnh đạo và Số phận của Ê-đôm"}]
+3e:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"Thảm kịch này xảy ra vì tội lỗi của các tiên tri và sự gian ác của các thầy tế lễ — những người đã đổ máu người công chính ngay giữa lòng thành phố (4:13)."}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Lời cảnh báo cho xứ Ê-đôm"}],": Dân Ê-đôm (anh em họ của Y-sơ-ra-ên) từng hùa theo quân thù và hả hê cười nhạo khi Giê-ru-sa-lem sụp đổ. Tác giả tuyên bố: Chén thịnh nộ của Chúa cũng sẽ truyền đến tay Ê-đôm, và tội lỗi của họ sẽ bị phơi bày trần trụi (4:21–22)."]}],"\n"]}]
+3f:["$","hr","hr-5",{}]
+40:["$","h2","h2-5",{"id":"6-b-i-ca-th-n-m-l-i-c-u-nguy-n-t-p-th-v-ti-ng-k-u-van-m-ch-ng-5","children":"6. Bài ca thứ năm: Lời cầu nguyện tập thể và Tiếng kêu van mở (Chương 5)"}]
+41:["$","p","p-22",{"children":["Chương cuối cùng chuyển đổi hoàn toàn đại từ xưng hô: từ \"tôi\" (cá nhân) sang ",["$","strong","strong-0",{"children":"\"chúng con\" (cộng đồng)"}],". Đây là lời cầu nguyện tập thể tha thiết của những người tàn tật, nghèo khổ còn sót lại:"]}]
+42:["$","blockquote","blockquote-8",{"children":["\n",["$","p","p-0",{"children":["'Lạy CHÚA, xin nhớ lại những gì đã xảy đến cho chúng con!",["$","br","br-0",{}],"\n","Xin đoái xem và thấy nỗi sỉ nhục của chúng con!' — Ca Thương 5:1",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-9","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+43:["$","h3","h3-12",{"id":"b-n-c-o-tr-ng-v-n-i-nh-c-nh-c-a-d-n-l-u-y","children":"Bản cáo trạng về nỗi nhục nhã của dân lưu đày:"}]
+44:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Sản nghiệp bị giao cho người ngoại bang, nhà cửa lọt vào tay kẻ lạ (5:2)."}],"\n",["$","li","li-1",{"children":"Chúng con trở nên mồ côi không cha, mẹ chúng con như những góa phụ (5:3)."}],"\n",["$","li","li-2",{"children":"Phải trả tiền để uống chính nước của mình, phải mua củi đốt bằng giá đắt (5:4)."}],"\n",["$","li","li-3",{"children":"Kẻ làm nô lệ nay lại cai trị trên chúng con, không ai giải cứu chúng con khỏi tay chúng (5:8)."}],"\n",["$","li","li-4",{"children":"Vương miện đã rơi khỏi đầu chúng con; khốn nạn cho chúng con vì chúng con đã phạm tội! (5:16)."}],"\n"]}]
+45:["$","h3","h3-13",{"id":"l-i-tuy-n-x-ng-v-ng-quy-n-i-i-v-l-i-kh-n-c-u-ph-c-h-i","children":"Lời tuyên xưng Vương Quyền Đời Đời và Lời Khẩn Cầu Phục Hồi"}]
+46:["$","p","p-23",{"children":"Vượt lên trên mọi cảnh hoang tàn của mặt đất, cộng đồng ngước nhìn lên Ngai Thánh của Chúa:"}]
+47:["$","blockquote","blockquote-9",{"children":["\n",["$","p","p-0",{"children":["'Nhưng lạy CHÚA, Ngài ngự trị đời đời!",["$","br","br-0",{}],"\n","Ngai Ngài còn từ đời nọ đến đời kia!",["$","br","br-1",{}],"\n",["$","strong","strong-0",{"children":["Lạy CHÚA, xin đem chúng con trở về với Ngài, thì chúng con sẽ trở về!",["$","br","br-0",{}],"\n","Xin đổi mới những ngày của chúng con như thuở xưa!"]}],"' — Ca Thương 5:19, 21",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-10","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+48:["$","h3","h3-14",{"id":"c-i-k-t-m-y-t-nh-ch-n-th-c-5-22","children":"Cái kết để mở đầy tính chân thực (5:22)"}]
+49:["$","p","p-24",{"children":["Cuốn sách khép lại bằng một câu hỏi đầy trăn trở: ",["$","em","em-0",{"children":"\"Hay là Ngài đã hoàn toàn từ bỏ chúng con và nổi giận cùng chúng con đến tột cùng sao?\""}]," (5:22)."]}]
+4a:["$","p","p-25",{"children":["Kinh Thánh không vội vã đưa ra một cái kết có hậu giả tạo để an ủi hời hợt. Cuốn sách kết thúc trong sự căng thẳng giữa ",["$","strong","strong-0",{"children":"đức tin nơi Lòng Thành Tín của Chúa"}]," và ",["$","strong","strong-1",{"children":"thực tại đau đớn vẫn đang tiếp diễn"}],". Điều này dạy chúng ta rằng đức tin thật không phải là sự chối bỏ thực tại, mà là sự kiên trì bám lấy Chúa ngay cả khi chưa nhìn thấy ánh bình minh giải cứu."]}]
+4b:["$","hr","hr-6",{}]
+4c:["$","h2","h2-6",{"id":"7-s-ch-ca-th-ng-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","children":"7. Sách Ca Thương trong bức tranh cứu chuộc và hình bóng Đấng Christ"}]
+4d:["$","p","p-26",{"children":"Ca Thương không phải là một nhánh cụt của lịch sử Do Thái, nhưng là một mắt xích thần học trọng yếu hướng thẳng về công cuộc cứu chuộc của Đức Chúa Jêsus Christ trong Tân Ước:"}]
+4e:["$","ol","ol-1",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — \"Người Mang Nỗi Sầu Khổ\" (Man of Sorrows)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Giê-rê-mi khóc thương Giê-ru-sa-lem sụp đổ ",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," Chúa Giê-xu khóc thương thành Giê-ru-sa-lem vì họ khước từ Đấng Mê-si-a và không nhận biết kỳ giờ Ngài thăm viếng (Lu-ca 19:41–44)."]}],"\n",["$","li","li-1",{"children":["Người chịu khổ trong Ca Thương 3 bị sỉ nhục, đánh đập, nhổ râu và cô đơn ",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," Chúa Giê-xu chịu sỉ nhục, đội mão gai, gánh lấy mọi nỗi đau và tội lỗi của nhân loại trên Thập Tự Giá (Ê-sai 53:3–5; Ma-thi-ơ 27:27–31)."]}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Đấng Uống Cạn Chén Thịnh Nộ Thay Cho Nhân Loại"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Tại Đồi Gô-gô-tha, Chúa Giê-xu đã kêu lên: ",["$","em","em-0",{"children":"\"Đức Chúa Trời của Con, Đức Chúa Trời của Con, sao Ngài lìa bỏ Con?\""}]," (Ma-thi-ơ 27:46). Ngài đã bước vào bóng tối tận cùng của Ca Thương — bị Đức Chúa Trời ngoảnh mặt — để cơn thịnh nộ công chính trên tội lỗi được thỏa đáp trọn vẹn, và để chúng ta nhận được lòng thương xót tươi mới mỗi ngày."]}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Từ Giê-ru-sa-lem Tro Tàn Đến Giê-ru-sa-lem Mới Huy Hoàng"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Ca Thương kết thúc trong tiếng khóc của thành Giê-ru-sa-lem bị thiêu rụi. Nhưng trong Khải Huyền, Chúa Giê-xu mở ra khải tượng về ",["$","strong","strong-0",{"children":"Thành Thánh Giê-ru-sa-lem Mới"}]," từ trời ngự xuống:"]}],"\n"]}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Ngài sẽ lau ráo mọi giọt lệ nơi mắt họ; sẽ không còn sự chết, than khóc, kêu la hay đau đớn nữa, vì những sự thứ nhất đã qua rồi!' — Khải Huyền 21:4",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-11","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n"]}],"\n"]}]
+4f:["$","hr","hr-7",{}]
+50:["$","h2","h2-7",{"id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","children":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay"}]
+51:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Thần học về sự than khóc (Lament) — Không gian chân thật với Chúa"}],": Cơ Đốc nhân thường lầm tưởng rằng có đức tin là lúc nào cũng phải cười vui và giấu kín nỗi đau. Sách Ca Thương khẳng định rằng than khóc, kêu van và nói thật về những tổn thương, hoài nghi trước mặt Chúa là một hành vi thờ phượng thánh khiết và trưởng thành."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Neo giữ linh hồn vào Sự Thành Tín của Chúa giữa nghịch cảnh"}],": Khi mọi chỗ dựa trần gian (tiền bạc, sức khỏe, địa vị, mối quan hệ) sụp đổ như thành Giê-ru-sa-lem, bản tánh bất biến của Chúa (",["$","em","em-0",{"children":"Chesed"}],", ",["$","em","em-1",{"children":"Rachamim"}],", ",["$","em","em-2",{"children":"Emunah"}],") là nền tảng duy nhất không hề rúng động. Hãy nhắc nhở tâm linh mình mỗi sáng: ",["$","em","em-3",{"children":"\"Sự thành tín Ngài thật lớn lao thay!\""}],"."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Nhận thức tính nghiêm trọng của tội lỗi"}],": Tội lỗi luôn mang lại sự hủy phá, nhục nhã và đau đớn cho cá nhân và cộng đồng. Đừng bao giờ đùa giỡn với tội lỗi hay cậy vào các hình thức tôn giáo bề ngoài để tự lừa dối mình."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Cầu xin Chúa chủ động kéo chúng ta trở về (Ca Thương 5:21)"}],": Bản tính con người sa ngã không thể tự mình quay đầu nếu không có ân điển Chúa hành động. Lời cầu nguyện ",["$","em","em-0",{"children":"\"Xin đem chúng con trở về với Ngài, thì chúng con sẽ trở về!\""}]," là lời xưng nhận sự bất lực của bản ngã và trông cậy hoàn toàn vào quyền năng biến đổi của Đức Thánh Linh."]}],"\n"]}]
+52:["$","hr","hr-8",{}]
+53:["$","section","section-0",{"data-footnotes":true,"className":"footnotes","children":[["$","h2","h2-0",{"id":"footnotes","children":"Footnotes"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"id":"user-content-fn-4","children":["\n",["$","p","p-0",{"children":["Mọi trích dẫn Kinh Thánh trong bài viết được trích từ ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],", Vietnamese Bible, Inc. ",["$","a","a-0",{"href":"#user-content-fnref-4","data-footnote-backref":"","aria-label":"Back to reference 1","className":"data-footnote-backref","children":"↩"}]," ",["$","a","a-1",{"href":"#user-content-fnref-4-2","data-footnote-backref":"","aria-label":"Back to reference 1-2","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"2"}]]}]," ",["$","a","a-2",{"href":"#user-content-fnref-4-3","data-footnote-backref":"","aria-label":"Back to reference 1-3","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"3"}]]}]," ",["$","a","a-3",{"href":"#user-content-fnref-4-4","data-footnote-backref":"","aria-label":"Back to reference 1-4","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"4"}]]}]," ",["$","a","a-4",{"href":"#user-content-fnref-4-5","data-footnote-backref":"","aria-label":"Back to reference 1-5","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"5"}]]}]," ",["$","a","a-5",{"href":"#user-content-fnref-4-6","data-footnote-backref":"","aria-label":"Back to reference 1-6","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"6"}]]}]," ",["$","a","a-6",{"href":"#user-content-fnref-4-7","data-footnote-backref":"","aria-label":"Back to reference 1-7","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"7"}]]}]," ",["$","a","a-7",{"href":"#user-content-fnref-4-8","data-footnote-backref":"","aria-label":"Back to reference 1-8","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"8"}]]}]," ",["$","a","a-8",{"href":"#user-content-fnref-4-9","data-footnote-backref":"","aria-label":"Back to reference 1-9","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"9"}]]}]," ",["$","a","a-9",{"href":"#user-content-fnref-4-10","data-footnote-backref":"","aria-label":"Back to reference 1-10","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"10"}]]}]," ",["$","a","a-10",{"href":"#user-content-fnref-4-11","data-footnote-backref":"","aria-label":"Back to reference 1-11","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"11"}]]}]]}],"\n"]}],"\n"]}],"\n"]}]
+58:null

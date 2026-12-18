@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AnDDoanf — Engineering &amp; Thoughts</title>
+    <link>https://anddoanf.github.io</link>
+    <description>Articles, fullstack engineering journals, and reflections by An Doan</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 18 Dec 2026 11:09:22 GMT</lastBuildDate>
+    <atom:link href="https://anddoanf.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Có những cuộc đời màu xám</title>
+      <link>https://anddoanf.github.io/blog/2026-12-18-co-nhung-cuoc-doi-mau-xam</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-12-18-co-nhung-cuoc-doi-mau-xam</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <description>&quot;Nếu một đứa trẻ ra đời là một điều kỳ diệu, thì một đứa trẻ tật nguyền ra đời lại...</description>
+    </item>
+    <item>
+      <title>WebSecurity#015: Webserver Metafiles: robots.txt, sitemap.xml, and Security Disclosures</title>
+      <link>https://anddoanf.github.io/blog/2026-11-15-websecurity-015-webserver-metafiles</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-15-websecurity-015-webserver-metafiles</guid>
+      <pubDate>Sat, 14 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Review crawler directives, sitemaps, and security contact files without confusing discovery metadata with access control.</description>
+    </item>
+    <item>
+      <title>WebSecurity#014: Web Server Fingerprinting</title>
+      <link>https://anddoanf.github.io/blog/2026-11-14-websecurity-014-web-server-fingerprinting</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-14-websecurity-014-web-server-fingerprinting</guid>
+      <pubDate>Fri, 13 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Collect server clues, distinguish edge infrastructure from origin software, and verify technology claims before assigning risk.</description>
+    </item>
+    <item>
+      <title>WebSecurity#013: Search Engine Reconnaissance and Information Leakage</title>
+      <link>https://anddoanf.github.io/blog/2026-11-13-websecurity-013-search-engine-reconnaissance</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-13-websecurity-013-search-engine-reconnaissance</guid>
+      <pubDate>Thu, 12 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Review indexed content for unintended disclosure, validate current exposure, and fix publication controls at the source.</description>
+    </item>
+    <item>
+      <title>WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults</title>
+      <link>https://anddoanf.github.io/blog/2026-11-12-websecurity-012-security-principles</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-12-websecurity-012-security-principles</guid>
+      <pubDate>Wed, 11 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Apply four security principles to permissions, layered controls, service identities, and failure behavior.</description>
+    </item>
+    <item>
+      <title>WebSecurity#011: CVE, CVSS, and Vulnerability Severity</title>
+      <link>https://anddoanf.github.io/blog/2026-11-11-websecurity-011-cve-cvss-vulnerability-severity</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-11-websecurity-011-cve-cvss-vulnerability-severity</guid>
+      <pubDate>Tue, 10 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Distinguish vulnerability identifiers, technical severity scores, and deployment-specific remediation priorities.</description>
+    </item>
+    <item>
+      <title>WebSecurity#010: OWASP Top 10, WSTG, ASVS, and CWE Explained</title>
+      <link>https://anddoanf.github.io/blog/2026-11-10-websecurity-010-owasp-wstg-asvs-cwe</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-10-websecurity-010-owasp-wstg-asvs-cwe</guid>
+      <pubDate>Mon, 09 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Use awareness categories, security requirements, testing methods, and weakness identifiers for their distinct purposes.</description>
+    </item>
+    <item>
+      <title>WebSecurity#009: Threat Modeling and Trust Boundaries</title>
+      <link>https://anddoanf.github.io/blog/2026-11-09-websecurity-009-threat-modeling-trust-boundaries</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-09-websecurity-009-threat-modeling-trust-boundaries</guid>
+      <pubDate>Sun, 08 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Model data flows, identify changes in trust, and turn plausible threats into specific controls and verification tasks.</description>
+    </item>
+    <item>
+      <title>WebSecurity#008: Understanding the Web Application Attack Surface</title>
+      <link>https://anddoanf.github.io/blog/2026-11-08-websecurity-008-web-application-attack-surface</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-08-websecurity-008-web-application-attack-surface</guid>
+      <pubDate>Sat, 07 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Inventory reachable interfaces, data flows, identities, and dependencies to focus security work on exposed trust boundaries.</description>
+    </item>
+    <item>
+      <title>WebSecurity#007: Authentication vs. Authorization</title>
+      <link>https://anddoanf.github.io/blog/2026-11-07-websecurity-007-authentication-vs-authorization</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-07-websecurity-007-authentication-vs-authorization</guid>
+      <pubDate>Fri, 06 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Separate identity verification from permission checks and enforce both at the server&apos;s protected operations.</description>
+    </item>
+    <item>
+      <title>WebSecurity#006: Cookies, Sessions, and Browser Storage</title>
+      <link>https://anddoanf.github.io/blog/2026-11-06-websecurity-006-cookies-sessions-browser-storage</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-06-websecurity-006-cookies-sessions-browser-storage</guid>
+      <pubDate>Thu, 05 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Compare cookie and storage behavior, understand session lifecycles, and choose protections for browser-held state.</description>
+    </item>
+    <item>
+      <title>WebSecurity#005: Cross-Origin Resource Sharing (CORS)</title>
+      <link>https://anddoanf.github.io/blog/2026-11-05-websecurity-005-cors</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-05-websecurity-005-cors</guid>
+      <pubDate>Wed, 04 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Configure deliberate cross-origin access with exact origin rules, preflight handling, credentials, and cache awareness.</description>
+    </item>
+    <item>
+      <title>WebSecurity#004: Same-Origin Policy (SOP)</title>
+      <link>https://anddoanf.github.io/blog/2026-11-04-websecurity-004-same-origin-policy</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-04-websecurity-004-same-origin-policy</guid>
+      <pubDate>Tue, 03 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Learn how origins restrict browser reads, why cross-origin requests can still happen, and where SOP needs supporting controls.</description>
+    </item>
+    <item>
+      <title>WebSecurity#003: Understanding the Browser Security Model</title>
+      <link>https://anddoanf.github.io/blog/2026-11-03-websecurity-003-browser-security-model</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-03-websecurity-003-browser-security-model</guid>
+      <pubDate>Mon, 02 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Understand origins, execution contexts, browser permissions, and the limits of client-side protection.</description>
+    </item>
+    <item>
+      <title>WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP</title>
+      <link>https://anddoanf.github.io/blog/2026-11-02-websecurity-002-how-the-web-works</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-02-websecurity-002-how-the-web-works</guid>
+      <pubDate>Sun, 01 Nov 2026 17:00:00 GMT</pubDate>
+      <description>Follow a browser request through DNS, transport, TLS, and HTTP to understand where security controls belong.</description>
+    </item>
+    <item>
+      <title>WebSecurity#001: Introduction to Web Application Security</title>
+      <link>https://anddoanf.github.io/blog/2026-11-01-websecurity-001-introduction-to-web-application-security</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-11-01-websecurity-001-introduction-to-web-application-security</guid>
+      <pubDate>Sat, 31 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Learn what web application security protects, how failures happen, and how to begin testing responsibly.</description>
+    </item>
+    <item>
+      <title>DumbPhobia#021: OpenID Connect (OIDC) with Keycloak</title>
+      <link>https://anddoanf.github.io/blog/2026-10-30-dumbphobia-21-oidc-with-keycloak</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-30-dumbphobia-21-oidc-with-keycloak</guid>
+      <pubDate>Thu, 29 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Technical article · Authentication and security · Intermediate · 12–15 min read</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 66: Khải Huyền</title>
+      <link>https://anddoanf.github.io/blog/2026-10-19-tom-luoc-khai-huyen</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-19-tom-luoc-khai-huyen</guid>
+      <pubDate>Sun, 18 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Khải Huyền là sách thứ 66 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 65: Giu-đe</title>
+      <link>https://anddoanf.github.io/blog/2026-10-18-tom-luoc-giu-de</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-18-tom-luoc-giu-de</guid>
+      <pubDate>Sat, 17 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Giu-đe là sách thứ 65 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 64: 3 Giăng</title>
+      <link>https://anddoanf.github.io/blog/2026-10-17-tom-luoc-3-giang</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-17-tom-luoc-3-giang</guid>
+      <pubDate>Fri, 16 Oct 2026 17:00:00 GMT</pubDate>
+      <description>3 Giăng là sách thứ 64 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 63: 2 Giăng</title>
+      <link>https://anddoanf.github.io/blog/2026-10-16-tom-luoc-2-giang</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-16-tom-luoc-2-giang</guid>
+      <pubDate>Thu, 15 Oct 2026 17:00:00 GMT</pubDate>
+      <description>2 Giăng là sách thứ 63 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 62: 1 Giăng</title>
+      <link>https://anddoanf.github.io/blog/2026-10-15-tom-luoc-1-giang</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-15-tom-luoc-1-giang</guid>
+      <pubDate>Wed, 14 Oct 2026 17:00:00 GMT</pubDate>
+      <description>1 Giăng là sách thứ 62 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 61: 2 Phi-e-rơ</title>
+      <link>https://anddoanf.github.io/blog/2026-10-14-tom-luoc-2-phi-e-ro</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-14-tom-luoc-2-phi-e-ro</guid>
+      <pubDate>Tue, 13 Oct 2026 17:00:00 GMT</pubDate>
+      <description>2 Phi-e-rơ là sách thứ 61 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 60: 1 Phi-e-rơ</title>
+      <link>https://anddoanf.github.io/blog/2026-10-13-tom-luoc-1-phi-e-ro</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-13-tom-luoc-1-phi-e-ro</guid>
+      <pubDate>Mon, 12 Oct 2026 17:00:00 GMT</pubDate>
+      <description>1 Phi-e-rơ là sách thứ 60 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 59: Gia-cơ</title>
+      <link>https://anddoanf.github.io/blog/2026-10-12-tom-luoc-gia-co</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-12-tom-luoc-gia-co</guid>
+      <pubDate>Sun, 11 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Gia-cơ là sách thứ 59 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 58: Hê-bơ-rơ</title>
+      <link>https://anddoanf.github.io/blog/2026-10-11-tom-luoc-he-bo-ro</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-11-tom-luoc-he-bo-ro</guid>
+      <pubDate>Sat, 10 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Hê-bơ-rơ là sách thứ 58 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 57: Phi-lê-môn</title>
+      <link>https://anddoanf.github.io/blog/2026-10-10-tom-luoc-phi-le-mon</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-10-tom-luoc-phi-le-mon</guid>
+      <pubDate>Fri, 09 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Phi-lê-môn là sách thứ 57 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 56: Tít</title>
+      <link>https://anddoanf.github.io/blog/2026-10-09-tom-luoc-tit</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-09-tom-luoc-tit</guid>
+      <pubDate>Thu, 08 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Tít là sách thứ 56 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 55: 2 Ti-mô-thê</title>
+      <link>https://anddoanf.github.io/blog/2026-10-08-tom-luoc-2-ti-mo-the</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-08-tom-luoc-2-ti-mo-the</guid>
+      <pubDate>Wed, 07 Oct 2026 17:00:00 GMT</pubDate>
+      <description>2 Ti-mô-thê là sách thứ 55 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 54: 1 Ti-mô-thê</title>
+      <link>https://anddoanf.github.io/blog/2026-10-07-tom-luoc-1-ti-mo-the</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-07-tom-luoc-1-ti-mo-the</guid>
+      <pubDate>Tue, 06 Oct 2026 17:00:00 GMT</pubDate>
+      <description>1 Ti-mô-thê là sách thứ 54 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 53: 2 Tê-sa-lô-ni-ca</title>
+      <link>https://anddoanf.github.io/blog/2026-10-06-tom-luoc-2-te-sa-lo-ni-ca</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-06-tom-luoc-2-te-sa-lo-ni-ca</guid>
+      <pubDate>Mon, 05 Oct 2026 17:00:00 GMT</pubDate>
+      <description>2 Tê-sa-lô-ni-ca là sách thứ 53 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 52: 1 Tê-sa-lô-ni-ca</title>
+      <link>https://anddoanf.github.io/blog/2026-10-05-tom-luoc-1-te-sa-lo-ni-ca</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-05-tom-luoc-1-te-sa-lo-ni-ca</guid>
+      <pubDate>Sun, 04 Oct 2026 17:00:00 GMT</pubDate>
+      <description>1 Tê-sa-lô-ni-ca là sách thứ 52 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 51: Cô-lô-se</title>
+      <link>https://anddoanf.github.io/blog/2026-10-04-tom-luoc-co-lo-se</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-04-tom-luoc-co-lo-se</guid>
+      <pubDate>Sat, 03 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Cô-lô-se là sách thứ 51 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 50: Phi-líp</title>
+      <link>https://anddoanf.github.io/blog/2026-10-03-tom-luoc-phi-lip</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-03-tom-luoc-phi-lip</guid>
+      <pubDate>Fri, 02 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Phi-líp là sách thứ 50 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 49: Ê-phê-sô</title>
+      <link>https://anddoanf.github.io/blog/2026-10-02-tom-luoc-e-phe-so</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-02-tom-luoc-e-phe-so</guid>
+      <pubDate>Thu, 01 Oct 2026 17:00:00 GMT</pubDate>
+      <description>Ê-phê-sô là sách thứ 49 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 48: Ga-la-ti</title>
+      <link>https://anddoanf.github.io/blog/2026-10-01-tom-luoc-ga-la-ti</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-10-01-tom-luoc-ga-la-ti</guid>
+      <pubDate>Wed, 30 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Ga-la-ti là sách thứ 48 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 47: 2 Cô-rinh-tô</title>
+      <link>https://anddoanf.github.io/blog/2026-09-30-tom-luoc-2-co-rinh-to</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-30-tom-luoc-2-co-rinh-to</guid>
+      <pubDate>Tue, 29 Sep 2026 17:00:00 GMT</pubDate>
+      <description>2 Cô-rinh-tô là sách thứ 47 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 46: 1 Cô-rinh-tô</title>
+      <link>https://anddoanf.github.io/blog/2026-09-29-tom-luoc-1-co-rinh-to</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-29-tom-luoc-1-co-rinh-to</guid>
+      <pubDate>Mon, 28 Sep 2026 17:00:00 GMT</pubDate>
+      <description>1 Cô-rinh-tô là sách thứ 46 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 45: Rô-ma</title>
+      <link>https://anddoanf.github.io/blog/2026-09-28-tom-luoc-ro-ma</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-28-tom-luoc-ro-ma</guid>
+      <pubDate>Sun, 27 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Rô-ma là sách thứ 45 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 44: Công Vụ</title>
+      <link>https://anddoanf.github.io/blog/2026-09-27-tom-luoc-cong-vu</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-27-tom-luoc-cong-vu</guid>
+      <pubDate>Sat, 26 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Công Vụ là sách thứ 44 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 43: Giăng</title>
+      <link>https://anddoanf.github.io/blog/2026-09-26-tom-luoc-giang</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-26-tom-luoc-giang</guid>
+      <pubDate>Fri, 25 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Giăng là sách thứ 43 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 42: Lu-ca</title>
+      <link>https://anddoanf.github.io/blog/2026-09-25-tom-luoc-lu-ca</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-25-tom-luoc-lu-ca</guid>
+      <pubDate>Thu, 24 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Lu-ca là sách thứ 42 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 41: Mác</title>
+      <link>https://anddoanf.github.io/blog/2026-09-24-tom-luoc-mac</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-24-tom-luoc-mac</guid>
+      <pubDate>Wed, 23 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Mác là sách thứ 41 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 40: Ma-thi-ơ</title>
+      <link>https://anddoanf.github.io/blog/2026-09-23-tom-luoc-ma-thi-o</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-23-tom-luoc-ma-thi-o</guid>
+      <pubDate>Tue, 22 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Ma-thi-ơ là sách thứ 40 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Mơ, ước, biết ơn</title>
+      <link>https://anddoanf.github.io/blog/2026-09-22-mo-uoc-biet-on</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-22-mo-uoc-biet-on</guid>
+      <pubDate>Mon, 21 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Có người nói người ta thường mơ về những điều sâu kín nhất trong cuộc đời họ. Họ mơ về...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 39: Ma-la-chi</title>
+      <link>https://anddoanf.github.io/blog/2026-09-22-tom-luoc-ma-la-chi</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-22-tom-luoc-ma-la-chi</guid>
+      <pubDate>Mon, 21 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Ma-la-chi (tiếng Hê-bơ-rơ là Mal&apos;akhi - מַלְאָכִי, nghĩa là &quot;Sứ Giả Của Ta&quot; hay &quot;My Messenger&quot;) là...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 38: Xa-cha-ri</title>
+      <link>https://anddoanf.github.io/blog/2026-09-21-tom-luoc-xa-cha-ri</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-21-tom-luoc-xa-cha-ri</guid>
+      <pubDate>Sun, 20 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Xa-cha-ri là sách thứ 38 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 37: A-ghê</title>
+      <link>https://anddoanf.github.io/blog/2026-09-20-tom-luoc-a-ghe</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-20-tom-luoc-a-ghe</guid>
+      <pubDate>Sat, 19 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri A-ghê (tiếng Hê-bơ-rơ là Chaggai - חַגַּי, nghĩa là &quot;Lễ Hội&quot; hoặc &quot;Đầy Niềm Vui Lễ Hội&quot;,...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni</title>
+      <link>https://anddoanf.github.io/blog/2026-09-19-tom-luoc-so-pho-ni</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-19-tom-luoc-so-pho-ni</guid>
+      <pubDate>Fri, 18 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sô-phô-ni là sách thứ 36 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 35: Ha-ba-cúc</title>
+      <link>https://anddoanf.github.io/blog/2026-09-18-tom-luoc-ha-ba-cuc</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-18-tom-luoc-ha-ba-cuc</guid>
+      <pubDate>Thu, 17 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Ha-ba-cúc (tiếng Hê-bơ-rơ là Chavaqquq - חֲבַקּוּק, có gốc từ động từ chabaq nghĩa là &quot;Ôm Ấp&quot;,...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 34: Na-hum</title>
+      <link>https://anddoanf.github.io/blog/2026-09-17-tom-luoc-na-hum</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-17-tom-luoc-na-hum</guid>
+      <pubDate>Wed, 16 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Na-hum (tiếng Hê-bơ-rơ là Nachum - נַחוּם, nghĩa là &quot;Sự An Ủi&quot; hay &quot;Đấng An Ủi&quot;) là...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 33: Mi-chê</title>
+      <link>https://anddoanf.github.io/blog/2026-09-16-tom-luoc-mi-che</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-16-tom-luoc-mi-che</guid>
+      <pubDate>Tue, 15 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Mi-chê (tiếng Hê-bơ-rơ là Mikhayahu - מִיכָיָהוּ, nghĩa là &quot;Ai Giống Như CHÚA?&quot; hay &quot;Ai So Sánh...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#020: The Evolution of Reinforcement Learning</title>
+      <link>https://anddoanf.github.io/blog/2026-09-15-dumbphobia-20-rl-techniques</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-15-dumbphobia-20-rl-techniques</guid>
+      <pubDate>Mon, 14 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Reinforcement Learning has evolved from relatively simple tabular algorithms into systems that combine deep neural networks, generative models, large offline...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 32: Giô-na</title>
+      <link>https://anddoanf.github.io/blog/2026-09-15-tom-luoc-gio-na</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-15-tom-luoc-gio-na</guid>
+      <pubDate>Mon, 14 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Giô-na (tiếng Hê-bơ-rơ là Yonah - יוֹנָה, nghĩa là &quot;Chim Bồ Câu&quot;) là cuốn sách thứ ba...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 31: Áp-đia</title>
+      <link>https://anddoanf.github.io/blog/2026-09-14-tom-luoc-ap-dia</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-14-tom-luoc-ap-dia</guid>
+      <pubDate>Sun, 13 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là Ovadyah - עֹבַדְיָה, nghĩa là &quot;Người Phục Vụ CHÚA&quot; hay &quot;Tôi Tớ của...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 30: A-mốt</title>
+      <link>https://anddoanf.github.io/blog/2026-09-13-tom-luoc-a-mot</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-13-tom-luoc-a-mot</guid>
+      <pubDate>Sat, 12 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là Amos - עָמוֹס, nghĩa là &quot;Người Gánh Vác&quot; hay &quot;Gánh Nặng&quot;) là cuốn...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 29: Giô-ên</title>
+      <link>https://anddoanf.github.io/blog/2026-09-12-tom-luoc-gio-en</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-12-tom-luoc-gio-en</guid>
+      <pubDate>Fri, 11 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là Yoel - יוֹאֵל, nghĩa là &quot;CHÚA là Đức Chúa Trời&quot; hay &quot;Yahweh là...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 28: Ô-sê</title>
+      <link>https://anddoanf.github.io/blog/2026-09-11-tom-luoc-o-se</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-11-tom-luoc-o-se</guid>
+      <pubDate>Thu, 10 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là Hoshea - הוֹשֵׁעַ, nghĩa là &quot;Sự Cứu Rỗi&quot; hay &quot;Đấng Cứu Giúp&quot; —...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 27: Đa-ni-ên</title>
+      <link>https://anddoanf.github.io/blog/2026-09-10-tom-luoc-da-ni-en</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-10-tom-luoc-da-ni-en</guid>
+      <pubDate>Wed, 09 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Đa-ni-ên (tiếng Hê-bơ-rơ là Daniyyel - דָּנִיֵּאל, nghĩa là &quot;Đức Chúa Trời là Đấng Phán Xét tôi&quot;...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 26: Ê-xê-chi-ên</title>
+      <link>https://anddoanf.github.io/blog/2026-09-09-tom-luoc-e-xe-chien</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-09-tom-luoc-e-xe-chien</guid>
+      <pubDate>Tue, 08 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Ê-xê-chi-ên (tiếng Hê-bơ-rơ là Yechezqel - יְחֶזְקֵאל, nghĩa là &quot;Đức Chúa Trời Thêm Sức&quot; hay &quot;Đức Chúa...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#019: Command Query Responsibility Segregation</title>
+      <link>https://anddoanf.github.io/blog/2026-09-08-dumbphobia-19-cqrs</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-08-dumbphobia-19-cqrs</guid>
+      <pubDate>Mon, 07 Sep 2026 17:00:00 GMT</pubDate>
+      <description>CQRS stands for Command Query Responsibility Segregation. It is an architectural pattern that separates operations that change system state from...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 25: Ca Thương</title>
+      <link>https://anddoanf.github.io/blog/2026-09-08-tom-luoc-ca-thuong</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-08-tom-luoc-ca-thuong</guid>
+      <pubDate>Mon, 07 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Ca Thương (tiếng Hê-bơ-rơ là Eikhah - אֵיכָה, nghĩa là &quot;Than ôi! Sao đành đoạn...!&quot; hay Kinot - Điếu...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#018: Web Content Accessibility Guidelines 2.2</title>
+      <link>https://anddoanf.github.io/blog/2026-09-07-dumbphobia-18-wcag-2-dot-2</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-07-dumbphobia-18-wcag-2-dot-2</guid>
+      <pubDate>Sun, 06 Sep 2026 17:00:00 GMT</pubDate>
+      <description>WCAG — Web Content Accessibility Guidelines is the W3C standard for making websites and web applications accessible to users with...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 24: Giê-rê-mi</title>
+      <link>https://anddoanf.github.io/blog/2026-09-07-tom-luoc-gie-re-mi</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-07-tom-luoc-gie-re-mi</guid>
+      <pubDate>Sun, 06 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Giê-rê-mi (tiếng Hê-bơ-rơ là Yirmeyahu - יִרְמְיָהוּ, nghĩa là &quot;CHÚA Nâng Cao&quot; hay &quot;CHÚA Thành Lập&quot;) là...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 23: Ê-sai</title>
+      <link>https://anddoanf.github.io/blog/2026-09-06-tom-luoc-e-sai</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-06-tom-luoc-e-sai</guid>
+      <pubDate>Sat, 05 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Tiên Tri Ê-sai (tiếng Hê-bơ-rơ là Yeshayahu - יְשַׁעְיָהוּ, nghĩa là &quot;Sự Cứu Rỗi Thuộc Về CHÚA&quot;) là cuốn...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 22: Nhã Ca</title>
+      <link>https://anddoanf.github.io/blog/2026-09-05-tom-luoc-nha-ca</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-05-tom-luoc-nha-ca</guid>
+      <pubDate>Fri, 04 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Nhã Ca (tiếng Hê-bơ-rơ là Shir Hashirim - שִׁיר הַשִּׁירִים, nghĩa là &quot;Bài Ca của các Bài Ca&quot; hay...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 21: Truyền Đạo</title>
+      <link>https://anddoanf.github.io/blog/2026-09-04-tom-luoc-truyen-dao</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-04-tom-luoc-truyen-dao</guid>
+      <pubDate>Thu, 03 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Truyền Đạo (tiếng Hê-bơ-rơ là Qoheleth - קֹהֶלֶת, nghĩa là &quot;Người Giảng Thuyết&quot;, &quot;Người Triệu Tập Hội Chúng&quot;; tiếng...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 20: Châm Ngôn</title>
+      <link>https://anddoanf.github.io/blog/2026-09-03-tom-luoc-cham-ngon</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-03-tom-luoc-cham-ngon</guid>
+      <pubDate>Wed, 02 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Châm Ngôn (tiếng Hê-bơ-rơ là Mishlei - מִשְלֵי) là cuốn sách thứ hai mươi trong Kinh Thánh, đại diện...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 19: Thi Thiên</title>
+      <link>https://anddoanf.github.io/blog/2026-09-02-tom-luoc-thi-thien</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-02-tom-luoc-thi-thien</guid>
+      <pubDate>Tue, 01 Sep 2026 17:00:00 GMT</pubDate>
+      <description>Sách Thi Thiên (tiếng Hê-bơ-rơ là Tehillim - תְּהִלִּים, nghĩa là &quot;Những Lời Ca Ngợi&quot;; tiếng Hy Lạp trong bản...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 18: Gióp</title>
+      <link>https://anddoanf.github.io/blog/2026-09-01-tom-luoc-giop</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-09-01-tom-luoc-giop</guid>
+      <pubDate>Mon, 31 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách Gióp là cuốn sách thứ mười tám trong Kinh Thánh, mở đầu cho khối Văn Thơ và Văn Chương...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 17: Ê-xơ-tê</title>
+      <link>https://anddoanf.github.io/blog/2026-08-31-tom-luoc-e-xo-te</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-31-tom-luoc-e-xo-te</guid>
+      <pubDate>Sun, 30 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách Ê-xơ-tê là cuốn sách thứ mười bảy trong Kinh Thánh và là sách cuối cùng khép lại khối Sách...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 16: Nê-hê-mi</title>
+      <link>https://anddoanf.github.io/blog/2026-08-30-tom-luoc-ne-he-mi</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-30-tom-luoc-ne-he-mi</guid>
+      <pubDate>Sat, 29 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách Nê-hê-mi tiếp nối dòng lịch sử từ sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ, cả hai hợp...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 15: Ê-xơ-ra</title>
+      <link>https://anddoanf.github.io/blog/2026-08-29-tom-luoc-e-xo-ra</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-29-tom-luoc-e-xo-ra</guid>
+      <pubDate>Fri, 28 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ nằm chung một cuộn sách duy nhất với sách Nê-hê-mi) mở...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 14: 2 Sử Ký</title>
+      <link>https://anddoanf.github.io/blog/2026-08-28-tom-luoc-2-su-ky</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-28-tom-luoc-2-su-ky</guid>
+      <pubDate>Thu, 27 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách 2 Sử Ký tiếp nối mạch lịch sử từ 1 Sử Ký, trong nguyên bản tiếng Hê-bơ-rơ là cuốn...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 13: 1 Sử Ký</title>
+      <link>https://anddoanf.github.io/blog/2026-08-27-tom-luoc-1-su-ky</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-27-tom-luoc-1-su-ky</guid>
+      <pubDate>Wed, 26 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách 1 Sử Ký (trong nguyên bản tiếng Hê-bơ-rơ nằm chung một cuộn sách với 2 Sử Ký mang tên...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 12: 2 Các Vua</title>
+      <link>https://anddoanf.github.io/blog/2026-08-26-tom-luoc-2-cac-vua</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-26-tom-luoc-2-cac-vua</guid>
+      <pubDate>Tue, 25 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách 2 Các Vua tiếp nối mạch lịch sử bi tráng của dân tộc Do Thái, bao quát một giai...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 11: 1 Các Vua</title>
+      <link>https://anddoanf.github.io/blog/2026-08-25-tom-luoc-1-cac-vua</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-25-tom-luoc-1-cac-vua</guid>
+      <pubDate>Mon, 24 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách 1 Các Vua (nguyên thủy trong Kinh Thánh Hê-bơ-rơ nằm chung một cuộn sách với 2 Các Vua mang...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 10: 2 Sa-mu-ên</title>
+      <link>https://anddoanf.github.io/blog/2026-08-24-tom-luoc-2-sa-mu-en</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-24-tom-luoc-2-sa-mu-en</guid>
+      <pubDate>Sun, 23 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách 2 Sa-mu-ên tiếp nối trọn vẹn mạch lịch sử từ 1 Sa-mu-ên, tập trung toàn bộ vào triều đại...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 9: 1 Sa-mu-ên</title>
+      <link>https://anddoanf.github.io/blog/2026-08-23-tom-luoc-1-sa-mu-en</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-23-tom-luoc-1-sa-mu-en</guid>
+      <pubDate>Sat, 22 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách 1 Sa-mu-ên (cùng với 2 Sa-mu-ên, nguyên thủy trong Kinh Thánh Hê-bơ-rơ là một cuốn sách duy nhất mang...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 8: Ru-tơ</title>
+      <link>https://anddoanf.github.io/blog/2026-08-22-tom-luoc-ru-to</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-22-tom-luoc-ru-to</guid>
+      <pubDate>Fri, 21 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách Ru-tơ là cuốn sách thứ tám trong Kinh Thánh Cựu Ước. Mở đầu bằng cụm từ định vị lịch...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 7: Các Quan Xét</title>
+      <link>https://anddoanf.github.io/blog/2026-08-21-tom-luoc-cac-quan-xet</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-21-tom-luoc-cac-quan-xet</guid>
+      <pubDate>Thu, 20 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách Các Quan Xét (tiếng Hê-bơ-rơ: Shoftim - שֹׁפְטִים, nghĩa là &quot;Các Đấng Phán Xét&quot;, &quot;Các Lãnh Tụ&quot; hay &quot;Những...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 6: Giô-suê</title>
+      <link>https://anddoanf.github.io/blog/2026-08-20-tom-luoc-gio-sue</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-20-tom-luoc-gio-sue</guid>
+      <pubDate>Wed, 19 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách Giô-suê mở đầu cho phần Sách Lịch Sử trong quy điển Cựu Ước (thuộc nhóm Tiền Tiên Tri trong...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 5: Phục Truyền Luật Lệ Ký</title>
+      <link>https://anddoanf.github.io/blog/2026-08-19-tom-luoc-phuc-truyen-luat-le-ky</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-19-tom-luoc-phuc-truyen-luat-le-ky</guid>
+      <pubDate>Tue, 18 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Phục Truyền Luật Lệ Ký là sách thứ năm và cũng là cuốn sách khép lại bộ Ngũ Kinh Môi-se...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 4: Dân Số Ký</title>
+      <link>https://anddoanf.github.io/blog/2026-08-18-tom-luoc-dan-so-ky</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-18-tom-luoc-dan-so-ky</guid>
+      <pubDate>Mon, 17 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Dân Số Ký là sách thứ tư trong Ngũ Kinh Môi-se, tiếp nối ngay sau biến cố lập giao ước...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 3: Lê-vi Ký</title>
+      <link>https://anddoanf.github.io/blog/2026-08-17-tom-luoc-le-vi-ky</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-17-tom-luoc-le-vi-ky</guid>
+      <pubDate>Sun, 16 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Lê-vi Ký thường bị xem là một trong những sách khó đọc nhất Kinh Thánh vì phần lớn nội dung...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 2: Xuất Hành</title>
+      <link>https://anddoanf.github.io/blog/2026-08-16-tom-luoc-xuat-hanh</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-16-tom-luoc-xuat-hanh</guid>
+      <pubDate>Sat, 15 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sách Xuất Hành tiếp nối câu chuyện Sáng Thế Ký: gia đình bảy mươi người của Gia-cốp đến Ai Cập...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi</title>
+      <link>https://anddoanf.github.io/blog/2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi</guid>
+      <pubDate>Fri, 14 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng...</description>
+    </item>
+    <item>
+      <title>Tóm lược Kinh Thánh sách thứ 1: Sáng Thế Ký</title>
+      <link>https://anddoanf.github.io/blog/2026-08-15-tom-luoc-sang-the-ky</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-15-tom-luoc-sang-the-ky</guid>
+      <pubDate>Fri, 14 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Sáng Thế ký là một trong 5 sách Ngũ Kinh, nguồn gốc của mọi tôn giáo Abrahamic, là Lời của...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving</title>
+      <link>https://anddoanf.github.io/blog/2026-08-14-dumbphobia-16-adas</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-14-dumbphobia-16-adas</guid>
+      <pubDate>Thu, 13 Aug 2026 17:00:00 GMT</pubDate>
+      <description>Modern vehicles are rapidly evolving from machines controlled entirely by humans into intelligent systems capable of perceiving their surroundings, predicting...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#015 Disaster Recovery Plan</title>
+      <link>https://anddoanf.github.io/blog/2026-08-04-dumbphobia-15-disaster-recovery-plan</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-08-04-dumbphobia-15-disaster-recovery-plan</guid>
+      <pubDate>Mon, 03 Aug 2026 17:00:00 GMT</pubDate>
+      <description>A Disaster Recovery Plan, commonly called a DRP, is a documented technical process for restoring IT systems, applications, infrastructure, and...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#014 Image Formats</title>
+      <link>https://anddoanf.github.io/blog/2026-07-09-dumbphobia-14-image-formats</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-07-09-dumbphobia-14-image-formats</guid>
+      <pubDate>Wed, 08 Jul 2026 17:00:00 GMT</pubDate>
+      <description>Digital images look simple on the screen, but each image format is built from a different scientific idea. Some formats...</description>
+    </item>
+    <item>
+      <title>Bẫy</title>
+      <link>https://anddoanf.github.io/blog/2026-06-21-bay</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-06-21-bay</guid>
+      <pubDate>Sat, 20 Jun 2026 17:00:00 GMT</pubDate>
+      <description>Có sự khác biệt rõ ràng về nhu cầu, mong muốn, khát vọng và sở thích, mỗi khái niệm trả...</description>
+    </item>
+    <item>
+      <title>Người Cha Theo Kinh Thánh</title>
+      <link>https://anddoanf.github.io/blog/2026-05-24-nguoi-cha-theo-kinh-thanh</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-05-24-nguoi-cha-theo-kinh-thanh</guid>
+      <pubDate>Sat, 23 May 2026 17:00:00 GMT</pubDate>
+      <description>Ghi chép từ bài giảng Be A Man - Biblical Manhood Explained trong lúc tìm kiếm về Biblical Manhood.</description>
+    </item>
+    <item>
+      <title>DumbPhobia#013 The RADIO Framework</title>
+      <link>https://anddoanf.github.io/blog/2026-04-13-dumbphobia-13-the-radio-framework</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-13-dumbphobia-13-the-radio-framework</guid>
+      <pubDate>Sun, 12 Apr 2026 17:00:00 GMT</pubDate>
+      <description>---</description>
+    </item>
+    <item>
+      <title>DumbPhobia#012 RBAC and ABAC</title>
+      <link>https://anddoanf.github.io/blog/2026-04-10-dumbphobia-12-rbac-and-abac</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-10-dumbphobia-12-rbac-and-abac</guid>
+      <pubDate>Thu, 09 Apr 2026 17:00:00 GMT</pubDate>
+      <description>Access control answers one question: can this user do this thing?</description>
+    </item>
+    <item>
+      <title>DumbPhobia#011 ACID Principles in DBMS</title>
+      <link>https://anddoanf.github.io/blog/2026-04-09-dumbphobia-11-acid-in-dbms</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-09-dumbphobia-11-acid-in-dbms</guid>
+      <pubDate>Wed, 08 Apr 2026 17:00:00 GMT</pubDate>
+      <description>Before ACID makes sense, you need to understand what a transaction is.</description>
+    </item>
+    <item>
+      <title>DumbPhobia#010 CAP Theorem</title>
+      <link>https://anddoanf.github.io/blog/2026-04-08-dumbphobia-10-cap-theorem</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-08-dumbphobia-10-cap-theorem</guid>
+      <pubDate>Tue, 07 Apr 2026 17:00:00 GMT</pubDate>
+      <description>Formally proposed by Eric Brewer in 2000 and later proved by Gilbert and Lynch in 2002, CAP theorem states:</description>
+    </item>
+    <item>
+      <title>DumbPhobia#009 ECMAScript 6</title>
+      <link>https://anddoanf.github.io/blog/2026-04-07-dumbphobia-9-es6</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-07-dumbphobia-9-es6</guid>
+      <pubDate>Mon, 06 Apr 2026 17:00:00 GMT</pubDate>
+      <description>ES6, officially called ECMAScript 2015, was the largest single update to JavaScript in its history. Released in June 2015, it...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#008 SOLID Principles</title>
+      <link>https://anddoanf.github.io/blog/2026-04-06-dumbphobia-8-solid-principles</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-06-dumbphobia-8-solid-principles</guid>
+      <pubDate>Sun, 05 Apr 2026 17:00:00 GMT</pubDate>
+      <description>SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#007 Web Rendering Strategies</title>
+      <link>https://anddoanf.github.io/blog/2026-04-05-dumbphobia-7-web-rendering-strategies</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-05-dumbphobia-7-web-rendering-strategies</guid>
+      <pubDate>Sat, 04 Apr 2026 17:00:00 GMT</pubDate>
+      <description>A rendering strategy defines where and when your HTML is generated. Every web application has to answer:</description>
+    </item>
+    <item>
+      <title>DumbPhobia#006 30 React Hooks</title>
+      <link>https://anddoanf.github.io/blog/2026-04-04-dumbphobia-6-react-hooks</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-04-dumbphobia-6-react-hooks</guid>
+      <pubDate>Fri, 03 Apr 2026 17:00:00 GMT</pubDate>
+      <description>|  | Hook | Category |</description>
+    </item>
+    <item>
+      <title>DumbPhobia#005 14 Essential Frontend System Design Concepts</title>
+      <link>https://anddoanf.github.io/blog/2026-04-03-dumbphobia-5-frontend-system-design-concepts</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-03-dumbphobia-5-frontend-system-design-concepts</guid>
+      <pubDate>Thu, 02 Apr 2026 17:00:00 GMT</pubDate>
+      <description>Before anything else, decide how your application renders content. There are five main strategies:</description>
+    </item>
+    <item>
+      <title>DumbPhobia#004 React Core Concepts</title>
+      <link>https://anddoanf.github.io/blog/2026-04-02-dumbphobia-4-react-core-concepts</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-02-dumbphobia-4-react-core-concepts</guid>
+      <pubDate>Wed, 01 Apr 2026 17:00:00 GMT</pubDate>
+      <description>Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs,...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#003 15 Mental Models Every Senior Frontend Engineer Has Mastered</title>
+      <link>https://anddoanf.github.io/blog/2026-04-01-dumbphobia-3-15-frontend-mental-models</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-04-01-dumbphobia-3-15-frontend-mental-models</guid>
+      <pubDate>Tue, 31 Mar 2026 17:00:00 GMT</pubDate>
+      <description>The critical rendering path describes every step a browser takes to go from raw HTML, CSS, and JavaScript to actual...</description>
+    </item>
+    <item>
+      <title>DumbPhobia#002 RBAC and ABAC methods</title>
+      <link>https://anddoanf.github.io/blog/2026-03-23-dumbphobia-2-rbac-and-abac-methods</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-03-23-dumbphobia-2-rbac-and-abac-methods</guid>
+      <pubDate>Sun, 22 Mar 2026 17:00:00 GMT</pubDate>
+      <description>Access control answers one question: can this user do this thing?</description>
+    </item>
+    <item>
+      <title>DumbPhobia#001 REST APIs</title>
+      <link>https://anddoanf.github.io/blog/2026-03-09-dumbphobia-1-rest-apis</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-03-09-dumbphobia-1-rest-apis</guid>
+      <pubDate>Sun, 08 Mar 2026 17:00:00 GMT</pubDate>
+      <description>REST (Representational State Transfer) APIs are widely used for communication between systems such as web applications, mobile apps, and backend...</description>
+    </item>
+    <item>
+      <title>Chào Bắc Ninh</title>
+      <link>https://anddoanf.github.io/blog/2026-02-24-chao-bac-ninh</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-02-24-chao-bac-ninh</guid>
+      <pubDate>Mon, 23 Feb 2026 17:00:00 GMT</pubDate>
+      <description>24-02-2026 ngồi trên chuyến xe cuối cùng, nhìn những món đồ cuối cùng chuyển đi khỏi ngôi nhà thân thương...</description>
+    </item>
+    <item>
+      <title>Điều răn thứ NĂM</title>
+      <link>https://anddoanf.github.io/blog/2026-02-21-dieu-ran-thu-nam</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-02-21-dieu-ran-thu-nam</guid>
+      <pubDate>Fri, 20 Feb 2026 17:00:00 GMT</pubDate>
+      <description>1. Vai trò của hiếu kinh trong đời sống xã hội Trung Quốc, THS. NGUYỄN THỊ KIỀU MINH | Nghiên...</description>
+    </item>
+    <item>
+      <title>Quan điểm Cơ Đốc về ĐẠO ĐỨC NGHỀ</title>
+      <link>https://anddoanf.github.io/blog/2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe</guid>
+      <pubDate>Tue, 17 Feb 2026 17:00:00 GMT</pubDate>
+      <description>Dựa theo Goodheart-Willcox Workplace Expectations, các nhà tuyển dụng hiện đại mong muốn nhân viên đi làm đúng giờ mỗi...</description>
+    </item>
+    <item>
+      <title>Tội lỗi</title>
+      <link>https://anddoanf.github.io/blog/2026-02-10-toi-loi</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2026-02-10-toi-loi</guid>
+      <pubDate>Mon, 09 Feb 2026 17:00:00 GMT</pubDate>
+      <description>Đã bao giờ bạn nói dối? Đã bao giờ bạn vượt đèn đỏ trong lúc vội vã đến chỗ làm?...</description>
+    </item>
+    <item>
+      <title>Nhà Là Nơi Con Tim Hướng Về</title>
+      <link>https://anddoanf.github.io/blog/2025-08-31-nha-la-noi-con-tim-huong-ve</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2025-08-31-nha-la-noi-con-tim-huong-ve</guid>
+      <pubDate>Sat, 30 Aug 2025 17:00:00 GMT</pubDate>
+      <description>Đây là những dòng thơ xuất hiện trong series Ginny &amp; Georgia giữa lúc Ginny, nữ chính, đang đối diện...</description>
+    </item>
+    <item>
+      <title>Xứng đáng bên em</title>
+      <link>https://anddoanf.github.io/blog/2025-05-01-xung-dang-ben-em</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2025-05-01-xung-dang-ben-em</guid>
+      <pubDate>Wed, 30 Apr 2025 17:00:00 GMT</pubDate>
+      <description>&quot;Nếu số phận đã định tình yêu chúng ta không sẽ có kết quả, vậy tất cả những điều đang...</description>
+    </item>
+    <item>
+      <title>Cầu nguyện từ các sách thư tín của Phao-lô</title>
+      <link>https://anddoanf.github.io/blog/2025-03-22-cau-nguyen-tu-cac-sach-thu-tin</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2025-03-22-cau-nguyen-tu-cac-sach-thu-tin</guid>
+      <pubDate>Fri, 21 Mar 2025 17:00:00 GMT</pubDate>
+      <description>Con người đầy tội lỗi và bị chia cắt khỏi sự sống, sự thật - Đức Chúa TrờiVì tình yêu...</description>
+    </item>
+    <item>
+      <title>Tết tuổi 23</title>
+      <link>https://anddoanf.github.io/blog/2025-02-04-Tet-tuoi-23</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2025-02-04-Tet-tuoi-23</guid>
+      <pubDate>Mon, 03 Feb 2025 17:00:00 GMT</pubDate>
+      <description>Xuân 2025 thật là xuân đáng nhớ, nó bắt đầu với cảm giác chẳng màng đến về nhà vì nỗi...</description>
+    </item>
+    <item>
+      <title>Hun đúc, nuôi dưỡng chí khí độc lập ra sao?</title>
+      <link>https://anddoanf.github.io/blog/2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao</guid>
+      <pubDate>Mon, 25 Nov 2024 17:00:00 GMT</pubDate>
+      <description>Phần Ba trong chuỗi bài học rút ra từ sách &quot;Khuyến học&quot; của tác giả Fukuzawa Yukichi.</description>
+    </item>
+    <item>
+      <title>Câu Chuyện Người Cha Và Hai Con Trai - Người Em</title>
+      <link>https://anddoanf.github.io/blog/2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em</guid>
+      <pubDate>Sat, 09 Nov 2024 17:00:00 GMT</pubDate>
+      <description>Bài học rút ra từ dụ ngôn &quot;Đứa con hoang đàng&quot; mà Chúa Giê-xu đã dạy cho các môn đệ,...</description>
+    </item>
+    <item>
+      <title>Kỷ Luật Thuộc Linh (phần 2)</title>
+      <link>https://anddoanf.github.io/blog/2024-11-07-ki-luat-thuoc-linh-phan-hai</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-11-07-ki-luat-thuoc-linh-phan-hai</guid>
+      <pubDate>Wed, 06 Nov 2024 17:00:00 GMT</pubDate>
+      <description>Như Kinh Thánh cho chúng ta biết, Chúa Giê-xu không tổ chức bất kỳ hội thảo cầu nguyện nào, không...</description>
+    </item>
+    <item>
+      <title>Kỷ Luật Thuộc Linh (phần 1)</title>
+      <link>https://anddoanf.github.io/blog/2024-11-02-ki-luat-thuoc-linh-phan-mot</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-11-02-ki-luat-thuoc-linh-phan-mot</guid>
+      <pubDate>Fri, 01 Nov 2024 17:00:00 GMT</pubDate>
+      <description>Khi nhắc đến từ &quot;học&quot; với một số người, sẽ dễ thấy họ rùng mình khi nhớ lại những ngày...</description>
+    </item>
+    <item>
+      <title>Người chịu thiệt thòi nhất là những kẻ vô học</title>
+      <link>https://anddoanf.github.io/blog/2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc</guid>
+      <pubDate>Sun, 29 Sep 2024 17:00:00 GMT</pubDate>
+      <description>Phần Hai trong chuỗi bài học rút ra từ sách &quot;Khuyến học&quot; của tác giả Fukuzawa Yukichi.</description>
+    </item>
+    <item>
+      <title>Trời không tạo ra người đứng trên người</title>
+      <link>https://anddoanf.github.io/blog/2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi</guid>
+      <pubDate>Fri, 27 Sep 2024 17:00:00 GMT</pubDate>
+      <description>Phần Một trong chuỗi bài học rút ra từ sách &quot;Khuyến học&quot; của tác giả Fukuzawa Yukichi.</description>
+    </item>
+    <item>
+      <title>Phước</title>
+      <link>https://anddoanf.github.io/blog/2024-08-28-phuoc</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-08-28-phuoc</guid>
+      <pubDate>Tue, 27 Aug 2024 17:00:00 GMT</pubDate>
+      <description>Khái niệm &quot;Phước&quot; vượt qua ranh giới văn hóa, mang nhiều ý nghĩa khác nhau trong các xã hội đa...</description>
+    </item>
+    <item>
+      <title>Con người và thẩm mỹ</title>
+      <link>https://anddoanf.github.io/blog/2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my</guid>
+      <pubDate>Sat, 17 Aug 2024 17:00:00 GMT</pubDate>
+      <description>- Zangwill, Nick, &quot;Aesthetic Judgment&quot;, The Stanford Encyclopedia of Philosophy (Summer 2023 Edition), Edward N. Zalta &amp; Uri Nodelman (eds.),...</description>
+    </item>
+    <item>
+      <title>Tình yêu là gì?</title>
+      <link>https://anddoanf.github.io/blog/2024-08-15-tinh-yeu-la-gi</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-08-15-tinh-yeu-la-gi</guid>
+      <pubDate>Wed, 14 Aug 2024 17:00:00 GMT</pubDate>
+      <description>Tình yêu, từ ngàn đời nay, đã trở thành nguồn cảm hứng vô tận cho văn chương, nghệ thuật và...</description>
+    </item>
+    <item>
+      <title>Sự sống, Cái chết và Khôn ngoan</title>
+      <link>https://anddoanf.github.io/blog/2024-08-10-su-song-cai-chet-va-khon-ngoan</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-08-10-su-song-cai-chet-va-khon-ngoan</guid>
+      <pubDate>Fri, 09 Aug 2024 17:00:00 GMT</pubDate>
+      <description>Danh thơm tiếng tốt gắn liền với ngày chết, vì biết rằng con người là không toàn hảo, cuộc đời...</description>
+    </item>
+    <item>
+      <title>Làm thế nào để làm chủ THÓI QUEN?</title>
+      <link>https://anddoanf.github.io/blog/2024-07-10-lam-the-nao-de-lam-chu-thoi-quen</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2024-07-10-lam-the-nao-de-lam-chu-thoi-quen</guid>
+      <pubDate>Tue, 09 Jul 2024 17:00:00 GMT</pubDate>
+      <description>Bài học rút ra từ sách &quot;Sức mạnh của thói quen&quot; của tác giả Charles Duhigg.</description>
+    </item>
+    <item>
+      <title>Dịch 95 luận đề của Martin Luther (1517)</title>
+      <link>https://anddoanf.github.io/blog/2023-11-27-dich-95-luan-de-cua-martin-luther</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2023-11-27-dich-95-luan-de-cua-martin-luther</guid>
+      <pubDate>Sun, 26 Nov 2023 17:00:00 GMT</pubDate>
+      <description>1. Đức Chúa và Thầy Giê-xu Christ của chúng ta, khi Ngài nói Poenitentiam agite [&quot;Ăn năn&quot;], ý muốn rằng...</description>
+    </item>
+    <item>
+      <title>Xếp bậc cấp bậc</title>
+      <link>https://anddoanf.github.io/blog/2023-11-14-xep-bac-cap-bac</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2023-11-14-xep-bac-cap-bac</guid>
+      <pubDate>Mon, 13 Nov 2023 17:00:00 GMT</pubDate>
+      <description>Hệ thống cấp bậc là một khái niệm bắt nguồn từ văn hóa trò chơi điện tử trong đó các...</description>
+    </item>
+    <item>
+      <title>Vì sao tin Chúa?</title>
+      <link>https://anddoanf.github.io/blog/2023-10-30-vi-sao-tin-chua</link>
+      <guid isPermaLink="true">https://anddoanf.github.io/blog/2023-10-30-vi-sao-tin-chua</guid>
+      <pubDate>Sun, 29 Oct 2023 17:00:00 GMT</pubDate>
+      <description>Làm thế nào tôi biết được Chúa tồn tại? Tôi không thể nhìn, nghe, đụng, ngửi và nếm Chúa; tôi...</description>
+    </item>
+  </channel>
+</rss>

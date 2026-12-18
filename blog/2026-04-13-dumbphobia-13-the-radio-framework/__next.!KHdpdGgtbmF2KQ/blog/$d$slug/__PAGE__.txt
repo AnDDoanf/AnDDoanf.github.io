@@ -1,0 +1,687 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+6d:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+6e:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+6f:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+70:"$Sreact.suspense"
+72:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4:T49a9,
+> Frontend system design interviews are notoriously open-ended. RADIO is a battle-tested framework that gives you a repeatable structure to tackle any frontend design problem with clarity and confidence.
+
+---
+
+## What is RADIO?
+
+RADIO is an acronym for the five phases of answering a frontend system design question:
+
+| Letter | Phase | What you do |
+|---|---|---|
+| **R** | Requirements clarification | Define the scope and constraints |
+| **A** | Architecture | Sketch the high-level system structure |
+| **D** | Data model | Define the data your app will work with |
+| **I** | Interface definition | Design the API between components and server |
+| **O** | Optimizations | Identify performance and UX improvements |
+
+Instead of jumping straight into implementation details, RADIO forces you to think like a senior engineer — understanding the problem fully before proposing solutions.
+
+---
+
+## Why RADIO?
+
+Frontend system design questions are intentionally vague. An interviewer might say:
+
+> *"Design a news feed like Twitter/X."*
+> *"Build an autocomplete search bar."*
+> *"Design a photo sharing app like Instagram."*
+
+Without a framework, most candidates either:
+- Start coding immediately without clarifying scope
+- Talk about random performance tips with no structure
+- Forget entire dimensions of the problem (accessibility, error states, offline support)
+
+RADIO gives you a mental checklist to cover every dimension systematically, shows the interviewer you think in systems, and keeps the conversation organized.
+
+---
+
+## R — Requirements Clarification
+
+The first and most critical phase. Never skip this. Asking the right questions upfront separates senior engineers from junior ones.
+
+### What to clarify
+
+**Functional requirements** — what the product actually does:
+- What are the core features? Which are in scope vs. out of scope?
+- Who are the users? What devices do they use?
+- What's the expected scale? (users, data volume, request frequency)
+
+**Non-functional requirements** — the quality attributes:
+- Performance targets (LCP, TTI, INP thresholds)
+- Availability requirements (offline support?)
+- Accessibility requirements (WCAG compliance level?)
+- Internationalization (multiple languages, RTL support?)
+- Authentication and authorization model?
+
+### Example — "Design a news feed"
+
+```
+Questions to ask:
+✓ Is this a social feed (personalized) or a topic-based feed?
+✓ Do users create posts or just consume them?
+✓ Should the feed update in real time or on refresh?
+✓ Do we need to support images, video, or just text?
+✓ What's the target device — mobile-first or desktop?
+✓ Is infinite scroll or paginated navigation expected?
+✓ Do we need offline support?
+```
+
+### Output of this phase
+
+A scoped problem statement you can reference throughout the interview:
+
+> *"We're building a personalized social news feed that supports text and image posts, infinite scrolling, real-time updates via WebSocket, and needs to be mobile-first with a target LCP under 2.5 seconds."*
+
+**Pros of doing this well:**
+- Prevents wasted time designing the wrong thing
+- Demonstrates product thinking alongside technical thinking
+- Gives you constraints that justify your later decisions
+
+**Common mistakes:**
+- Accepting the vague prompt at face value and jumping to solutions
+- Asking too many questions — focus on the ones that will genuinely change your design
+- Forgetting non-functional requirements entirely
+
+---
+
+## A — Architecture
+
+Now sketch the high-level structure of the system. This is where you identify the major components and how they interact.
+
+### What to cover
+
+- **Rendering strategy** — SSG, SSR, CSR, ISR, or Partial Pre-Rendering?
+- **Component breakdown** — what are the major UI sections?
+- **Data flow** — where does data come from and how does it move through the app?
+- **Client-server boundary** — what lives on the client vs. server?
+- **Infrastructure** — CDN, caching layers, WebSocket servers, etc.
+
+### Rendering strategy decision
+
+Choosing the right rendering strategy is the first architectural decision and should be justified:
+
+```
+News feed posts      → SSR (personalized, can't be pre-built)
+User profile pages   → SSG + ISR (mostly static, occasionally updated)
+Chat sidebar         → CSR (real-time, highly interactive)
+Landing/marketing    → SSG (purely static, max performance)
+```
+
+### Component architecture diagram
+
+For a news feed, the high-level architecture might look like:
+
+```
+┌─────────────────────────────────────┐
+│              Client                  │
+│                                      │
+│  ┌──────────┐    ┌────────────────┐  │
+│  │  NavBar  │    │   Feed Shell   │  │
+│  └──────────┘    │                │  │
+│                  │  ┌──────────┐  │  │
+│  ┌──────────┐    │  │ PostCard │  │  │
+│  │ Sidebar  │    │  ├──────────┤  │  │
+│  │  (CSR)   │    │  │ PostCard │  │  │
+│  └──────────┘    │  ├──────────┤  │  │
+│                  │  │ PostCard │  │  │
+│                  │  └──────────┘  │  │
+│                  └────────────────┘  │
+└──────────────────────────────────────┘
+          │                │
+     REST API          WebSocket
+          │                │
+┌─────────────────────────────────────┐
+│              Server                 │
+│  ┌──────────┐    ┌────────────────┐ │
+│  │ API GW   │    │  Feed Service  │ │
+│  └──────────┘    └────────────────┘ │
+│  ┌──────────┐    ┌────────────────┐ │
+│  │   CDN    │    │   DB / Cache   │ │
+│  └──────────┘    └────────────────┘ │
+└─────────────────────────────────────┘
+```
+
+### Output of this phase
+
+A diagram or verbal description of:
+- The major UI components and how they're composed
+- The chosen rendering strategy with justification
+- The client-server communication pattern (REST, GraphQL, WebSocket)
+- Any infrastructure pieces (CDN, cache layer)
+
+**Pros of doing this well:**
+- Shows system-level thinking, not just component-level thinking
+- Gives you a map to refer back to throughout the interview
+- Lets you justify later decisions (e.g., "because we chose SSR here, we need rehydration...")
+
+**Common mistakes:**
+- Going too deep into one component before sketching the whole system
+- Choosing a rendering strategy without explaining why
+- Forgetting about infrastructure (CDN, caching) entirely
+
+---
+
+## D — Data Model
+
+Define the data your application will work with — both the shape of entities and how state is managed on the client.
+
+### What to cover
+
+- **Entities** — what are the core data objects?
+- **Relationships** — how do they relate to each other?
+- **Client state** — what lives in memory vs. on the server?
+- **State management strategy** — local state, global store, server state (React Query)?
+
+### Entity design — news feed example
+
+```typescript
+// Core entities
+interface User {
+  id: string;
+  username: string;
+  displayName: string;
+  avatarUrl: string;
+  followersCount: number;
+}
+
+interface Post {
+  id: string;
+  authorId: string;
+  content: string;
+  imageUrls: string[];
+  likesCount: number;
+  commentsCount: number;
+  createdAt: string;
+  isLikedByCurrentUser: boolean;
+}
+
+interface FeedPage {
+  posts: Post[];
+  nextCursor: string | null;
+  hasMore: boolean;
+}
+```
+
+### Client state breakdown
+
+Not everything belongs in the same state layer:
+
+```
+Server state (React Query)
+  └─ Feed posts          — fetched, cached, paginated
+  └─ User profiles       — fetched on demand
+  └─ Notifications       — polled or pushed via WebSocket
+
+Global UI state (Zustand / Context)
+  └─ Current user session
+  └─ Theme preference
+  └─ Unread notification count
+
+Local component state (useState)
+  └─ Is compose modal open?
+  └─ Input field value
+  └─ Dropdown open/closed
+```
+
+### Essential state principle
+
+Apply the essential state principle — only store the minimum data needed to derive the full UI. Derived values should be computed, not stored:
+
+```typescript
+// ❌ Don't store derived values
+const [posts, setPosts] = useState([]);
+const [postCount, setPostCount] = useState(0); // derived from posts.length
+const [hasMore, setHasMore] = useState(true);  // derived from nextCursor
+
+// ✅ Store only essentials, derive the rest
+const [posts, setPosts] = useState([]);
+const [nextCursor, setNextCursor] = useState<string | null>(null);
+const postCount = posts.length;       // derived
+const hasMore = nextCursor !== null;  // derived
+```
+
+**Pros of doing this well:**
+- Shows you think about data architecture, not just UI
+- Demonstrates knowledge of server state vs. client state distinction
+- Catches over-engineering early
+
+**Common mistakes:**
+- Storing everything in one global state blob
+- Not distinguishing between server state and UI state
+- Forgetting about relationships between entities (e.g., posts need to know if the current user liked them)
+
+---
+
+## I — Interface Definition
+
+Define the contracts between your frontend and backend — the API endpoints, request/response shapes, and real-time communication protocols.
+
+### What to cover
+
+- **REST endpoints** or **GraphQL queries/mutations**
+- **Request parameters** — filters, pagination, sorting
+- **Response shapes** — what data is returned
+- **Real-time interfaces** — WebSocket events if applicable
+- **Error handling contracts** — what errors can the API return?
+
+### REST API design — news feed example
+
+```
+GET /api/feed
+  Query params:
+    cursor?: string       // for cursor-based pagination
+    limit?: number        // default 20
+  Response:
+    {
+      posts: Post[],
+      nextCursor: string | null,
+      hasMore: boolean
+    }
+
+GET /api/posts/:postId
+  Response: Post
+
+POST /api/posts
+  Body: { content: string, imageUrls?: string[] }
+  Response: Post
+
+POST /api/posts/:postId/like
+  Response: { likesCount: number, isLiked: boolean }
+
+DELETE /api/posts/:postId/like
+  Response: { likesCount: number, isLiked: boolean }
+```
+
+### WebSocket events — real-time feed updates
+
+```typescript
+// Events the server sends to the client
+type ServerEvent =
+  | { type: 'NEW_POST';        payload: Post }
+  | { type: 'POST_LIKED';      payload: { postId: string; likesCount: number } }
+  | { type: 'POST_DELETED';    payload: { postId: string } }
+  | { type: 'NOTIFICATION';    payload: Notification };
+
+// Events the client sends to the server
+type ClientEvent =
+  | { type: 'SUBSCRIBE_FEED';  payload: { userId: string } }
+  | { type: 'PING' };
+```
+
+### GraphQL alternative
+
+If using GraphQL instead of REST:
+
+```graphql
+query GetFeed($cursor: String, $limit: Int = 20) {
+  feed(cursor: $cursor, limit: $limit) {
+    posts {
+      id
+      content
+      likesCount
+      isLikedByCurrentUser
+      author {
+        id
+        username
+        avatarUrl
+      }
+    }
+    nextCursor
+    hasMore
+  }
+}
+
+mutation LikePost($postId: ID!) {
+  likePost(postId: $postId) {
+    likesCount
+    isLiked
+  }
+}
+```
+
+**Pros of doing this well:**
+- Shows you can think across the full stack
+- Lets you identify over-fetching or under-fetching early
+- Demonstrates knowledge of pagination strategies (cursor vs. offset)
+
+**Common mistakes:**
+- Designing APIs that over-fetch (returning entire user objects when only name and avatar are needed)
+- Forgetting pagination entirely
+- Not defining error response shapes
+- Ignoring real-time requirements discovered in the Requirements phase
+
+---
+
+## O — Optimizations
+
+The final phase — layer in performance improvements, resilience patterns, and UX enhancements. By now you've earned the right to talk about these because they're grounded in the actual design.
+
+### Performance optimizations
+
+**Rendering performance:**
+```
+Virtualize the feed list          → react-virtual / react-window
+                                     (only mount visible posts, unmount the rest)
+
+Memoize PostCard component        → React.memo
+                                     (prevent re-renders when parent updates)
+
+Lazy load images                  → loading="lazy" or Intersection Observer
+                                     (defer off-screen images)
+
+Lazy load heavy components        → React.lazy + Suspense
+                                     (compose modal, full-screen image viewer)
+```
+
+**Network performance:**
+```
+Cache feed data with staleTime    → React Query (5 min stale time for feed)
+Debounce search input             → 300ms debounce before API call
+Prefetch next page                → useInfiniteQuery prefetchNextPage
+CDN for static assets             → images, fonts, JS bundles
+Brotli compression                → content negotiation in HTTP headers
+```
+
+**Bundle performance:**
+```
+Bundle splitting by route         → Webpack / Vite code splitting
+Tree shaking                      → remove unused library code
+Critical CSS inlining             → above-the-fold styles in <head>
+```
+
+### UX & resilience optimizations
+
+**Optimistic updates:**
+```jsx
+// Like a post — show the result immediately, roll back on failure
+const [optimisticLiked, toggleOptimistic] = useOptimistic(
+  post.isLikedByCurrentUser,
+  (current) => !current
+);
+```
+
+**Error handling:**
+```
+Network errors        → Retry with exponential backoff (React Query retries: 3)
+Render errors         → Error boundaries per feed section
+Empty states          → Thoughtful empty state UI, not blank screens
+Stale data            → Background refetch on window focus (React Query default)
+```
+
+**Offline support:**
+```
+Service Worker        → Cache static assets and last-seen feed
+IndexedDB             → Persist draft posts while offline
+Optimistic queue      → Queue mutations, replay when back online
+```
+
+**Accessibility:**
+```
+ARIA live regions     → Announce new posts to screen readers
+Focus management      → Trap focus in modals
+Keyboard navigation   → Full keyboard support for actions
+Reduced motion        → Respect prefers-reduced-motion for animations
+```
+
+**Pros of doing this well:**
+- Shows you know not just how to build, but how to build *well*
+- Demonstrates awareness of real-world constraints (slow networks, accessibility, errors)
+- Ties back to requirements — optimizations justify themselves by the targets you set in phase R
+
+**Common mistakes:**
+- Leading with optimizations before establishing the baseline design
+- Optimizing for things not in scope (e.g., talking about SSG optimizations for a real-time app)
+- Forgetting UX optimizations (error states, empty states, loading states)
+
+---
+
+## Putting It All Together
+
+Here's how a full RADIO interview response flows for *"Design a news feed"*:
+
+```
+R — Requirements (~5 min)
+    "Let me clarify the scope before jumping in..."
+    → Personalized feed, text + images, infinite scroll,
+      real-time updates, mobile-first, LCP < 2.5s
+
+A — Architecture (~8 min)
+    "At a high level, the system looks like this..."
+    → SSR for initial load, CSR for real-time updates,
+      component breakdown, CDN + WebSocket layer
+
+D — Data model (~5 min)
+    "The core entities are Post and User, structured like..."
+    → Entity shapes, client state layers,
+      essential state principle applied
+
+I — Interface (~7 min)
+    "The API contracts between client and server..."
+    → REST endpoints with cursor pagination,
+      WebSocket event schema
+
+O — Optimizations (~5 min)
+    "Given our LCP target, here are the key improvements..."
+    → List virtualization, lazy loading, React Query caching,
+      optimistic updates, error boundaries, a11y
+```
+
+**Total: ~30 minutes** — a well-paced system design interview.
+
+---
+
+## RADIO vs. Improvising
+
+| | Without RADIO | With RADIO |
+|---|---|---|
+| **Coverage** | Random, incomplete | Systematic, thorough |
+| **Justification** | "I'd use React Query" | "Given our real-time requirement from phase R, React Query with WebSocket integration fits here" |
+| **Confidence** | Trails off under pressure | Checkpoints keep you on track |
+| **Interviewer signal** | Unclear seniority level | Clear senior-level systems thinking |
+| **Optimizations** | Mentioned randomly | Grounded in requirements and design decisions |
+
+---
+
+## Quick Reference Card
+
+```
+R  Requirements
+   ├─ Functional:     core features, user types, scale
+   └─ Non-functional: performance, a11y, i18n, offline, auth
+
+A  Architecture
+   ├─ Rendering strategy (SSG / ISR / SSR / CSR / PPR)
+   ├─ Component breakdown
+   ├─ Data flow diagram
+   └─ Infrastructure (CDN, WebSocket, cache)
+
+D  Data model
+   ├─ Core entities and relationships
+   ├─ Client state layers (local / global / server)
+   └─ Essential state (minimize, derive the rest)
+
+I  Interface
+   ├─ REST endpoints or GraphQL schema
+   ├─ Pagination strategy (cursor vs. offset)
+   ├─ WebSocket event contracts
+   └─ Error response shapes
+
+O  Optimizations
+   ├─ Rendering:  virtualization, memoization, lazy loading
+   ├─ Network:    caching, debounce, prefetch, CDN, compression
+   ├─ Bundle:     splitting, tree shaking, critical CSS
+   ├─ UX:         optimistic updates, empty/error/loading states
+   └─ A11y:       ARIA, focus management, keyboard nav
+```
+
+---
+
+> RADIO isn't a rigid script — it's a thinking tool. The phases naturally overlap and loop back. A good interviewer will push you deeper on any phase; RADIO ensures you've laid the groundwork to answer confidently from every angle.0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#013 The RADIO Framework","date":"$D2026-04-13T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"Frontend system design interviews are notoriously open-ended. RADIO is a battle-tested framework that gives you a repeatable structure to tackle any frontend design problem with clarity and confidence."}],"\n"]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"what-is-radio","children":"What is RADIO?"}],"\n",["$","p","p-0",{"children":"RADIO is an acronym for the five phases of answering a frontend system design question:"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Letter"}],["$","th","th-1",{"children":"Phase"}],["$","th","th-2",{"children":"What you do"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"R"}]}],["$","td","td-1",{"children":"Requirements clarification"}],["$","td","td-2",{"children":"Define the scope and constraints"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"A"}]}],["$","td","td-1",{"children":"Architecture"}],["$","td","td-2",{"children":"Sketch the high-level system structure"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"D"}]}],["$","td","td-1",{"children":"Data model"}],["$","td","td-2",{"children":"Define the data your app will work with"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"I"}]}],["$","td","td-1",{"children":"Interface definition"}],["$","td","td-2",{"children":"Design the API between components and server"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"O"}]}],["$","td","td-1",{"children":"Optimizations"}],["$","td","td-2",{"children":"Identify performance and UX improvements"}]]}]]}]]}],"\n",["$","p","p-1",{"children":"Instead of jumping straight into implementation details, RADIO forces you to think like a senior engineer — understanding the problem fully before proposing solutions."}],"\n",["$","hr","hr-1",{}],"\n",["$","h2","h2-1",{"id":"why-radio","children":"Why RADIO?"}],"\n",["$","p","p-2",{"children":"Frontend system design questions are intentionally vague. An interviewer might say:"}],"\n",["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":[["$","em","em-0",{"children":"\"Design a news feed like Twitter/X.\""}],"\r\n",["$","em","em-1",{"children":"\"Build an autocomplete search bar.\""}],"\r\n",["$","em","em-2",{"children":"\"Design a photo sharing app like Instagram.\""}]]}],"\n"]}],"\n",["$","p","p-3",{"children":"Without a framework, most candidates either:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Start coding immediately without clarifying scope"}],"\n",["$","li","li-1",{"children":"Talk about random performance tips with no structure"}],"\n",["$","li","li-2",{"children":"Forget entire dimensions of the problem (accessibility, error states, offline support)"}],"\n"]}],"\n",["$","p","p-4",{"children":"RADIO gives you a mental checklist to cover every dimension systematically, shows the interviewer you think in systems, and keeps the conversation organized."}],"\n",["$","hr","hr-2",{}],"\n",["$","h2","h2-2",{"id":"r-requirements-clarification","children":"R — Requirements Clarification"}],"\n",["$","p","p-5",{"children":"The first and most critical phase. Never skip this. Asking the right questions upfront separates senior engineers from junior ones."}],"\n",["$","h3","h3-0",{"id":"what-to-clarify","children":"What to clarify"}],"\n",["$","p","p-6",{"children":[["$","strong","strong-0",{"children":"Functional requirements"}]," — what the product actually does:"]}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"What are the core features? Which are in scope vs. out of scope?"}],"\n",["$","li","li-1",{"children":"Who are the users? What devices do they use?"}],"\n",["$","li","li-2",{"children":"What's the expected scale? (users, data volume, request frequency)"}],"\n"]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c"]}]
+6:["$","$L6d",null,{"previousPost":{"title":"DumbPhobia#014 Image Formats","date":"Jul 9, 2026","category":"journal","categories":[],"tags":["frontend","system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-07-09-dumbphobia-14-image-formats","excerpt":"Digital images look simple on the screen, but each image format is built from a different scientific idea. Some formats...","image":"/assets/post-covers/dumbphobia-images.jpg","imageAlt":"DumbPhobia#014 Image Formats cover image","primaryTag":"frontend","dateIso":"2026-07-08"},"nextPost":{"title":"DumbPhobia#012 RBAC and ABAC","date":"Apr 10, 2026","category":"journal","categories":[],"tags":["frontend","system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-10-dumbphobia-12-rbac-and-abac","excerpt":"Access control answers one question: can this user do this thing?","image":"/assets/post-covers/dumbphobia-rbac.jpg","imageAlt":"DumbPhobia#012 RBAC and ABAC cover image","primaryTag":"frontend","dateIso":"2026-04-09"},"hrefBase":"/blog"}]
+7:["$","$L6e",null,{"headings":[{"text":"What is RADIO?","id":"what-is-radio","level":2},{"text":"Why RADIO?","id":"why-radio","level":2},{"text":"R — Requirements Clarification","id":"r-requirements-clarification","level":2},{"text":"What to clarify","id":"what-to-clarify","level":3},{"text":"Example — \"Design a news feed\"","id":"example-design-a-news-feed","level":3},{"text":"Output of this phase","id":"output-of-this-phase","level":3},{"text":"A — Architecture","id":"a-architecture","level":2},{"text":"What to cover","id":"what-to-cover","level":3},{"text":"Rendering strategy decision","id":"rendering-strategy-decision","level":3},{"text":"Component architecture diagram","id":"component-architecture-diagram","level":3},{"text":"Output of this phase","id":"output-of-this-phase-2","level":3},{"text":"D — Data Model","id":"d-data-model","level":2},{"text":"What to cover","id":"what-to-cover-2","level":3},{"text":"Entity design — news feed example","id":"entity-design-news-feed-example","level":3},{"text":"Client state breakdown","id":"client-state-breakdown","level":3},{"text":"Essential state principle","id":"essential-state-principle","level":3},{"text":"I — Interface Definition","id":"i-interface-definition","level":2},{"text":"What to cover","id":"what-to-cover-3","level":3},{"text":"REST API design — news feed example","id":"rest-api-design-news-feed-example","level":3},{"text":"WebSocket events — real-time feed updates","id":"websocket-events-real-time-feed-updates","level":3},{"text":"GraphQL alternative","id":"graphql-alternative","level":3},{"text":"O — Optimizations","id":"o-optimizations","level":2},{"text":"Performance optimizations","id":"performance-optimizations","level":3},{"text":"UX & resilience optimizations","id":"ux-resilience-optimizations","level":3},{"text":"Putting It All Together","id":"putting-it-all-together","level":2},{"text":"RADIO vs. Improvising","id":"radio-vs-improvising","level":2},{"text":"Quick Reference Card","id":"quick-reference-card","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L6f",null,{"children":["$","$70",null,{"name":"Next.MetadataOutlet","children":"$@71"}]}]
+b:["$","p","p-7",{"children":[["$","strong","strong-0",{"children":"Non-functional requirements"}]," — the quality attributes:"]}]
+c:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Performance targets (LCP, TTI, INP thresholds)"}],"\n",["$","li","li-1",{"children":"Availability requirements (offline support?)"}],"\n",["$","li","li-2",{"children":"Accessibility requirements (WCAG compliance level?)"}],"\n",["$","li","li-3",{"children":"Internationalization (multiple languages, RTL support?)"}],"\n",["$","li","li-4",{"children":"Authentication and authorization model?"}],"\n"]}]
+d:["$","h3","h3-1",{"id":"example-design-a-news-feed","children":"Example — \"Design a news feed\""}]
+e:["$","$L72","pre-0,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Questions to ask:\r\n✓ Is this a social feed (personalized) or a topic-based feed?\r\n✓ Do users create posts or just consume them?\r\n✓ Should the feed update in real time or on refresh?\r\n✓ Do we need to support images, video, or just text?\r\n✓ What's the target device — mobile-first or desktop?\r\n✓ Is infinite scroll or paginated navigation expected?\r\n✓ Do we need offline support?\n"}],"position":{"start":{"line":59,"column":1,"offset":2370},"end":{"line":68,"column":4,"offset":2757}}},"children":"Questions to ask:\r\n✓ Is this a social feed (personalized) or a topic-based feed?\r\n✓ Do users create posts or just consume them?\r\n✓ Should the feed update in real time or on refresh?\r\n✓ Do we need to support images, video, or just text?\r\n✓ What's the target device — mobile-first or desktop?\r\n✓ Is infinite scroll or paginated navigation expected?\r\n✓ Do we need offline support?\n"}]
+f:["$","h3","h3-2",{"id":"output-of-this-phase","children":"Output of this phase"}]
+10:["$","p","p-8",{"children":"A scoped problem statement you can reference throughout the interview:"}]
+11:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["$","em","em-0",{"children":"\"We're building a personalized social news feed that supports text and image posts, infinite scrolling, real-time updates via WebSocket, and needs to be mobile-first with a target LCP under 2.5 seconds.\""}]}],"\n"]}]
+12:["$","p","p-9",{"children":["$","strong","strong-0",{"children":"Pros of doing this well:"}]}]
+13:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Prevents wasted time designing the wrong thing"}],"\n",["$","li","li-1",{"children":"Demonstrates product thinking alongside technical thinking"}],"\n",["$","li","li-2",{"children":"Gives you constraints that justify your later decisions"}],"\n"]}]
+14:["$","p","p-10",{"children":["$","strong","strong-0",{"children":"Common mistakes:"}]}]
+15:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Accepting the vague prompt at face value and jumping to solutions"}],"\n",["$","li","li-1",{"children":"Asking too many questions — focus on the ones that will genuinely change your design"}],"\n",["$","li","li-2",{"children":"Forgetting non-functional requirements entirely"}],"\n"]}]
+16:["$","hr","hr-3",{}]
+17:["$","h2","h2-3",{"id":"a-architecture","children":"A — Architecture"}]
+18:["$","p","p-11",{"children":"Now sketch the high-level structure of the system. This is where you identify the major components and how they interact."}]
+19:["$","h3","h3-3",{"id":"what-to-cover","children":"What to cover"}]
+1a:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Rendering strategy"}]," — SSG, SSR, CSR, ISR, or Partial Pre-Rendering?"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Component breakdown"}]," — what are the major UI sections?"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Data flow"}]," — where does data come from and how does it move through the app?"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Client-server boundary"}]," — what lives on the client vs. server?"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Infrastructure"}]," — CDN, caching layers, WebSocket servers, etc."]}],"\n"]}]
+1b:["$","h3","h3-4",{"id":"rendering-strategy-decision","children":"Rendering strategy decision"}]
+1c:["$","p","p-12",{"children":"Choosing the right rendering strategy is the first architectural decision and should be justified:"}]
+1d:["$","$L72","pre-1,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"News feed posts      → SSR (personalized, can't be pre-built)\r\nUser profile pages   → SSG + ISR (mostly static, occasionally updated)\r\nChat sidebar         → CSR (real-time, highly interactive)\r\nLanding/marketing    → SSG (purely static, max performance)\n"}],"position":{"start":{"line":104,"column":1,"offset":4180},"end":{"line":109,"column":4,"offset":4444}}},"children":"News feed posts      → SSR (personalized, can't be pre-built)\r\nUser profile pages   → SSG + ISR (mostly static, occasionally updated)\r\nChat sidebar         → CSR (real-time, highly interactive)\r\nLanding/marketing    → SSG (purely static, max performance)\n"}]
+1e:["$","h3","h3-5",{"id":"component-architecture-diagram","children":"Component architecture diagram"}]
+1f:["$","p","p-13",{"children":"For a news feed, the high-level architecture might look like:"}]
+73:T819,┌─────────────────────────────────────┐
+│              Client                  │
+│                                      │
+│  ┌──────────┐    ┌────────────────┐  │
+│  │  NavBar  │    │   Feed Shell   │  │
+│  └──────────┘    │                │  │
+│                  │  ┌──────────┐  │  │
+│  ┌──────────┐    │  │ PostCard │  │  │
+│  │ Sidebar  │    │  ├──────────┤  │  │
+│  │  (CSR)   │    │  │ PostCard │  │  │
+│  └──────────┘    │  ├──────────┤  │  │
+│                  │  │ PostCard │  │  │
+│                  │  └──────────┘  │  │
+│                  └────────────────┘  │
+└──────────────────────────────────────┘
+          │                │
+     REST API          WebSocket
+          │                │
+┌─────────────────────────────────────┐
+│              Server                 │
+│  ┌──────────┐    ┌────────────────┐ │
+│  │ API GW   │    │  Feed Service  │ │
+│  └──────────┘    └────────────────┘ │
+│  ┌──────────┐    ┌────────────────┐ │
+│  │   CDN    │    │   DB / Cache   │ │
+│  └──────────┘    └────────────────┘ │
+└─────────────────────────────────────┘
+74:T819,┌─────────────────────────────────────┐
+│              Client                  │
+│                                      │
+│  ┌──────────┐    ┌────────────────┐  │
+│  │  NavBar  │    │   Feed Shell   │  │
+│  └──────────┘    │                │  │
+│                  │  ┌──────────┐  │  │
+│  ┌──────────┐    │  │ PostCard │  │  │
+│  │ Sidebar  │    │  ├──────────┤  │  │
+│  │  (CSR)   │    │  │ PostCard │  │  │
+│  └──────────┘    │  ├──────────┤  │  │
+│                  │  │ PostCard │  │  │
+│                  │  └──────────┘  │  │
+│                  └────────────────┘  │
+└──────────────────────────────────────┘
+          │                │
+     REST API          WebSocket
+          │                │
+┌─────────────────────────────────────┐
+│              Server                 │
+│  ┌──────────┐    ┌────────────────┐ │
+│  │ API GW   │    │  Feed Service  │ │
+│  └──────────┘    └────────────────┘ │
+│  ┌──────────┐    ┌────────────────┐ │
+│  │   CDN    │    │   DB / Cache   │ │
+│  └──────────┘    └────────────────┘ │
+└─────────────────────────────────────┘
+20:["$","$L72","pre-2,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"$73"}],"position":{"start":{"line":115,"column":1,"offset":4551},"end":{"line":143,"column":4,"offset":5651}}},"children":"$74"}]
+21:["$","h3","h3-6",{"id":"output-of-this-phase-2","children":"Output of this phase"}]
+22:["$","p","p-14",{"children":"A diagram or verbal description of:"}]
+23:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"The major UI components and how they're composed"}],"\n",["$","li","li-1",{"children":"The chosen rendering strategy with justification"}],"\n",["$","li","li-2",{"children":"The client-server communication pattern (REST, GraphQL, WebSocket)"}],"\n",["$","li","li-3",{"children":"Any infrastructure pieces (CDN, cache layer)"}],"\n"]}]
+24:["$","p","p-15",{"children":["$","strong","strong-0",{"children":"Pros of doing this well:"}]}]
+25:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Shows system-level thinking, not just component-level thinking"}],"\n",["$","li","li-1",{"children":"Gives you a map to refer back to throughout the interview"}],"\n",["$","li","li-2",{"children":"Lets you justify later decisions (e.g., \"because we chose SSR here, we need rehydration...\")"}],"\n"]}]
+26:["$","p","p-16",{"children":["$","strong","strong-0",{"children":"Common mistakes:"}]}]
+27:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":"Going too deep into one component before sketching the whole system"}],"\n",["$","li","li-1",{"children":"Choosing a rendering strategy without explaining why"}],"\n",["$","li","li-2",{"children":"Forgetting about infrastructure (CDN, caching) entirely"}],"\n"]}]
+28:["$","hr","hr-4",{}]
+29:["$","h2","h2-4",{"id":"d-data-model","children":"D — Data Model"}]
+2a:["$","p","p-17",{"children":"Define the data your application will work with — both the shape of entities and how state is managed on the client."}]
+2b:["$","h3","h3-7",{"id":"what-to-cover-2","children":"What to cover"}]
+2c:["$","ul","ul-9",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Entities"}]," — what are the core data objects?"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Relationships"}]," — how do they relate to each other?"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Client state"}]," — what lives in memory vs. on the server?"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"State management strategy"}]," — local state, global store, server state (React Query)?"]}],"\n"]}]
+2d:["$","h3","h3-8",{"id":"entity-design-news-feed-example","children":"Entity design — news feed example"}]
+2e:["$","$L72","pre-3,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// Core entities\r\ninterface User {\r\n  id: string;\r\n  username: string;\r\n  displayName: string;\r\n  avatarUrl: string;\r\n  followersCount: number;\r\n}\r\n\r\ninterface Post {\r\n  id: string;\r\n  authorId: string;\r\n  content: string;\r\n  imageUrls: string[];\r\n  likesCount: number;\r\n  commentsCount: number;\r\n  createdAt: string;\r\n  isLikedByCurrentUser: boolean;\r\n}\r\n\r\ninterface FeedPage {\r\n  posts: Post[];\r\n  nextCursor: string | null;\r\n  hasMore: boolean;\r\n}\n"}],"position":{"start":{"line":178,"column":1,"offset":6880},"end":{"line":204,"column":4,"offset":7350}}},"children":"// Core entities\r\ninterface User {\r\n  id: string;\r\n  username: string;\r\n  displayName: string;\r\n  avatarUrl: string;\r\n  followersCount: number;\r\n}\r\n\r\ninterface Post {\r\n  id: string;\r\n  authorId: string;\r\n  content: string;\r\n  imageUrls: string[];\r\n  likesCount: number;\r\n  commentsCount: number;\r\n  createdAt: string;\r\n  isLikedByCurrentUser: boolean;\r\n}\r\n\r\ninterface FeedPage {\r\n  posts: Post[];\r\n  nextCursor: string | null;\r\n  hasMore: boolean;\r\n}\n"}]
+2f:["$","h3","h3-9",{"id":"client-state-breakdown","children":"Client state breakdown"}]
+30:["$","p","p-18",{"children":"Not everything belongs in the same state layer:"}]
+31:["$","$L72","pre-4,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Server state (React Query)\r\n  └─ Feed posts          — fetched, cached, paginated\r\n  └─ User profiles       — fetched on demand\r\n  └─ Notifications       — polled or pushed via WebSocket\r\n\r\nGlobal UI state (Zustand / Context)\r\n  └─ Current user session\r\n  └─ Theme preference\r\n  └─ Unread notification count\r\n\r\nLocal component state (useState)\r\n  └─ Is compose modal open?\r\n  └─ Input field value\r\n  └─ Dropdown open/closed\n"}],"position":{"start":{"line":210,"column":1,"offset":7435},"end":{"line":225,"column":4,"offset":7868}}},"children":"Server state (React Query)\r\n  └─ Feed posts          — fetched, cached, paginated\r\n  └─ User profiles       — fetched on demand\r\n  └─ Notifications       — polled or pushed via WebSocket\r\n\r\nGlobal UI state (Zustand / Context)\r\n  └─ Current user session\r\n  └─ Theme preference\r\n  └─ Unread notification count\r\n\r\nLocal component state (useState)\r\n  └─ Is compose modal open?\r\n  └─ Input field value\r\n  └─ Dropdown open/closed\n"}]
+32:["$","h3","h3-10",{"id":"essential-state-principle","children":"Essential state principle"}]
+33:["$","p","p-19",{"children":"Apply the essential state principle — only store the minimum data needed to derive the full UI. Derived values should be computed, not stored:"}]
+34:["$","$L72","pre-5,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// ❌ Don't store derived values\r\nconst [posts, setPosts] = useState([]);\r\nconst [postCount, setPostCount] = useState(0); // derived from posts.length\r\nconst [hasMore, setHasMore] = useState(true);  // derived from nextCursor\r\n\r\n// ✅ Store only essentials, derive the rest\r\nconst [posts, setPosts] = useState([]);\r\nconst [nextCursor, setNextCursor] = useState<string | null>(null);\r\nconst postCount = posts.length;       // derived\r\nconst hasMore = nextCursor !== null;  // derived\n"}],"position":{"start":{"line":231,"column":1,"offset":8051},"end":{"line":242,"column":4,"offset":8551}}},"children":"// ❌ Don't store derived values\r\nconst [posts, setPosts] = useState([]);\r\nconst [postCount, setPostCount] = useState(0); // derived from posts.length\r\nconst [hasMore, setHasMore] = useState(true);  // derived from nextCursor\r\n\r\n// ✅ Store only essentials, derive the rest\r\nconst [posts, setPosts] = useState([]);\r\nconst [nextCursor, setNextCursor] = useState<string | null>(null);\r\nconst postCount = posts.length;       // derived\r\nconst hasMore = nextCursor !== null;  // derived\n"}]
+35:["$","p","p-20",{"children":["$","strong","strong-0",{"children":"Pros of doing this well:"}]}]
+36:["$","ul","ul-10",{"children":["\n",["$","li","li-0",{"children":"Shows you think about data architecture, not just UI"}],"\n",["$","li","li-1",{"children":"Demonstrates knowledge of server state vs. client state distinction"}],"\n",["$","li","li-2",{"children":"Catches over-engineering early"}],"\n"]}]
+37:["$","p","p-21",{"children":["$","strong","strong-0",{"children":"Common mistakes:"}]}]
+38:["$","ul","ul-11",{"children":["\n",["$","li","li-0",{"children":"Storing everything in one global state blob"}],"\n",["$","li","li-1",{"children":"Not distinguishing between server state and UI state"}],"\n",["$","li","li-2",{"children":"Forgetting about relationships between entities (e.g., posts need to know if the current user liked them)"}],"\n"]}]
+39:["$","hr","hr-5",{}]
+3a:["$","h2","h2-5",{"id":"i-interface-definition","children":"I — Interface Definition"}]
+3b:["$","p","p-22",{"children":"Define the contracts between your frontend and backend — the API endpoints, request/response shapes, and real-time communication protocols."}]
+3c:["$","h3","h3-11",{"id":"what-to-cover-3","children":"What to cover"}]
+3d:["$","ul","ul-12",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"REST endpoints"}]," or ",["$","strong","strong-1",{"children":"GraphQL queries/mutations"}]]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Request parameters"}]," — filters, pagination, sorting"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Response shapes"}]," — what data is returned"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Real-time interfaces"}]," — WebSocket events if applicable"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Error handling contracts"}]," — what errors can the API return?"]}],"\n"]}]
+3e:["$","h3","h3-12",{"id":"rest-api-design-news-feed-example","children":"REST API design — news feed example"}]
+3f:["$","$L72","pre-6,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /api/feed\r\n  Query params:\r\n    cursor?: string       // for cursor-based pagination\r\n    limit?: number        // default 20\r\n  Response:\r\n    {\r\n      posts: Post[],\r\n      nextCursor: string | null,\r\n      hasMore: boolean\r\n    }\r\n\r\nGET /api/posts/:postId\r\n  Response: Post\r\n\r\nPOST /api/posts\r\n  Body: { content: string, imageUrls?: string[] }\r\n  Response: Post\r\n\r\nPOST /api/posts/:postId/like\r\n  Response: { likesCount: number, isLiked: boolean }\r\n\r\nDELETE /api/posts/:postId/like\r\n  Response: { likesCount: number, isLiked: boolean }\n"}],"position":{"start":{"line":270,"column":1,"offset":9517},"end":{"line":294,"column":4,"offset":10069}}},"children":"GET /api/feed\r\n  Query params:\r\n    cursor?: string       // for cursor-based pagination\r\n    limit?: number        // default 20\r\n  Response:\r\n    {\r\n      posts: Post[],\r\n      nextCursor: string | null,\r\n      hasMore: boolean\r\n    }\r\n\r\nGET /api/posts/:postId\r\n  Response: Post\r\n\r\nPOST /api/posts\r\n  Body: { content: string, imageUrls?: string[] }\r\n  Response: Post\r\n\r\nPOST /api/posts/:postId/like\r\n  Response: { likesCount: number, isLiked: boolean }\r\n\r\nDELETE /api/posts/:postId/like\r\n  Response: { likesCount: number, isLiked: boolean }\n"}]
+40:["$","h3","h3-13",{"id":"websocket-events-real-time-feed-updates","children":"WebSocket events — real-time feed updates"}]
+41:["$","$L72","pre-7,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// Events the server sends to the client\r\ntype ServerEvent =\r\n  | { type: 'NEW_POST';        payload: Post }\r\n  | { type: 'POST_LIKED';      payload: { postId: string; likesCount: number } }\r\n  | { type: 'POST_DELETED';    payload: { postId: string } }\r\n  | { type: 'NOTIFICATION';    payload: Notification };\r\n\r\n// Events the client sends to the server\r\ntype ClientEvent =\r\n  | { type: 'SUBSCRIBE_FEED';  payload: { userId: string } }\r\n  | { type: 'PING' };\n"}],"position":{"start":{"line":298,"column":1,"offset":10122},"end":{"line":310,"column":4,"offset":10600}}},"children":"// Events the server sends to the client\r\ntype ServerEvent =\r\n  | { type: 'NEW_POST';        payload: Post }\r\n  | { type: 'POST_LIKED';      payload: { postId: string; likesCount: number } }\r\n  | { type: 'POST_DELETED';    payload: { postId: string } }\r\n  | { type: 'NOTIFICATION';    payload: Notification };\r\n\r\n// Events the client sends to the server\r\ntype ClientEvent =\r\n  | { type: 'SUBSCRIBE_FEED';  payload: { userId: string } }\r\n  | { type: 'PING' };\n"}]
+42:["$","h3","h3-14",{"id":"graphql-alternative","children":"GraphQL alternative"}]
+43:["$","p","p-23",{"children":"If using GraphQL instead of REST:"}]
+44:["$","$L72","pre-8,code-0",{"className":"language-graphql","node":{"type":"element","tagName":"code","properties":{"className":["language-graphql"]},"children":[{"type":"text","value":"query GetFeed($cursor: String, $limit: Int = 20) {\r\n  feed(cursor: $cursor, limit: $limit) {\r\n    posts {\r\n      id\r\n      content\r\n      likesCount\r\n      isLikedByCurrentUser\r\n      author {\r\n        id\r\n        username\r\n        avatarUrl\r\n      }\r\n    }\r\n    nextCursor\r\n    hasMore\r\n  }\r\n}\r\n\r\nmutation LikePost($postId: ID!) {\r\n  likePost(postId: $postId) {\r\n    likesCount\r\n    isLiked\r\n  }\r\n}\n"}],"position":{"start":{"line":316,"column":1,"offset":10668},"end":{"line":341,"column":4,"offset":11084}}},"children":"query GetFeed($cursor: String, $limit: Int = 20) {\r\n  feed(cursor: $cursor, limit: $limit) {\r\n    posts {\r\n      id\r\n      content\r\n      likesCount\r\n      isLikedByCurrentUser\r\n      author {\r\n        id\r\n        username\r\n        avatarUrl\r\n      }\r\n    }\r\n    nextCursor\r\n    hasMore\r\n  }\r\n}\r\n\r\nmutation LikePost($postId: ID!) {\r\n  likePost(postId: $postId) {\r\n    likesCount\r\n    isLiked\r\n  }\r\n}\n"}]
+45:["$","p","p-24",{"children":["$","strong","strong-0",{"children":"Pros of doing this well:"}]}]
+46:["$","ul","ul-13",{"children":["\n",["$","li","li-0",{"children":"Shows you can think across the full stack"}],"\n",["$","li","li-1",{"children":"Lets you identify over-fetching or under-fetching early"}],"\n",["$","li","li-2",{"children":"Demonstrates knowledge of pagination strategies (cursor vs. offset)"}],"\n"]}]
+47:["$","p","p-25",{"children":["$","strong","strong-0",{"children":"Common mistakes:"}]}]
+48:["$","ul","ul-14",{"children":["\n",["$","li","li-0",{"children":"Designing APIs that over-fetch (returning entire user objects when only name and avatar are needed)"}],"\n",["$","li","li-1",{"children":"Forgetting pagination entirely"}],"\n",["$","li","li-2",{"children":"Not defining error response shapes"}],"\n",["$","li","li-3",{"children":"Ignoring real-time requirements discovered in the Requirements phase"}],"\n"]}]
+49:["$","hr","hr-6",{}]
+4a:["$","h2","h2-6",{"id":"o-optimizations","children":"O — Optimizations"}]
+4b:["$","p","p-26",{"children":"The final phase — layer in performance improvements, resilience patterns, and UX enhancements. By now you've earned the right to talk about these because they're grounded in the actual design."}]
+4c:["$","h3","h3-15",{"id":"performance-optimizations","children":"Performance optimizations"}]
+4d:["$","p","p-27",{"children":["$","strong","strong-0",{"children":"Rendering performance:"}]}]
+4e:["$","$L72","pre-9,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Virtualize the feed list          → react-virtual / react-window\r\n                                     (only mount visible posts, unmount the rest)\r\n\r\nMemoize PostCard component        → React.memo\r\n                                     (prevent re-renders when parent updates)\r\n\r\nLazy load images                  → loading=\"lazy\" or Intersection Observer\r\n                                     (defer off-screen images)\r\n\r\nLazy load heavy components        → React.lazy + Suspense\r\n                                     (compose modal, full-screen image viewer)\n"}],"position":{"start":{"line":363,"column":1,"offset":11854},"end":{"line":375,"column":4,"offset":12424}}},"children":"Virtualize the feed list          → react-virtual / react-window\r\n                                     (only mount visible posts, unmount the rest)\r\n\r\nMemoize PostCard component        → React.memo\r\n                                     (prevent re-renders when parent updates)\r\n\r\nLazy load images                  → loading=\"lazy\" or Intersection Observer\r\n                                     (defer off-screen images)\r\n\r\nLazy load heavy components        → React.lazy + Suspense\r\n                                     (compose modal, full-screen image viewer)\n"}]
+4f:["$","p","p-28",{"children":["$","strong","strong-0",{"children":"Network performance:"}]}]
+50:["$","$L72","pre-10,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Cache feed data with staleTime    → React Query (5 min stale time for feed)\r\nDebounce search input             → 300ms debounce before API call\r\nPrefetch next page                → useInfiniteQuery prefetchNextPage\r\nCDN for static assets             → images, fonts, JS bundles\r\nBrotli compression                → content negotiation in HTTP headers\n"}],"position":{"start":{"line":378,"column":1,"offset":12454},"end":{"line":384,"column":4,"offset":12814}}},"children":"Cache feed data with staleTime    → React Query (5 min stale time for feed)\r\nDebounce search input             → 300ms debounce before API call\r\nPrefetch next page                → useInfiniteQuery prefetchNextPage\r\nCDN for static assets             → images, fonts, JS bundles\r\nBrotli compression                → content negotiation in HTTP headers\n"}]
+51:["$","p","p-29",{"children":["$","strong","strong-0",{"children":"Bundle performance:"}]}]
+52:["$","$L72","pre-11,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Bundle splitting by route         → Webpack / Vite code splitting\r\nTree shaking                      → remove unused library code\r\nCritical CSS inlining             → above-the-fold styles in <head>\n"}],"position":{"start":{"line":387,"column":1,"offset":12843},"end":{"line":391,"column":4,"offset":13051}}},"children":"Bundle splitting by route         → Webpack / Vite code splitting\r\nTree shaking                      → remove unused library code\r\nCritical CSS inlining             → above-the-fold styles in <head>\n"}]
+53:["$","h3","h3-16",{"id":"ux-resilience-optimizations","children":"UX & resilience optimizations"}]
+54:["$","p","p-30",{"children":["$","strong","strong-0",{"children":"Optimistic updates:"}]}]
+55:["$","$L72","pre-12,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"// Like a post — show the result immediately, roll back on failure\r\nconst [optimisticLiked, toggleOptimistic] = useOptimistic(\r\n  post.isLikedByCurrentUser,\r\n  (current) => !current\r\n);\n"}],"position":{"start":{"line":396,"column":1,"offset":13117},"end":{"line":402,"column":4,"offset":13315}}},"children":"// Like a post — show the result immediately, roll back on failure\r\nconst [optimisticLiked, toggleOptimistic] = useOptimistic(\r\n  post.isLikedByCurrentUser,\r\n  (current) => !current\r\n);\n"}]
+56:["$","p","p-31",{"children":["$","strong","strong-0",{"children":"Error handling:"}]}]
+57:["$","$L72","pre-13,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Network errors        → Retry with exponential backoff (React Query retries: 3)\r\nRender errors         → Error boundaries per feed section\r\nEmpty states          → Thoughtful empty state UI, not blank screens\r\nStale data            → Background refetch on window focus (React Query default)\n"}],"position":{"start":{"line":405,"column":1,"offset":13340},"end":{"line":410,"column":4,"offset":13640}}},"children":"Network errors        → Retry with exponential backoff (React Query retries: 3)\r\nRender errors         → Error boundaries per feed section\r\nEmpty states          → Thoughtful empty state UI, not blank screens\r\nStale data            → Background refetch on window focus (React Query default)\n"}]
+58:["$","p","p-32",{"children":["$","strong","strong-0",{"children":"Offline support:"}]}]
+59:["$","$L72","pre-14,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Service Worker        → Cache static assets and last-seen feed\r\nIndexedDB             → Persist draft posts while offline\r\nOptimistic queue      → Queue mutations, replay when back online\n"}],"position":{"start":{"line":413,"column":1,"offset":13666},"end":{"line":417,"column":4,"offset":13863}}},"children":"Service Worker        → Cache static assets and last-seen feed\r\nIndexedDB             → Persist draft posts while offline\r\nOptimistic queue      → Queue mutations, replay when back online\n"}]
+5a:["$","p","p-33",{"children":["$","strong","strong-0",{"children":"Accessibility:"}]}]
+5b:["$","$L72","pre-15,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"ARIA live regions     → Announce new posts to screen readers\r\nFocus management      → Trap focus in modals\r\nKeyboard navigation   → Full keyboard support for actions\r\nReduced motion        → Respect prefers-reduced-motion for animations\n"}],"position":{"start":{"line":420,"column":1,"offset":13887},"end":{"line":425,"column":4,"offset":14133}}},"children":"ARIA live regions     → Announce new posts to screen readers\r\nFocus management      → Trap focus in modals\r\nKeyboard navigation   → Full keyboard support for actions\r\nReduced motion        → Respect prefers-reduced-motion for animations\n"}]
+5c:["$","p","p-34",{"children":["$","strong","strong-0",{"children":"Pros of doing this well:"}]}]
+5d:["$","ul","ul-15",{"children":["\n",["$","li","li-0",{"children":["Shows you know not just how to build, but how to build ",["$","em","em-0",{"children":"well"}]]}],"\n",["$","li","li-1",{"children":"Demonstrates awareness of real-world constraints (slow networks, accessibility, errors)"}],"\n",["$","li","li-2",{"children":"Ties back to requirements — optimizations justify themselves by the targets you set in phase R"}],"\n"]}]
+5e:["$","p","p-35",{"children":["$","strong","strong-0",{"children":"Common mistakes:"}]}]
+5f:["$","ul","ul-16",{"children":["\n",["$","li","li-0",{"children":"Leading with optimizations before establishing the baseline design"}],"\n",["$","li","li-1",{"children":"Optimizing for things not in scope (e.g., talking about SSG optimizations for a real-time app)"}],"\n",["$","li","li-2",{"children":"Forgetting UX optimizations (error states, empty states, loading states)"}],"\n"]}]
+60:["$","hr","hr-7",{}]
+61:["$","h2","h2-7",{"id":"putting-it-all-together","children":"Putting It All Together"}]
+62:["$","p","p-36",{"children":["Here's how a full RADIO interview response flows for ",["$","em","em-0",{"children":"\"Design a news feed\""}],":"]}]
+63:["$","$L72","pre-16,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"R — Requirements (~5 min)\r\n    \"Let me clarify the scope before jumping in...\"\r\n    → Personalized feed, text + images, infinite scroll,\r\n      real-time updates, mobile-first, LCP < 2.5s\r\n\r\nA — Architecture (~8 min)\r\n    \"At a high level, the system looks like this...\"\r\n    → SSR for initial load, CSR for real-time updates,\r\n      component breakdown, CDN + WebSocket layer\r\n\r\nD — Data model (~5 min)\r\n    \"The core entities are Post and User, structured like...\"\r\n    → Entity shapes, client state layers,\r\n      essential state principle applied\r\n\r\nI — Interface (~7 min)\r\n    \"The API contracts between client and server...\"\r\n    → REST endpoints with cursor pagination,\r\n      WebSocket event schema\r\n\r\nO — Optimizations (~5 min)\r\n    \"Given our LCP target, here are the key improvements...\"\r\n    → List virtualization, lazy loading, React Query caching,\r\n      optimistic updates, error boundaries, a11y\n"}],"position":{"start":{"line":443,"column":1,"offset":14808},"end":{"line":468,"column":4,"offset":15729}}},"children":"R — Requirements (~5 min)\r\n    \"Let me clarify the scope before jumping in...\"\r\n    → Personalized feed, text + images, infinite scroll,\r\n      real-time updates, mobile-first, LCP < 2.5s\r\n\r\nA — Architecture (~8 min)\r\n    \"At a high level, the system looks like this...\"\r\n    → SSR for initial load, CSR for real-time updates,\r\n      component breakdown, CDN + WebSocket layer\r\n\r\nD — Data model (~5 min)\r\n    \"The core entities are Post and User, structured like...\"\r\n    → Entity shapes, client state layers,\r\n      essential state principle applied\r\n\r\nI — Interface (~7 min)\r\n    \"The API contracts between client and server...\"\r\n    → REST endpoints with cursor pagination,\r\n      WebSocket event schema\r\n\r\nO — Optimizations (~5 min)\r\n    \"Given our LCP target, here are the key improvements...\"\r\n    → List virtualization, lazy loading, React Query caching,\r\n      optimistic updates, error boundaries, a11y\n"}]
+64:["$","p","p-37",{"children":[["$","strong","strong-0",{"children":"Total: ~30 minutes"}]," — a well-paced system design interview."]}]
+65:["$","hr","hr-8",{}]
+66:["$","h2","h2-8",{"id":"radio-vs-improvising","children":"RADIO vs. Improvising"}]
+67:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{}],["$","th","th-1",{"children":"Without RADIO"}],["$","th","th-2",{"children":"With RADIO"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Coverage"}]}],["$","td","td-1",{"children":"Random, incomplete"}],["$","td","td-2",{"children":"Systematic, thorough"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Justification"}]}],["$","td","td-1",{"children":"\"I'd use React Query\""}],["$","td","td-2",{"children":"\"Given our real-time requirement from phase R, React Query with WebSocket integration fits here\""}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Confidence"}]}],["$","td","td-1",{"children":"Trails off under pressure"}],["$","td","td-2",{"children":"Checkpoints keep you on track"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Interviewer signal"}]}],["$","td","td-1",{"children":"Unclear seniority level"}],["$","td","td-2",{"children":"Clear senior-level systems thinking"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Optimizations"}]}],["$","td","td-1",{"children":"Mentioned randomly"}],["$","td","td-2",{"children":"Grounded in requirements and design decisions"}]]}]]}]]}]
+68:["$","hr","hr-9",{}]
+69:["$","h2","h2-9",{"id":"quick-reference-card","children":"Quick Reference Card"}]
+6a:["$","$L72","pre-17,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"R  Requirements\r\n   ├─ Functional:     core features, user types, scale\r\n   └─ Non-functional: performance, a11y, i18n, offline, auth\r\n\r\nA  Architecture\r\n   ├─ Rendering strategy (SSG / ISR / SSR / CSR / PPR)\r\n   ├─ Component breakdown\r\n   ├─ Data flow diagram\r\n   └─ Infrastructure (CDN, WebSocket, cache)\r\n\r\nD  Data model\r\n   ├─ Core entities and relationships\r\n   ├─ Client state layers (local / global / server)\r\n   └─ Essential state (minimize, derive the rest)\r\n\r\nI  Interface\r\n   ├─ REST endpoints or GraphQL schema\r\n   ├─ Pagination strategy (cursor vs. offset)\r\n   ├─ WebSocket event contracts\r\n   └─ Error response shapes\r\n\r\nO  Optimizations\r\n   ├─ Rendering:  virtualization, memoization, lazy loading\r\n   ├─ Network:    caching, debounce, prefetch, CDN, compression\r\n   ├─ Bundle:     splitting, tree shaking, critical CSS\r\n   ├─ UX:         optimistic updates, empty/error/loading states\r\n   └─ A11y:       ARIA, focus management, keyboard nav\n"}],"position":{"start":{"line":488,"column":1,"offset":16391},"end":{"line":516,"column":4,"offset":17357}}},"children":"R  Requirements\r\n   ├─ Functional:     core features, user types, scale\r\n   └─ Non-functional: performance, a11y, i18n, offline, auth\r\n\r\nA  Architecture\r\n   ├─ Rendering strategy (SSG / ISR / SSR / CSR / PPR)\r\n   ├─ Component breakdown\r\n   ├─ Data flow diagram\r\n   └─ Infrastructure (CDN, WebSocket, cache)\r\n\r\nD  Data model\r\n   ├─ Core entities and relationships\r\n   ├─ Client state layers (local / global / server)\r\n   └─ Essential state (minimize, derive the rest)\r\n\r\nI  Interface\r\n   ├─ REST endpoints or GraphQL schema\r\n   ├─ Pagination strategy (cursor vs. offset)\r\n   ├─ WebSocket event contracts\r\n   └─ Error response shapes\r\n\r\nO  Optimizations\r\n   ├─ Rendering:  virtualization, memoization, lazy loading\r\n   ├─ Network:    caching, debounce, prefetch, CDN, compression\r\n   ├─ Bundle:     splitting, tree shaking, critical CSS\r\n   ├─ UX:         optimistic updates, empty/error/loading states\r\n   └─ A11y:       ARIA, focus management, keyboard nav\n"}]
+6b:["$","hr","hr-10",{}]
+6c:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":"RADIO isn't a rigid script — it's a thinking tool. The phases naturally overlap and loop back. A good interviewer will push you deeper on any phase; RADIO ensures you've laid the groundwork to answer confidently from every angle."}],"\n"]}]
+71:null

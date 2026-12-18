@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+5:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+a:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+c:"$Sreact.suspense"
+4:T627,> "If home is where the heart is, then as the traveler, my home is nomadic.
+> Diasporic static, shock me with these memories.
+> I feel it all. I take home with me, I could never be alone.
+> As an immigrant, Im always home."
+
+Đây là những dòng thơ xuất hiện trong series Ginny & Georgia giữa lúc Ginny, nữ chính, đang đối diện với cuộc khủng hoảng căn tính của riêng cô:
+
+Ginny chẳng phải người da màu, cũng không phải người da trắng vì bố mẹ cô đến từ hai sắc tộc khác nhau, họ đã từng có tình yêu sâu đậm với nhau nhưng phải phân li vì sự ngăn trở của gia đình, dần trở nên xa lạ;
+
+Cô không có bạn bè hay mối quan hệ gần gũi nào vì phải di chuyển liên tục cùng mẹ mình, cũng vì thế mà bố cô cũng dần trở nên xa lạ;
+
+Và điều tệ nhất là sự tin tưởng cô dành cho mẹ, người bên cạnh cô ngày đêm, cũng trên bờ vực của sự sụp đổ sau khi Ginny phát hiện nhiều bí mật động trời mà Georgia vẫn giấu diếm.
+
+Cô cảm thấy mình "ở giữa", cô độc giữa khoảng không. không biết phải làm gì hay phản ứng gì, không thể yêu hay ghét, không thể trao sự tin tưởng của mình cho bất cứ ai, kể cả bản thân, cô không biết trái tim mình hướng về đâu, không biết đâu là "nhà".
+
+Nhưng có 1 điều mà cô không hề hay biết, đó là "nhà" vẫn đang luôn nằm trong con tim cô.
+
+---
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Nhà Là Nơi Con Tim Hướng Về","date":"$D2025-08-31T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],["$","div",null,{"className":"blog-content","children":[["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"\"If home is where the heart is, then as the traveler, my home is nomadic.\r\nDiasporic static, shock me with these memories.\r\nI feel it all. I take home with me, I could never be alone.\r\nAs an immigrant, Im always home.\""}],"\n"]}],"\n",["$","p","p-0",{"children":"Đây là những dòng thơ xuất hiện trong series Ginny & Georgia giữa lúc Ginny, nữ chính, đang đối diện với cuộc khủng hoảng căn tính của riêng cô:"}],"\n",["$","p","p-1",{"children":"Ginny chẳng phải người da màu, cũng không phải người da trắng vì bố mẹ cô đến từ hai sắc tộc khác nhau, họ đã từng có tình yêu sâu đậm với nhau nhưng phải phân li vì sự ngăn trở của gia đình, dần trở nên xa lạ;"}],"\n",["$","p","p-2",{"children":"Cô không có bạn bè hay mối quan hệ gần gũi nào vì phải di chuyển liên tục cùng mẹ mình, cũng vì thế mà bố cô cũng dần trở nên xa lạ;"}],"\n",["$","p","p-3",{"children":"Và điều tệ nhất là sự tin tưởng cô dành cho mẹ, người bên cạnh cô ngày đêm, cũng trên bờ vực của sự sụp đổ sau khi Ginny phát hiện nhiều bí mật động trời mà Georgia vẫn giấu diếm."}],"\n",["$","p","p-4",{"children":"Cô cảm thấy mình \"ở giữa\", cô độc giữa khoảng không. không biết phải làm gì hay phản ứng gì, không thể yêu hay ghét, không thể trao sự tin tưởng của mình cho bất cứ ai, kể cả bản thân, cô không biết trái tim mình hướng về đâu, không biết đâu là \"nhà\"."}],"\n",["$","p","p-5",{"children":"Nhưng có 1 điều mà cô không hề hay biết, đó là \"nhà\" vẫn đang luôn nằm trong con tim cô."}],"\n",["$","hr","hr-0",{}]]}],["$","$L5",null,{"previousPost":{"title":"Chào Bắc Ninh","date":"Feb 24, 2026","category":"life","categories":[],"tags":["reflection","journey"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-02-24-chao-bac-ninh","excerpt":"24-02-2026 ngồi trên chuyến xe cuối cùng, nhìn những món đồ cuối cùng chuyển đi khỏi ngôi nhà thân thương...","image":"/assets/post-covers/chao-bac-ninh.jpg","imageAlt":"Chào Bắc Ninh cover image","primaryTag":"reflection","dateIso":"2026-02-23"},"nextPost":{"title":"Xứng đáng bên em","date":"May 1, 2025","category":"life","categories":[],"tags":["life","reflection"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2025-05-01-xung-dang-ben-em","excerpt":"\"Nếu số phận đã định tình yêu chúng ta không sẽ có kết quả, vậy tất cả những điều đang...","image":"/assets/post-covers/love1.jpg","imageAlt":"Xứng đáng bên em cover image","primaryTag":"life","dateIso":"2025-04-30"},"hrefBase":"/blog"}]]}],"$L6"]}],["$L7","$L8"],"$L9"]}],"loading":null,"isPartial":false}
+6:["$","$La",null,{"headings":[]}]
+7:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+8:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+9:["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]
+d:null

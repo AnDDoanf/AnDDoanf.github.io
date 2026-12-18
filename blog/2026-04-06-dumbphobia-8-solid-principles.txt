@@ -1,0 +1,1761 @@
+1:"$Sreact.fragment"
+2:I[50429,["/_next/static/chunks/0214696fdd2cd127.js"],"I18nProvider"]
+3:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+4:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+5:I[36768,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/d0acd1574953bb72.js","/_next/static/chunks/c645d6d4f114b6a7.js"],"default"]
+6:I[39585,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+d:I[68027,[],"default"]
+:HL["/_next/static/chunks/b2583954c9b6a31a.css","style"]
+:HL["/_next/static/chunks/1bb37e236703f06c.css","style"]
+:HL["/_next/static/chunks/3dde50b618e3d11d.css","style"]
+:HL["/_next/static/chunks/54194a1ebfbedc9f.css","style"]
+:HC["/",""]
+0:{"P":null,"b":"fKW3gV4YsACHyvEIXOn84","c":["","blog","2026-04-06-dumbphobia-8-solid-principles"],"q":"","i":false,"f":[[["",{"children":["(with-nav)",{"children":["blog",{"children":[["slug","2026-04-06-dumbphobia-8-solid-principles","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/b2583954c9b6a31a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1bb37e236703f06c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/3dde50b618e3d11d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/54194a1ebfbedc9f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0214696fdd2cd127.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"\n  (() => {\n    let mode = \"light\";\n    let palette = \"solarized\";\n    try {\n      mode = localStorage.getItem(\"theme\") === \"dark\" ? \"dark\" : \"light\";\n      const saved = localStorage.getItem(\"theme-palette\");\n      if ([\"solarized\",\"ocean\",\"forest\",\"rose\",\"lavender\",\"slate\"].includes(saved)) palette = saved;\n    } catch {}\n    document.documentElement.dataset.theme = mode;\n    document.documentElement.dataset.palette = palette;\n  })();\n"}}]}],["$","body",null,{"className":"container","children":["$","$L2",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L6",null,{"items":[{"id":"blog-2026-12-18-co-nhung-cuoc-doi-mau-xam","title":"Có những cuộc đời màu xám","href":"/blog/2026-12-18-co-nhung-cuoc-doi-mau-xam","group":"Blog","icon":"bi-file-text","description":"\"Nếu một đứa trẻ ra đời là một điều kỳ diệu, thì một đứa trẻ tật nguyền ra đời lại...","tags":["life","reflection"]},{"id":"blog-2026-11-15-websecurity-015-webserver-metafiles","title":"WebSecurity#015: Webserver Metafiles: robots.txt, sitemap.xml, and Security Disclosures","href":"/blog/2026-11-15-websecurity-015-webserver-metafiles","group":"Blog","icon":"bi-file-text","description":"Review crawler directives, sitemaps, and security contact files without confusing discovery metadata with access control.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-14-websecurity-014-web-server-fingerprinting","title":"WebSecurity#014: Web Server Fingerprinting","href":"/blog/2026-11-14-websecurity-014-web-server-fingerprinting","group":"Blog","icon":"bi-file-text","description":"Collect server clues, distinguish edge infrastructure from origin software, and verify technology claims before assigning risk.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-13-websecurity-013-search-engine-reconnaissance","title":"WebSecurity#013: Search Engine Reconnaissance and Information Leakage","href":"/blog/2026-11-13-websecurity-013-search-engine-reconnaissance","group":"Blog","icon":"bi-file-text","description":"Review indexed content for unintended disclosure, validate current exposure, and fix publication controls at the source.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-12-websecurity-012-security-principles","title":"WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults","href":"/blog/2026-11-12-websecurity-012-security-principles","group":"Blog","icon":"bi-file-text","description":"Apply four security principles to permissions, layered controls, service identities, and failure behavior.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","title":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity","href":"/blog/2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","group":"Blog","icon":"bi-file-text","description":"Distinguish vulnerability identifiers, technical severity scores, and deployment-specific remediation priorities.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","title":"WebSecurity#010: OWASP Top 10, WSTG, ASVS, and CWE Explained","href":"/blog/2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","group":"Blog","icon":"bi-file-text","description":"Use awareness categories, security requirements, testing methods, and weakness identifiers for their distinct purposes.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-09-websecurity-009-threat-modeling-trust-boundaries","title":"WebSecurity#009: Threat Modeling and Trust Boundaries","href":"/blog/2026-11-09-websecurity-009-threat-modeling-trust-boundaries","group":"Blog","icon":"bi-file-text","description":"Model data flows, identify changes in trust, and turn plausible threats into specific controls and verification tasks.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-08-websecurity-008-web-application-attack-surface","title":"WebSecurity#008: Understanding the Web Application Attack Surface","href":"/blog/2026-11-08-websecurity-008-web-application-attack-surface","group":"Blog","icon":"bi-file-text","description":"Inventory reachable interfaces, data flows, identities, and dependencies to focus security work on exposed trust boundaries.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-07-websecurity-007-authentication-vs-authorization","title":"WebSecurity#007: Authentication vs. Authorization","href":"/blog/2026-11-07-websecurity-007-authentication-vs-authorization","group":"Blog","icon":"bi-file-text","description":"Separate identity verification from permission checks and enforce both at the server's protected operations.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-06-websecurity-006-cookies-sessions-browser-storage","title":"WebSecurity#006: Cookies, Sessions, and Browser Storage","href":"/blog/2026-11-06-websecurity-006-cookies-sessions-browser-storage","group":"Blog","icon":"bi-file-text","description":"Compare cookie and storage behavior, understand session lifecycles, and choose protections for browser-held state.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-05-websecurity-005-cors","title":"WebSecurity#005: Cross-Origin Resource Sharing (CORS)","href":"/blog/2026-11-05-websecurity-005-cors","group":"Blog","icon":"bi-file-text","description":"Configure deliberate cross-origin access with exact origin rules, preflight handling, credentials, and cache awareness.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-04-websecurity-004-same-origin-policy","title":"WebSecurity#004: Same-Origin Policy (SOP)","href":"/blog/2026-11-04-websecurity-004-same-origin-policy","group":"Blog","icon":"bi-file-text","description":"Learn how origins restrict browser reads, why cross-origin requests can still happen, and where SOP needs supporting controls.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-03-websecurity-003-browser-security-model","title":"WebSecurity#003: Understanding the Browser Security Model","href":"/blog/2026-11-03-websecurity-003-browser-security-model","group":"Blog","icon":"bi-file-text","description":"Understand origins, execution contexts, browser permissions, and the limits of client-side protection.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-02-websecurity-002-how-the-web-works","title":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP","href":"/blog/2026-11-02-websecurity-002-how-the-web-works","group":"Blog","icon":"bi-file-text","description":"Follow a browser request through DNS, transport, TLS, and HTTP to understand where security controls belong.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-01-websecurity-001-introduction-to-web-application-security","title":"WebSecurity#001: Introduction to Web Application Security","href":"/blog/2026-11-01-websecurity-001-introduction-to-web-application-security","group":"Blog","icon":"bi-file-text","description":"Learn what web application security protects, how failures happen, and how to begin testing responsibly.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-10-30-dumbphobia-21-oidc-with-keycloak","title":"DumbPhobia#021: OpenID Connect (OIDC) with Keycloak","href":"/blog/2026-10-30-dumbphobia-21-oidc-with-keycloak","group":"Blog","icon":"bi-file-text","description":"Technical article · Authentication and security · Intermediate · 12–15 min read","tags":["system-design"]},{"id":"blog-2026-10-19-tom-luoc-khai-huyen","title":"Tóm lược Kinh Thánh sách thứ 66: Khải Huyền","href":"/blog/2026-10-19-tom-luoc-khai-huyen","group":"Blog","icon":"bi-file-text","description":"Khải Huyền là sách thứ 66 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-18-tom-luoc-giu-de","title":"Tóm lược Kinh Thánh sách thứ 65: Giu-đe","href":"/blog/2026-10-18-tom-luoc-giu-de","group":"Blog","icon":"bi-file-text","description":"Giu-đe là sách thứ 65 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-17-tom-luoc-3-giang","title":"Tóm lược Kinh Thánh sách thứ 64: 3 Giăng","href":"/blog/2026-10-17-tom-luoc-3-giang","group":"Blog","icon":"bi-file-text","description":"3 Giăng là sách thứ 64 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-16-tom-luoc-2-giang","title":"Tóm lược Kinh Thánh sách thứ 63: 2 Giăng","href":"/blog/2026-10-16-tom-luoc-2-giang","group":"Blog","icon":"bi-file-text","description":"2 Giăng là sách thứ 63 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-15-tom-luoc-1-giang","title":"Tóm lược Kinh Thánh sách thứ 62: 1 Giăng","href":"/blog/2026-10-15-tom-luoc-1-giang","group":"Blog","icon":"bi-file-text","description":"1 Giăng là sách thứ 62 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-14-tom-luoc-2-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 61: 2 Phi-e-rơ","href":"/blog/2026-10-14-tom-luoc-2-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"2 Phi-e-rơ là sách thứ 61 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-13-tom-luoc-1-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 60: 1 Phi-e-rơ","href":"/blog/2026-10-13-tom-luoc-1-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"1 Phi-e-rơ là sách thứ 60 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-12-tom-luoc-gia-co","title":"Tóm lược Kinh Thánh sách thứ 59: Gia-cơ","href":"/blog/2026-10-12-tom-luoc-gia-co","group":"Blog","icon":"bi-file-text","description":"Gia-cơ là sách thứ 59 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-11-tom-luoc-he-bo-ro","title":"Tóm lược Kinh Thánh sách thứ 58: Hê-bơ-rơ","href":"/blog/2026-10-11-tom-luoc-he-bo-ro","group":"Blog","icon":"bi-file-text","description":"Hê-bơ-rơ là sách thứ 58 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-10-tom-luoc-phi-le-mon","title":"Tóm lược Kinh Thánh sách thứ 57: Phi-lê-môn","href":"/blog/2026-10-10-tom-luoc-phi-le-mon","group":"Blog","icon":"bi-file-text","description":"Phi-lê-môn là sách thứ 57 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-09-tom-luoc-tit","title":"Tóm lược Kinh Thánh sách thứ 56: Tít","href":"/blog/2026-10-09-tom-luoc-tit","group":"Blog","icon":"bi-file-text","description":"Tít là sách thứ 56 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-08-tom-luoc-2-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 55: 2 Ti-mô-thê","href":"/blog/2026-10-08-tom-luoc-2-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"2 Ti-mô-thê là sách thứ 55 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-07-tom-luoc-1-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 54: 1 Ti-mô-thê","href":"/blog/2026-10-07-tom-luoc-1-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"1 Ti-mô-thê là sách thứ 54 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 53: 2 Tê-sa-lô-ni-ca","href":"/blog/2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"2 Tê-sa-lô-ni-ca là sách thứ 53 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 52: 1 Tê-sa-lô-ni-ca","href":"/blog/2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"1 Tê-sa-lô-ni-ca là sách thứ 52 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-04-tom-luoc-co-lo-se","title":"Tóm lược Kinh Thánh sách thứ 51: Cô-lô-se","href":"/blog/2026-10-04-tom-luoc-co-lo-se","group":"Blog","icon":"bi-file-text","description":"Cô-lô-se là sách thứ 51 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-03-tom-luoc-phi-lip","title":"Tóm lược Kinh Thánh sách thứ 50: Phi-líp","href":"/blog/2026-10-03-tom-luoc-phi-lip","group":"Blog","icon":"bi-file-text","description":"Phi-líp là sách thứ 50 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-02-tom-luoc-e-phe-so","title":"Tóm lược Kinh Thánh sách thứ 49: Ê-phê-sô","href":"/blog/2026-10-02-tom-luoc-e-phe-so","group":"Blog","icon":"bi-file-text","description":"Ê-phê-sô là sách thứ 49 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-01-tom-luoc-ga-la-ti","title":"Tóm lược Kinh Thánh sách thứ 48: Ga-la-ti","href":"/blog/2026-10-01-tom-luoc-ga-la-ti","group":"Blog","icon":"bi-file-text","description":"Ga-la-ti là sách thứ 48 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-30-tom-luoc-2-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 47: 2 Cô-rinh-tô","href":"/blog/2026-09-30-tom-luoc-2-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"2 Cô-rinh-tô là sách thứ 47 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-29-tom-luoc-1-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 46: 1 Cô-rinh-tô","href":"/blog/2026-09-29-tom-luoc-1-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"1 Cô-rinh-tô là sách thứ 46 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-28-tom-luoc-ro-ma","title":"Tóm lược Kinh Thánh sách thứ 45: Rô-ma","href":"/blog/2026-09-28-tom-luoc-ro-ma","group":"Blog","icon":"bi-file-text","description":"Rô-ma là sách thứ 45 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-27-tom-luoc-cong-vu","title":"Tóm lược Kinh Thánh sách thứ 44: Công Vụ","href":"/blog/2026-09-27-tom-luoc-cong-vu","group":"Blog","icon":"bi-file-text","description":"Công Vụ là sách thứ 44 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-26-tom-luoc-giang","title":"Tóm lược Kinh Thánh sách thứ 43: Giăng","href":"/blog/2026-09-26-tom-luoc-giang","group":"Blog","icon":"bi-file-text","description":"Giăng là sách thứ 43 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-25-tom-luoc-lu-ca","title":"Tóm lược Kinh Thánh sách thứ 42: Lu-ca","href":"/blog/2026-09-25-tom-luoc-lu-ca","group":"Blog","icon":"bi-file-text","description":"Lu-ca là sách thứ 42 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-24-tom-luoc-mac","title":"Tóm lược Kinh Thánh sách thứ 41: Mác","href":"/blog/2026-09-24-tom-luoc-mac","group":"Blog","icon":"bi-file-text","description":"Mác là sách thứ 41 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-23-tom-luoc-ma-thi-o","title":"Tóm lược Kinh Thánh sách thứ 40: Ma-thi-ơ","href":"/blog/2026-09-23-tom-luoc-ma-thi-o","group":"Blog","icon":"bi-file-text","description":"Ma-thi-ơ là sách thứ 40 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-22-mo-uoc-biet-on","title":"Mơ, ước, biết ơn","href":"/blog/2026-09-22-mo-uoc-biet-on","group":"Blog","icon":"bi-file-text","description":"Có người nói người ta thường mơ về những điều sâu kín nhất trong cuộc đời họ. Họ mơ về...","tags":["reflection","journey"]},{"id":"blog-2026-09-22-tom-luoc-ma-la-chi","title":"Tóm lược Kinh Thánh sách thứ 39: Ma-la-chi","href":"/blog/2026-09-22-tom-luoc-ma-la-chi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ma-la-chi (tiếng Hê-bơ-rơ là Mal'akhi - מַלְאָכִי, nghĩa là \"Sứ Giả Của Ta\" hay \"My Messenger\") là...","tags":["christianity"]},{"id":"blog-2026-09-21-tom-luoc-xa-cha-ri","title":"Tóm lược Kinh Thánh sách thứ 38: Xa-cha-ri","href":"/blog/2026-09-21-tom-luoc-xa-cha-ri","group":"Blog","icon":"bi-file-text","description":"Xa-cha-ri là sách thứ 38 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-20-tom-luoc-a-ghe","title":"Tóm lược Kinh Thánh sách thứ 37: A-ghê","href":"/blog/2026-09-20-tom-luoc-a-ghe","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-ghê (tiếng Hê-bơ-rơ là Chaggai - חַגַּי, nghĩa là \"Lễ Hội\" hoặc \"Đầy Niềm Vui Lễ Hội\",...","tags":["christianity"]},{"id":"blog-2026-09-19-tom-luoc-so-pho-ni","title":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni","href":"/blog/2026-09-19-tom-luoc-so-pho-ni","group":"Blog","icon":"bi-file-text","description":"Sô-phô-ni là sách thứ 36 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-18-tom-luoc-ha-ba-cuc","title":"Tóm lược Kinh Thánh sách thứ 35: Ha-ba-cúc","href":"/blog/2026-09-18-tom-luoc-ha-ba-cuc","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ha-ba-cúc (tiếng Hê-bơ-rơ là Chavaqquq - חֲבַקּוּק, có gốc từ động từ chabaq nghĩa là \"Ôm Ấp\",...","tags":["christianity"]},{"id":"blog-2026-09-17-tom-luoc-na-hum","title":"Tóm lược Kinh Thánh sách thứ 34: Na-hum","href":"/blog/2026-09-17-tom-luoc-na-hum","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Na-hum (tiếng Hê-bơ-rơ là Nachum - נַחוּם, nghĩa là \"Sự An Ủi\" hay \"Đấng An Ủi\") là...","tags":["christianity"]},{"id":"blog-2026-09-16-tom-luoc-mi-che","title":"Tóm lược Kinh Thánh sách thứ 33: Mi-chê","href":"/blog/2026-09-16-tom-luoc-mi-che","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Mi-chê (tiếng Hê-bơ-rơ là Mikhayahu - מִיכָיָהוּ, nghĩa là \"Ai Giống Như CHÚA?\" hay \"Ai So Sánh...","tags":["christianity"]},{"id":"blog-2026-09-15-dumbphobia-20-rl-techniques","title":"DumbPhobia#020: The Evolution of Reinforcement Learning","href":"/blog/2026-09-15-dumbphobia-20-rl-techniques","group":"Blog","icon":"bi-file-text","description":"Reinforcement Learning has evolved from relatively simple tabular algorithms into systems that combine deep neural networks, generative models, large offline...","tags":["system-design"]},{"id":"blog-2026-09-15-tom-luoc-gio-na","title":"Tóm lược Kinh Thánh sách thứ 32: Giô-na","href":"/blog/2026-09-15-tom-luoc-gio-na","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-na (tiếng Hê-bơ-rơ là Yonah - יוֹנָה, nghĩa là \"Chim Bồ Câu\") là cuốn sách thứ ba...","tags":["christianity"]},{"id":"blog-2026-09-14-tom-luoc-ap-dia","title":"Tóm lược Kinh Thánh sách thứ 31: Áp-đia","href":"/blog/2026-09-14-tom-luoc-ap-dia","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là Ovadyah - עֹבַדְיָה, nghĩa là \"Người Phục Vụ CHÚA\" hay \"Tôi Tớ của...","tags":["christianity"]},{"id":"blog-2026-09-13-tom-luoc-a-mot","title":"Tóm lược Kinh Thánh sách thứ 30: A-mốt","href":"/blog/2026-09-13-tom-luoc-a-mot","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là Amos - עָמוֹס, nghĩa là \"Người Gánh Vác\" hay \"Gánh Nặng\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-12-tom-luoc-gio-en","title":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên","href":"/blog/2026-09-12-tom-luoc-gio-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là Yoel - יוֹאֵל, nghĩa là \"CHÚA là Đức Chúa Trời\" hay \"Yahweh là...","tags":["christianity"]},{"id":"blog-2026-09-11-tom-luoc-o-se","title":"Tóm lược Kinh Thánh sách thứ 28: Ô-sê","href":"/blog/2026-09-11-tom-luoc-o-se","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là Hoshea - הוֹשֵׁעַ, nghĩa là \"Sự Cứu Rỗi\" hay \"Đấng Cứu Giúp\" —...","tags":["christianity"]},{"id":"blog-2026-09-10-tom-luoc-da-ni-en","title":"Tóm lược Kinh Thánh sách thứ 27: Đa-ni-ên","href":"/blog/2026-09-10-tom-luoc-da-ni-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Đa-ni-ên (tiếng Hê-bơ-rơ là Daniyyel - דָּנִיֵּאל, nghĩa là \"Đức Chúa Trời là Đấng Phán Xét tôi\"...","tags":["christianity"]},{"id":"blog-2026-09-09-tom-luoc-e-xe-chien","title":"Tóm lược Kinh Thánh sách thứ 26: Ê-xê-chi-ên","href":"/blog/2026-09-09-tom-luoc-e-xe-chien","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-xê-chi-ên (tiếng Hê-bơ-rơ là Yechezqel - יְחֶזְקֵאל, nghĩa là \"Đức Chúa Trời Thêm Sức\" hay \"Đức Chúa...","tags":["christianity"]},{"id":"blog-2026-09-08-dumbphobia-19-cqrs","title":"DumbPhobia#019: Command Query Responsibility Segregation","href":"/blog/2026-09-08-dumbphobia-19-cqrs","group":"Blog","icon":"bi-file-text","description":"CQRS stands for Command Query Responsibility Segregation. It is an architectural pattern that separates operations that change system state from...","tags":["system-design"]},{"id":"blog-2026-09-08-tom-luoc-ca-thuong","title":"Tóm lược Kinh Thánh sách thứ 25: Ca Thương","href":"/blog/2026-09-08-tom-luoc-ca-thuong","group":"Blog","icon":"bi-file-text","description":"Sách Ca Thương (tiếng Hê-bơ-rơ là Eikhah - אֵיכָה, nghĩa là \"Than ôi! Sao đành đoạn...!\" hay Kinot - Điếu...","tags":["christianity"]},{"id":"blog-2026-09-07-dumbphobia-18-wcag-2-dot-2","title":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2","href":"/blog/2026-09-07-dumbphobia-18-wcag-2-dot-2","group":"Blog","icon":"bi-file-text","description":"WCAG — Web Content Accessibility Guidelines is the W3C standard for making websites and web applications accessible to users with...","tags":["system-design"]},{"id":"blog-2026-09-07-tom-luoc-gie-re-mi","title":"Tóm lược Kinh Thánh sách thứ 24: Giê-rê-mi","href":"/blog/2026-09-07-tom-luoc-gie-re-mi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giê-rê-mi (tiếng Hê-bơ-rơ là Yirmeyahu - יִרְמְיָהוּ, nghĩa là \"CHÚA Nâng Cao\" hay \"CHÚA Thành Lập\") là...","tags":["christianity"]},{"id":"blog-2026-09-06-tom-luoc-e-sai","title":"Tóm lược Kinh Thánh sách thứ 23: Ê-sai","href":"/blog/2026-09-06-tom-luoc-e-sai","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-sai (tiếng Hê-bơ-rơ là Yeshayahu - יְשַׁעְיָהוּ, nghĩa là \"Sự Cứu Rỗi Thuộc Về CHÚA\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-05-tom-luoc-nha-ca","title":"Tóm lược Kinh Thánh sách thứ 22: Nhã Ca","href":"/blog/2026-09-05-tom-luoc-nha-ca","group":"Blog","icon":"bi-file-text","description":"Sách Nhã Ca (tiếng Hê-bơ-rơ là Shir Hashirim - שִׁיר הַשִּׁירִים, nghĩa là \"Bài Ca của các Bài Ca\" hay...","tags":["christianity"]},{"id":"blog-2026-09-04-tom-luoc-truyen-dao","title":"Tóm lược Kinh Thánh sách thứ 21: Truyền Đạo","href":"/blog/2026-09-04-tom-luoc-truyen-dao","group":"Blog","icon":"bi-file-text","description":"Sách Truyền Đạo (tiếng Hê-bơ-rơ là Qoheleth - קֹהֶלֶת, nghĩa là \"Người Giảng Thuyết\", \"Người Triệu Tập Hội Chúng\"; tiếng...","tags":["christianity"]},{"id":"blog-2026-09-03-tom-luoc-cham-ngon","title":"Tóm lược Kinh Thánh sách thứ 20: Châm Ngôn","href":"/blog/2026-09-03-tom-luoc-cham-ngon","group":"Blog","icon":"bi-file-text","description":"Sách Châm Ngôn (tiếng Hê-bơ-rơ là Mishlei - מִשְלֵי) là cuốn sách thứ hai mươi trong Kinh Thánh, đại diện...","tags":["christianity"]},{"id":"blog-2026-09-02-tom-luoc-thi-thien","title":"Tóm lược Kinh Thánh sách thứ 19: Thi Thiên","href":"/blog/2026-09-02-tom-luoc-thi-thien","group":"Blog","icon":"bi-file-text","description":"Sách Thi Thiên (tiếng Hê-bơ-rơ là Tehillim - תְּהִלִּים, nghĩa là \"Những Lời Ca Ngợi\"; tiếng Hy Lạp trong bản...","tags":["christianity"]},{"id":"blog-2026-09-01-tom-luoc-giop","title":"Tóm lược Kinh Thánh sách thứ 18: Gióp","href":"/blog/2026-09-01-tom-luoc-giop","group":"Blog","icon":"bi-file-text","description":"Sách Gióp là cuốn sách thứ mười tám trong Kinh Thánh, mở đầu cho khối Văn Thơ và Văn Chương...","tags":["christianity"]},{"id":"blog-2026-08-31-tom-luoc-e-xo-te","title":"Tóm lược Kinh Thánh sách thứ 17: Ê-xơ-tê","href":"/blog/2026-08-31-tom-luoc-e-xo-te","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-tê là cuốn sách thứ mười bảy trong Kinh Thánh và là sách cuối cùng khép lại khối Sách...","tags":["christianity"]},{"id":"blog-2026-08-30-tom-luoc-ne-he-mi","title":"Tóm lược Kinh Thánh sách thứ 16: Nê-hê-mi","href":"/blog/2026-08-30-tom-luoc-ne-he-mi","group":"Blog","icon":"bi-file-text","description":"Sách Nê-hê-mi tiếp nối dòng lịch sử từ sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ, cả hai hợp...","tags":["christianity"]},{"id":"blog-2026-08-29-tom-luoc-e-xo-ra","title":"Tóm lược Kinh Thánh sách thứ 15: Ê-xơ-ra","href":"/blog/2026-08-29-tom-luoc-e-xo-ra","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ nằm chung một cuộn sách duy nhất với sách Nê-hê-mi) mở...","tags":["christianity"]},{"id":"blog-2026-08-28-tom-luoc-2-su-ky","title":"Tóm lược Kinh Thánh sách thứ 14: 2 Sử Ký","href":"/blog/2026-08-28-tom-luoc-2-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sử Ký tiếp nối mạch lịch sử từ 1 Sử Ký, trong nguyên bản tiếng Hê-bơ-rơ là cuốn...","tags":["christianity"]},{"id":"blog-2026-08-27-tom-luoc-1-su-ky","title":"Tóm lược Kinh Thánh sách thứ 13: 1 Sử Ký","href":"/blog/2026-08-27-tom-luoc-1-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sử Ký (trong nguyên bản tiếng Hê-bơ-rơ nằm chung một cuộn sách với 2 Sử Ký mang tên...","tags":["christianity"]},{"id":"blog-2026-08-26-tom-luoc-2-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 12: 2 Các Vua","href":"/blog/2026-08-26-tom-luoc-2-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 2 Các Vua tiếp nối mạch lịch sử bi tráng của dân tộc Do Thái, bao quát một giai...","tags":["christianity"]},{"id":"blog-2026-08-25-tom-luoc-1-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 11: 1 Các Vua","href":"/blog/2026-08-25-tom-luoc-1-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 1 Các Vua (nguyên thủy trong Kinh Thánh Hê-bơ-rơ nằm chung một cuộn sách với 2 Các Vua mang...","tags":["christianity"]},{"id":"blog-2026-08-24-tom-luoc-2-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 10: 2 Sa-mu-ên","href":"/blog/2026-08-24-tom-luoc-2-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sa-mu-ên tiếp nối trọn vẹn mạch lịch sử từ 1 Sa-mu-ên, tập trung toàn bộ vào triều đại...","tags":["christianity"]},{"id":"blog-2026-08-23-tom-luoc-1-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 9: 1 Sa-mu-ên","href":"/blog/2026-08-23-tom-luoc-1-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sa-mu-ên (cùng với 2 Sa-mu-ên, nguyên thủy trong Kinh Thánh Hê-bơ-rơ là một cuốn sách duy nhất mang...","tags":["christianity"]},{"id":"blog-2026-08-22-tom-luoc-ru-to","title":"Tóm lược Kinh Thánh sách thứ 8: Ru-tơ","href":"/blog/2026-08-22-tom-luoc-ru-to","group":"Blog","icon":"bi-file-text","description":"Sách Ru-tơ là cuốn sách thứ tám trong Kinh Thánh Cựu Ước. Mở đầu bằng cụm từ định vị lịch...","tags":["christianity"]},{"id":"blog-2026-08-21-tom-luoc-cac-quan-xet","title":"Tóm lược Kinh Thánh sách thứ 7: Các Quan Xét","href":"/blog/2026-08-21-tom-luoc-cac-quan-xet","group":"Blog","icon":"bi-file-text","description":"Sách Các Quan Xét (tiếng Hê-bơ-rơ: Shoftim - שֹׁפְטִים, nghĩa là \"Các Đấng Phán Xét\", \"Các Lãnh Tụ\" hay \"Những...","tags":["christianity"]},{"id":"blog-2026-08-20-tom-luoc-gio-sue","title":"Tóm lược Kinh Thánh sách thứ 6: Giô-suê","href":"/blog/2026-08-20-tom-luoc-gio-sue","group":"Blog","icon":"bi-file-text","description":"Sách Giô-suê mở đầu cho phần Sách Lịch Sử trong quy điển Cựu Ước (thuộc nhóm Tiền Tiên Tri trong...","tags":["christianity"]},{"id":"blog-2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","title":"Tóm lược Kinh Thánh sách thứ 5: Phục Truyền Luật Lệ Ký","href":"/blog/2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","group":"Blog","icon":"bi-file-text","description":"Phục Truyền Luật Lệ Ký là sách thứ năm và cũng là cuốn sách khép lại bộ Ngũ Kinh Môi-se...","tags":["christianity"]},{"id":"blog-2026-08-18-tom-luoc-dan-so-ky","title":"Tóm lược Kinh Thánh sách thứ 4: Dân Số Ký","href":"/blog/2026-08-18-tom-luoc-dan-so-ky","group":"Blog","icon":"bi-file-text","description":"Dân Số Ký là sách thứ tư trong Ngũ Kinh Môi-se, tiếp nối ngay sau biến cố lập giao ước...","tags":["christianity"]},{"id":"blog-2026-08-17-tom-luoc-le-vi-ky","title":"Tóm lược Kinh Thánh sách thứ 3: Lê-vi Ký","href":"/blog/2026-08-17-tom-luoc-le-vi-ky","group":"Blog","icon":"bi-file-text","description":"Lê-vi Ký thường bị xem là một trong những sách khó đọc nhất Kinh Thánh vì phần lớn nội dung...","tags":["christianity"]},{"id":"blog-2026-08-16-tom-luoc-xuat-hanh","title":"Tóm lược Kinh Thánh sách thứ 2: Xuất Hành","href":"/blog/2026-08-16-tom-luoc-xuat-hanh","group":"Blog","icon":"bi-file-text","description":"Sách Xuất Hành tiếp nối câu chuyện Sáng Thế Ký: gia đình bảy mươi người của Gia-cốp đến Ai Cập...","tags":["christianity"]},{"id":"blog-2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","title":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi","href":"/blog/2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","group":"Blog","icon":"bi-file-text","description":"Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng...","tags":["automotive","learning"]},{"id":"blog-2026-08-15-tom-luoc-sang-the-ky","title":"Tóm lược Kinh Thánh sách thứ 1: Sáng Thế Ký","href":"/blog/2026-08-15-tom-luoc-sang-the-ky","group":"Blog","icon":"bi-file-text","description":"Sáng Thế ký là một trong 5 sách Ngũ Kinh, nguồn gốc của mọi tôn giáo Abrahamic, là Lời của...","tags":["christianity"]},{"id":"blog-2026-08-14-dumbphobia-16-adas","title":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving","href":"/blog/2026-08-14-dumbphobia-16-adas","group":"Blog","icon":"bi-file-text","description":"Modern vehicles are rapidly evolving from machines controlled entirely by humans into intelligent systems capable of perceiving their surroundings, predicting...","tags":["system"]},{"id":"blog-2026-08-04-dumbphobia-15-disaster-recovery-plan","title":"DumbPhobia#015 Disaster Recovery Plan","href":"/blog/2026-08-04-dumbphobia-15-disaster-recovery-plan","group":"Blog","icon":"bi-file-text","description":"A Disaster Recovery Plan, commonly called a DRP, is a documented technical process for restoring IT systems, applications, infrastructure, and...","tags":["system"]},{"id":"blog-2026-07-09-dumbphobia-14-image-formats","title":"DumbPhobia#014 Image Formats","href":"/blog/2026-07-09-dumbphobia-14-image-formats","group":"Blog","icon":"bi-file-text","description":"Digital images look simple on the screen, but each image format is built from a different scientific idea. Some formats...","tags":["frontend","system"]},{"id":"blog-2026-06-21-bay","title":"Bẫy","href":"/blog/2026-06-21-bay","group":"Blog","icon":"bi-file-text","description":"Có sự khác biệt rõ ràng về nhu cầu, mong muốn, khát vọng và sở thích, mỗi khái niệm trả...","tags":["christianity"]},{"id":"blog-2026-05-24-nguoi-cha-theo-kinh-thanh","title":"Người Cha Theo Kinh Thánh","href":"/blog/2026-05-24-nguoi-cha-theo-kinh-thanh","group":"Blog","icon":"bi-file-text","description":"Ghi chép từ bài giảng Be A Man - Biblical Manhood Explained trong lúc tìm kiếm về Biblical Manhood.","tags":["christianity"]},{"id":"blog-2026-04-13-dumbphobia-13-the-radio-framework","title":"DumbPhobia#013 The RADIO Framework","href":"/blog/2026-04-13-dumbphobia-13-the-radio-framework","group":"Blog","icon":"bi-file-text","description":"---","tags":["frontend","system"]},{"id":"blog-2026-04-10-dumbphobia-12-rbac-and-abac","title":"DumbPhobia#012 RBAC and ABAC","href":"/blog/2026-04-10-dumbphobia-12-rbac-and-abac","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-04-09-dumbphobia-11-acid-in-dbms","title":"DumbPhobia#011 ACID Principles in DBMS","href":"/blog/2026-04-09-dumbphobia-11-acid-in-dbms","group":"Blog","icon":"bi-file-text","description":"Before ACID makes sense, you need to understand what a transaction is.","tags":["system-design"]},{"id":"blog-2026-04-08-dumbphobia-10-cap-theorem","title":"DumbPhobia#010 CAP Theorem","href":"/blog/2026-04-08-dumbphobia-10-cap-theorem","group":"Blog","icon":"bi-file-text","description":"Formally proposed by Eric Brewer in 2000 and later proved by Gilbert and Lynch in 2002, CAP theorem states:","tags":["system-design"]},{"id":"blog-2026-04-07-dumbphobia-9-es6","title":"DumbPhobia#009 ECMAScript 6","href":"/blog/2026-04-07-dumbphobia-9-es6","group":"Blog","icon":"bi-file-text","description":"ES6, officially called ECMAScript 2015, was the largest single update to JavaScript in its history. Released in June 2015, it...","tags":["frontend"]},{"id":"blog-2026-04-06-dumbphobia-8-solid-principles","title":"DumbPhobia#008 SOLID Principles","href":"/blog/2026-04-06-dumbphobia-8-solid-principles","group":"Blog","icon":"bi-file-text","description":"SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert...","tags":["frontend"]},{"id":"blog-2026-04-05-dumbphobia-7-web-rendering-strategies","title":"DumbPhobia#007 Web Rendering Strategies","href":"/blog/2026-04-05-dumbphobia-7-web-rendering-strategies","group":"Blog","icon":"bi-file-text","description":"A rendering strategy defines where and when your HTML is generated. Every web application has to answer:","tags":["frontend","rendering"]},{"id":"blog-2026-04-04-dumbphobia-6-react-hooks","title":"DumbPhobia#006 30 React Hooks","href":"/blog/2026-04-04-dumbphobia-6-react-hooks","group":"Blog","icon":"bi-file-text","description":"|  | Hook | Category |","tags":["react","frontend"]},{"id":"blog-2026-04-03-dumbphobia-5-frontend-system-design-concepts","title":"DumbPhobia#005 14 Essential Frontend System Design Concepts","href":"/blog/2026-04-03-dumbphobia-5-frontend-system-design-concepts","group":"Blog","icon":"bi-file-text","description":"Before anything else, decide how your application renders content. There are five main strategies:","tags":["frontend","system"]},{"id":"blog-2026-04-02-dumbphobia-4-react-core-concepts","title":"DumbPhobia#004 React Core Concepts","href":"/blog/2026-04-02-dumbphobia-4-react-core-concepts","group":"Blog","icon":"bi-file-text","description":"Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs,...","tags":["react","frontend"]},{"id":"blog-2026-04-01-dumbphobia-3-15-frontend-mental-models","title":"DumbPhobia#003 15 Mental Models Every Senior Frontend Engineer Has Mastered","href":"/blog/2026-04-01-dumbphobia-3-15-frontend-mental-models","group":"Blog","icon":"bi-file-text","description":"The critical rendering path describes every step a browser takes to go from raw HTML, CSS, and JavaScript to actual...","tags":["frontend","engineering"]},{"id":"blog-2026-03-23-dumbphobia-2-rbac-and-abac-methods","title":"DumbPhobia#002 RBAC and ABAC methods","href":"/blog/2026-03-23-dumbphobia-2-rbac-and-abac-methods","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-03-09-dumbphobia-1-rest-apis","title":"DumbPhobia#001 REST APIs","href":"/blog/2026-03-09-dumbphobia-1-rest-apis","group":"Blog","icon":"bi-file-text","description":"REST (Representational State Transfer) APIs are widely used for communication between systems such as web applications, mobile apps, and backend...","tags":["programming","fullstack"]},{"id":"blog-2026-02-24-chao-bac-ninh","title":"Chào Bắc Ninh","href":"/blog/2026-02-24-chao-bac-ninh","group":"Blog","icon":"bi-file-text","description":"24-02-2026 ngồi trên chuyến xe cuối cùng, nhìn những món đồ cuối cùng chuyển đi khỏi ngôi nhà thân thương...","tags":["reflection","journey"]},{"id":"blog-2026-02-21-dieu-ran-thu-nam","title":"Điều răn thứ NĂM","href":"/blog/2026-02-21-dieu-ran-thu-nam","group":"Blog","icon":"bi-file-text","description":"1. Vai trò của hiếu kinh trong đời sống xã hội Trung Quốc, THS. NGUYỄN THỊ KIỀU MINH | Nghiên...","tags":["growth","disipleship"]},{"id":"blog-2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","title":"Quan điểm Cơ Đốc về ĐẠO ĐỨC NGHỀ","href":"/blog/2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","group":"Blog","icon":"bi-file-text","description":"Dựa theo Goodheart-Willcox Workplace Expectations, các nhà tuyển dụng hiện đại mong muốn nhân viên đi làm đúng giờ mỗi...","tags":["growth","disipleship"]},{"id":"blog-2026-02-10-toi-loi","title":"Tội lỗi","href":"/blog/2026-02-10-toi-loi","group":"Blog","icon":"bi-file-text","description":"Đã bao giờ bạn nói dối? Đã bao giờ bạn vượt đèn đỏ trong lúc vội vã đến chỗ làm?...","tags":["chritianity","disipleship"]},{"id":"blog-2025-08-31-nha-la-noi-con-tim-huong-ve","title":"Nhà Là Nơi Con Tim Hướng Về","href":"/blog/2025-08-31-nha-la-noi-con-tim-huong-ve","group":"Blog","icon":"bi-file-text","description":"Đây là những dòng thơ xuất hiện trong series Ginny & Georgia giữa lúc Ginny, nữ chính, đang đối diện...","tags":["life","reflection"]},{"id":"blog-2025-05-01-xung-dang-ben-em","title":"Xứng đáng bên em","href":"/blog/2025-05-01-xung-dang-ben-em","group":"Blog","icon":"bi-file-text","description":"\"Nếu số phận đã định tình yêu chúng ta không sẽ có kết quả, vậy tất cả những điều đang...","tags":["life","reflection"]},{"id":"blog-2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","title":"Cầu nguyện từ các sách thư tín của Phao-lô","href":"/blog/2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","group":"Blog","icon":"bi-file-text","description":"Con người đầy tội lỗi và bị chia cắt khỏi sự sống, sự thật - Đức Chúa TrờiVì tình yêu...","tags":["christianity","discipleship"]},{"id":"blog-2025-02-04-Tet-tuoi-23","title":"Tết tuổi 23","href":"/blog/2025-02-04-Tet-tuoi-23","group":"Blog","icon":"bi-file-text","description":"Xuân 2025 thật là xuân đáng nhớ, nó bắt đầu với cảm giác chẳng màng đến về nhà vì nỗi...","tags":["reflection","growth"]},{"id":"blog-2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","title":"Hun đúc, nuôi dưỡng chí khí độc lập ra sao?","href":"/blog/2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","group":"Blog","icon":"bi-file-text","description":"Phần Ba trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","title":"Câu Chuyện Người Cha Và Hai Con Trai - Người Em","href":"/blog/2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ dụ ngôn \"Đứa con hoang đàng\" mà Chúa Giê-xu đã dạy cho các môn đệ,...","tags":["christianity","devotional"]},{"id":"blog-2024-11-07-ki-luat-thuoc-linh-phan-hai","title":"Kỷ Luật Thuộc Linh (phần 2)","href":"/blog/2024-11-07-ki-luat-thuoc-linh-phan-hai","group":"Blog","icon":"bi-file-text","description":"Như Kinh Thánh cho chúng ta biết, Chúa Giê-xu không tổ chức bất kỳ hội thảo cầu nguyện nào, không...","tags":["christianity","discipleship"]},{"id":"blog-2024-11-02-ki-luat-thuoc-linh-phan-mot","title":"Kỷ Luật Thuộc Linh (phần 1)","href":"/blog/2024-11-02-ki-luat-thuoc-linh-phan-mot","group":"Blog","icon":"bi-file-text","description":"Khi nhắc đến từ \"học\" với một số người, sẽ dễ thấy họ rùng mình khi nhớ lại những ngày...","tags":["christianity","discipleship"]},{"id":"blog-2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","title":"Người chịu thiệt thòi nhất là những kẻ vô học","href":"/blog/2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","group":"Blog","icon":"bi-file-text","description":"Phần Hai trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","title":"Trời không tạo ra người đứng trên người","href":"/blog/2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","group":"Blog","icon":"bi-file-text","description":"Phần Một trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-08-28-phuoc","title":"Phước","href":"/blog/2024-08-28-phuoc","group":"Blog","icon":"bi-file-text","description":"Khái niệm \"Phước\" vượt qua ranh giới văn hóa, mang nhiều ý nghĩa khác nhau trong các xã hội đa...","tags":["devotional","discipleship"]},{"id":"blog-2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","title":"Con người và thẩm mỹ","href":"/blog/2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","group":"Blog","icon":"bi-file-text","description":"- Zangwill, Nick, \"Aesthetic Judgment\", The Stanford Encyclopedia of Philosophy (Summer 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.),...","tags":["learning"]},{"id":"blog-2024-08-15-tinh-yeu-la-gi","title":"Tình yêu là gì?","href":"/blog/2024-08-15-tinh-yeu-la-gi","group":"Blog","icon":"bi-file-text","description":"Tình yêu, từ ngàn đời nay, đã trở thành nguồn cảm hứng vô tận cho văn chương, nghệ thuật và...","tags":["learning","devotional"]},{"id":"blog-2024-08-10-su-song-cai-chet-va-khon-ngoan","title":"Sự sống, Cái chết và Khôn ngoan","href":"/blog/2024-08-10-su-song-cai-chet-va-khon-ngoan","group":"Blog","icon":"bi-file-text","description":"Danh thơm tiếng tốt gắn liền với ngày chết, vì biết rằng con người là không toàn hảo, cuộc đời...","tags":["christianity","devotional"]},{"id":"blog-2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","title":"Làm thế nào để làm chủ THÓI QUEN?","href":"/blog/2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ sách \"Sức mạnh của thói quen\" của tác giả Charles Duhigg.","tags":["learning","growth"]},{"id":"blog-2023-11-27-dich-95-luan-de-cua-martin-luther","title":"Dịch 95 luận đề của Martin Luther (1517)","href":"/blog/2023-11-27-dich-95-luan-de-cua-martin-luther","group":"Blog","icon":"bi-file-text","description":"1. Đức Chúa và Thầy Giê-xu Christ của chúng ta, khi Ngài nói Poenitentiam agite [\"Ăn năn\"], ý muốn rằng...","tags":["chritianity"]},{"id":"blog-2023-11-14-xep-bac-cap-bac","title":"Xếp bậc cấp bậc","href":"/blog/2023-11-14-xep-bac-cap-bac","group":"Blog","icon":"bi-file-text","description":"Hệ thống cấp bậc là một khái niệm bắt nguồn từ văn hóa trò chơi điện tử trong đó các...","tags":["forfun"]},{"id":"blog-2023-10-30-vi-sao-tin-chua","title":"Vì sao tin Chúa?","href":"/blog/2023-10-30-vi-sao-tin-chua","group":"Blog","icon":"bi-file-text","description":"Làm thế nào tôi biết được Chúa tồn tại? Tôi không thể nhìn, nghe, đụng, ngửi và nếm Chúa; tôi...","tags":["testimony","faith"]},{"id":"proj-anchi","title":"Anchi Tracker","href":"/portfolio/anchi","group":"Projects","icon":"bi-briefcase","description":"A private personal finance web application featuring RBAC, audit timelines, budget templates, and dynamic financial health dashboards.","tags":["Next.js","NestJS","PostgreSQL","TypeORM","Tailwind CSS","Zod"]},{"id":"proj-anhoc","title":"Anhoc Gamify","href":"/portfolio/anhoc","group":"Projects","icon":"bi-briefcase","description":"An AI-augmented math learning application for students, featuring timed auto-graded tests, gamified XP shop, and Gemini AI Chatbot.","tags":["Next.js","Express","FastAPI","Google Gemini","Redis","BullMQ","PostgreSQL"]},{"id":"proj-bit-heroes","title":"Familiar Fusion Atlas","href":"/portfolio/bit-heroes","group":"Projects","icon":"bi-briefcase","description":"A static fusion tracking and loadout database for the game Bit Heroes, synced with Fandom snapshots.","tags":["Next.js","React","Static Site Export","Node.js parser","GitHub Pages"]},{"id":"proj-blueoc-timesheet","title":"BlueOC Timesheet","href":"/portfolio/blueoc-timesheet","group":"Projects","icon":"bi-briefcase","description":"An internal full-stack employee timesheet and HR portal solving automated check-ins and multi-level leave approval flows.","tags":["React 18","Express 4","PostgreSQL","Azure AD SSO","AWS S3","Vite"]},{"id":"proj-blueoc-website","title":"BlueOC Website","href":"/portfolio/blueoc-website","group":"Projects","icon":"bi-briefcase","description":"The primary multilingual landing website for BlueOC Technology, featuring localized routing, solution grids, case studies, and Strapi CMS.","tags":["Next.js","React","Tailwind CSS","Strapi CMS","TypeScript","EmailJS"]},{"id":"proj-httlnc","title":"HTNC Platform","href":"/portfolio/httlnc","group":"Projects","icon":"bi-briefcase","description":"A monorepo platform designed for learning, event management, and fellowship within Christian church networks.","tags":["Next.js","NestJS","PostgreSQL","Redis","monorepo (pnpm)"]},{"id":"proj-pss","title":"Aurora PSS Analytics","href":"/portfolio/pss","group":"Projects","icon":"bi-briefcase","description":"A React analytics and ship-building exploration platform for the MMO game Pixel Starships.","tags":["React","Vite","Tailwind CSS","Local Storage","API integration"]},{"id":"proj-song-collections","title":"Song Collections","href":"/portfolio/song-collections","group":"Projects","icon":"bi-briefcase","description":"A real-time search and projection web application for Christian hymns, optimized for desktop and mobile devices.","tags":["React","Create React App","LocalStorage","Excel integration"]},{"id":"proj-yahsaka","title":"Yahsaka Ecosystem","href":"/portfolio/yahsaka","group":"Projects","icon":"bi-briefcase","description":"A multi-platform employee time tracking and workplace management ecosystem supporting multi-organization configurations and GPS spatial-data check-ins.","tags":["Laravel 8","Flutter","React 19","Stripe","PostgreSQL","Riverpod"]}]}],"$L7"]}]}]]}]]}],{"children":["$L8",{"children":["$L9",{"children":["$La",{"children":["$Lb",{},null,false,false]},null,false,false]},null,false,false]},null,false,false]},null,false,false],"$Lc",false]],"m":"$undefined","G":["$d",[]],"S":true}
+e:I[3569,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+f:I[92206,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+10:I[73183,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+11:I[21666,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+13:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"MetadataBoundary"]
+7:["$","$Le",null,{}]
+8:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2c371ea474e7e952.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"className":"app-layout","children":[["$","$Lf",null,{}],["$","$L10",null,{}],["$","main",null,{"className":"main-content","children":[["$","$L11",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]]}]
+9:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+b:["$","$1","c",{"children":["$L12",[["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}]
+c:["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":"$L19"}]}]}],null]}]
+1a:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1b:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1c:T7278,
+> SOLID is not just an OOP concept for backend Java developers. Every principle maps directly to how you design React components, custom hooks, and frontend architecture — and mastering them is what makes code maintainable at scale.
+
+## What is SOLID?
+
+SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert C. Martin, they were originally described in object-oriented terms — but their intent applies universally to any modular system, including modern frontend development.
+
+| Letter | Principle | Core idea |
+|---|---|---|
+| **S** | Single Responsibility Principle | A module should have one reason to change |
+| **O** | Open/Closed Principle | Open for extension, closed for modification |
+| **L** | Liskov Substitution Principle | Subtypes must be substitutable for their base types |
+| **I** | Interface Segregation Principle | No module should depend on interfaces it doesn't use |
+| **D** | Dependency Inversion Principle | Depend on abstractions, not concretions |
+
+Each principle solves a specific class of design problem. Together, they push you toward components and modules that are small, focused, composable, and independently testable.
+
+---
+
+## S — Single Responsibility Principle
+
+### The principle
+
+> A module, class, or component should have **one — and only one — reason to change**.
+
+If a component does too many things, any change to one concern risks breaking another. The goal is not to limit size but to limit *reasons to change*.
+
+### The violation
+
+```tsx
+// ❌ This component does everything:
+// - Fetches data
+// - Formats data
+// - Handles errors
+// - Manages pagination
+// - Renders the UI
+// - Handles user interaction
+// → Multiple reasons to change
+
+function UserList() {
+  const [users, setUsers]     = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError]     = useState(null);
+  const [page, setPage]       = useState(1);
+
+  useEffect(() => {
+    setLoading(true);
+    fetch(`/api/users?page=${page}`)
+      .then(res => {
+        if (!res.ok) throw new Error('Failed to fetch');
+        return res.json();
+      })
+      .then(data => {
+        setUsers(data.users.map(u => ({
+          ...u,
+          fullName: `${u.firstName} ${u.lastName}`,
+          joinedAt: new Date(u.createdAt).toLocaleDateString(),
+        })));
+        setLoading(false);
+      })
+      .catch(err => {
+        setError(err.message);
+        setLoading(false);
+      });
+  }, [page]);
+
+  if (loading) return <div>Loading...</div>;
+  if (error)   return <div>Error: {error}</div>;
+
+  return (
+    <div>
+      {users.map(user => (
+        <div key={user.id}>
+          <img src={user.avatar} alt={user.fullName} />
+          <h3>{user.fullName}</h3>
+          <p>Joined: {user.joinedAt}</p>
+        </div>
+      ))}
+      <button onClick={() => setPage(p => p - 1)} disabled={page === 1}>Prev</button>
+      <button onClick={() => setPage(p => p + 1)}>Next</button>
+    </div>
+  );
+}
+```
+
+This component has at least five reasons to change: the API changes, the formatting logic changes, the error handling changes, the pagination behavior changes, or the UI design changes.
+
+### The fix
+
+Split by responsibility:
+
+```tsx
+// 1. Data fetching — one reason to change: API changes
+function useUsers(page: number) {
+  return useQuery({
+    queryKey: ['users', page],
+    queryFn: () => fetch(`/api/users?page=${page}`).then(r => r.json()),
+  });
+}
+
+// 2. Data formatting — one reason to change: display format changes
+function formatUser(user: RawUser): DisplayUser {
+  return {
+    ...user,
+    fullName: `${user.firstName} ${user.lastName}`,
+    joinedAt: new Date(user.createdAt).toLocaleDateString(),
+  };
+}
+
+// 3. Pagination logic — one reason to change: pagination behavior changes
+function usePagination(initialPage = 1) {
+  const [page, setPage] = useState(initialPage);
+  return {
+    page,
+    nextPage: () => setPage(p => p + 1),
+    prevPage: () => setPage(p => p - 1),
+    canGoBack: page > 1,
+  };
+}
+
+// 4. Single user display — one reason to change: user card UI changes
+function UserCard({ user }: { user: DisplayUser }) {
+  return (
+    <div className="user-card">
+      <img src={user.avatar} alt={user.fullName} />
+      <h3>{user.fullName}</h3>
+      <p>Joined: {user.joinedAt}</p>
+    </div>
+  );
+}
+
+// 5. Orchestration — one reason to change: how the pieces connect
+function UserList() {
+  const { page, nextPage, prevPage, canGoBack } = usePagination();
+  const { data, isLoading, isError } = useUsers(page);
+
+  if (isLoading) return <LoadingState />;
+  if (isError)   return <ErrorState />;
+
+  const users = data.users.map(formatUser);
+
+  return (
+    <div>
+      {users.map(user => <UserCard key={user.id} user={user} />)}
+      <Pagination onNext={nextPage} onPrev={prevPage} canGoBack={canGoBack} />
+    </div>
+  );
+}
+```
+
+Now each piece has exactly one reason to change — and can be tested in complete isolation.
+
+### Use cases
+
+- Separating data fetching logic into custom hooks
+- Extracting formatting and transformation utilities
+- Keeping UI components purely presentational
+- Isolating side effects from rendering logic
+
+### Pros
+
+- Each unit is independently testable
+- Changes are isolated — modifying one concern doesn't risk breaking others
+- Code is easier to navigate — you know exactly where to look for each concern
+
+### Cons
+
+- More files and more indirection
+- Can feel like over-engineering for truly simple components
+- Requires discipline to know where to draw the boundary
+
+---
+
+## O — Open/Closed Principle
+
+### The principle
+
+> Software entities should be **open for extension but closed for modification**.
+
+You should be able to add new behavior without changing existing, working code. In frontend terms: extend through composition and configuration, not by editing internals.
+
+### The violation
+
+```tsx
+// ❌ Every new button variant requires modifying this component
+function Button({ variant, children }) {
+  if (variant === 'primary') {
+    return <button className="bg-blue-500 text-white px-4 py-2">{children}</button>;
+  }
+  if (variant === 'secondary') {
+    return <button className="bg-gray-200 text-gray-800 px-4 py-2">{children}</button>;
+  }
+  if (variant === 'danger') {
+    return <button className="bg-red-500 text-white px-4 py-2">{children}</button>;
+  }
+  // Adding "success", "ghost", "outline" all require editing this file
+  return <button>{children}</button>;
+}
+```
+
+Every new variant requires opening this file, adding another `if` branch, and risking a regression.
+
+### The fix
+
+```tsx
+// ✅ New variants extend the config — the component itself never changes
+
+const BUTTON_VARIANTS = {
+  primary:   'bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600',
+  secondary: 'bg-gray-200 text-gray-800 px-4 py-2 rounded hover:bg-gray-300',
+  danger:    'bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600',
+  success:   'bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600',
+  ghost:     'bg-transparent border border-gray-300 px-4 py-2 rounded hover:bg-gray-50',
+} as const;
+
+type ButtonVariant = keyof typeof BUTTON_VARIANTS;
+
+interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: ButtonVariant;
+}
+
+// This component never needs to change when new variants are added
+function Button({ variant = 'primary', className = '', children, ...props }: ButtonProps) {
+  return (
+    <button
+      className={`${BUTTON_VARIANTS[variant]} ${className}`}
+      {...props}
+    >
+      {children}
+    </button>
+  );
+}
+
+// Adding a new variant = adding one line to BUTTON_VARIANTS
+// No component code changes needed
+```
+
+### OCP through composition
+
+OCP is also expressed through the **component composition pattern** — instead of building every variation into a component, accept children and render props:
+
+```tsx
+// ❌ Closed: every layout variation requires editing the component
+function Card({ showHeader, showFooter, title, content, actions }) {
+  return (
+    <div className="card">
+      {showHeader && <div className="card-header">{title}</div>}
+      <div className="card-body">{content}</div>
+      {showFooter && <div className="card-footer">{actions}</div>}
+    </div>
+  );
+}
+
+// ✅ Open: any content can be composed in without touching the Card component
+function Card({ header, children, footer }) {
+  return (
+    <div className="card">
+      {header && <div className="card-header">{header}</div>}
+      <div className="card-body">{children}</div>
+      {footer && <div className="card-footer">{footer}</div>}
+    </div>
+  );
+}
+
+// Usage — fully extensible, Card never changes
+<Card
+  header={<h2>User Profile</h2>}
+  footer={<Button>Save Changes</Button>}
+>
+  <ProfileForm user={user} />
+</Card>
+```
+
+### Use cases
+
+- Design system components (buttons, inputs, cards, modals)
+- Layout wrappers that accept arbitrary content via `children`
+- Feature flags as configuration, not conditionals
+- Plugin or middleware systems
+
+### Pros
+
+- Existing, tested code stays untouched when extending
+- New variants/behaviors don't risk breaking existing ones
+- Encourages thinking in configurations and compositions
+
+### Cons
+
+- Requires anticipating extension points up front
+- Over-abstraction risk — not everything needs to be open
+- Configuration-driven components can become hard to trace
+
+---
+
+## L — Liskov Substitution Principle
+
+### The principle
+
+> Objects of a subtype should be **substitutable** for objects of their base type **without altering the correctness** of the program.
+
+In React terms: if a component accepts a prop type or extends another component, it must honor the full contract of that base type. A consumer should be able to swap in a substituted variant without changing any of their own code.
+
+### The violation
+
+```tsx
+// Base component — a standard anchor element
+function Link({ href, children, onClick }) {
+  return <a href={href} onClick={onClick}>{children}</a>;
+}
+
+// ❌ Subtype that silently breaks the contract
+// This looks like a Link but doesn't navigate — it violates the substitution principle
+function ExternalLink({ href, children }) {
+  // Silently ignores onClick — breaks the base contract
+  // Always opens in new tab — changes expected navigation behavior
+  return (
+    <a href={href} target="_blank">
+      {children}
+    </a>
+  );
+}
+
+// Consumer code breaks when ExternalLink is substituted for Link
+function Nav() {
+  return (
+    <Link href="/about" onClick={() => trackNavigation('about')}>
+      About
+    </Link>
+    // Swapping to ExternalLink silently drops the onClick tracking
+  );
+}
+```
+
+### The fix
+
+```tsx
+// ✅ ExternalLink honors the full Link contract, then extends it
+interface LinkProps {
+  href: string;
+  children: React.ReactNode;
+  onClick?: (e: React.MouseEvent) => void;
+}
+
+function Link({ href, children, onClick }: LinkProps) {
+  return <a href={href} onClick={onClick}>{children}</a>;
+}
+
+// ExternalLink extends Link without breaking the contract
+function ExternalLink({ href, children, onClick }: LinkProps) {
+  const handleClick = (e: React.MouseEvent) => {
+    onClick?.(e);         // honor the base contract — call onClick if provided
+  };
+
+  return (
+    <a
+      href={href}
+      onClick={handleClick}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      {children}
+      <ExternalIcon aria-label="opens in new tab" />
+    </a>
+  );
+}
+
+// Now ExternalLink is a true substitute for Link — no behavior is silently dropped
+```
+
+### LSP and HTML element contracts
+
+A common LSP violation in React is wrapping an HTML element but not spreading its native props — breaking the implicit contract of that element:
+
+```tsx
+// ❌ Violates LSP — consumers expect standard button behavior
+// but cannot use disabled, type, aria attributes, etc.
+function IconButton({ icon, onClick }) {
+  return (
+    <button onClick={onClick}>
+      <Icon name={icon} />
+    </button>
+  );
+}
+
+// ✅ Honors the full button contract via prop spreading
+function IconButton({
+  icon,
+  children,
+  ...props  // spreads all standard button attributes — disabled, type, aria-*, etc.
+}: React.ButtonHTMLAttributes<HTMLButtonElement> & { icon: string }) {
+  return (
+    <button {...props}>
+      <Icon name={icon} />
+      {children}
+    </button>
+  );
+}
+
+// Now all standard button behavior is preserved
+<IconButton icon="trash" onClick={handleDelete} disabled={isDeleting} aria-label="Delete post" />
+```
+
+### Use cases
+
+- Design system component hierarchies (Button → IconButton → LoadingButton)
+- Custom input wrappers that must preserve native input behavior
+- Any component that extends or wraps another — honor the full props contract
+- Higher-order components and render props
+
+### Pros
+
+- Components are truly interchangeable — swap without surprises
+- Consumers don't need to know which specific variant they're using
+- Prevents silent behavior loss when composing components
+
+### Cons
+
+- Requires discipline when wrapping native elements
+- Type contracts need to be explicit — easy to miss in untyped JavaScript
+- Inheritance chains can become complex if not managed carefully
+
+---
+
+## I — Interface Segregation Principle
+
+### The principle
+
+> No module should be **forced to depend on interfaces it does not use**.
+
+In React terms: don't pass props a component doesn't need. Fat prop interfaces create unnecessary coupling — changes to unused props can still force a component to re-render or be rewritten.
+
+### The violation
+
+```tsx
+// ❌ One monolithic user object passed everywhere
+interface User {
+  id: string;
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone: string;
+  avatarUrl: string;
+  bio: string;
+  role: string;
+  billingAddress: Address;
+  paymentMethods: PaymentMethod[];
+  subscriptionTier: string;
+  lastLoginAt: string;
+  createdAt: string;
+  preferences: UserPreferences;
+}
+
+// This component only needs id and avatarUrl — but depends on the entire User type
+function UserAvatar({ user }: { user: User }) {
+  return <img src={user.avatarUrl} alt={user.firstName} />;
+}
+
+// This component only needs firstName, lastName, role — but depends on the entire User type
+function UserNameTag({ user }: { user: User }) {
+  return <div>{user.firstName} {user.lastName} — {user.role}</div>;
+}
+
+// Now any change to User (e.g., adding a new billing field) forces review
+// of every component that accepts User — even those that don't use it
+```
+
+### The fix
+
+```tsx
+// ✅ Each component declares only the props it actually needs
+
+// Segregated interfaces — each component defines its own minimal contract
+interface AvatarProps {
+  avatarUrl: string;
+  firstName: string; // for alt text only
+}
+
+interface NameTagProps {
+  firstName: string;
+  lastName: string;
+  role: string;
+}
+
+interface BillingCardProps {
+  billingAddress: Address;
+  paymentMethods: PaymentMethod[];
+}
+
+function UserAvatar({ avatarUrl, firstName }: AvatarProps) {
+  return <img src={avatarUrl} alt={firstName} />;
+}
+
+function UserNameTag({ firstName, lastName, role }: NameTagProps) {
+  return <div>{firstName} {lastName} — {role}</div>;
+}
+
+// Composition — parent extracts and passes only what each child needs
+function UserProfile({ user }: { user: User }) {
+  return (
+    <div>
+      <UserAvatar avatarUrl={user.avatarUrl} firstName={user.firstName} />
+      <UserNameTag
+        firstName={user.firstName}
+        lastName={user.lastName}
+        role={user.role}
+      />
+    </div>
+  );
+}
+```
+
+### ISP and prop spreading caution
+
+Prop spreading seems like a way to avoid ISP violations but can actually make them worse:
+
+```tsx
+// ❌ Spreading the whole user object hides what the component actually needs
+function UserCard({ ...user }) {
+  return <div>{user.firstName}</div>; // what else is in here? Nobody knows.
+}
+
+// ✅ Be explicit — document the contract
+function UserCard({ firstName, role, avatarUrl }: Pick<User, 'firstName' | 'role' | 'avatarUrl'>) {
+  return (
+    <div>
+      <img src={avatarUrl} alt={firstName} />
+      <p>{firstName} — {role}</p>
+    </div>
+  );
+}
+```
+
+### ISP applied to custom hooks
+
+The same principle applies to hooks — don't return a fat object when the consumer only needs part of it:
+
+```tsx
+// ❌ Fat hook return — consumers are coupled to the entire interface
+function useUser() {
+  return { user, updateUser, deleteUser, resetPassword, uploadAvatar, ...rest };
+}
+
+// ✅ Segregated hooks — consumers depend only on what they use
+function useUserProfile() { return { user, updateUser }; }
+function useUserSecurity() { return { resetPassword }; }
+function useUserAvatar()   { return { uploadAvatar }; }
+```
+
+### Use cases
+
+- Design system components with clearly scoped prop interfaces
+- Custom hooks that return only what their caller needs
+- API response types — don't pass the full response where a subset is sufficient
+- Context — split one large context into multiple focused contexts
+
+### Pros
+
+- Components are easier to test — minimal, predictable inputs
+- Re-renders are minimized — components only update when their specific props change
+- Interfaces are self-documenting — the props list tells you exactly what the component needs
+- Changes to unrelated fields don't propagate unnecessarily
+
+### Cons
+
+- More prop-passing boilerplate at composition layer
+- Requires designing interfaces up front rather than just passing objects
+- Can lead to prop drilling if not managed with context or state management
+
+---
+
+## D — Dependency Inversion Principle
+
+### The principle
+
+> High-level modules should not depend on low-level modules. **Both should depend on abstractions**. Abstractions should not depend on details — details should depend on abstractions.
+
+In React terms: components should depend on **interfaces** (prop contracts, hook signatures), not on **concrete implementations** (specific API clients, specific state libraries, specific services). This makes components portable, testable, and swappable.
+
+### The violation
+
+```tsx
+// ❌ Component is tightly coupled to a specific implementation
+// Fetching, authentication, and analytics are all hardcoded
+
+import { supabase } from '@/lib/supabase';
+import { mixpanel } from '@/lib/mixpanel';
+
+function LoginForm() {
+  const [email, setEmail]       = useState('');
+  const [password, setPassword] = useState('');
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+
+    // Hardcoded to Supabase — cannot test without a real Supabase instance
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
+
+    if (error) {
+      console.error(error);
+      return;
+    }
+
+    // Hardcoded to Mixpanel — cannot test without Mixpanel
+    mixpanel.track('user_logged_in', { email });
+
+    navigate('/dashboard');
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <input value={email} onChange={e => setEmail(e.target.value)} type="email" />
+      <input value={password} onChange={e => setPassword(e.target.value)} type="password" />
+      <button type="submit">Login</button>
+    </form>
+  );
+}
+```
+
+To test this component, you need a real Supabase connection and a real Mixpanel instance. Swapping Supabase for Firebase means editing the component directly.
+
+### The fix
+
+```tsx
+// ✅ Component depends on abstractions — not on concrete services
+
+// Define the abstraction (the interface)
+interface AuthService {
+  login: (email: string, password: string) => Promise<{ error?: string }>;
+}
+
+interface AnalyticsService {
+  track: (event: string, properties?: Record<string, unknown>) => void;
+}
+
+// Component depends on the abstractions — not on Supabase or Mixpanel
+interface LoginFormProps {
+  authService: AuthService;
+  analyticsService: AnalyticsService;
+  onSuccess: () => void;
+}
+
+function LoginForm({ authService, analyticsService, onSuccess }: LoginFormProps) {
+  const [email, setEmail]       = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError]       = useState('');
+
+  async function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+
+    const result = await authService.login(email, password);
+
+    if (result.error) {
+      setError(result.error);
+      return;
+    }
+
+    analyticsService.track('user_logged_in', { email });
+    onSuccess();
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      {error && <p className="text-red-500">{error}</p>}
+      <input value={email} onChange={e => setEmail(e.target.value)} type="email" />
+      <input value={password} onChange={e => setPassword(e.target.value)} type="password" />
+      <button type="submit">Login</button>
+    </form>
+  );
+}
+
+// Concrete implementations — depend on the abstraction, not the other way around
+const supabaseAuthService: AuthService = {
+  login: async (email, password) => {
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
+    return { error: error?.message };
+  },
+};
+
+const mixpanelAnalyticsService: AnalyticsService = {
+  track: (event, properties) => mixpanel.track(event, properties),
+};
+
+// In production
+<LoginForm
+  authService={supabaseAuthService}
+  analyticsService={mixpanelAnalyticsService}
+  onSuccess={() => navigate('/dashboard')}
+/>
+
+// In tests — inject a mock — no real services needed
+const mockAuth: AuthService = {
+  login: jest.fn().mockResolvedValue({}),
+};
+const mockAnalytics: AnalyticsService = {
+  track: jest.fn(),
+};
+
+render(<LoginForm authService={mockAuth} analyticsService={mockAnalytics} onSuccess={onSuccess} />);
+```
+
+### DIP via custom hooks
+
+Abstract the implementation behind a hook interface — swap the implementation without touching the component:
+
+```tsx
+// Abstraction — the hook contract
+interface UseAuthReturn {
+  login: (email: string, password: string) => Promise<void>;
+  logout: () => Promise<void>;
+  user: User | null;
+  isLoading: boolean;
+}
+
+// Concrete implementation — Supabase
+function useSupabaseAuth(): UseAuthReturn { /* ... */ }
+
+// Concrete implementation — Firebase
+function useFirebaseAuth(): UseAuthReturn { /* ... */ }
+
+// Component depends only on the hook interface
+function Header() {
+  const { user, logout } = useAuth(); // swap implementation without touching Header
+  return (
+    <header>
+      {user ? <button onClick={logout}>Logout</button> : <Link to="/login">Login</Link>}
+    </header>
+  );
+}
+```
+
+### DIP via Context
+
+Context is one of the cleanest ways to apply DIP in React — inject the implementation at the top of the tree:
+
+```tsx
+// Define the abstraction
+const AuthContext = createContext<AuthService | null>(null);
+
+function useAuthService() {
+  const service = useContext(AuthContext);
+  if (!service) throw new Error('AuthService not provided');
+  return service;
+}
+
+// Inject the concrete implementation at the app root — swap here, nowhere else
+function App() {
+  return (
+    <AuthContext.Provider value={supabaseAuthService}>
+      <Router>
+        <Routes>...</Routes>
+      </Router>
+    </AuthContext.Provider>
+  );
+}
+
+// In tests — inject a mock at the context level
+render(
+  <AuthContext.Provider value={mockAuthService}>
+    <LoginForm />
+  </AuthContext.Provider>
+);
+```
+
+### Use cases
+
+- Abstracting third-party services (auth, analytics, payments, logging)
+- Making components testable without real API connections
+- Building design systems that work across multiple data-fetching strategies
+- Feature flags as injected services
+- Swappable state management implementations
+
+### Pros
+
+- Components become fully testable in isolation — inject mocks
+- Implementations are swappable — replace Supabase with Firebase without touching UI code
+- Business logic is decoupled from infrastructure
+- Teams can develop UI and backend in parallel against agreed interfaces
+
+### Cons
+
+- More upfront abstraction design required
+- Prop injection can become verbose — Context or a DI container helps
+- Can feel over-engineered for small applications where the implementation will never change
+
+---
+
+## All Five Principles Together
+
+A well-designed component naturally satisfies all five:
+
+```tsx
+// A component that follows all SOLID principles:
+
+// S — Single Responsibility
+//     Only renders a user card. Data fetching is in useUser(). Formatting is in formatUser().
+
+// O — Open/Closed
+//     New action buttons extend via the `actions` prop — the card itself never changes.
+
+// L — Liskov Substitution
+//     Spreads all div props — fully substitutable for any standard div consumer.
+
+// I — Interface Segregation
+//     Accepts only the fields it actually uses — not the full User object.
+
+// D — Dependency Inversion
+//     Receives onFollow as an injected callback — not coupled to any specific follow service.
+
+interface UserCardProps extends React.HTMLAttributes<HTMLDivElement> {
+  firstName: string;   // I — only what's needed
+  lastName: string;
+  role: string;
+  avatarUrl: string;
+  actions?: React.ReactNode;         // O — open for extension
+  onFollow?: () => void;             // D — injected behavior, not hardcoded
+}
+
+function UserCard({
+  firstName,
+  lastName,
+  role,
+  avatarUrl,
+  actions,
+  onFollow,
+  ...divProps    // L — honors the full div contract
+}: UserCardProps) {
+  return (
+    <div {...divProps}>
+      <img src={avatarUrl} alt={`${firstName} ${lastName}`} />
+      <h3>{firstName} {lastName}</h3>
+      <p>{role}</p>
+      {onFollow && <button onClick={onFollow}>Follow</button>}
+      {actions && <div className="actions">{actions}</div>}
+    </div>
+  );
+}
+```
+
+---
+
+## SOLID Violations Cheat Sheet
+
+| Symptom | Likely violation |
+|---|---|
+| Component does fetching, formatting, and rendering | **S** — Single Responsibility |
+| Adding a feature requires editing an existing component | **O** — Open/Closed |
+| Swapping a component variant breaks behavior silently | **L** — Liskov Substitution |
+| Component receives a huge object but uses two fields | **I** — Interface Segregation |
+| Component imports `supabase`, `axios`, or `mixpanel` directly | **D** — Dependency Inversion |
+| Can't test a component without a real API connection | **D** — Dependency Inversion |
+| Changing one prop type forces changes across many components | **I** — Interface Segregation |
+| Every new variant adds an `if` branch inside the component | **O** — Open/Closed |
+
+---
+
+## Quick Reference Card
+
+```
+S — Single Responsibility
+  ├─ Rule:    One reason to change per module
+  ├─ Pattern: Separate hooks (fetching), utils (formatting), components (rendering)
+  ├─ Signal:  "This component also handles X" → extract X
+  └─ Test:    Can you test each concern in isolation?
+
+O — Open/Closed
+  ├─ Rule:    Extend via configuration and composition, not modification
+  ├─ Pattern: Variant maps, children props, render props, slots
+  ├─ Signal:  "I need to add an if-branch for a new variant" → externalize the config
+  └─ Test:    Can you add a new variant without touching the component file?
+
+L — Liskov Substitution
+  ├─ Rule:    Subtypes must honor the full contract of their base type
+  ├─ Pattern: Spread native element props (...props), forward refs, honor all callbacks
+  ├─ Signal:  "This variant silently ignores onClick / disabled / aria-*" → violation
+  └─ Test:    Can you swap this variant in without any consumer code changing?
+
+I — Interface Segregation
+  ├─ Rule:    Components depend only on props they actually use
+  ├─ Pattern: Destructure specific fields, use Pick<T>, split fat hooks
+  ├─ Signal:  "This component takes the whole User object but uses two fields" → trim it
+  └─ Test:    Does the prop interface read like a description of what the component does?
+
+D — Dependency Inversion
+  ├─ Rule:    Depend on abstractions (interfaces, hooks) not concretions (Supabase, Axios)
+  ├─ Pattern: Inject services via props or Context, define hook interfaces
+  ├─ Signal:  "I have to mock Supabase to test this button" → invert the dependency
+  └─ Test:    Can you test this component with pure mock objects and no network?
+```
+
+---
+
+> SOLID principles are not rules to follow mechanically — they're lenses for identifying design problems. When a codebase becomes painful to change, one of these five principles is almost always being violated somewhere. Learn to recognize the symptoms, and you'll know exactly where to start refactoring.
+12:["$","main",null,{"className":"post-layout","children":[["$","$L1a",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L1b",null,{"title":"DumbPhobia#008 SOLID Principles","date":"$D2026-04-06T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$1c"}],"$L1d","$L1e"]}],"$L1f"]}]
+20:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+8a:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+8b:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+21:T5e0,// ❌ This component does everything:
+// - Fetches data
+// - Formats data
+// - Handles errors
+// - Manages pagination
+// - Renders the UI
+// - Handles user interaction
+// → Multiple reasons to change
+
+function UserList() {
+  const [users, setUsers]     = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError]     = useState(null);
+  const [page, setPage]       = useState(1);
+
+  useEffect(() => {
+    setLoading(true);
+    fetch(`/api/users?page=${page}`)
+      .then(res => {
+        if (!res.ok) throw new Error('Failed to fetch');
+        return res.json();
+      })
+      .then(data => {
+        setUsers(data.users.map(u => ({
+          ...u,
+          fullName: `${u.firstName} ${u.lastName}`,
+          joinedAt: new Date(u.createdAt).toLocaleDateString(),
+        })));
+        setLoading(false);
+      })
+      .catch(err => {
+        setError(err.message);
+        setLoading(false);
+      });
+  }, [page]);
+
+  if (loading) return <div>Loading...</div>;
+  if (error)   return <div>Error: {error}</div>;
+
+  return (
+    <div>
+      {users.map(user => (
+        <div key={user.id}>
+          <img src={user.avatar} alt={user.fullName} />
+          <h3>{user.fullName}</h3>
+          <p>Joined: {user.joinedAt}</p>
+        </div>
+      ))}
+      <button onClick={() => setPage(p => p - 1)} disabled={page === 1}>Prev</button>
+      <button onClick={() => setPage(p => p + 1)}>Next</button>
+    </div>
+  );
+}
+22:T5e0,// ❌ This component does everything:
+// - Fetches data
+// - Formats data
+// - Handles errors
+// - Manages pagination
+// - Renders the UI
+// - Handles user interaction
+// → Multiple reasons to change
+
+function UserList() {
+  const [users, setUsers]     = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError]     = useState(null);
+  const [page, setPage]       = useState(1);
+
+  useEffect(() => {
+    setLoading(true);
+    fetch(`/api/users?page=${page}`)
+      .then(res => {
+        if (!res.ok) throw new Error('Failed to fetch');
+        return res.json();
+      })
+      .then(data => {
+        setUsers(data.users.map(u => ({
+          ...u,
+          fullName: `${u.firstName} ${u.lastName}`,
+          joinedAt: new Date(u.createdAt).toLocaleDateString(),
+        })));
+        setLoading(false);
+      })
+      .catch(err => {
+        setError(err.message);
+        setLoading(false);
+      });
+  }, [page]);
+
+  if (loading) return <div>Loading...</div>;
+  if (error)   return <div>Error: {error}</div>;
+
+  return (
+    <div>
+      {users.map(user => (
+        <div key={user.id}>
+          <img src={user.avatar} alt={user.fullName} />
+          <h3>{user.fullName}</h3>
+          <p>Joined: {user.joinedAt}</p>
+        </div>
+      ))}
+      <button onClick={() => setPage(p => p - 1)} disabled={page === 1}>Prev</button>
+      <button onClick={() => setPage(p => p + 1)}>Next</button>
+    </div>
+  );
+}
+1d:["$","div",null,{"className":"blog-content","children":[["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"SOLID is not just an OOP concept for backend Java developers. Every principle maps directly to how you design React components, custom hooks, and frontend architecture — and mastering them is what makes code maintainable at scale."}],"\n"]}],"\n",["$","h2","h2-0",{"id":"what-is-solid","children":"What is SOLID?"}],"\n",["$","p","p-0",{"children":"SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert C. Martin, they were originally described in object-oriented terms — but their intent applies universally to any modular system, including modern frontend development."}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Letter"}],["$","th","th-1",{"children":"Principle"}],["$","th","th-2",{"children":"Core idea"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"S"}]}],["$","td","td-1",{"children":"Single Responsibility Principle"}],["$","td","td-2",{"children":"A module should have one reason to change"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"O"}]}],["$","td","td-1",{"children":"Open/Closed Principle"}],["$","td","td-2",{"children":"Open for extension, closed for modification"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"L"}]}],["$","td","td-1",{"children":"Liskov Substitution Principle"}],["$","td","td-2",{"children":"Subtypes must be substitutable for their base types"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"I"}]}],["$","td","td-1",{"children":"Interface Segregation Principle"}],["$","td","td-2",{"children":"No module should depend on interfaces it doesn't use"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"D"}]}],["$","td","td-1",{"children":"Dependency Inversion Principle"}],["$","td","td-2",{"children":"Depend on abstractions, not concretions"}]]}]]}]]}],"\n",["$","p","p-1",{"children":"Each principle solves a specific class of design problem. Together, they push you toward components and modules that are small, focused, composable, and independently testable."}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-1",{"id":"s-single-responsibility-principle","children":"S — Single Responsibility Principle"}],"\n",["$","h3","h3-0",{"id":"the-principle","children":"The principle"}],"\n",["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":["A module, class, or component should have ",["$","strong","strong-0",{"children":"one — and only one — reason to change"}],"."]}],"\n"]}],"\n",["$","p","p-2",{"children":["If a component does too many things, any change to one concern risks breaking another. The goal is not to limit size but to limit ",["$","em","em-0",{"children":"reasons to change"}],"."]}],"\n",["$","h3","h3-1",{"id":"the-violation","children":"The violation"}],"\n",["$","$L20","pre-0,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"$21"}],"position":{"start":{"line":30,"column":1,"offset":1578},"end":{"line":84,"column":4,"offset":3090}}},"children":"$22"}],"\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89"]}]
+1e:["$","$L8a",null,{"previousPost":{"title":"DumbPhobia#009 ECMAScript 6","date":"Apr 7, 2026","category":"journal","categories":[],"tags":["frontend"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-07-dumbphobia-9-es6","excerpt":"ES6, officially called ECMAScript 2015, was the largest single update to JavaScript in its history. Released in June 2015, it...","image":"/assets/post-covers/dumbphobia-es6.jpg","imageAlt":"DumbPhobia#009 ECMAScript 6 cover image","primaryTag":"frontend","dateIso":"2026-04-06"},"nextPost":{"title":"DumbPhobia#007 Web Rendering Strategies","date":"Apr 5, 2026","category":"journal","categories":[],"tags":["frontend","rendering"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-05-dumbphobia-7-web-rendering-strategies","excerpt":"A rendering strategy defines where and when your HTML is generated. Every web application has to answer:","image":"/assets/post-covers/dumbphobia-rendering.jpg","imageAlt":"DumbPhobia#007 Web Rendering Strategies cover image","primaryTag":"frontend","dateIso":"2026-04-04"},"hrefBase":"/blog"}]
+1f:["$","$L8b",null,{"headings":[{"text":"What is SOLID?","id":"what-is-solid","level":2},{"text":"S — Single Responsibility Principle","id":"s-single-responsibility-principle","level":2},{"text":"The principle","id":"the-principle","level":3},{"text":"The violation","id":"the-violation","level":3},{"text":"The fix","id":"the-fix","level":3},{"text":"Use cases","id":"use-cases","level":3},{"text":"Pros","id":"pros","level":3},{"text":"Cons","id":"cons","level":3},{"text":"O — Open/Closed Principle","id":"o-open-closed-principle","level":2},{"text":"The principle","id":"the-principle-2","level":3},{"text":"The violation","id":"the-violation-2","level":3},{"text":"The fix","id":"the-fix-2","level":3},{"text":"OCP through composition","id":"ocp-through-composition","level":3},{"text":"Use cases","id":"use-cases-2","level":3},{"text":"Pros","id":"pros-2","level":3},{"text":"Cons","id":"cons-2","level":3},{"text":"L — Liskov Substitution Principle","id":"l-liskov-substitution-principle","level":2},{"text":"The principle","id":"the-principle-3","level":3},{"text":"The violation","id":"the-violation-3","level":3},{"text":"The fix","id":"the-fix-3","level":3},{"text":"LSP and HTML element contracts","id":"lsp-and-html-element-contracts","level":3},{"text":"Use cases","id":"use-cases-3","level":3},{"text":"Pros","id":"pros-3","level":3},{"text":"Cons","id":"cons-3","level":3},{"text":"I — Interface Segregation Principle","id":"i-interface-segregation-principle","level":2},{"text":"The principle","id":"the-principle-4","level":3},{"text":"The violation","id":"the-violation-4","level":3},{"text":"The fix","id":"the-fix-4","level":3},{"text":"ISP and prop spreading caution","id":"isp-and-prop-spreading-caution","level":3},{"text":"ISP applied to custom hooks","id":"isp-applied-to-custom-hooks","level":3},{"text":"Use cases","id":"use-cases-4","level":3},{"text":"Pros","id":"pros-4","level":3},{"text":"Cons","id":"cons-4","level":3},{"text":"D — Dependency Inversion Principle","id":"d-dependency-inversion-principle","level":2},{"text":"The principle","id":"the-principle-5","level":3},{"text":"The violation","id":"the-violation-5","level":3},{"text":"The fix","id":"the-fix-5","level":3},{"text":"DIP via custom hooks","id":"dip-via-custom-hooks","level":3},{"text":"DIP via Context","id":"dip-via-context","level":3},{"text":"Use cases","id":"use-cases-5","level":3},{"text":"Pros","id":"pros-5","level":3},{"text":"Cons","id":"cons-5","level":3},{"text":"All Five Principles Together","id":"all-five-principles-together","level":2},{"text":"SOLID Violations Cheat Sheet","id":"solid-violations-cheat-sheet","level":2},{"text":"Quick Reference Card","id":"quick-reference-card","level":2}]}]
+23:["$","p","p-3",{"children":"This component has at least five reasons to change: the API changes, the formatting logic changes, the error handling changes, the pagination behavior changes, or the UI design changes."}]
+24:["$","h3","h3-2",{"id":"the-fix","children":"The fix"}]
+25:["$","p","p-4",{"children":"Split by responsibility:"}]
+8c:T694,// 1. Data fetching — one reason to change: API changes
+function useUsers(page: number) {
+  return useQuery({
+    queryKey: ['users', page],
+    queryFn: () => fetch(`/api/users?page=${page}`).then(r => r.json()),
+  });
+}
+
+// 2. Data formatting — one reason to change: display format changes
+function formatUser(user: RawUser): DisplayUser {
+  return {
+    ...user,
+    fullName: `${user.firstName} ${user.lastName}`,
+    joinedAt: new Date(user.createdAt).toLocaleDateString(),
+  };
+}
+
+// 3. Pagination logic — one reason to change: pagination behavior changes
+function usePagination(initialPage = 1) {
+  const [page, setPage] = useState(initialPage);
+  return {
+    page,
+    nextPage: () => setPage(p => p + 1),
+    prevPage: () => setPage(p => p - 1),
+    canGoBack: page > 1,
+  };
+}
+
+// 4. Single user display — one reason to change: user card UI changes
+function UserCard({ user }: { user: DisplayUser }) {
+  return (
+    <div className="user-card">
+      <img src={user.avatar} alt={user.fullName} />
+      <h3>{user.fullName}</h3>
+      <p>Joined: {user.joinedAt}</p>
+    </div>
+  );
+}
+
+// 5. Orchestration — one reason to change: how the pieces connect
+function UserList() {
+  const { page, nextPage, prevPage, canGoBack } = usePagination();
+  const { data, isLoading, isError } = useUsers(page);
+
+  if (isLoading) return <LoadingState />;
+  if (isError)   return <ErrorState />;
+
+  const users = data.users.map(formatUser);
+
+  return (
+    <div>
+      {users.map(user => <UserCard key={user.id} user={user} />)}
+      <Pagination onNext={nextPage} onPrev={prevPage} canGoBack={canGoBack} />
+    </div>
+  );
+}
+8d:T694,// 1. Data fetching — one reason to change: API changes
+function useUsers(page: number) {
+  return useQuery({
+    queryKey: ['users', page],
+    queryFn: () => fetch(`/api/users?page=${page}`).then(r => r.json()),
+  });
+}
+
+// 2. Data formatting — one reason to change: display format changes
+function formatUser(user: RawUser): DisplayUser {
+  return {
+    ...user,
+    fullName: `${user.firstName} ${user.lastName}`,
+    joinedAt: new Date(user.createdAt).toLocaleDateString(),
+  };
+}
+
+// 3. Pagination logic — one reason to change: pagination behavior changes
+function usePagination(initialPage = 1) {
+  const [page, setPage] = useState(initialPage);
+  return {
+    page,
+    nextPage: () => setPage(p => p + 1),
+    prevPage: () => setPage(p => p - 1),
+    canGoBack: page > 1,
+  };
+}
+
+// 4. Single user display — one reason to change: user card UI changes
+function UserCard({ user }: { user: DisplayUser }) {
+  return (
+    <div className="user-card">
+      <img src={user.avatar} alt={user.fullName} />
+      <h3>{user.fullName}</h3>
+      <p>Joined: {user.joinedAt}</p>
+    </div>
+  );
+}
+
+// 5. Orchestration — one reason to change: how the pieces connect
+function UserList() {
+  const { page, nextPage, prevPage, canGoBack } = usePagination();
+  const { data, isLoading, isError } = useUsers(page);
+
+  if (isLoading) return <LoadingState />;
+  if (isError)   return <ErrorState />;
+
+  const users = data.users.map(formatUser);
+
+  return (
+    <div>
+      {users.map(user => <UserCard key={user.id} user={user} />)}
+      <Pagination onNext={nextPage} onPrev={prevPage} canGoBack={canGoBack} />
+    </div>
+  );
+}
+26:["$","$L20","pre-1,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"$8c"}],"position":{"start":{"line":92,"column":1,"offset":3326},"end":{"line":149,"column":4,"offset":5012}}},"children":"$8d"}]
+27:["$","p","p-5",{"children":"Now each piece has exactly one reason to change — and can be tested in complete isolation."}]
+28:["$","h3","h3-3",{"id":"use-cases","children":"Use cases"}]
+29:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Separating data fetching logic into custom hooks"}],"\n",["$","li","li-1",{"children":"Extracting formatting and transformation utilities"}],"\n",["$","li","li-2",{"children":"Keeping UI components purely presentational"}],"\n",["$","li","li-3",{"children":"Isolating side effects from rendering logic"}],"\n"]}]
+2a:["$","h3","h3-4",{"id":"pros","children":"Pros"}]
+2b:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Each unit is independently testable"}],"\n",["$","li","li-1",{"children":"Changes are isolated — modifying one concern doesn't risk breaking others"}],"\n",["$","li","li-2",{"children":"Code is easier to navigate — you know exactly where to look for each concern"}],"\n"]}]
+2c:["$","h3","h3-5",{"id":"cons","children":"Cons"}]
+2d:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"More files and more indirection"}],"\n",["$","li","li-1",{"children":"Can feel like over-engineering for truly simple components"}],"\n",["$","li","li-2",{"children":"Requires discipline to know where to draw the boundary"}],"\n"]}]
+2e:["$","hr","hr-1",{}]
+2f:["$","h2","h2-2",{"id":"o-open-closed-principle","children":"O — Open/Closed Principle"}]
+30:["$","h3","h3-6",{"id":"the-principle-2","children":"The principle"}]
+31:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["Software entities should be ",["$","strong","strong-0",{"children":"open for extension but closed for modification"}],"."]}],"\n"]}]
+32:["$","p","p-6",{"children":"You should be able to add new behavior without changing existing, working code. In frontend terms: extend through composition and configuration, not by editing internals."}]
+33:["$","h3","h3-7",{"id":"the-violation-2","children":"The violation"}]
+34:["$","$L20","pre-2,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// ❌ Every new button variant requires modifying this component\r\nfunction Button({ variant, children }) {\r\n  if (variant === 'primary') {\r\n    return <button className=\"bg-blue-500 text-white px-4 py-2\">{children}</button>;\r\n  }\r\n  if (variant === 'secondary') {\r\n    return <button className=\"bg-gray-200 text-gray-800 px-4 py-2\">{children}</button>;\r\n  }\r\n  if (variant === 'danger') {\r\n    return <button className=\"bg-red-500 text-white px-4 py-2\">{children}</button>;\r\n  }\r\n  // Adding \"success\", \"ghost\", \"outline\" all require editing this file\r\n  return <button>{children}</button>;\r\n}\n"}],"position":{"start":{"line":184,"column":1,"offset":6048},"end":{"line":199,"column":4,"offset":6653}}},"children":"// ❌ Every new button variant requires modifying this component\r\nfunction Button({ variant, children }) {\r\n  if (variant === 'primary') {\r\n    return <button className=\"bg-blue-500 text-white px-4 py-2\">{children}</button>;\r\n  }\r\n  if (variant === 'secondary') {\r\n    return <button className=\"bg-gray-200 text-gray-800 px-4 py-2\">{children}</button>;\r\n  }\r\n  if (variant === 'danger') {\r\n    return <button className=\"bg-red-500 text-white px-4 py-2\">{children}</button>;\r\n  }\r\n  // Adding \"success\", \"ghost\", \"outline\" all require editing this file\r\n  return <button>{children}</button>;\r\n}\n"}]
+35:["$","p","p-7",{"children":["Every new variant requires opening this file, adding another ",["$","$L20","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"if","position":{"start":{"line":201,"column":62,"offset":6718},"end":{"line":201,"column":66,"offset":6722}}}],"position":{"start":{"line":201,"column":62,"offset":6718},"end":{"line":201,"column":66,"offset":6722}}},"children":"if"}]," branch, and risking a regression."]}]
+36:["$","h3","h3-8",{"id":"the-fix-2","children":"The fix"}]
+8e:T44d,// ✅ New variants extend the config — the component itself never changes
+
+const BUTTON_VARIANTS = {
+  primary:   'bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600',
+  secondary: 'bg-gray-200 text-gray-800 px-4 py-2 rounded hover:bg-gray-300',
+  danger:    'bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600',
+  success:   'bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600',
+  ghost:     'bg-transparent border border-gray-300 px-4 py-2 rounded hover:bg-gray-50',
+} as const;
+
+type ButtonVariant = keyof typeof BUTTON_VARIANTS;
+
+interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: ButtonVariant;
+}
+
+// This component never needs to change when new variants are added
+function Button({ variant = 'primary', className = '', children, ...props }: ButtonProps) {
+  return (
+    <button
+      className={`${BUTTON_VARIANTS[variant]} ${className}`}
+      {...props}
+    >
+      {children}
+    </button>
+  );
+}
+
+// Adding a new variant = adding one line to BUTTON_VARIANTS
+// No component code changes needed
+8f:T44d,// ✅ New variants extend the config — the component itself never changes
+
+const BUTTON_VARIANTS = {
+  primary:   'bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600',
+  secondary: 'bg-gray-200 text-gray-800 px-4 py-2 rounded hover:bg-gray-300',
+  danger:    'bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600',
+  success:   'bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600',
+  ghost:     'bg-transparent border border-gray-300 px-4 py-2 rounded hover:bg-gray-50',
+} as const;
+
+type ButtonVariant = keyof typeof BUTTON_VARIANTS;
+
+interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: ButtonVariant;
+}
+
+// This component never needs to change when new variants are added
+function Button({ variant = 'primary', className = '', children, ...props }: ButtonProps) {
+  return (
+    <button
+      className={`${BUTTON_VARIANTS[variant]} ${className}`}
+      {...props}
+    >
+      {children}
+    </button>
+  );
+}
+
+// Adding a new variant = adding one line to BUTTON_VARIANTS
+// No component code changes needed
+37:["$","$L20","pre-3,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"$8e"}],"position":{"start":{"line":205,"column":1,"offset":6775},"end":{"line":236,"column":4,"offset":7884}}},"children":"$8f"}]
+38:["$","h3","h3-9",{"id":"ocp-through-composition","children":"OCP through composition"}]
+39:["$","p","p-8",{"children":["OCP is also expressed through the ",["$","strong","strong-0",{"children":"component composition pattern"}]," — instead of building every variation into a component, accept children and render props:"]}]
+3a:["$","$L20","pre-4,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// ❌ Closed: every layout variation requires editing the component\r\nfunction Card({ showHeader, showFooter, title, content, actions }) {\r\n  return (\r\n    <div className=\"card\">\r\n      {showHeader && <div className=\"card-header\">{title}</div>}\r\n      <div className=\"card-body\">{content}</div>\r\n      {showFooter && <div className=\"card-footer\">{actions}</div>}\r\n    </div>\r\n  );\r\n}\r\n\r\n// ✅ Open: any content can be composed in without touching the Card component\r\nfunction Card({ header, children, footer }) {\r\n  return (\r\n    <div className=\"card\">\r\n      {header && <div className=\"card-header\">{header}</div>}\r\n      <div className=\"card-body\">{children}</div>\r\n      {footer && <div className=\"card-footer\">{footer}</div>}\r\n    </div>\r\n  );\r\n}\r\n\r\n// Usage — fully extensible, Card never changes\r\n<Card\r\n  header={<h2>User Profile</h2>}\r\n  footer={<Button>Save Changes</Button>}\r\n>\r\n  <ProfileForm user={user} />\r\n</Card>\n"}],"position":{"start":{"line":242,"column":1,"offset":8080},"end":{"line":272,"column":4,"offset":9017}}},"children":"// ❌ Closed: every layout variation requires editing the component\r\nfunction Card({ showHeader, showFooter, title, content, actions }) {\r\n  return (\r\n    <div className=\"card\">\r\n      {showHeader && <div className=\"card-header\">{title}</div>}\r\n      <div className=\"card-body\">{content}</div>\r\n      {showFooter && <div className=\"card-footer\">{actions}</div>}\r\n    </div>\r\n  );\r\n}\r\n\r\n// ✅ Open: any content can be composed in without touching the Card component\r\nfunction Card({ header, children, footer }) {\r\n  return (\r\n    <div className=\"card\">\r\n      {header && <div className=\"card-header\">{header}</div>}\r\n      <div className=\"card-body\">{children}</div>\r\n      {footer && <div className=\"card-footer\">{footer}</div>}\r\n    </div>\r\n  );\r\n}\r\n\r\n// Usage — fully extensible, Card never changes\r\n<Card\r\n  header={<h2>User Profile</h2>}\r\n  footer={<Button>Save Changes</Button>}\r\n>\r\n  <ProfileForm user={user} />\r\n</Card>\n"}]
+3b:["$","h3","h3-10",{"id":"use-cases-2","children":"Use cases"}]
+3c:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Design system components (buttons, inputs, cards, modals)"}],"\n",["$","li","li-1",{"children":["Layout wrappers that accept arbitrary content via ",["$","$L20","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"children","position":{"start":{"line":277,"column":53,"offset":9151},"end":{"line":277,"column":63,"offset":9161}}}],"position":{"start":{"line":277,"column":53,"offset":9151},"end":{"line":277,"column":63,"offset":9161}}},"children":"children"}]]}],"\n",["$","li","li-2",{"children":"Feature flags as configuration, not conditionals"}],"\n",["$","li","li-3",{"children":"Plugin or middleware systems"}],"\n"]}]
+3d:["$","h3","h3-11",{"id":"pros-2","children":"Pros"}]
+3e:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Existing, tested code stays untouched when extending"}],"\n",["$","li","li-1",{"children":"New variants/behaviors don't risk breaking existing ones"}],"\n",["$","li","li-2",{"children":"Encourages thinking in configurations and compositions"}],"\n"]}]
+3f:["$","h3","h3-12",{"id":"cons-2","children":"Cons"}]
+40:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":"Requires anticipating extension points up front"}],"\n",["$","li","li-1",{"children":"Over-abstraction risk — not everything needs to be open"}],"\n",["$","li","li-2",{"children":"Configuration-driven components can become hard to trace"}],"\n"]}]
+41:["$","hr","hr-2",{}]
+42:["$","h2","h2-3",{"id":"l-liskov-substitution-principle","children":"L — Liskov Substitution Principle"}]
+43:["$","h3","h3-13",{"id":"the-principle-3","children":"The principle"}]
+44:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["Objects of a subtype should be ",["$","strong","strong-0",{"children":"substitutable"}]," for objects of their base type ",["$","strong","strong-1",{"children":"without altering the correctness"}]," of the program."]}],"\n"]}]
+45:["$","p","p-9",{"children":"In React terms: if a component accepts a prop type or extends another component, it must honor the full contract of that base type. A consumer should be able to swap in a substituted variant without changing any of their own code."}]
+46:["$","h3","h3-14",{"id":"the-violation-3","children":"The violation"}]
+47:["$","$L20","pre-5,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// Base component — a standard anchor element\r\nfunction Link({ href, children, onClick }) {\r\n  return <a href={href} onClick={onClick}>{children}</a>;\r\n}\r\n\r\n// ❌ Subtype that silently breaks the contract\r\n// This looks like a Link but doesn't navigate — it violates the substitution principle\r\nfunction ExternalLink({ href, children }) {\r\n  // Silently ignores onClick — breaks the base contract\r\n  // Always opens in new tab — changes expected navigation behavior\r\n  return (\r\n    <a href={href} target=\"_blank\">\r\n      {children}\r\n    </a>\r\n  );\r\n}\r\n\r\n// Consumer code breaks when ExternalLink is substituted for Link\r\nfunction Nav() {\r\n  return (\r\n    <Link href=\"/about\" onClick={() => trackNavigation('about')}>\r\n      About\r\n    </Link>\r\n    // Swapping to ExternalLink silently drops the onClick tracking\r\n  );\r\n}\n"}],"position":{"start":{"line":305,"column":1,"offset":10082},"end":{"line":332,"column":4,"offset":10915}}},"children":"// Base component — a standard anchor element\r\nfunction Link({ href, children, onClick }) {\r\n  return <a href={href} onClick={onClick}>{children}</a>;\r\n}\r\n\r\n// ❌ Subtype that silently breaks the contract\r\n// This looks like a Link but doesn't navigate — it violates the substitution principle\r\nfunction ExternalLink({ href, children }) {\r\n  // Silently ignores onClick — breaks the base contract\r\n  // Always opens in new tab — changes expected navigation behavior\r\n  return (\r\n    <a href={href} target=\"_blank\">\r\n      {children}\r\n    </a>\r\n  );\r\n}\r\n\r\n// Consumer code breaks when ExternalLink is substituted for Link\r\nfunction Nav() {\r\n  return (\r\n    <Link href=\"/about\" onClick={() => trackNavigation('about')}>\r\n      About\r\n    </Link>\r\n    // Swapping to ExternalLink silently drops the onClick tracking\r\n  );\r\n}\n"}]
+48:["$","h3","h3-15",{"id":"the-fix-3","children":"The fix"}]
+49:["$","$L20","pre-6,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// ✅ ExternalLink honors the full Link contract, then extends it\r\ninterface LinkProps {\r\n  href: string;\r\n  children: React.ReactNode;\r\n  onClick?: (e: React.MouseEvent) => void;\r\n}\r\n\r\nfunction Link({ href, children, onClick }: LinkProps) {\r\n  return <a href={href} onClick={onClick}>{children}</a>;\r\n}\r\n\r\n// ExternalLink extends Link without breaking the contract\r\nfunction ExternalLink({ href, children, onClick }: LinkProps) {\r\n  const handleClick = (e: React.MouseEvent) => {\r\n    onClick?.(e);         // honor the base contract — call onClick if provided\r\n  };\r\n\r\n  return (\r\n    <a\r\n      href={href}\r\n      onClick={handleClick}\r\n      target=\"_blank\"\r\n      rel=\"noopener noreferrer\"\r\n    >\r\n      {children}\r\n      <ExternalIcon aria-label=\"opens in new tab\" />\r\n    </a>\r\n  );\r\n}\r\n\r\n// Now ExternalLink is a true substitute for Link — no behavior is silently dropped\n"}],"position":{"start":{"line":336,"column":1,"offset":10934},"end":{"line":368,"column":4,"offset":11824}}},"children":"// ✅ ExternalLink honors the full Link contract, then extends it\r\ninterface LinkProps {\r\n  href: string;\r\n  children: React.ReactNode;\r\n  onClick?: (e: React.MouseEvent) => void;\r\n}\r\n\r\nfunction Link({ href, children, onClick }: LinkProps) {\r\n  return <a href={href} onClick={onClick}>{children}</a>;\r\n}\r\n\r\n// ExternalLink extends Link without breaking the contract\r\nfunction ExternalLink({ href, children, onClick }: LinkProps) {\r\n  const handleClick = (e: React.MouseEvent) => {\r\n    onClick?.(e);         // honor the base contract — call onClick if provided\r\n  };\r\n\r\n  return (\r\n    <a\r\n      href={href}\r\n      onClick={handleClick}\r\n      target=\"_blank\"\r\n      rel=\"noopener noreferrer\"\r\n    >\r\n      {children}\r\n      <ExternalIcon aria-label=\"opens in new tab\" />\r\n    </a>\r\n  );\r\n}\r\n\r\n// Now ExternalLink is a true substitute for Link — no behavior is silently dropped\n"}]
+4a:["$","h3","h3-16",{"id":"lsp-and-html-element-contracts","children":"LSP and HTML element contracts"}]
+4b:["$","p","p-10",{"children":"A common LSP violation in React is wrapping an HTML element but not spreading its native props — breaking the implicit contract of that element:"}]
+4c:["$","$L20","pre-7,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// ❌ Violates LSP — consumers expect standard button behavior\r\n// but cannot use disabled, type, aria attributes, etc.\r\nfunction IconButton({ icon, onClick }) {\r\n  return (\r\n    <button onClick={onClick}>\r\n      <Icon name={icon} />\r\n    </button>\r\n  );\r\n}\r\n\r\n// ✅ Honors the full button contract via prop spreading\r\nfunction IconButton({\r\n  icon,\r\n  children,\r\n  ...props  // spreads all standard button attributes — disabled, type, aria-*, etc.\r\n}: React.ButtonHTMLAttributes<HTMLButtonElement> & { icon: string }) {\r\n  return (\r\n    <button {...props}>\r\n      <Icon name={icon} />\r\n      {children}\r\n    </button>\r\n  );\r\n}\r\n\r\n// Now all standard button behavior is preserved\r\n<IconButton icon=\"trash\" onClick={handleDelete} disabled={isDeleting} aria-label=\"Delete post\" />\n"}],"position":{"start":{"line":374,"column":1,"offset":12014},"end":{"line":401,"column":4,"offset":12803}}},"children":"// ❌ Violates LSP — consumers expect standard button behavior\r\n// but cannot use disabled, type, aria attributes, etc.\r\nfunction IconButton({ icon, onClick }) {\r\n  return (\r\n    <button onClick={onClick}>\r\n      <Icon name={icon} />\r\n    </button>\r\n  );\r\n}\r\n\r\n// ✅ Honors the full button contract via prop spreading\r\nfunction IconButton({\r\n  icon,\r\n  children,\r\n  ...props  // spreads all standard button attributes — disabled, type, aria-*, etc.\r\n}: React.ButtonHTMLAttributes<HTMLButtonElement> & { icon: string }) {\r\n  return (\r\n    <button {...props}>\r\n      <Icon name={icon} />\r\n      {children}\r\n    </button>\r\n  );\r\n}\r\n\r\n// Now all standard button behavior is preserved\r\n<IconButton icon=\"trash\" onClick={handleDelete} disabled={isDeleting} aria-label=\"Delete post\" />\n"}]
+4d:["$","h3","h3-17",{"id":"use-cases-3","children":"Use cases"}]
+4e:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"Design system component hierarchies (Button → IconButton → LoadingButton)"}],"\n",["$","li","li-1",{"children":"Custom input wrappers that must preserve native input behavior"}],"\n",["$","li","li-2",{"children":"Any component that extends or wraps another — honor the full props contract"}],"\n",["$","li","li-3",{"children":"Higher-order components and render props"}],"\n"]}]
+4f:["$","h3","h3-18",{"id":"pros-3","children":"Pros"}]
+50:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Components are truly interchangeable — swap without surprises"}],"\n",["$","li","li-1",{"children":"Consumers don't need to know which specific variant they're using"}],"\n",["$","li","li-2",{"children":"Prevents silent behavior loss when composing components"}],"\n"]}]
+51:["$","h3","h3-19",{"id":"cons-3","children":"Cons"}]
+52:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":"Requires discipline when wrapping native elements"}],"\n",["$","li","li-1",{"children":"Type contracts need to be explicit — easy to miss in untyped JavaScript"}],"\n",["$","li","li-2",{"children":"Inheritance chains can become complex if not managed carefully"}],"\n"]}]
+53:["$","hr","hr-3",{}]
+54:["$","h2","h2-4",{"id":"i-interface-segregation-principle","children":"I — Interface Segregation Principle"}]
+55:["$","h3","h3-20",{"id":"the-principle-4","children":"The principle"}]
+56:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":["No module should be ",["$","strong","strong-0",{"children":"forced to depend on interfaces it does not use"}],"."]}],"\n"]}]
+57:["$","p","p-11",{"children":"In React terms: don't pass props a component doesn't need. Fat prop interfaces create unnecessary coupling — changes to unused props can still force a component to re-render or be rewritten."}]
+58:["$","h3","h3-21",{"id":"the-violation-4","children":"The violation"}]
+59:["$","$L20","pre-8,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// ❌ One monolithic user object passed everywhere\r\ninterface User {\r\n  id: string;\r\n  firstName: string;\r\n  lastName: string;\r\n  email: string;\r\n  phone: string;\r\n  avatarUrl: string;\r\n  bio: string;\r\n  role: string;\r\n  billingAddress: Address;\r\n  paymentMethods: PaymentMethod[];\r\n  subscriptionTier: string;\r\n  lastLoginAt: string;\r\n  createdAt: string;\r\n  preferences: UserPreferences;\r\n}\r\n\r\n// This component only needs id and avatarUrl — but depends on the entire User type\r\nfunction UserAvatar({ user }: { user: User }) {\r\n  return <img src={user.avatarUrl} alt={user.firstName} />;\r\n}\r\n\r\n// This component only needs firstName, lastName, role — but depends on the entire User type\r\nfunction UserNameTag({ user }: { user: User }) {\r\n  return <div>{user.firstName} {user.lastName} — {user.role}</div>;\r\n}\r\n\r\n// Now any change to User (e.g., adding a new billing field) forces review\r\n// of every component that accepts User — even those that don't use it\n"}],"position":{"start":{"line":434,"column":1,"offset":13869},"end":{"line":465,"column":4,"offset":14841}}},"children":"// ❌ One monolithic user object passed everywhere\r\ninterface User {\r\n  id: string;\r\n  firstName: string;\r\n  lastName: string;\r\n  email: string;\r\n  phone: string;\r\n  avatarUrl: string;\r\n  bio: string;\r\n  role: string;\r\n  billingAddress: Address;\r\n  paymentMethods: PaymentMethod[];\r\n  subscriptionTier: string;\r\n  lastLoginAt: string;\r\n  createdAt: string;\r\n  preferences: UserPreferences;\r\n}\r\n\r\n// This component only needs id and avatarUrl — but depends on the entire User type\r\nfunction UserAvatar({ user }: { user: User }) {\r\n  return <img src={user.avatarUrl} alt={user.firstName} />;\r\n}\r\n\r\n// This component only needs firstName, lastName, role — but depends on the entire User type\r\nfunction UserNameTag({ user }: { user: User }) {\r\n  return <div>{user.firstName} {user.lastName} — {user.role}</div>;\r\n}\r\n\r\n// Now any change to User (e.g., adding a new billing field) forces review\r\n// of every component that accepts User — even those that don't use it\n"}]
+5a:["$","h3","h3-22",{"id":"the-fix-4","children":"The fix"}]
+90:T417,// ✅ Each component declares only the props it actually needs
+
+// Segregated interfaces — each component defines its own minimal contract
+interface AvatarProps {
+  avatarUrl: string;
+  firstName: string; // for alt text only
+}
+
+interface NameTagProps {
+  firstName: string;
+  lastName: string;
+  role: string;
+}
+
+interface BillingCardProps {
+  billingAddress: Address;
+  paymentMethods: PaymentMethod[];
+}
+
+function UserAvatar({ avatarUrl, firstName }: AvatarProps) {
+  return <img src={avatarUrl} alt={firstName} />;
+}
+
+function UserNameTag({ firstName, lastName, role }: NameTagProps) {
+  return <div>{firstName} {lastName} — {role}</div>;
+}
+
+// Composition — parent extracts and passes only what each child needs
+function UserProfile({ user }: { user: User }) {
+  return (
+    <div>
+      <UserAvatar avatarUrl={user.avatarUrl} firstName={user.firstName} />
+      <UserNameTag
+        firstName={user.firstName}
+        lastName={user.lastName}
+        role={user.role}
+      />
+    </div>
+  );
+}
+91:T417,// ✅ Each component declares only the props it actually needs
+
+// Segregated interfaces — each component defines its own minimal contract
+interface AvatarProps {
+  avatarUrl: string;
+  firstName: string; // for alt text only
+}
+
+interface NameTagProps {
+  firstName: string;
+  lastName: string;
+  role: string;
+}
+
+interface BillingCardProps {
+  billingAddress: Address;
+  paymentMethods: PaymentMethod[];
+}
+
+function UserAvatar({ avatarUrl, firstName }: AvatarProps) {
+  return <img src={avatarUrl} alt={firstName} />;
+}
+
+function UserNameTag({ firstName, lastName, role }: NameTagProps) {
+  return <div>{firstName} {lastName} — {role}</div>;
+}
+
+// Composition — parent extracts and passes only what each child needs
+function UserProfile({ user }: { user: User }) {
+  return (
+    <div>
+      <UserAvatar avatarUrl={user.avatarUrl} firstName={user.firstName} />
+      <UserNameTag
+        firstName={user.firstName}
+        lastName={user.lastName}
+        role={user.role}
+      />
+    </div>
+  );
+}
+5b:["$","$L20","pre-9,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"$90"}],"position":{"start":{"line":469,"column":1,"offset":14860},"end":{"line":510,"column":4,"offset":15911}}},"children":"$91"}]
+5c:["$","h3","h3-23",{"id":"isp-and-prop-spreading-caution","children":"ISP and prop spreading caution"}]
+5d:["$","p","p-12",{"children":"Prop spreading seems like a way to avoid ISP violations but can actually make them worse:"}]
+5e:["$","$L20","pre-10,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// ❌ Spreading the whole user object hides what the component actually needs\r\nfunction UserCard({ ...user }) {\r\n  return <div>{user.firstName}</div>; // what else is in here? Nobody knows.\r\n}\r\n\r\n// ✅ Be explicit — document the contract\r\nfunction UserCard({ firstName, role, avatarUrl }: Pick<User, 'firstName' | 'role' | 'avatarUrl'>) {\r\n  return (\r\n    <div>\r\n      <img src={avatarUrl} alt={firstName} />\r\n      <p>{firstName} — {role}</p>\r\n    </div>\r\n  );\r\n}\n"}],"position":{"start":{"line":516,"column":1,"offset":16046},"end":{"line":531,"column":4,"offset":16521}}},"children":"// ❌ Spreading the whole user object hides what the component actually needs\r\nfunction UserCard({ ...user }) {\r\n  return <div>{user.firstName}</div>; // what else is in here? Nobody knows.\r\n}\r\n\r\n// ✅ Be explicit — document the contract\r\nfunction UserCard({ firstName, role, avatarUrl }: Pick<User, 'firstName' | 'role' | 'avatarUrl'>) {\r\n  return (\r\n    <div>\r\n      <img src={avatarUrl} alt={firstName} />\r\n      <p>{firstName} — {role}</p>\r\n    </div>\r\n  );\r\n}\n"}]
+5f:["$","h3","h3-24",{"id":"isp-applied-to-custom-hooks","children":"ISP applied to custom hooks"}]
+60:["$","p","p-13",{"children":"The same principle applies to hooks — don't return a fat object when the consumer only needs part of it:"}]
+61:["$","$L20","pre-11,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// ❌ Fat hook return — consumers are coupled to the entire interface\r\nfunction useUser() {\r\n  return { user, updateUser, deleteUser, resetPassword, uploadAvatar, ...rest };\r\n}\r\n\r\n// ✅ Segregated hooks — consumers depend only on what they use\r\nfunction useUserProfile() { return { user, updateUser }; }\r\nfunction useUserSecurity() { return { resetPassword }; }\r\nfunction useUserAvatar()   { return { uploadAvatar }; }\n"}],"position":{"start":{"line":537,"column":1,"offset":16668},"end":{"line":547,"column":4,"offset":17097}}},"children":"// ❌ Fat hook return — consumers are coupled to the entire interface\r\nfunction useUser() {\r\n  return { user, updateUser, deleteUser, resetPassword, uploadAvatar, ...rest };\r\n}\r\n\r\n// ✅ Segregated hooks — consumers depend only on what they use\r\nfunction useUserProfile() { return { user, updateUser }; }\r\nfunction useUserSecurity() { return { resetPassword }; }\r\nfunction useUserAvatar()   { return { uploadAvatar }; }\n"}]
+62:["$","h3","h3-25",{"id":"use-cases-4","children":"Use cases"}]
+63:["$","ul","ul-9",{"children":["\n",["$","li","li-0",{"children":"Design system components with clearly scoped prop interfaces"}],"\n",["$","li","li-1",{"children":"Custom hooks that return only what their caller needs"}],"\n",["$","li","li-2",{"children":"API response types — don't pass the full response where a subset is sufficient"}],"\n",["$","li","li-3",{"children":"Context — split one large context into multiple focused contexts"}],"\n"]}]
+64:["$","h3","h3-26",{"id":"pros-4","children":"Pros"}]
+65:["$","ul","ul-10",{"children":["\n",["$","li","li-0",{"children":"Components are easier to test — minimal, predictable inputs"}],"\n",["$","li","li-1",{"children":"Re-renders are minimized — components only update when their specific props change"}],"\n",["$","li","li-2",{"children":"Interfaces are self-documenting — the props list tells you exactly what the component needs"}],"\n",["$","li","li-3",{"children":"Changes to unrelated fields don't propagate unnecessarily"}],"\n"]}]
+66:["$","h3","h3-27",{"id":"cons-4","children":"Cons"}]
+67:["$","ul","ul-11",{"children":["\n",["$","li","li-0",{"children":"More prop-passing boilerplate at composition layer"}],"\n",["$","li","li-1",{"children":"Requires designing interfaces up front rather than just passing objects"}],"\n",["$","li","li-2",{"children":"Can lead to prop drilling if not managed with context or state management"}],"\n"]}]
+68:["$","hr","hr-4",{}]
+69:["$","h2","h2-5",{"id":"d-dependency-inversion-principle","children":"D — Dependency Inversion Principle"}]
+6a:["$","h3","h3-28",{"id":"the-principle-5","children":"The principle"}]
+6b:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":["High-level modules should not depend on low-level modules. ",["$","strong","strong-0",{"children":"Both should depend on abstractions"}],". Abstractions should not depend on details — details should depend on abstractions."]}],"\n"]}]
+6c:["$","p","p-14",{"children":["In React terms: components should depend on ",["$","strong","strong-0",{"children":"interfaces"}]," (prop contracts, hook signatures), not on ",["$","strong","strong-1",{"children":"concrete implementations"}]," (specific API clients, specific state libraries, specific services). This makes components portable, testable, and swappable."]}]
+6d:["$","h3","h3-29",{"id":"the-violation-5","children":"The violation"}]
+92:T43e,// ❌ Component is tightly coupled to a specific implementation
+// Fetching, authentication, and analytics are all hardcoded
+
+import { supabase } from '@/lib/supabase';
+import { mixpanel } from '@/lib/mixpanel';
+
+function LoginForm() {
+  const [email, setEmail]       = useState('');
+  const [password, setPassword] = useState('');
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+
+    // Hardcoded to Supabase — cannot test without a real Supabase instance
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
+
+    if (error) {
+      console.error(error);
+      return;
+    }
+
+    // Hardcoded to Mixpanel — cannot test without Mixpanel
+    mixpanel.track('user_logged_in', { email });
+
+    navigate('/dashboard');
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <input value={email} onChange={e => setEmail(e.target.value)} type="email" />
+      <input value={password} onChange={e => setPassword(e.target.value)} type="password" />
+      <button type="submit">Login</button>
+    </form>
+  );
+}
+93:T43e,// ❌ Component is tightly coupled to a specific implementation
+// Fetching, authentication, and analytics are all hardcoded
+
+import { supabase } from '@/lib/supabase';
+import { mixpanel } from '@/lib/mixpanel';
+
+function LoginForm() {
+  const [email, setEmail]       = useState('');
+  const [password, setPassword] = useState('');
+
+  async function handleSubmit(e) {
+    e.preventDefault();
+
+    // Hardcoded to Supabase — cannot test without a real Supabase instance
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
+
+    if (error) {
+      console.error(error);
+      return;
+    }
+
+    // Hardcoded to Mixpanel — cannot test without Mixpanel
+    mixpanel.track('user_logged_in', { email });
+
+    navigate('/dashboard');
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <input value={email} onChange={e => setEmail(e.target.value)} type="email" />
+      <input value={password} onChange={e => setPassword(e.target.value)} type="password" />
+      <button type="submit">Login</button>
+    </form>
+  );
+}
+6e:["$","$L20","pre-12,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"$92"}],"position":{"start":{"line":581,"column":1,"offset":18466},"end":{"line":617,"column":4,"offset":19558}}},"children":"$93"}]
+6f:["$","p","p-15",{"children":"To test this component, you need a real Supabase connection and a real Mixpanel instance. Swapping Supabase for Firebase means editing the component directly."}]
+70:["$","h3","h3-30",{"id":"the-fix-5","children":"The fix"}]
+94:T919,// ✅ Component depends on abstractions — not on concrete services
+
+// Define the abstraction (the interface)
+interface AuthService {
+  login: (email: string, password: string) => Promise<{ error?: string }>;
+}
+
+interface AnalyticsService {
+  track: (event: string, properties?: Record<string, unknown>) => void;
+}
+
+// Component depends on the abstractions — not on Supabase or Mixpanel
+interface LoginFormProps {
+  authService: AuthService;
+  analyticsService: AnalyticsService;
+  onSuccess: () => void;
+}
+
+function LoginForm({ authService, analyticsService, onSuccess }: LoginFormProps) {
+  const [email, setEmail]       = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError]       = useState('');
+
+  async function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+
+    const result = await authService.login(email, password);
+
+    if (result.error) {
+      setError(result.error);
+      return;
+    }
+
+    analyticsService.track('user_logged_in', { email });
+    onSuccess();
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      {error && <p className="text-red-500">{error}</p>}
+      <input value={email} onChange={e => setEmail(e.target.value)} type="email" />
+      <input value={password} onChange={e => setPassword(e.target.value)} type="password" />
+      <button type="submit">Login</button>
+    </form>
+  );
+}
+
+// Concrete implementations — depend on the abstraction, not the other way around
+const supabaseAuthService: AuthService = {
+  login: async (email, password) => {
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
+    return { error: error?.message };
+  },
+};
+
+const mixpanelAnalyticsService: AnalyticsService = {
+  track: (event, properties) => mixpanel.track(event, properties),
+};
+
+// In production
+<LoginForm
+  authService={supabaseAuthService}
+  analyticsService={mixpanelAnalyticsService}
+  onSuccess={() => navigate('/dashboard')}
+/>
+
+// In tests — inject a mock — no real services needed
+const mockAuth: AuthService = {
+  login: jest.fn().mockResolvedValue({}),
+};
+const mockAnalytics: AnalyticsService = {
+  track: jest.fn(),
+};
+
+render(<LoginForm authService={mockAuth} analyticsService={mockAnalytics} onSuccess={onSuccess} />);
+95:T919,// ✅ Component depends on abstractions — not on concrete services
+
+// Define the abstraction (the interface)
+interface AuthService {
+  login: (email: string, password: string) => Promise<{ error?: string }>;
+}
+
+interface AnalyticsService {
+  track: (event: string, properties?: Record<string, unknown>) => void;
+}
+
+// Component depends on the abstractions — not on Supabase or Mixpanel
+interface LoginFormProps {
+  authService: AuthService;
+  analyticsService: AnalyticsService;
+  onSuccess: () => void;
+}
+
+function LoginForm({ authService, analyticsService, onSuccess }: LoginFormProps) {
+  const [email, setEmail]       = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError]       = useState('');
+
+  async function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+
+    const result = await authService.login(email, password);
+
+    if (result.error) {
+      setError(result.error);
+      return;
+    }
+
+    analyticsService.track('user_logged_in', { email });
+    onSuccess();
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      {error && <p className="text-red-500">{error}</p>}
+      <input value={email} onChange={e => setEmail(e.target.value)} type="email" />
+      <input value={password} onChange={e => setPassword(e.target.value)} type="password" />
+      <button type="submit">Login</button>
+    </form>
+  );
+}
+
+// Concrete implementations — depend on the abstraction, not the other way around
+const supabaseAuthService: AuthService = {
+  login: async (email, password) => {
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
+    return { error: error?.message };
+  },
+};
+
+const mixpanelAnalyticsService: AnalyticsService = {
+  track: (event, properties) => mixpanel.track(event, properties),
+};
+
+// In production
+<LoginForm
+  authService={supabaseAuthService}
+  analyticsService={mixpanelAnalyticsService}
+  onSuccess={() => navigate('/dashboard')}
+/>
+
+// In tests — inject a mock — no real services needed
+const mockAuth: AuthService = {
+  login: jest.fn().mockResolvedValue({}),
+};
+const mockAnalytics: AnalyticsService = {
+  track: jest.fn(),
+};
+
+render(<LoginForm authService={mockAuth} analyticsService={mockAnalytics} onSuccess={onSuccess} />);
+71:["$","$L20","pre-13,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"$94"}],"position":{"start":{"line":623,"column":1,"offset":19739},"end":{"line":699,"column":4,"offset":22068}}},"children":"$95"}]
+72:["$","h3","h3-31",{"id":"dip-via-custom-hooks","children":"DIP via custom hooks"}]
+73:["$","p","p-16",{"children":"Abstract the implementation behind a hook interface — swap the implementation without touching the component:"}]
+74:["$","$L20","pre-14,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// Abstraction — the hook contract\r\ninterface UseAuthReturn {\r\n  login: (email: string, password: string) => Promise<void>;\r\n  logout: () => Promise<void>;\r\n  user: User | null;\r\n  isLoading: boolean;\r\n}\r\n\r\n// Concrete implementation — Supabase\r\nfunction useSupabaseAuth(): UseAuthReturn { /* ... */ }\r\n\r\n// Concrete implementation — Firebase\r\nfunction useFirebaseAuth(): UseAuthReturn { /* ... */ }\r\n\r\n// Component depends only on the hook interface\r\nfunction Header() {\r\n  const { user, logout } = useAuth(); // swap implementation without touching Header\r\n  return (\r\n    <header>\r\n      {user ? <button onClick={logout}>Logout</button> : <Link to=\"/login\">Login</Link>}\r\n    </header>\r\n  );\r\n}\n"}],"position":{"start":{"line":705,"column":1,"offset":22213},"end":{"line":729,"column":4,"offset":22923}}},"children":"// Abstraction — the hook contract\r\ninterface UseAuthReturn {\r\n  login: (email: string, password: string) => Promise<void>;\r\n  logout: () => Promise<void>;\r\n  user: User | null;\r\n  isLoading: boolean;\r\n}\r\n\r\n// Concrete implementation — Supabase\r\nfunction useSupabaseAuth(): UseAuthReturn { /* ... */ }\r\n\r\n// Concrete implementation — Firebase\r\nfunction useFirebaseAuth(): UseAuthReturn { /* ... */ }\r\n\r\n// Component depends only on the hook interface\r\nfunction Header() {\r\n  const { user, logout } = useAuth(); // swap implementation without touching Header\r\n  return (\r\n    <header>\r\n      {user ? <button onClick={logout}>Logout</button> : <Link to=\"/login\">Login</Link>}\r\n    </header>\r\n  );\r\n}\n"}]
+75:["$","h3","h3-32",{"id":"dip-via-context","children":"DIP via Context"}]
+76:["$","p","p-17",{"children":"Context is one of the cleanest ways to apply DIP in React — inject the implementation at the top of the tree:"}]
+77:["$","$L20","pre-15,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// Define the abstraction\r\nconst AuthContext = createContext<AuthService | null>(null);\r\n\r\nfunction useAuthService() {\r\n  const service = useContext(AuthContext);\r\n  if (!service) throw new Error('AuthService not provided');\r\n  return service;\r\n}\r\n\r\n// Inject the concrete implementation at the app root — swap here, nowhere else\r\nfunction App() {\r\n  return (\r\n    <AuthContext.Provider value={supabaseAuthService}>\r\n      <Router>\r\n        <Routes>...</Routes>\r\n      </Router>\r\n    </AuthContext.Provider>\r\n  );\r\n}\r\n\r\n// In tests — inject a mock at the context level\r\nrender(\r\n  <AuthContext.Provider value={mockAuthService}>\r\n    <LoginForm />\r\n  </AuthContext.Provider>\r\n);\n"}],"position":{"start":{"line":735,"column":1,"offset":23063},"end":{"line":762,"column":4,"offset":23753}}},"children":"// Define the abstraction\r\nconst AuthContext = createContext<AuthService | null>(null);\r\n\r\nfunction useAuthService() {\r\n  const service = useContext(AuthContext);\r\n  if (!service) throw new Error('AuthService not provided');\r\n  return service;\r\n}\r\n\r\n// Inject the concrete implementation at the app root — swap here, nowhere else\r\nfunction App() {\r\n  return (\r\n    <AuthContext.Provider value={supabaseAuthService}>\r\n      <Router>\r\n        <Routes>...</Routes>\r\n      </Router>\r\n    </AuthContext.Provider>\r\n  );\r\n}\r\n\r\n// In tests — inject a mock at the context level\r\nrender(\r\n  <AuthContext.Provider value={mockAuthService}>\r\n    <LoginForm />\r\n  </AuthContext.Provider>\r\n);\n"}]
+78:["$","h3","h3-33",{"id":"use-cases-5","children":"Use cases"}]
+79:["$","ul","ul-12",{"children":["\n",["$","li","li-0",{"children":"Abstracting third-party services (auth, analytics, payments, logging)"}],"\n",["$","li","li-1",{"children":"Making components testable without real API connections"}],"\n",["$","li","li-2",{"children":"Building design systems that work across multiple data-fetching strategies"}],"\n",["$","li","li-3",{"children":"Feature flags as injected services"}],"\n",["$","li","li-4",{"children":"Swappable state management implementations"}],"\n"]}]
+7a:["$","h3","h3-34",{"id":"pros-5","children":"Pros"}]
+7b:["$","ul","ul-13",{"children":["\n",["$","li","li-0",{"children":"Components become fully testable in isolation — inject mocks"}],"\n",["$","li","li-1",{"children":"Implementations are swappable — replace Supabase with Firebase without touching UI code"}],"\n",["$","li","li-2",{"children":"Business logic is decoupled from infrastructure"}],"\n",["$","li","li-3",{"children":"Teams can develop UI and backend in parallel against agreed interfaces"}],"\n"]}]
+7c:["$","h3","h3-35",{"id":"cons-5","children":"Cons"}]
+7d:["$","ul","ul-14",{"children":["\n",["$","li","li-0",{"children":"More upfront abstraction design required"}],"\n",["$","li","li-1",{"children":"Prop injection can become verbose — Context or a DI container helps"}],"\n",["$","li","li-2",{"children":"Can feel over-engineered for small applications where the implementation will never change"}],"\n"]}]
+7e:["$","hr","hr-5",{}]
+7f:["$","h2","h2-6",{"id":"all-five-principles-together","children":"All Five Principles Together"}]
+80:["$","p","p-18",{"children":"A well-designed component naturally satisfies all five:"}]
+96:T5c2,// A component that follows all SOLID principles:
+
+// S — Single Responsibility
+//     Only renders a user card. Data fetching is in useUser(). Formatting is in formatUser().
+
+// O — Open/Closed
+//     New action buttons extend via the `actions` prop — the card itself never changes.
+
+// L — Liskov Substitution
+//     Spreads all div props — fully substitutable for any standard div consumer.
+
+// I — Interface Segregation
+//     Accepts only the fields it actually uses — not the full User object.
+
+// D — Dependency Inversion
+//     Receives onFollow as an injected callback — not coupled to any specific follow service.
+
+interface UserCardProps extends React.HTMLAttributes<HTMLDivElement> {
+  firstName: string;   // I — only what's needed
+  lastName: string;
+  role: string;
+  avatarUrl: string;
+  actions?: React.ReactNode;         // O — open for extension
+  onFollow?: () => void;             // D — injected behavior, not hardcoded
+}
+
+function UserCard({
+  firstName,
+  lastName,
+  role,
+  avatarUrl,
+  actions,
+  onFollow,
+  ...divProps    // L — honors the full div contract
+}: UserCardProps) {
+  return (
+    <div {...divProps}>
+      <img src={avatarUrl} alt={`${firstName} ${lastName}`} />
+      <h3>{firstName} {lastName}</h3>
+      <p>{role}</p>
+      {onFollow && <button onClick={onFollow}>Follow</button>}
+      {actions && <div className="actions">{actions}</div>}
+    </div>
+  );
+}
+97:T5c2,// A component that follows all SOLID principles:
+
+// S — Single Responsibility
+//     Only renders a user card. Data fetching is in useUser(). Formatting is in formatUser().
+
+// O — Open/Closed
+//     New action buttons extend via the `actions` prop — the card itself never changes.
+
+// L — Liskov Substitution
+//     Spreads all div props — fully substitutable for any standard div consumer.
+
+// I — Interface Segregation
+//     Accepts only the fields it actually uses — not the full User object.
+
+// D — Dependency Inversion
+//     Receives onFollow as an injected callback — not coupled to any specific follow service.
+
+interface UserCardProps extends React.HTMLAttributes<HTMLDivElement> {
+  firstName: string;   // I — only what's needed
+  lastName: string;
+  role: string;
+  avatarUrl: string;
+  actions?: React.ReactNode;         // O — open for extension
+  onFollow?: () => void;             // D — injected behavior, not hardcoded
+}
+
+function UserCard({
+  firstName,
+  lastName,
+  role,
+  avatarUrl,
+  actions,
+  onFollow,
+  ...divProps    // L — honors the full div contract
+}: UserCardProps) {
+  return (
+    <div {...divProps}>
+      <img src={avatarUrl} alt={`${firstName} ${lastName}`} />
+      <h3>{firstName} {lastName}</h3>
+      <p>{role}</p>
+      {onFollow && <button onClick={onFollow}>Follow</button>}
+      {actions && <div className="actions">{actions}</div>}
+    </div>
+  );
+}
+81:["$","$L20","pre-16,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"$96"}],"position":{"start":{"line":791,"column":1,"offset":24688},"end":{"line":837,"column":4,"offset":26148}}},"children":"$97"}]
+82:["$","hr","hr-6",{}]
+83:["$","h2","h2-7",{"id":"solid-violations-cheat-sheet","children":"SOLID Violations Cheat Sheet"}]
+84:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Symptom"}],["$","th","th-1",{"children":"Likely violation"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Component does fetching, formatting, and rendering"}],["$","td","td-1",{"children":[["$","strong","strong-0",{"children":"S"}]," — Single Responsibility"]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Adding a feature requires editing an existing component"}],["$","td","td-1",{"children":[["$","strong","strong-0",{"children":"O"}]," — Open/Closed"]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Swapping a component variant breaks behavior silently"}],["$","td","td-1",{"children":[["$","strong","strong-0",{"children":"L"}]," — Liskov Substitution"]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Component receives a huge object but uses two fields"}],["$","td","td-1",{"children":[["$","strong","strong-0",{"children":"I"}]," — Interface Segregation"]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["Component imports ",["$","$L20","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"supabase","position":{"start":{"line":849,"column":21,"offset":26607},"end":{"line":849,"column":31,"offset":26617}}}],"position":{"start":{"line":849,"column":21,"offset":26607},"end":{"line":849,"column":31,"offset":26617}}},"children":"supabase"}],", ",["$","$L20","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"axios","position":{"start":{"line":849,"column":33,"offset":26619},"end":{"line":849,"column":40,"offset":26626}}}],"position":{"start":{"line":849,"column":33,"offset":26619},"end":{"line":849,"column":40,"offset":26626}}},"children":"axios"}],", or ",["$","$L20","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"mixpanel","position":{"start":{"line":849,"column":45,"offset":26631},"end":{"line":849,"column":55,"offset":26641}}}],"position":{"start":{"line":849,"column":45,"offset":26631},"end":{"line":849,"column":55,"offset":26641}}},"children":"mixpanel"}]," directly"]}],["$","td","td-1",{"children":[["$","strong","strong-0",{"children":"D"}]," — Dependency Inversion"]}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Can't test a component without a real API connection"}],["$","td","td-1",{"children":[["$","strong","strong-0",{"children":"D"}]," — Dependency Inversion"]}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Changing one prop type forces changes across many components"}],["$","td","td-1",{"children":[["$","strong","strong-0",{"children":"I"}]," — Interface Segregation"]}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":["Every new variant adds an ",["$","$L20","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"if","position":{"start":{"line":852,"column":29,"offset":26900},"end":{"line":852,"column":33,"offset":26904}}}],"position":{"start":{"line":852,"column":29,"offset":26900},"end":{"line":852,"column":33,"offset":26904}}},"children":"if"}]," branch inside the component"]}],["$","td","td-1",{"children":[["$","strong","strong-0",{"children":"O"}]," — Open/Closed"]}]]}]]}]]}]
+85:["$","hr","hr-7",{}]
+86:["$","h2","h2-8",{"id":"quick-reference-card","children":"Quick Reference Card"}]
+98:T6e1,S — Single Responsibility
+  ├─ Rule:    One reason to change per module
+  ├─ Pattern: Separate hooks (fetching), utils (formatting), components (rendering)
+  ├─ Signal:  "This component also handles X" → extract X
+  └─ Test:    Can you test each concern in isolation?
+
+O — Open/Closed
+  ├─ Rule:    Extend via configuration and composition, not modification
+  ├─ Pattern: Variant maps, children props, render props, slots
+  ├─ Signal:  "I need to add an if-branch for a new variant" → externalize the config
+  └─ Test:    Can you add a new variant without touching the component file?
+
+L — Liskov Substitution
+  ├─ Rule:    Subtypes must honor the full contract of their base type
+  ├─ Pattern: Spread native element props (...props), forward refs, honor all callbacks
+  ├─ Signal:  "This variant silently ignores onClick / disabled / aria-*" → violation
+  └─ Test:    Can you swap this variant in without any consumer code changing?
+
+I — Interface Segregation
+  ├─ Rule:    Components depend only on props they actually use
+  ├─ Pattern: Destructure specific fields, use Pick<T>, split fat hooks
+  ├─ Signal:  "This component takes the whole User object but uses two fields" → trim it
+  └─ Test:    Does the prop interface read like a description of what the component does?
+
+D — Dependency Inversion
+  ├─ Rule:    Depend on abstractions (interfaces, hooks) not concretions (Supabase, Axios)
+  ├─ Pattern: Inject services via props or Context, define hook interfaces
+  ├─ Signal:  "I have to mock Supabase to test this button" → invert the dependency
+  └─ Test:    Can you test this component with pure mock objects and no network?
+99:T6e1,S — Single Responsibility
+  ├─ Rule:    One reason to change per module
+  ├─ Pattern: Separate hooks (fetching), utils (formatting), components (rendering)
+  ├─ Signal:  "This component also handles X" → extract X
+  └─ Test:    Can you test each concern in isolation?
+
+O — Open/Closed
+  ├─ Rule:    Extend via configuration and composition, not modification
+  ├─ Pattern: Variant maps, children props, render props, slots
+  ├─ Signal:  "I need to add an if-branch for a new variant" → externalize the config
+  └─ Test:    Can you add a new variant without touching the component file?
+
+L — Liskov Substitution
+  ├─ Rule:    Subtypes must honor the full contract of their base type
+  ├─ Pattern: Spread native element props (...props), forward refs, honor all callbacks
+  ├─ Signal:  "This variant silently ignores onClick / disabled / aria-*" → violation
+  └─ Test:    Can you swap this variant in without any consumer code changing?
+
+I — Interface Segregation
+  ├─ Rule:    Components depend only on props they actually use
+  ├─ Pattern: Destructure specific fields, use Pick<T>, split fat hooks
+  ├─ Signal:  "This component takes the whole User object but uses two fields" → trim it
+  └─ Test:    Does the prop interface read like a description of what the component does?
+
+D — Dependency Inversion
+  ├─ Rule:    Depend on abstractions (interfaces, hooks) not concretions (Supabase, Axios)
+  ├─ Pattern: Inject services via props or Context, define hook interfaces
+  ├─ Signal:  "I have to mock Supabase to test this button" → invert the dependency
+  └─ Test:    Can you test this component with pure mock objects and no network?
+87:["$","$L20","pre-17,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"$98"}],"position":{"start":{"line":858,"column":1,"offset":26994},"end":{"line":888,"column":4,"offset":28664}}},"children":"$99"}]
+88:["$","hr","hr-8",{}]
+89:["$","blockquote","blockquote-6",{"children":["\n",["$","p","p-0",{"children":"SOLID principles are not rules to follow mechanically — they're lenses for identifying design problems. When a codebase becomes painful to change, one of these five principles is almost always being violated somewhere. Learn to recognize the symptoms, and you'll know exactly where to start refactoring."}],"\n"]}]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+9a:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"IconMark"]
+15:null
+19:[["$","title","0",{"children":"DumbPhobia#008 SOLID Principles"}],["$","link","1",{"rel":"alternate","type":"application/rss+xml","href":"https://anddoanf.github.io/rss.xml"}],["$","meta","2",{"property":"og:title","content":"DumbPhobia#008 SOLID Principles"}],["$","meta","3",{"property":"og:image","content":"https://anddoanf.github.io/assets/post-covers/dumbphobia-solid.jpg"}],["$","meta","4",{"property":"og:type","content":"article"}],["$","meta","5",{"property":"article:published_time","content":"2026-04-06T00:00:00.000Z"}],["$","meta","6",{"property":"article:author","content":"An Doan"}],["$","meta","7",{"property":"article:tag","content":"frontend"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"DumbPhobia#008 SOLID Principles"}],["$","meta","10",{"name":"twitter:image","content":"https://anddoanf.github.io/assets/post-covers/dumbphobia-solid.jpg"}],["$","link","11",{"rel":"icon","href":"/favicon.ico?favicon.7735bbc3.ico","sizes":"26x32","type":"image/x-icon"}],["$","link","12",{"rel":"icon","href":"app/favicon.ico"}],["$","$L9a","13",{}]]

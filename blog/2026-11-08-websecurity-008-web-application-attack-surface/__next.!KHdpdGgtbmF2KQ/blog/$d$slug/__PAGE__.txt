@@ -1,0 +1,276 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+46:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+47:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+48:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+49:"$Sreact.suspense"
+4:T3933,
+## 1. Introduction
+
+An application's attack surface includes the interfaces and paths through which someone might influence it or obtain data from it. A login page is one entry point. An old API version, webhook receiver, public storage bucket, or support workflow may be equally relevant.
+
+An inventory makes that exposure reviewable. It connects each interface to an owner, a trust boundary, and the controls expected to protect it.
+
+## 2. Fundamentals
+
+### Count capabilities, not only URLs
+
+Two routes with similar paths may have different security implications. A read-only endpoint returning public project names differs from one generating a private organization export. Record the operation, accepted input, caller identity, and downstream effects.
+
+Include browser pages, HTTP APIs, WebSockets, uploads, callbacks, administrative interfaces, background processing inputs, and third-party integrations. Hosting and deployment interfaces also matter because they can alter the application or its data.
+
+### Track identities and data movement
+
+An interface's reachability is only part of the picture. A backend job may consume uploaded files using a highly privileged service account. A public endpoint may trigger internal requests. Follow those paths far enough to understand which assets and privileges become reachable.
+
+### Separate observation from assumption
+
+An exposed route is not automatically vulnerable. Conversely, an undocumented route is not protected merely because users rarely see it. Record evidence of existence and control behavior before assigning risk.
+
+### Build the inventory from independent sources
+
+Start with intended behavior: API specifications, route declarations, gateway configuration, deployment manifests, DNS records, and storage policies. Then compare that intention with observations such as browser requests, application logs, and approved deployed-interface checks. Neither source is sufficient alone. A documented route may no longer be deployed, while a deployed compatibility route may have disappeared from the documentation.
+
+Represent routes using method and normalized template, such as `GET /projects/{projectId}`, instead of treating every project ID as a different interface. Preserve host, environment, version, and authentication context where those change behavior. An identical path on production and staging can be governed by very different deployment controls.
+
+For GraphQL, a single HTTP route can expose many operations, resolvers, and fields. A count of one endpoint therefore understates capability. For WebSockets, include the connection handshake and the message types accepted after it. For asynchronous work, include who may enqueue a job and how the worker authenticates the job's context.
+
+### Include four directions of data movement
+
+| Direction | Example | Review question |
+| --- | --- | --- |
+| Inbound input | Upload or webhook | What can an untrusted caller influence? |
+| Outbound response | Export or signed download link | Which data leaves, and who receives it? |
+| Outbound request | URL preview or partner API call | Which destinations and credentials can the server use? |
+| Asynchronous processing | Queue, scheduled job, import worker | Which earlier assumptions survive until execution? |
+
+A URL-preview feature can turn an inbound string into a privileged outbound request. A download-link generator can turn authorization at one moment into a reusable capability lasting for the link's lifetime. Follow these transformations rather than stopping at the original controller.
+
+### Rank review effort by capability and consequence
+
+Prioritize interfaces that cross tenant boundaries, change roles, process complex untrusted files, alter financial state, or use powerful service credentials. Also consider interfaces with weak ownership, outdated dependencies, or obsolete clients. Reachability and authority matter more than whether a path looks administrative.
+
+An attack-surface inventory does not itself assign a vulnerability score. Record known controls and uncertainty, then choose follow-up tests. "Exposed to ordinary members and calls an internal parser with broad write access" is useful prioritization context even before a parser weakness is demonstrated.
+
+## 3. Vulnerability
+
+Attack-surface gaps often arise when the inventory follows the current UI while older APIs and deployment artifacts remain active. Ownership becomes unclear, patching stops, and new controls are applied only to the latest version.
+
+A second problem is treating internal placement as sufficient protection. A service reachable through a compromised workload or overprivileged integration may still expose important operations even when it has no public URL.
+
+### Work through a deceptively small feature change
+
+An existing application accepts plain project titles. A proposed release adds a URL field so the server can fetch a document and attach a preview. The UI change is one input, but the reachable behavior now includes DNS resolution, HTTP redirects, remote content parsing, network destinations, response sizes, and a worker's storage writes.
+
+Document the before-and-after difference rather than merely adding one route row. Before the change, an ordinary member could submit text. Afterward, the member can influence an outbound request and cause the server to process its response. The service identity might have network reach that the member's browser does not have.
+
+The review questions then become specific: which URL schemes are accepted, whether each redirected destination is revalidated, how response size and duration are bounded, whether the worker can reach internal metadata services, and what content types the parser expects. These are follow-up control questions rather than claims that the feature is already exploitable.
+
+Use three connected artifacts to avoid losing this reasoning:
+
+| Artifact | Example output | Engineering use |
+| --- | --- | --- |
+| Asset inventory | Preview worker and object-storage prefix | Assign ownership and patch responsibility |
+| Surface-change record | Member input now controls an outbound fetch | Trigger the relevant design and security review |
+| Threat and verification record | Unintended destinations or oversized responses | Define controls and bounded test cases |
+
+If the review later finds the fetcher only accepts a fixed trusted document identifier, the surface may be narrower than initially assumed. Update the record with that evidence. An inventory should improve as uncertainty is resolved instead of preserving the most alarming possible interpretation forever.
+
+## 4. Attack scenario
+
+A team releases `/api/v2/exports` with strong organization authorization. The older `/api/v1/exports` endpoint remains active for a discontinued client and still trusts a client-provided organization ID. The current dashboard is secure, but the forgotten endpoint permits cross-organization access.
+
+The failure starts with incomplete inventory and ownership, then becomes an authorization flaw. Both need remediation: fix or retire the endpoint and make future lifecycle changes visible.
+
+## 5. Technical demonstration
+
+Create a small inventory for a local project application. Use route definitions, deployment manifests, and observed browser traffic as separate inputs:
+
+```csv
+interface,caller,asset,owner,expected_control
+GET /api/projects,member,project metadata,backend,tenant-scoped authorization
+POST /api/uploads,member,uploaded files,backend,type and size limits
+POST /webhooks/payments,payment provider,billing state,billing,signature and replay checks
+GET /admin/exports,administrator,organization records,operations,privileged authorization
+```
+
+Then trace one row beyond the receiving route:
+
+```text
+User upload -> API -> object storage -> worker -> document parser
+```
+
+Ask what identity the worker uses, whether files can trigger outbound requests, and where validation happens. This transforms a URL list into a model of reachable behavior.
+
+For a reproducible local observation, run the [lab](/assets/websecurity/websecurity-lab.mjs), open DevTools Network, and click each action. Compare the observed requests with the route branches in the script. Note that `robots.txt` and metadata endpoints exist even if the homepage does not link to all of them.
+
+### Reconcile intended routes with observed routes
+
+Save this as `surface-diff.mjs` and run `node surface-diff.mjs`:
+
+```js
+const documented = new Set([
+  "GET /api/v2/projects",
+  "POST /api/v2/uploads",
+  "POST /webhooks/payments",
+]);
+
+const deployed = new Set([
+  "GET /api/v2/projects",
+  "POST /api/v2/uploads",
+  "GET /api/v1/exports",
+]);
+
+const undocumented = [...deployed].filter((route) => !documented.has(route));
+const notObserved = [...documented].filter((route) => !deployed.has(route));
+
+console.log({ undocumented, notObserved });
+```
+
+Expect `/api/v1/exports` in the undocumented list and the payment webhook in the not-observed list. These are reconciliation tasks, not automatic findings. The legacy export might be intentionally supported, and the webhook might be deployed on a separate approved host outside this observation set.
+
+For each difference, assign an owner to resolve the uncertainty. Avoid automatically deleting a route because it is absent from one document, or declaring a documented control missing because your browser session did not exercise it.
+
+### Turn a high-impact row into a review record
+
+For the synthetic export interface, expand the inventory:
+
+```yaml
+interface: GET /api/v1/exports/{exportId}
+environment: local-training
+source_evidence: gateway route and application handler
+caller: authenticated organization member
+data: generated project records
+identity_source: validated session
+expected_boundary: caller organization must own export
+downstream:
+  - object storage read using export-service identity
+open_questions:
+  - is authorization checked before generating the download URL?
+  - can a previously issued URL outlive membership removal?
+  - does the storage object permit public retrieval?
+owner: exports-team
+```
+
+The record separates an access decision, an issued capability, and the storage policy. Each can fail independently. A correct API check does not protect an object that was also made public, and a private object can still be disclosed through an overbroad signed URL generator.
+
+### Record exposure changes as code-review inputs
+
+Suppose a release adds `POST /api/import-from-url`. Its surface change is larger than one new route: it adds a URL parser, outbound network access, content fetching, and a document parser. The review should decide destination restrictions, timeout and response-size limits, redirects, service identity, and safe failure behavior.
+
+Use the same reasoning when a feature flag becomes public or a storage prefix changes from private to public. The code diff can be small while the reachable capabilities change substantially.
+
+## 6. Impact
+
+An incomplete inventory allows vulnerable or unmaintained interfaces to remain reachable. It also slows incident response because teams cannot quickly identify affected owners, data flows, or credentials. An accurate surface map improves both prevention and investigation.
+
+## 7. Prevention
+
+Keep interface ownership and lifecycle information alongside source and deployment configuration. Retire unused endpoints, restrict administration paths, and reduce service privileges. Make new routes, storage locations, and integration permissions part of design and release review.
+
+Surface reduction is useful when it removes unnecessary capability. Hiding a route name or changing a banner does not remove its underlying operation.
+
+### Retire capabilities completely
+
+Endpoint retirement includes gateway routes, backend handlers, scheduled jobs, old DNS records, partner configuration, and credentials that existed only for the old feature. Disabling the UI leaves direct API access intact. Blocking the public gateway alone can still leave an internally reachable backend route.
+
+Choose an intentional response for retired clients, document the compatibility timeline, and verify that data access has actually stopped. A 410 or 404 may communicate the intended outcome, but verify the underlying resource is not still reachable through another host or download URL. Keep operational evidence long enough to diagnose forgotten callers without retaining unnecessary private request bodies.
+
+## 8. Detection and testing
+
+Reconcile intended routes with deployed behavior, documentation, gateway configuration, and logs. Test within an approved scope and avoid assuming that a discovered hostname belongs to the same authorization boundary. Record unknown assets for ownership resolution before active assessment.
+
+### Test by interface family and identity
+
+Combine route families with the permission matrix: anonymous, ordinary member, other member, other tenant, administrator, and service identity as appropriate. Include query variants, bulk operations, background results, and alternate content representations. Sampling should cover the distinct security rules, not merely a convenient list of paths.
+
+After each release that changes exposure, compare the new inventory with the previous version. Review additions, removals, changed ownership, changed identity sources, and increased downstream privileges. Assign unresolved differences a status and owner so an "unknown" does not disappear into an apparently complete checklist.
+
+## 9. Checklist
+
+- [ ] Inventory interfaces beyond the current UI.
+- [ ] Record operation, caller, asset, owner, and control.
+- [ ] Include obsolete versions and asynchronous consumers.
+- [ ] Follow high-impact inputs into downstream services.
+- [ ] Retire unused capabilities and credentials.
+- [ ] Update the map when architecture or deployment changes.
+
+## 10. References
+
+- [OWASP: Attack Surface Analysis](https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html) — inventory and change review.
+- [OWASP WSTG: Information Gathering](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/README/) — discovery techniques.
+- [OWASP: Threat Modeling](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) — connecting interfaces to threats.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#007: Authentication vs. Authorization](/blog/2026-11-10-websecurity-007-authentication-vs-authorization) | [Next: WebSecurity#009: Threat Modeling and Trust Boundaries](/blog/2026-11-10-websecurity-009-threat-modeling-trust-boundaries)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#008: Understanding the Web Application Attack Surface","date":"$D2026-11-08T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"An application's attack surface includes the interfaces and paths through which someone might influence it or obtain data from it. A login page is one entry point. An old API version, webhook receiver, public storage bucket, or support workflow may be equally relevant."}],"\n",["$","p","p-1",{"children":"An inventory makes that exposure reviewable. It connects each interface to an owner, a trust boundary, and the controls expected to protect it."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","h3","h3-0",{"id":"count-capabilities-not-only-urls","children":"Count capabilities, not only URLs"}],"\n",["$","p","p-2",{"children":"Two routes with similar paths may have different security implications. A read-only endpoint returning public project names differs from one generating a private organization export. Record the operation, accepted input, caller identity, and downstream effects."}],"\n",["$","p","p-3",{"children":"Include browser pages, HTTP APIs, WebSockets, uploads, callbacks, administrative interfaces, background processing inputs, and third-party integrations. Hosting and deployment interfaces also matter because they can alter the application or its data."}],"\n",["$","h3","h3-1",{"id":"track-identities-and-data-movement","children":"Track identities and data movement"}],"\n",["$","p","p-4",{"children":"An interface's reachability is only part of the picture. A backend job may consume uploaded files using a highly privileged service account. A public endpoint may trigger internal requests. Follow those paths far enough to understand which assets and privileges become reachable."}],"\n",["$","h3","h3-2",{"id":"separate-observation-from-assumption","children":"Separate observation from assumption"}],"\n",["$","p","p-5",{"children":"An exposed route is not automatically vulnerable. Conversely, an undocumented route is not protected merely because users rarely see it. Record evidence of existence and control behavior before assigning risk."}],"\n",["$","h3","h3-3",{"id":"build-the-inventory-from-independent-sources","children":"Build the inventory from independent sources"}],"\n",["$","p","p-6",{"children":"Start with intended behavior: API specifications, route declarations, gateway configuration, deployment manifests, DNS records, and storage policies. Then compare that intention with observations such as browser requests, application logs, and approved deployed-interface checks. Neither source is sufficient alone. A documented route may no longer be deployed, while a deployed compatibility route may have disappeared from the documentation."}],"\n",["$","p","p-7",{"children":["Represent routes using method and normalized template, such as ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /projects/{projectId}","position":{"start":{"line":28,"column":64,"offset":2143},"end":{"line":28,"column":91,"offset":2170}}}],"position":{"start":{"line":28,"column":64,"offset":2143},"end":{"line":28,"column":91,"offset":2170}}},"children":"GET /projects/{projectId}"}],", instead of treating every project ID as a different interface. Preserve host, environment, version, and authentication context where those change behavior. An identical path on production and staging can be governed by very different deployment controls."]}],"\n",["$","p","p-8",{"children":"For GraphQL, a single HTTP route can expose many operations, resolvers, and fields. A count of one endpoint therefore understates capability. For WebSockets, include the connection handshake and the message types accepted after it. For asynchronous work, include who may enqueue a job and how the worker authenticates the job's context."}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45"]}]
+6:["$","$L46",null,{"previousPost":{"title":"WebSecurity#009: Threat Modeling and Trust Boundaries","date":"Nov 9, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-09-websecurity-009-threat-modeling-trust-boundaries","excerpt":"Model data flows, identify changes in trust, and turn plausible threats into specific controls and verification tasks.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#009: Threat Modeling and Trust Boundaries cover image","primaryTag":"programming","dateIso":"2026-11-08"},"nextPost":{"title":"WebSecurity#007: Authentication vs. Authorization","date":"Nov 7, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-07-websecurity-007-authentication-vs-authorization","excerpt":"Separate identity verification from permission checks and enforce both at the server's protected operations.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#007: Authentication vs. Authorization cover image","primaryTag":"programming","dateIso":"2026-11-06"},"hrefBase":"/blog"}]
+7:["$","$L47",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Count capabilities, not only URLs","id":"count-capabilities-not-only-urls","level":3},{"text":"Track identities and data movement","id":"track-identities-and-data-movement","level":3},{"text":"Separate observation from assumption","id":"separate-observation-from-assumption","level":3},{"text":"Build the inventory from independent sources","id":"build-the-inventory-from-independent-sources","level":3},{"text":"Include four directions of data movement","id":"include-four-directions-of-data-movement","level":3},{"text":"Rank review effort by capability and consequence","id":"rank-review-effort-by-capability-and-consequence","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"Work through a deceptively small feature change","id":"work-through-a-deceptively-small-feature-change","level":3},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Reconcile intended routes with observed routes","id":"reconcile-intended-routes-with-observed-routes","level":3},{"text":"Turn a high-impact row into a review record","id":"turn-a-high-impact-row-into-a-review-record","level":3},{"text":"Record exposure changes as code-review inputs","id":"record-exposure-changes-as-code-review-inputs","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"Retire capabilities completely","id":"retire-capabilities-completely","level":3},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"Test by interface family and identity","id":"test-by-interface-family-and-identity","level":3},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L48",null,{"children":["$","$49",null,{"name":"Next.MetadataOutlet","children":"$@4a"}]}]
+c:["$","h3","h3-4",{"id":"include-four-directions-of-data-movement","children":"Include four directions of data movement"}]
+d:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Direction"}],["$","th","th-1",{"children":"Example"}],["$","th","th-2",{"children":"Review question"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Inbound input"}],["$","td","td-1",{"children":"Upload or webhook"}],["$","td","td-2",{"children":"What can an untrusted caller influence?"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Outbound response"}],["$","td","td-1",{"children":"Export or signed download link"}],["$","td","td-2",{"children":"Which data leaves, and who receives it?"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Outbound request"}],["$","td","td-1",{"children":"URL preview or partner API call"}],["$","td","td-2",{"children":"Which destinations and credentials can the server use?"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Asynchronous processing"}],["$","td","td-1",{"children":"Queue, scheduled job, import worker"}],["$","td","td-2",{"children":"Which earlier assumptions survive until execution?"}]]}]]}]]}]
+e:["$","p","p-9",{"children":"A URL-preview feature can turn an inbound string into a privileged outbound request. A download-link generator can turn authorization at one moment into a reusable capability lasting for the link's lifetime. Follow these transformations rather than stopping at the original controller."}]
+f:["$","h3","h3-5",{"id":"rank-review-effort-by-capability-and-consequence","children":"Rank review effort by capability and consequence"}]
+10:["$","p","p-10",{"children":"Prioritize interfaces that cross tenant boundaries, change roles, process complex untrusted files, alter financial state, or use powerful service credentials. Also consider interfaces with weak ownership, outdated dependencies, or obsolete clients. Reachability and authority matter more than whether a path looks administrative."}]
+11:["$","p","p-11",{"children":"An attack-surface inventory does not itself assign a vulnerability score. Record known controls and uncertainty, then choose follow-up tests. \"Exposed to ordinary members and calls an internal parser with broad write access\" is useful prioritization context even before a parser weakness is demonstrated."}]
+12:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+13:["$","p","p-12",{"children":"Attack-surface gaps often arise when the inventory follows the current UI while older APIs and deployment artifacts remain active. Ownership becomes unclear, patching stops, and new controls are applied only to the latest version."}]
+14:["$","p","p-13",{"children":"A second problem is treating internal placement as sufficient protection. A service reachable through a compromised workload or overprivileged integration may still expose important operations even when it has no public URL."}]
+15:["$","h3","h3-6",{"id":"work-through-a-deceptively-small-feature-change","children":"Work through a deceptively small feature change"}]
+16:["$","p","p-14",{"children":"An existing application accepts plain project titles. A proposed release adds a URL field so the server can fetch a document and attach a preview. The UI change is one input, but the reachable behavior now includes DNS resolution, HTTP redirects, remote content parsing, network destinations, response sizes, and a worker's storage writes."}]
+17:["$","p","p-15",{"children":"Document the before-and-after difference rather than merely adding one route row. Before the change, an ordinary member could submit text. Afterward, the member can influence an outbound request and cause the server to process its response. The service identity might have network reach that the member's browser does not have."}]
+18:["$","p","p-16",{"children":"The review questions then become specific: which URL schemes are accepted, whether each redirected destination is revalidated, how response size and duration are bounded, whether the worker can reach internal metadata services, and what content types the parser expects. These are follow-up control questions rather than claims that the feature is already exploitable."}]
+19:["$","p","p-17",{"children":"Use three connected artifacts to avoid losing this reasoning:"}]
+1a:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Artifact"}],["$","th","th-1",{"children":"Example output"}],["$","th","th-2",{"children":"Engineering use"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Asset inventory"}],["$","td","td-1",{"children":"Preview worker and object-storage prefix"}],["$","td","td-2",{"children":"Assign ownership and patch responsibility"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Surface-change record"}],["$","td","td-1",{"children":"Member input now controls an outbound fetch"}],["$","td","td-2",{"children":"Trigger the relevant design and security review"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Threat and verification record"}],["$","td","td-1",{"children":"Unintended destinations or oversized responses"}],["$","td","td-2",{"children":"Define controls and bounded test cases"}]]}]]}]]}]
+1b:["$","p","p-18",{"children":"If the review later finds the fetcher only accepts a fixed trusted document identifier, the surface may be narrower than initially assumed. Update the record with that evidence. An inventory should improve as uncertainty is resolved instead of preserving the most alarming possible interpretation forever."}]
+1c:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+1d:["$","p","p-19",{"children":["A team releases ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/api/v2/exports","position":{"start":{"line":75,"column":17,"offset":6665},"end":{"line":75,"column":34,"offset":6682}}}],"position":{"start":{"line":75,"column":17,"offset":6665},"end":{"line":75,"column":34,"offset":6682}}},"children":"/api/v2/exports"}]," with strong organization authorization. The older ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/api/v1/exports","position":{"start":{"line":75,"column":85,"offset":6733},"end":{"line":75,"column":102,"offset":6750}}}],"position":{"start":{"line":75,"column":85,"offset":6733},"end":{"line":75,"column":102,"offset":6750}}},"children":"/api/v1/exports"}]," endpoint remains active for a discontinued client and still trusts a client-provided organization ID. The current dashboard is secure, but the forgotten endpoint permits cross-organization access."]}]
+1e:["$","p","p-20",{"children":"The failure starts with incomplete inventory and ownership, then becomes an authorization flaw. Both need remediation: fix or retire the endpoint and make future lifecycle changes visible."}]
+1f:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+20:["$","p","p-21",{"children":"Create a small inventory for a local project application. Use route definitions, deployment manifests, and observed browser traffic as separate inputs:"}]
+21:["$","$Lb","pre-0,code-0",{"className":"language-csv","node":{"type":"element","tagName":"code","properties":{"className":["language-csv"]},"children":[{"type":"text","value":"interface,caller,asset,owner,expected_control\nGET /api/projects,member,project metadata,backend,tenant-scoped authorization\nPOST /api/uploads,member,uploaded files,backend,type and size limits\nPOST /webhooks/payments,payment provider,billing state,billing,signature and replay checks\nGET /admin/exports,administrator,organization records,operations,privileged authorization\n"}],"position":{"start":{"line":83,"column":1,"offset":7323},"end":{"line":89,"column":4,"offset":7707}}},"children":"interface,caller,asset,owner,expected_control\nGET /api/projects,member,project metadata,backend,tenant-scoped authorization\nPOST /api/uploads,member,uploaded files,backend,type and size limits\nPOST /webhooks/payments,payment provider,billing state,billing,signature and replay checks\nGET /admin/exports,administrator,organization records,operations,privileged authorization\n"}]
+22:["$","p","p-22",{"children":"Then trace one row beyond the receiving route:"}]
+23:["$","$Lb","pre-1,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"User upload -> API -> object storage -> worker -> document parser\n"}],"position":{"start":{"line":93,"column":1,"offset":7757},"end":{"line":95,"column":4,"offset":7834}}},"children":"User upload -> API -> object storage -> worker -> document parser\n"}]
+24:["$","p","p-23",{"children":"Ask what identity the worker uses, whether files can trigger outbound requests, and where validation happens. This transforms a URL list into a model of reachable behavior."}]
+25:["$","p","p-24",{"children":["For a reproducible local observation, run the ",["$","a","a-0",{"href":"/assets/websecurity/websecurity-lab.mjs","children":"lab"}],", open DevTools Network, and click each action. Compare the observed requests with the route branches in the script. Note that ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"robots.txt","position":{"start":{"line":99,"column":220,"offset":8229},"end":{"line":99,"column":232,"offset":8241}}}],"position":{"start":{"line":99,"column":220,"offset":8229},"end":{"line":99,"column":232,"offset":8241}}},"children":"robots.txt"}]," and metadata endpoints exist even if the homepage does not link to all of them."]}]
+26:["$","h3","h3-7",{"id":"reconcile-intended-routes-with-observed-routes","children":"Reconcile intended routes with observed routes"}]
+27:["$","p","p-25",{"children":["Save this as ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"surface-diff.mjs","position":{"start":{"line":103,"column":14,"offset":8388},"end":{"line":103,"column":32,"offset":8406}}}],"position":{"start":{"line":103,"column":14,"offset":8388},"end":{"line":103,"column":32,"offset":8406}}},"children":"surface-diff.mjs"}]," and run ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"node surface-diff.mjs","position":{"start":{"line":103,"column":41,"offset":8415},"end":{"line":103,"column":64,"offset":8438}}}],"position":{"start":{"line":103,"column":41,"offset":8415},"end":{"line":103,"column":64,"offset":8438}}},"children":"node surface-diff.mjs"}],":"]}]
+28:["$","$Lb","pre-2,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const documented = new Set([\n  \"GET /api/v2/projects\",\n  \"POST /api/v2/uploads\",\n  \"POST /webhooks/payments\",\n]);\n\nconst deployed = new Set([\n  \"GET /api/v2/projects\",\n  \"POST /api/v2/uploads\",\n  \"GET /api/v1/exports\",\n]);\n\nconst undocumented = [...deployed].filter((route) => !documented.has(route));\nconst notObserved = [...documented].filter((route) => !deployed.has(route));\n\nconsole.log({ undocumented, notObserved });\n"}],"position":{"start":{"line":105,"column":1,"offset":8441},"end":{"line":122,"column":4,"offset":8874}}},"children":"const documented = new Set([\n  \"GET /api/v2/projects\",\n  \"POST /api/v2/uploads\",\n  \"POST /webhooks/payments\",\n]);\n\nconst deployed = new Set([\n  \"GET /api/v2/projects\",\n  \"POST /api/v2/uploads\",\n  \"GET /api/v1/exports\",\n]);\n\nconst undocumented = [...deployed].filter((route) => !documented.has(route));\nconst notObserved = [...documented].filter((route) => !deployed.has(route));\n\nconsole.log({ undocumented, notObserved });\n"}]
+29:["$","p","p-26",{"children":["Expect ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/api/v1/exports","position":{"start":{"line":124,"column":8,"offset":8883},"end":{"line":124,"column":25,"offset":8900}}}],"position":{"start":{"line":124,"column":8,"offset":8883},"end":{"line":124,"column":25,"offset":8900}}},"children":"/api/v1/exports"}]," in the undocumented list and the payment webhook in the not-observed list. These are reconciliation tasks, not automatic findings. The legacy export might be intentionally supported, and the webhook might be deployed on a separate approved host outside this observation set."]}]
+2a:["$","p","p-27",{"children":"For each difference, assign an owner to resolve the uncertainty. Avoid automatically deleting a route because it is absent from one document, or declaring a documented control missing because your browser session did not exercise it."}]
+2b:["$","h3","h3-8",{"id":"turn-a-high-impact-row-into-a-review-record","children":"Turn a high-impact row into a review record"}]
+2c:["$","p","p-28",{"children":"For the synthetic export interface, expand the inventory:"}]
+2d:["$","$Lb","pre-3,code-0",{"className":"language-yaml","node":{"type":"element","tagName":"code","properties":{"className":["language-yaml"]},"children":[{"type":"text","value":"interface: GET /api/v1/exports/{exportId}\nenvironment: local-training\nsource_evidence: gateway route and application handler\ncaller: authenticated organization member\ndata: generated project records\nidentity_source: validated session\nexpected_boundary: caller organization must own export\ndownstream:\n  - object storage read using export-service identity\nopen_questions:\n  - is authorization checked before generating the download URL?\n  - can a previously issued URL outlive membership removal?\n  - does the storage object permit public retrieval?\nowner: exports-team\n"}],"position":{"start":{"line":132,"column":1,"offset":9520},"end":{"line":147,"column":4,"offset":10100}}},"children":"interface: GET /api/v1/exports/{exportId}\nenvironment: local-training\nsource_evidence: gateway route and application handler\ncaller: authenticated organization member\ndata: generated project records\nidentity_source: validated session\nexpected_boundary: caller organization must own export\ndownstream:\n  - object storage read using export-service identity\nopen_questions:\n  - is authorization checked before generating the download URL?\n  - can a previously issued URL outlive membership removal?\n  - does the storage object permit public retrieval?\nowner: exports-team\n"}]
+2e:["$","p","p-29",{"children":"The record separates an access decision, an issued capability, and the storage policy. Each can fail independently. A correct API check does not protect an object that was also made public, and a private object can still be disclosed through an overbroad signed URL generator."}]
+2f:["$","h3","h3-9",{"id":"record-exposure-changes-as-code-review-inputs","children":"Record exposure changes as code-review inputs"}]
+30:["$","p","p-30",{"children":["Suppose a release adds ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"POST /api/import-from-url","position":{"start":{"line":153,"column":24,"offset":10454},"end":{"line":153,"column":51,"offset":10481}}}],"position":{"start":{"line":153,"column":24,"offset":10454},"end":{"line":153,"column":51,"offset":10481}}},"children":"POST /api/import-from-url"}],". Its surface change is larger than one new route: it adds a URL parser, outbound network access, content fetching, and a document parser. The review should decide destination restrictions, timeout and response-size limits, redirects, service identity, and safe failure behavior."]}]
+31:["$","p","p-31",{"children":"Use the same reasoning when a feature flag becomes public or a storage prefix changes from private to public. The code diff can be small while the reachable capabilities change substantially."}]
+32:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+33:["$","p","p-32",{"children":"An incomplete inventory allows vulnerable or unmaintained interfaces to remain reachable. It also slows incident response because teams cannot quickly identify affected owners, data flows, or credentials. An accurate surface map improves both prevention and investigation."}]
+34:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+35:["$","p","p-33",{"children":"Keep interface ownership and lifecycle information alongside source and deployment configuration. Retire unused endpoints, restrict administration paths, and reduce service privileges. Make new routes, storage locations, and integration permissions part of design and release review."}]
+36:["$","p","p-34",{"children":"Surface reduction is useful when it removes unnecessary capability. Hiding a route name or changing a banner does not remove its underlying operation."}]
+37:["$","h3","h3-10",{"id":"retire-capabilities-completely","children":"Retire capabilities completely"}]
+38:["$","p","p-35",{"children":"Endpoint retirement includes gateway routes, backend handlers, scheduled jobs, old DNS records, partner configuration, and credentials that existed only for the old feature. Disabling the UI leaves direct API access intact. Blocking the public gateway alone can still leave an internally reachable backend route."}]
+39:["$","p","p-36",{"children":"Choose an intentional response for retired clients, document the compatibility timeline, and verify that data access has actually stopped. A 410 or 404 may communicate the intended outcome, but verify the underlying resource is not still reachable through another host or download URL. Keep operational evidence long enough to diagnose forgotten callers without retaining unnecessary private request bodies."}]
+3a:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+3b:["$","p","p-37",{"children":"Reconcile intended routes with deployed behavior, documentation, gateway configuration, and logs. Test within an approved scope and avoid assuming that a discovered hostname belongs to the same authorization boundary. Record unknown assets for ownership resolution before active assessment."}]
+3c:["$","h3","h3-11",{"id":"test-by-interface-family-and-identity","children":"Test by interface family and identity"}]
+3d:["$","p","p-38",{"children":"Combine route families with the permission matrix: anonymous, ordinary member, other member, other tenant, administrator, and service identity as appropriate. Include query variants, bulk operations, background results, and alternate content representations. Sampling should cover the distinct security rules, not merely a convenient list of paths."}]
+3e:["$","p","p-39",{"children":"After each release that changes exposure, compare the new inventory with the previous version. Review additions, removals, changed ownership, changed identity sources, and increased downstream privileges. Assign unresolved differences a status and owner so an \"unknown\" does not disappear into an apparently complete checklist."}]
+3f:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+40:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Inventory interfaces beyond the current UI."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Record operation, caller, asset, owner, and control."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Include obsolete versions and asynchronous consumers."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Follow high-impact inputs into downstream services."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Retire unused capabilities and credentials."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Update the map when architecture or deployment changes."]}],"\n"]}]
+41:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+42:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.html","children":"OWASP: Attack Surface Analysis"}]," — inventory and change review."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/README/","children":"OWASP WSTG: Information Gathering"}]," — discovery techniques."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html","children":"OWASP: Threat Modeling"}]," — connecting interfaces to threats."]}],"\n"]}]
+43:["$","hr","hr-0",{}]
+44:["$","p","p-40",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+45:["$","p","p-41",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-007-authentication-vs-authorization","children":"Previous: WebSecurity#007: Authentication vs. Authorization"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-009-threat-modeling-trust-boundaries","children":"Next: WebSecurity#009: Threat Modeling and Trust Boundaries"}]]}]
+4a:null

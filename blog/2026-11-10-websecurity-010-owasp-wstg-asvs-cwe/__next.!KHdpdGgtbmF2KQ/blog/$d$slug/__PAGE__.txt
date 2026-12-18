@@ -1,0 +1,264 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+41:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+42:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+43:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+44:"$Sreact.suspense"
+46:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4:T3950,
+## 1. Introduction
+
+Security reports often mention OWASP categories, WSTG tests, ASVS requirements, and CWE identifiers together. These resources complement one another, but they answer different questions. Choosing the right reference makes a report easier to understand and an engineering requirement easier to verify.
+
+For example, a missing ownership check can be discussed as an access-control risk, described through a weakness classification, and tested against a specific application requirement. One label cannot replace all three steps.
+
+## 2. Fundamentals
+
+| Resource | Primary purpose | Useful question |
+| --- | --- | --- |
+| OWASP Top 10 | Awareness of prominent risk categories | Which broad risks should our team understand? |
+| ASVS | Verifiable application security requirements | Which controls must this application satisfy? |
+| WSTG | Security testing methods and objectives | How can we investigate control behavior? |
+| CWE | Classification of underlying weaknesses | What kind of implementation or design mistake occurred? |
+
+The [OWASP Top 10 project](https://owasp.org/www-project-top-ten/) identifies its released 2025 edition as an awareness document. Use it to communicate recurring risks, while choosing requirements from the application's actual architecture and data sensitivity.
+
+The [ASVS project](https://asvs.owasp.org/) publishes application security requirements; its documented stable release is 5.0.0. Teams should select an appropriate verification scope, record exclusions, and gather evidence rather than claim compliance from a few representative checks.
+
+WSTG provides test objectives and techniques. This series uses version-pinned WSTG 4.2 references when citing that release. Development-guide sections may differ, so retain the guide version with each test identifier.
+
+[CWE](https://cwe.mitre.org/about/index.html) describes weakness classes. It is different from CVE, which identifies a particular vulnerability record. An application-specific flaw can have a useful CWE mapping even if it has no CVE identifier.
+
+### Trace one finding through the four resources
+
+Suppose Alice can read Bob's private project by changing an ID in a request. The broad risk is broken access control, which is useful for communicating the issue to a team familiar with OWASP awareness categories. The concrete requirement is that only permitted subjects can read the selected project. A testing method compares requests across identities and object ownership. The weakness classification describes why the implementation violated the rule.
+
+Those connections are many-to-many. One ASVS requirement may need several tests across routes and identities. One WSTG test can discover different root causes. A CWE can appear under different business features. Avoid building a spreadsheet that assumes every requirement maps to exactly one test and one category.
+
+### Use real, versioned requirement identifiers
+
+The [ASVS 5.0.0 authorization chapter](https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x17-V8-Authorization.md) provides several relevant requirements:
+
+| Requirement | Application to the project example |
+| --- | --- |
+| `v5.0.0-8.1.1` | Document function and data access rules before testing them |
+| `v5.0.0-8.2.1` | Require permission for the operation itself |
+| `v5.0.0-8.2.2` | Require permission for the specific project data |
+| `v5.0.0-8.2.3` | Restrict reading and writing individual protected fields |
+| `v5.0.0-8.3.1` | Enforce the decision in a trusted service layer |
+| `v5.0.0-8.4.1` | Preserve tenant boundaries in a multi-tenant application |
+
+This is a worked selection, not a complete authorization assessment. Read the release's actual text and applicability level when setting a verification target. An organization might also need requirements for identity, session management, error handling, and logging to support the same feature.
+
+### Distinguish verification status from finding status
+
+A requirement can be verified, failed, not tested, not applicable, or awaiting evidence. A finding can be open, mitigated, fixed, or accepted under a risk decision. These statuses describe different things. Closing a ticket because a feature was disabled can mitigate an issue without proving that the original implementation now satisfies the requirement.
+
+Similarly, an automated scan that finds nothing leaves many controls untested. It does not transform every relevant requirement into a pass. Preserve evidence of what was actually exercised, by which method, in which environment, and under which identity context.
+
+## 3. Vulnerability
+
+Using an awareness list as a complete verification standard can leave application-specific risks untested. Automatically copying a scanner's category can also obscure the root cause, especially when one visible symptom has several possible explanations.
+
+Version ambiguity creates another problem. A requirement number without a version may later refer to changed text. Reports should preserve the version, requirement wording or title, and the evidence connecting it to the finding.
+
+### Choose evidence methods according to the control
+
+| Method | Strong evidence for | Important limitation |
+| --- | --- | --- |
+| Requirement and design review | Whether the intended policy is defined coherently | Does not prove the deployed implementation follows it |
+| Source review | Trusted identity flow and where checks occur | Can miss configuration drift or unreviewed paths |
+| Dependency analysis | Known advisories matching components | Does not generally establish business-logic correctness |
+| Dynamic API testing | Observable behavior for chosen identities and inputs | Covers only the cases and environments exercised |
+| Configuration review | Actual gateway, storage, and service permissions | Needs runtime and ownership context |
+| Operational evidence | Deployment state, revocation, and monitoring behavior | Logs may be incomplete and require careful interpretation |
+
+A defensible verification combines methods when a requirement spans several boundaries. For a private export, source review can show an authorization check, dynamic testing can compare tenant identities, and storage-policy review can establish that the resulting object is not public. Any one of those alone leaves an important gap.
+
+Choose the smallest set of evidence that establishes the requirement in scope. Collecting large volumes of scanner output does not compensate for never testing the forbidden action. Likewise, one successful negative case should not be described as universal proof across every API version and deployment.
+
+Keep evidence reproducible: fixture state, build identifier, relevant configuration, request sequence, and expected result. Redact secrets while retaining the fields needed to understand the decision. Another reviewer should be able to follow the chain from requirement to result without access to the original author's memory.
+
+## 4. Attack scenario
+
+A team completes a generic injection scan and declares a project API secure because it has reviewed the Top 10. A logged-in user can still download another tenant's export. The scan did not exercise the tenant permission rule, and the team never defined the expected authorization result.
+
+The improvement is to write the tenant-isolation requirement first, select testing methods that compare identities and resources, then classify the confirmed weakness.
+
+## 5. Technical demonstration
+
+Create a local finding record for the synthetic project ownership example:
+
+```yaml
+id: LAB-ACCESS-001
+title: another user can read a private project
+requirement: only owners and explicitly permitted members can read a project
+setup: alice owns p1; bob owns p2
+action: alice requests p2 through the API
+expected: no private project data is returned
+actual: synthetic p2 details are returned
+weakness_candidate: CWE-862 Missing Authorization
+references:
+  - https://cwe.mitre.org/data/definitions/862.html
+  - https://wstg.owasp.org/v4.2/
+remediation: enforce resource-specific access before returning data
+```
+
+`CWE-862` is a candidate only when the evidence supports a missing check. A present but incorrectly implemented check may need a different classification. Likewise, select the relevant ASVS requirement from the exact release being used; do not invent a requirement number because it looks familiar.
+
+This exercise produces a reviewable result without running an external scanner or contacting a public application.
+
+### Convert the requirement into acceptance criteria
+
+For `v5.0.0-8.2.2`, define a small matrix for a disposable project application:
+
+| Subject | Requested object | Expected result |
+| --- | --- | --- |
+| Alice | Alice's project | Allowed fields returned |
+| Alice | Bob's unrelated private project | No private data returned |
+| Alice | Project in another tenant | Denied without cross-tenant disclosure |
+| Removed member | Previously shared project | Access removed according to the documented policy |
+| Anonymous caller | Any private project | No private project data returned |
+
+Repeat the relevant cases for file download, export, update, and background-job results. A passing GET detail case does not establish the same policy on all representations.
+
+Write acceptance criteria with observable behavior. "Authorization is secure" cannot be directly verified. "An ordinary member cannot obtain an export belonging to a tenant they do not belong to, using either the export API or its issued download link" defines a much clearer target.
+
+### Choose a CWE from the root cause
+
+If there is no check at all before a protected operation, missing authorization may fit. If a check exists but uses an incorrect condition, incorrect authorization may fit better. If the system places a security decision solely in browser code, a client-side enforcement weakness may be relevant as well.
+
+Record one primary root cause when that is sufficient and explain any additional mappings. Listing many loosely related CWE IDs makes a report harder to use for remediation. The goal is to help engineers find and fix the mistake, not maximize classification coverage.
+
+### A traceability record with useful evidence
+
+```yaml
+control: project-object-authorization
+reference: v5.0.0-8.2.2
+local_rule: only permitted project members may read private project content
+test_cases:
+  - alice_reads_own_project
+  - alice_cannot_read_bob_project
+  - removed_member_cannot_download_export
+environment: disposable-local-sample
+evidence:
+  - redacted request and response pairs
+  - fixture ownership and membership state
+  - service policy and resource-scoped query review
+status: not-tested
+owner: project-api-team
+```
+
+Start with an honest untested status. Attach actual results when performed. Keep evidence references separate from raw credentials and private content so the verification record can be shared with appropriate reviewers safely.
+
+## 6. Impact
+
+Poor reference use can create false assurance, inconsistent remediation, and misleading audit records. Accurate mappings help teams find similar weaknesses and communicate findings, but the evidence and affected assets remain the basis for assessing actual impact.
+
+## 7. Prevention
+
+Pin versions, state the verification scope, and distinguish requirements from methods and classifications. Use risk categories for communication, detailed controls for implementation, and application-specific evidence for conclusions. Maintain mappings as supporting metadata rather than treating them as proof.
+
+### Maintain the mapping through change
+
+When adopting a new ASVS or WSTG release, review changed wording and identifiers rather than automatically substituting version strings. Keep historical reports pinned to the versions under which they were written. A release migration can change applicability or require additional evidence without making the old report meaningless.
+
+Use requirements in design tickets, code-review guidance, and acceptance criteria. Use WSTG methods to investigate behavior. Use CWE for root-cause trends and recurring training needs. Use awareness categories to communicate themes. This division makes each reference useful without asking one document to serve every role.
+
+## 8. Detection and testing
+
+Review a sample of findings and ask whether another engineer can reproduce the result from the setup and expected behavior. Check reference links, versioned identifiers, and root-cause classifications. Confirm that "not applicable" decisions include a reason and that untested controls remain visibly untested.
+
+### Audit the strength of a claimed pass
+
+Select one passed requirement and follow its evidence chain. Is the policy written? Does the implementation enforce it at the right boundary? Did the test exercise both permitted and forbidden behavior? Was the tested build actually deployed? Are unsupported environments or alternate interfaces excluded explicitly?
+
+Also review applicability decisions. For example, "no file uploads" should be checked against direct object-storage uploads, document-import integrations, and administrative tools. A feature absent from the main UI may still exist elsewhere in the system. Record the reason and evidence behind a not-applicable decision so later changes can reopen it.
+
+## 9. Checklist
+
+- [ ] Choose references according to their purpose.
+- [ ] Pin ASVS and WSTG versions.
+- [ ] State the application-specific requirement.
+- [ ] Record setup, expected behavior, and observed evidence.
+- [ ] Map CWE to the confirmed underlying weakness.
+- [ ] Keep exclusions and untested areas explicit.
+
+## 10. References
+
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/) — awareness categories.
+- [OWASP ASVS](https://asvs.owasp.org/) — security requirements and releases.
+- [WSTG 4.2](https://wstg.owasp.org/v4.2/) — version-pinned testing guide.
+- [MITRE: About CWE](https://cwe.mitre.org/about/index.html) — weakness classification.
+- [CWE-862: Missing Authorization](https://cwe.mitre.org/data/definitions/862.html) — example weakness definition.
+- [ASVS 5.0.0: Authorization](https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x17-V8-Authorization.md) — exact requirements used in the worked mapping.
+- [CWE-863: Incorrect Authorization](https://cwe.mitre.org/data/definitions/863.html) — distinguishing a faulty check from an absent one.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#009: Threat Modeling and Trust Boundaries](/blog/2026-11-10-websecurity-009-threat-modeling-trust-boundaries) | [Next: WebSecurity#011: CVE, CVSS, and Vulnerability Severity](/blog/2026-11-10-websecurity-011-cve-cvss-vulnerability-severity)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#010: OWASP Top 10, WSTG, ASVS, and CWE Explained","date":"$D2026-11-10T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"Security reports often mention OWASP categories, WSTG tests, ASVS requirements, and CWE identifiers together. These resources complement one another, but they answer different questions. Choosing the right reference makes a report easier to understand and an engineering requirement easier to verify."}],"\n",["$","p","p-1",{"children":"For example, a missing ownership check can be discussed as an access-control risk, described through a weakness classification, and tested against a specific application requirement. One label cannot replace all three steps."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Resource"}],["$","th","th-1",{"children":"Primary purpose"}],["$","th","th-2",{"children":"Useful question"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"OWASP Top 10"}],["$","td","td-1",{"children":"Awareness of prominent risk categories"}],["$","td","td-2",{"children":"Which broad risks should our team understand?"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"ASVS"}],["$","td","td-1",{"children":"Verifiable application security requirements"}],["$","td","td-2",{"children":"Which controls must this application satisfy?"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"WSTG"}],["$","td","td-1",{"children":"Security testing methods and objectives"}],["$","td","td-2",{"children":"How can we investigate control behavior?"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"CWE"}],["$","td","td-1",{"children":"Classification of underlying weaknesses"}],["$","td","td-2",{"children":"What kind of implementation or design mistake occurred?"}]]}]]}]]}],"\n",["$","p","p-2",{"children":["The ",["$","a","a-0",{"href":"https://owasp.org/www-project-top-ten/","children":"OWASP Top 10 project"}]," identifies its released 2025 edition as an awareness document. Use it to communicate recurring risks, while choosing requirements from the application's actual architecture and data sensitivity."]}],"\n",["$","p","p-3",{"children":["The ",["$","a","a-0",{"href":"https://asvs.owasp.org/","children":"ASVS project"}]," publishes application security requirements; its documented stable release is 5.0.0. Teams should select an appropriate verification scope, record exclusions, and gather evidence rather than claim compliance from a few representative checks."]}],"\n",["$","p","p-4",{"children":"WSTG provides test objectives and techniques. This series uses version-pinned WSTG 4.2 references when citing that release. Development-guide sections may differ, so retain the guide version with each test identifier."}],"\n",["$","p","p-5",{"children":[["$","a","a-0",{"href":"https://cwe.mitre.org/about/index.html","children":"CWE"}]," describes weakness classes. It is different from CVE, which identifies a particular vulnerability record. An application-specific flaw can have a useful CWE mapping even if it has no CVE identifier."]}],"\n",["$","h3","h3-0",{"id":"trace-one-finding-through-the-four-resources","children":"Trace one finding through the four resources"}],"\n",["$","p","p-6",{"children":"Suppose Alice can read Bob's private project by changing an ID in a request. The broad risk is broken access control, which is useful for communicating the issue to a team familiar with OWASP awareness categories. The concrete requirement is that only permitted subjects can read the selected project. A testing method compares requests across identities and object ownership. The weakness classification describes why the implementation violated the rule."}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40"]}]
+6:["$","$L41",null,{"previousPost":{"title":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity","date":"Nov 11, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","excerpt":"Distinguish vulnerability identifiers, technical severity scores, and deployment-specific remediation priorities.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity cover image","primaryTag":"programming","dateIso":"2026-11-10"},"nextPost":{"title":"WebSecurity#009: Threat Modeling and Trust Boundaries","date":"Nov 9, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-09-websecurity-009-threat-modeling-trust-boundaries","excerpt":"Model data flows, identify changes in trust, and turn plausible threats into specific controls and verification tasks.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#009: Threat Modeling and Trust Boundaries cover image","primaryTag":"programming","dateIso":"2026-11-08"},"hrefBase":"/blog"}]
+7:["$","$L42",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Trace one finding through the four resources","id":"trace-one-finding-through-the-four-resources","level":3},{"text":"Use real, versioned requirement identifiers","id":"use-real-versioned-requirement-identifiers","level":3},{"text":"Distinguish verification status from finding status","id":"distinguish-verification-status-from-finding-status","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"Choose evidence methods according to the control","id":"choose-evidence-methods-according-to-the-control","level":3},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Convert the requirement into acceptance criteria","id":"convert-the-requirement-into-acceptance-criteria","level":3},{"text":"Choose a CWE from the root cause","id":"choose-a-cwe-from-the-root-cause","level":3},{"text":"A traceability record with useful evidence","id":"a-traceability-record-with-useful-evidence","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"Maintain the mapping through change","id":"maintain-the-mapping-through-change","level":3},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"Audit the strength of a claimed pass","id":"audit-the-strength-of-a-claimed-pass","level":3},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L43",null,{"children":["$","$44",null,{"name":"Next.MetadataOutlet","children":"$@45"}]}]
+b:["$","p","p-7",{"children":"Those connections are many-to-many. One ASVS requirement may need several tests across routes and identities. One WSTG test can discover different root causes. A CWE can appear under different business features. Avoid building a spreadsheet that assumes every requirement maps to exactly one test and one category."}]
+c:["$","h3","h3-1",{"id":"use-real-versioned-requirement-identifiers","children":"Use real, versioned requirement identifiers"}]
+d:["$","p","p-8",{"children":["The ",["$","a","a-0",{"href":"https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x17-V8-Authorization.md","children":"ASVS 5.0.0 authorization chapter"}]," provides several relevant requirements:"]}]
+e:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Requirement"}],["$","th","th-1",{"children":"Application to the project example"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","$L46","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"v5.0.0-8.1.1","position":{"start":{"line":37,"column":3,"offset":3163},"end":{"line":37,"column":17,"offset":3177}}}],"position":{"start":{"line":37,"column":3,"offset":3163},"end":{"line":37,"column":17,"offset":3177}}},"children":"v5.0.0-8.1.1"}]}],["$","td","td-1",{"children":"Document function and data access rules before testing them"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","$L46","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"v5.0.0-8.2.1","position":{"start":{"line":38,"column":3,"offset":3244},"end":{"line":38,"column":17,"offset":3258}}}],"position":{"start":{"line":38,"column":3,"offset":3244},"end":{"line":38,"column":17,"offset":3258}}},"children":"v5.0.0-8.2.1"}]}],["$","td","td-1",{"children":"Require permission for the operation itself"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","$L46","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"v5.0.0-8.2.2","position":{"start":{"line":39,"column":3,"offset":3309},"end":{"line":39,"column":17,"offset":3323}}}],"position":{"start":{"line":39,"column":3,"offset":3309},"end":{"line":39,"column":17,"offset":3323}}},"children":"v5.0.0-8.2.2"}]}],["$","td","td-1",{"children":"Require permission for the specific project data"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","$L46","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"v5.0.0-8.2.3","position":{"start":{"line":40,"column":3,"offset":3379},"end":{"line":40,"column":17,"offset":3393}}}],"position":{"start":{"line":40,"column":3,"offset":3379},"end":{"line":40,"column":17,"offset":3393}}},"children":"v5.0.0-8.2.3"}]}],["$","td","td-1",{"children":"Restrict reading and writing individual protected fields"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","$L46","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"v5.0.0-8.3.1","position":{"start":{"line":41,"column":3,"offset":3457},"end":{"line":41,"column":17,"offset":3471}}}],"position":{"start":{"line":41,"column":3,"offset":3457},"end":{"line":41,"column":17,"offset":3471}}},"children":"v5.0.0-8.3.1"}]}],["$","td","td-1",{"children":"Enforce the decision in a trusted service layer"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","$L46","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"v5.0.0-8.4.1","position":{"start":{"line":42,"column":3,"offset":3526},"end":{"line":42,"column":17,"offset":3540}}}],"position":{"start":{"line":42,"column":3,"offset":3526},"end":{"line":42,"column":17,"offset":3540}}},"children":"v5.0.0-8.4.1"}]}],["$","td","td-1",{"children":"Preserve tenant boundaries in a multi-tenant application"}]]}]]}]]}]
+f:["$","p","p-9",{"children":"This is a worked selection, not a complete authorization assessment. Read the release's actual text and applicability level when setting a verification target. An organization might also need requirements for identity, session management, error handling, and logging to support the same feature."}]
+10:["$","h3","h3-2",{"id":"distinguish-verification-status-from-finding-status","children":"Distinguish verification status from finding status"}]
+11:["$","p","p-10",{"children":"A requirement can be verified, failed, not tested, not applicable, or awaiting evidence. A finding can be open, mitigated, fixed, or accepted under a risk decision. These statuses describe different things. Closing a ticket because a feature was disabled can mitigate an issue without proving that the original implementation now satisfies the requirement."}]
+12:["$","p","p-11",{"children":"Similarly, an automated scan that finds nothing leaves many controls untested. It does not transform every relevant requirement into a pass. Preserve evidence of what was actually exercised, by which method, in which environment, and under which identity context."}]
+13:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+14:["$","p","p-12",{"children":"Using an awareness list as a complete verification standard can leave application-specific risks untested. Automatically copying a scanner's category can also obscure the root cause, especially when one visible symptom has several possible explanations."}]
+15:["$","p","p-13",{"children":"Version ambiguity creates another problem. A requirement number without a version may later refer to changed text. Reports should preserve the version, requirement wording or title, and the evidence connecting it to the finding."}]
+16:["$","h3","h3-3",{"id":"choose-evidence-methods-according-to-the-control","children":"Choose evidence methods according to the control"}]
+17:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Method"}],["$","th","th-1",{"children":"Strong evidence for"}],["$","th","th-2",{"children":"Important limitation"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Requirement and design review"}],["$","td","td-1",{"children":"Whether the intended policy is defined coherently"}],["$","td","td-2",{"children":"Does not prove the deployed implementation follows it"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Source review"}],["$","td","td-1",{"children":"Trusted identity flow and where checks occur"}],["$","td","td-2",{"children":"Can miss configuration drift or unreviewed paths"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Dependency analysis"}],["$","td","td-1",{"children":"Known advisories matching components"}],["$","td","td-2",{"children":"Does not generally establish business-logic correctness"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Dynamic API testing"}],["$","td","td-1",{"children":"Observable behavior for chosen identities and inputs"}],["$","td","td-2",{"children":"Covers only the cases and environments exercised"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Configuration review"}],["$","td","td-1",{"children":"Actual gateway, storage, and service permissions"}],["$","td","td-2",{"children":"Needs runtime and ownership context"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Operational evidence"}],["$","td","td-1",{"children":"Deployment state, revocation, and monitoring behavior"}],["$","td","td-2",{"children":"Logs may be incomplete and require careful interpretation"}]]}]]}]]}]
+18:["$","p","p-14",{"children":"A defensible verification combines methods when a requirement spans several boundaries. For a private export, source review can show an authorization check, dynamic testing can compare tenant identities, and storage-policy review can establish that the resulting object is not public. Any one of those alone leaves an important gap."}]
+19:["$","p","p-15",{"children":"Choose the smallest set of evidence that establishes the requirement in scope. Collecting large volumes of scanner output does not compensate for never testing the forbidden action. Likewise, one successful negative case should not be described as universal proof across every API version and deployment."}]
+1a:["$","p","p-16",{"children":"Keep evidence reproducible: fixture state, build identifier, relevant configuration, request sequence, and expected result. Redact secrets while retaining the fields needed to understand the decision. Another reviewer should be able to follow the chain from requirement to result without access to the original author's memory."}]
+1b:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+1c:["$","p","p-17",{"children":"A team completes a generic injection scan and declares a project API secure because it has reviewed the Top 10. A logged-in user can still download another tenant's export. The scan did not exercise the tenant permission rule, and the team never defined the expected authorization result."}]
+1d:["$","p","p-18",{"children":"The improvement is to write the tenant-isolation requirement first, select testing methods that compare identities and resources, then classify the confirmed weakness."}]
+1e:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+1f:["$","p","p-19",{"children":"Create a local finding record for the synthetic project ownership example:"}]
+20:["$","$L46","pre-0,code-0",{"className":"language-yaml","node":{"type":"element","tagName":"code","properties":{"className":["language-yaml"]},"children":[{"type":"text","value":"id: LAB-ACCESS-001\ntitle: another user can read a private project\nrequirement: only owners and explicitly permitted members can read a project\nsetup: alice owns p1; bob owns p2\naction: alice requests p2 through the API\nexpected: no private project data is returned\nactual: synthetic p2 details are returned\nweakness_candidate: CWE-862 Missing Authorization\nreferences:\n  - https://cwe.mitre.org/data/definitions/862.html\n  - https://wstg.owasp.org/v4.2/\nremediation: enforce resource-specific access before returning data\n"}],"position":{"start":{"line":85,"column":1,"offset":7539},"end":{"line":98,"column":4,"offset":8072}}},"children":"id: LAB-ACCESS-001\ntitle: another user can read a private project\nrequirement: only owners and explicitly permitted members can read a project\nsetup: alice owns p1; bob owns p2\naction: alice requests p2 through the API\nexpected: no private project data is returned\nactual: synthetic p2 details are returned\nweakness_candidate: CWE-862 Missing Authorization\nreferences:\n  - https://cwe.mitre.org/data/definitions/862.html\n  - https://wstg.owasp.org/v4.2/\nremediation: enforce resource-specific access before returning data\n"}]
+21:["$","p","p-20",{"children":[["$","$L46","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"CWE-862","position":{"start":{"line":100,"column":1,"offset":8074},"end":{"line":100,"column":10,"offset":8083}}}],"position":{"start":{"line":100,"column":1,"offset":8074},"end":{"line":100,"column":10,"offset":8083}}},"children":"CWE-862"}]," is a candidate only when the evidence supports a missing check. A present but incorrectly implemented check may need a different classification. Likewise, select the relevant ASVS requirement from the exact release being used; do not invent a requirement number because it looks familiar."]}]
+22:["$","p","p-21",{"children":"This exercise produces a reviewable result without running an external scanner or contacting a public application."}]
+23:["$","h3","h3-4",{"id":"convert-the-requirement-into-acceptance-criteria","children":"Convert the requirement into acceptance criteria"}]
+24:["$","p","p-22",{"children":["For ",["$","$L46","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"v5.0.0-8.2.2","position":{"start":{"line":106,"column":5,"offset":8548},"end":{"line":106,"column":19,"offset":8562}}}],"position":{"start":{"line":106,"column":5,"offset":8548},"end":{"line":106,"column":19,"offset":8562}}},"children":"v5.0.0-8.2.2"}],", define a small matrix for a disposable project application:"]}]
+25:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Subject"}],["$","th","th-1",{"children":"Requested object"}],["$","th","th-2",{"children":"Expected result"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Alice"}],["$","td","td-1",{"children":"Alice's project"}],["$","td","td-2",{"children":"Allowed fields returned"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Alice"}],["$","td","td-1",{"children":"Bob's unrelated private project"}],["$","td","td-2",{"children":"No private data returned"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Alice"}],["$","td","td-1",{"children":"Project in another tenant"}],["$","td","td-2",{"children":"Denied without cross-tenant disclosure"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Removed member"}],["$","td","td-1",{"children":"Previously shared project"}],["$","td","td-2",{"children":"Access removed according to the documented policy"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Anonymous caller"}],["$","td","td-1",{"children":"Any private project"}],["$","td","td-2",{"children":"No private project data returned"}]]}]]}]]}]
+26:["$","p","p-23",{"children":"Repeat the relevant cases for file download, export, update, and background-job results. A passing GET detail case does not establish the same policy on all representations."}]
+27:["$","p","p-24",{"children":"Write acceptance criteria with observable behavior. \"Authorization is secure\" cannot be directly verified. \"An ordinary member cannot obtain an export belonging to a tenant they do not belong to, using either the export API or its issued download link\" defines a much clearer target."}]
+28:["$","h3","h3-5",{"id":"choose-a-cwe-from-the-root-cause","children":"Choose a CWE from the root cause"}]
+29:["$","p","p-25",{"children":"If there is no check at all before a protected operation, missing authorization may fit. If a check exists but uses an incorrect condition, incorrect authorization may fit better. If the system places a security decision solely in browser code, a client-side enforcement weakness may be relevant as well."}]
+2a:["$","p","p-26",{"children":"Record one primary root cause when that is sufficient and explain any additional mappings. Listing many loosely related CWE IDs makes a report harder to use for remediation. The goal is to help engineers find and fix the mistake, not maximize classification coverage."}]
+2b:["$","h3","h3-6",{"id":"a-traceability-record-with-useful-evidence","children":"A traceability record with useful evidence"}]
+2c:["$","$L46","pre-1,code-0",{"className":"language-yaml","node":{"type":"element","tagName":"code","properties":{"className":["language-yaml"]},"children":[{"type":"text","value":"control: project-object-authorization\nreference: v5.0.0-8.2.2\nlocal_rule: only permitted project members may read private project content\ntest_cases:\n  - alice_reads_own_project\n  - alice_cannot_read_bob_project\n  - removed_member_cannot_download_export\nenvironment: disposable-local-sample\nevidence:\n  - redacted request and response pairs\n  - fixture ownership and membership state\n  - service policy and resource-scoped query review\nstatus: not-tested\nowner: project-api-team\n"}],"position":{"start":{"line":128,"column":1,"offset":10197},"end":{"line":143,"column":4,"offset":10687}}},"children":"control: project-object-authorization\nreference: v5.0.0-8.2.2\nlocal_rule: only permitted project members may read private project content\ntest_cases:\n  - alice_reads_own_project\n  - alice_cannot_read_bob_project\n  - removed_member_cannot_download_export\nenvironment: disposable-local-sample\nevidence:\n  - redacted request and response pairs\n  - fixture ownership and membership state\n  - service policy and resource-scoped query review\nstatus: not-tested\nowner: project-api-team\n"}]
+2d:["$","p","p-27",{"children":"Start with an honest untested status. Attach actual results when performed. Keep evidence references separate from raw credentials and private content so the verification record can be shared with appropriate reviewers safely."}]
+2e:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+2f:["$","p","p-28",{"children":"Poor reference use can create false assurance, inconsistent remediation, and misleading audit records. Accurate mappings help teams find similar weaknesses and communicate findings, but the evidence and affected assets remain the basis for assessing actual impact."}]
+30:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+31:["$","p","p-29",{"children":"Pin versions, state the verification scope, and distinguish requirements from methods and classifications. Use risk categories for communication, detailed controls for implementation, and application-specific evidence for conclusions. Maintain mappings as supporting metadata rather than treating them as proof."}]
+32:["$","h3","h3-7",{"id":"maintain-the-mapping-through-change","children":"Maintain the mapping through change"}]
+33:["$","p","p-30",{"children":"When adopting a new ASVS or WSTG release, review changed wording and identifiers rather than automatically substituting version strings. Keep historical reports pinned to the versions under which they were written. A release migration can change applicability or require additional evidence without making the old report meaningless."}]
+34:["$","p","p-31",{"children":"Use requirements in design tickets, code-review guidance, and acceptance criteria. Use WSTG methods to investigate behavior. Use CWE for root-cause trends and recurring training needs. Use awareness categories to communicate themes. This division makes each reference useful without asking one document to serve every role."}]
+35:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+36:["$","p","p-32",{"children":"Review a sample of findings and ask whether another engineer can reproduce the result from the setup and expected behavior. Check reference links, versioned identifiers, and root-cause classifications. Confirm that \"not applicable\" decisions include a reason and that untested controls remain visibly untested."}]
+37:["$","h3","h3-8",{"id":"audit-the-strength-of-a-claimed-pass","children":"Audit the strength of a claimed pass"}]
+38:["$","p","p-33",{"children":"Select one passed requirement and follow its evidence chain. Is the policy written? Does the implementation enforce it at the right boundary? Did the test exercise both permitted and forbidden behavior? Was the tested build actually deployed? Are unsupported environments or alternate interfaces excluded explicitly?"}]
+39:["$","p","p-34",{"children":"Also review applicability decisions. For example, \"no file uploads\" should be checked against direct object-storage uploads, document-import integrations, and administrative tools. A feature absent from the main UI may still exist elsewhere in the system. Record the reason and evidence behind a not-applicable decision so later changes can reopen it."}]
+3a:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+3b:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Choose references according to their purpose."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Pin ASVS and WSTG versions."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","State the application-specific requirement."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Record setup, expected behavior, and observed evidence."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Map CWE to the confirmed underlying weakness."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Keep exclusions and untested areas explicit."]}],"\n"]}]
+3c:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+3d:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://owasp.org/www-project-top-ten/","children":"OWASP Top 10"}]," — awareness categories."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://asvs.owasp.org/","children":"OWASP ASVS"}]," — security requirements and releases."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://wstg.owasp.org/v4.2/","children":"WSTG 4.2"}]," — version-pinned testing guide."]}],"\n",["$","li","li-3",{"children":[["$","a","a-0",{"href":"https://cwe.mitre.org/about/index.html","children":"MITRE: About CWE"}]," — weakness classification."]}],"\n",["$","li","li-4",{"children":[["$","a","a-0",{"href":"https://cwe.mitre.org/data/definitions/862.html","children":"CWE-862: Missing Authorization"}]," — example weakness definition."]}],"\n",["$","li","li-5",{"children":[["$","a","a-0",{"href":"https://github.com/OWASP/ASVS/blob/v5.0.0/5.0/en/0x17-V8-Authorization.md","children":"ASVS 5.0.0: Authorization"}]," — exact requirements used in the worked mapping."]}],"\n",["$","li","li-6",{"children":[["$","a","a-0",{"href":"https://cwe.mitre.org/data/definitions/863.html","children":"CWE-863: Incorrect Authorization"}]," — distinguishing a faulty check from an absent one."]}],"\n"]}]
+3e:["$","hr","hr-0",{}]
+3f:["$","p","p-35",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+40:["$","p","p-36",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-009-threat-modeling-trust-boundaries","children":"Previous: WebSecurity#009: Threat Modeling and Trust Boundaries"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-011-cve-cvss-vulnerability-severity","children":"Next: WebSecurity#011: CVE, CVSS, and Vulnerability Severity"}]]}]
+45:null

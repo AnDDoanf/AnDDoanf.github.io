@@ -1,0 +1,880 @@
+1:"$Sreact.fragment"
+2:I[50429,["/_next/static/chunks/0214696fdd2cd127.js"],"I18nProvider"]
+3:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+4:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+5:I[36768,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/d0acd1574953bb72.js","/_next/static/chunks/c645d6d4f114b6a7.js"],"default"]
+6:I[39585,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+d:I[68027,[],"default"]
+:HL["/_next/static/chunks/b2583954c9b6a31a.css","style"]
+:HL["/_next/static/chunks/1bb37e236703f06c.css","style"]
+:HL["/_next/static/chunks/3dde50b618e3d11d.css","style"]
+:HL["/_next/static/chunks/54194a1ebfbedc9f.css","style"]
+:HC["/",""]
+0:{"P":null,"b":"fKW3gV4YsACHyvEIXOn84","c":["","blog","2026-04-10-dumbphobia-12-rbac-and-abac"],"q":"","i":false,"f":[[["",{"children":["(with-nav)",{"children":["blog",{"children":[["slug","2026-04-10-dumbphobia-12-rbac-and-abac","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/b2583954c9b6a31a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1bb37e236703f06c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/3dde50b618e3d11d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/54194a1ebfbedc9f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0214696fdd2cd127.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"\n  (() => {\n    let mode = \"light\";\n    let palette = \"solarized\";\n    try {\n      mode = localStorage.getItem(\"theme\") === \"dark\" ? \"dark\" : \"light\";\n      const saved = localStorage.getItem(\"theme-palette\");\n      if ([\"solarized\",\"ocean\",\"forest\",\"rose\",\"lavender\",\"slate\"].includes(saved)) palette = saved;\n    } catch {}\n    document.documentElement.dataset.theme = mode;\n    document.documentElement.dataset.palette = palette;\n  })();\n"}}]}],["$","body",null,{"className":"container","children":["$","$L2",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L6",null,{"items":[{"id":"blog-2026-12-18-co-nhung-cuoc-doi-mau-xam","title":"Có những cuộc đời màu xám","href":"/blog/2026-12-18-co-nhung-cuoc-doi-mau-xam","group":"Blog","icon":"bi-file-text","description":"\"Nếu một đứa trẻ ra đời là một điều kỳ diệu, thì một đứa trẻ tật nguyền ra đời lại...","tags":["life","reflection"]},{"id":"blog-2026-11-15-websecurity-015-webserver-metafiles","title":"WebSecurity#015: Webserver Metafiles: robots.txt, sitemap.xml, and Security Disclosures","href":"/blog/2026-11-15-websecurity-015-webserver-metafiles","group":"Blog","icon":"bi-file-text","description":"Review crawler directives, sitemaps, and security contact files without confusing discovery metadata with access control.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-14-websecurity-014-web-server-fingerprinting","title":"WebSecurity#014: Web Server Fingerprinting","href":"/blog/2026-11-14-websecurity-014-web-server-fingerprinting","group":"Blog","icon":"bi-file-text","description":"Collect server clues, distinguish edge infrastructure from origin software, and verify technology claims before assigning risk.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-13-websecurity-013-search-engine-reconnaissance","title":"WebSecurity#013: Search Engine Reconnaissance and Information Leakage","href":"/blog/2026-11-13-websecurity-013-search-engine-reconnaissance","group":"Blog","icon":"bi-file-text","description":"Review indexed content for unintended disclosure, validate current exposure, and fix publication controls at the source.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-12-websecurity-012-security-principles","title":"WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults","href":"/blog/2026-11-12-websecurity-012-security-principles","group":"Blog","icon":"bi-file-text","description":"Apply four security principles to permissions, layered controls, service identities, and failure behavior.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","title":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity","href":"/blog/2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","group":"Blog","icon":"bi-file-text","description":"Distinguish vulnerability identifiers, technical severity scores, and deployment-specific remediation priorities.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","title":"WebSecurity#010: OWASP Top 10, WSTG, ASVS, and CWE Explained","href":"/blog/2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","group":"Blog","icon":"bi-file-text","description":"Use awareness categories, security requirements, testing methods, and weakness identifiers for their distinct purposes.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-09-websecurity-009-threat-modeling-trust-boundaries","title":"WebSecurity#009: Threat Modeling and Trust Boundaries","href":"/blog/2026-11-09-websecurity-009-threat-modeling-trust-boundaries","group":"Blog","icon":"bi-file-text","description":"Model data flows, identify changes in trust, and turn plausible threats into specific controls and verification tasks.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-08-websecurity-008-web-application-attack-surface","title":"WebSecurity#008: Understanding the Web Application Attack Surface","href":"/blog/2026-11-08-websecurity-008-web-application-attack-surface","group":"Blog","icon":"bi-file-text","description":"Inventory reachable interfaces, data flows, identities, and dependencies to focus security work on exposed trust boundaries.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-07-websecurity-007-authentication-vs-authorization","title":"WebSecurity#007: Authentication vs. Authorization","href":"/blog/2026-11-07-websecurity-007-authentication-vs-authorization","group":"Blog","icon":"bi-file-text","description":"Separate identity verification from permission checks and enforce both at the server's protected operations.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-06-websecurity-006-cookies-sessions-browser-storage","title":"WebSecurity#006: Cookies, Sessions, and Browser Storage","href":"/blog/2026-11-06-websecurity-006-cookies-sessions-browser-storage","group":"Blog","icon":"bi-file-text","description":"Compare cookie and storage behavior, understand session lifecycles, and choose protections for browser-held state.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-05-websecurity-005-cors","title":"WebSecurity#005: Cross-Origin Resource Sharing (CORS)","href":"/blog/2026-11-05-websecurity-005-cors","group":"Blog","icon":"bi-file-text","description":"Configure deliberate cross-origin access with exact origin rules, preflight handling, credentials, and cache awareness.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-04-websecurity-004-same-origin-policy","title":"WebSecurity#004: Same-Origin Policy (SOP)","href":"/blog/2026-11-04-websecurity-004-same-origin-policy","group":"Blog","icon":"bi-file-text","description":"Learn how origins restrict browser reads, why cross-origin requests can still happen, and where SOP needs supporting controls.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-03-websecurity-003-browser-security-model","title":"WebSecurity#003: Understanding the Browser Security Model","href":"/blog/2026-11-03-websecurity-003-browser-security-model","group":"Blog","icon":"bi-file-text","description":"Understand origins, execution contexts, browser permissions, and the limits of client-side protection.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-02-websecurity-002-how-the-web-works","title":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP","href":"/blog/2026-11-02-websecurity-002-how-the-web-works","group":"Blog","icon":"bi-file-text","description":"Follow a browser request through DNS, transport, TLS, and HTTP to understand where security controls belong.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-01-websecurity-001-introduction-to-web-application-security","title":"WebSecurity#001: Introduction to Web Application Security","href":"/blog/2026-11-01-websecurity-001-introduction-to-web-application-security","group":"Blog","icon":"bi-file-text","description":"Learn what web application security protects, how failures happen, and how to begin testing responsibly.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-10-30-dumbphobia-21-oidc-with-keycloak","title":"DumbPhobia#021: OpenID Connect (OIDC) with Keycloak","href":"/blog/2026-10-30-dumbphobia-21-oidc-with-keycloak","group":"Blog","icon":"bi-file-text","description":"Technical article · Authentication and security · Intermediate · 12–15 min read","tags":["system-design"]},{"id":"blog-2026-10-19-tom-luoc-khai-huyen","title":"Tóm lược Kinh Thánh sách thứ 66: Khải Huyền","href":"/blog/2026-10-19-tom-luoc-khai-huyen","group":"Blog","icon":"bi-file-text","description":"Khải Huyền là sách thứ 66 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-18-tom-luoc-giu-de","title":"Tóm lược Kinh Thánh sách thứ 65: Giu-đe","href":"/blog/2026-10-18-tom-luoc-giu-de","group":"Blog","icon":"bi-file-text","description":"Giu-đe là sách thứ 65 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-17-tom-luoc-3-giang","title":"Tóm lược Kinh Thánh sách thứ 64: 3 Giăng","href":"/blog/2026-10-17-tom-luoc-3-giang","group":"Blog","icon":"bi-file-text","description":"3 Giăng là sách thứ 64 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-16-tom-luoc-2-giang","title":"Tóm lược Kinh Thánh sách thứ 63: 2 Giăng","href":"/blog/2026-10-16-tom-luoc-2-giang","group":"Blog","icon":"bi-file-text","description":"2 Giăng là sách thứ 63 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-15-tom-luoc-1-giang","title":"Tóm lược Kinh Thánh sách thứ 62: 1 Giăng","href":"/blog/2026-10-15-tom-luoc-1-giang","group":"Blog","icon":"bi-file-text","description":"1 Giăng là sách thứ 62 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-14-tom-luoc-2-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 61: 2 Phi-e-rơ","href":"/blog/2026-10-14-tom-luoc-2-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"2 Phi-e-rơ là sách thứ 61 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-13-tom-luoc-1-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 60: 1 Phi-e-rơ","href":"/blog/2026-10-13-tom-luoc-1-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"1 Phi-e-rơ là sách thứ 60 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-12-tom-luoc-gia-co","title":"Tóm lược Kinh Thánh sách thứ 59: Gia-cơ","href":"/blog/2026-10-12-tom-luoc-gia-co","group":"Blog","icon":"bi-file-text","description":"Gia-cơ là sách thứ 59 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-11-tom-luoc-he-bo-ro","title":"Tóm lược Kinh Thánh sách thứ 58: Hê-bơ-rơ","href":"/blog/2026-10-11-tom-luoc-he-bo-ro","group":"Blog","icon":"bi-file-text","description":"Hê-bơ-rơ là sách thứ 58 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-10-tom-luoc-phi-le-mon","title":"Tóm lược Kinh Thánh sách thứ 57: Phi-lê-môn","href":"/blog/2026-10-10-tom-luoc-phi-le-mon","group":"Blog","icon":"bi-file-text","description":"Phi-lê-môn là sách thứ 57 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-09-tom-luoc-tit","title":"Tóm lược Kinh Thánh sách thứ 56: Tít","href":"/blog/2026-10-09-tom-luoc-tit","group":"Blog","icon":"bi-file-text","description":"Tít là sách thứ 56 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-08-tom-luoc-2-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 55: 2 Ti-mô-thê","href":"/blog/2026-10-08-tom-luoc-2-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"2 Ti-mô-thê là sách thứ 55 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-07-tom-luoc-1-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 54: 1 Ti-mô-thê","href":"/blog/2026-10-07-tom-luoc-1-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"1 Ti-mô-thê là sách thứ 54 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 53: 2 Tê-sa-lô-ni-ca","href":"/blog/2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"2 Tê-sa-lô-ni-ca là sách thứ 53 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 52: 1 Tê-sa-lô-ni-ca","href":"/blog/2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"1 Tê-sa-lô-ni-ca là sách thứ 52 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-04-tom-luoc-co-lo-se","title":"Tóm lược Kinh Thánh sách thứ 51: Cô-lô-se","href":"/blog/2026-10-04-tom-luoc-co-lo-se","group":"Blog","icon":"bi-file-text","description":"Cô-lô-se là sách thứ 51 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-03-tom-luoc-phi-lip","title":"Tóm lược Kinh Thánh sách thứ 50: Phi-líp","href":"/blog/2026-10-03-tom-luoc-phi-lip","group":"Blog","icon":"bi-file-text","description":"Phi-líp là sách thứ 50 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-02-tom-luoc-e-phe-so","title":"Tóm lược Kinh Thánh sách thứ 49: Ê-phê-sô","href":"/blog/2026-10-02-tom-luoc-e-phe-so","group":"Blog","icon":"bi-file-text","description":"Ê-phê-sô là sách thứ 49 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-01-tom-luoc-ga-la-ti","title":"Tóm lược Kinh Thánh sách thứ 48: Ga-la-ti","href":"/blog/2026-10-01-tom-luoc-ga-la-ti","group":"Blog","icon":"bi-file-text","description":"Ga-la-ti là sách thứ 48 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-30-tom-luoc-2-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 47: 2 Cô-rinh-tô","href":"/blog/2026-09-30-tom-luoc-2-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"2 Cô-rinh-tô là sách thứ 47 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-29-tom-luoc-1-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 46: 1 Cô-rinh-tô","href":"/blog/2026-09-29-tom-luoc-1-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"1 Cô-rinh-tô là sách thứ 46 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-28-tom-luoc-ro-ma","title":"Tóm lược Kinh Thánh sách thứ 45: Rô-ma","href":"/blog/2026-09-28-tom-luoc-ro-ma","group":"Blog","icon":"bi-file-text","description":"Rô-ma là sách thứ 45 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-27-tom-luoc-cong-vu","title":"Tóm lược Kinh Thánh sách thứ 44: Công Vụ","href":"/blog/2026-09-27-tom-luoc-cong-vu","group":"Blog","icon":"bi-file-text","description":"Công Vụ là sách thứ 44 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-26-tom-luoc-giang","title":"Tóm lược Kinh Thánh sách thứ 43: Giăng","href":"/blog/2026-09-26-tom-luoc-giang","group":"Blog","icon":"bi-file-text","description":"Giăng là sách thứ 43 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-25-tom-luoc-lu-ca","title":"Tóm lược Kinh Thánh sách thứ 42: Lu-ca","href":"/blog/2026-09-25-tom-luoc-lu-ca","group":"Blog","icon":"bi-file-text","description":"Lu-ca là sách thứ 42 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-24-tom-luoc-mac","title":"Tóm lược Kinh Thánh sách thứ 41: Mác","href":"/blog/2026-09-24-tom-luoc-mac","group":"Blog","icon":"bi-file-text","description":"Mác là sách thứ 41 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-23-tom-luoc-ma-thi-o","title":"Tóm lược Kinh Thánh sách thứ 40: Ma-thi-ơ","href":"/blog/2026-09-23-tom-luoc-ma-thi-o","group":"Blog","icon":"bi-file-text","description":"Ma-thi-ơ là sách thứ 40 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-22-mo-uoc-biet-on","title":"Mơ, ước, biết ơn","href":"/blog/2026-09-22-mo-uoc-biet-on","group":"Blog","icon":"bi-file-text","description":"Có người nói người ta thường mơ về những điều sâu kín nhất trong cuộc đời họ. Họ mơ về...","tags":["reflection","journey"]},{"id":"blog-2026-09-22-tom-luoc-ma-la-chi","title":"Tóm lược Kinh Thánh sách thứ 39: Ma-la-chi","href":"/blog/2026-09-22-tom-luoc-ma-la-chi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ma-la-chi (tiếng Hê-bơ-rơ là Mal'akhi - מַלְאָכִי, nghĩa là \"Sứ Giả Của Ta\" hay \"My Messenger\") là...","tags":["christianity"]},{"id":"blog-2026-09-21-tom-luoc-xa-cha-ri","title":"Tóm lược Kinh Thánh sách thứ 38: Xa-cha-ri","href":"/blog/2026-09-21-tom-luoc-xa-cha-ri","group":"Blog","icon":"bi-file-text","description":"Xa-cha-ri là sách thứ 38 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-20-tom-luoc-a-ghe","title":"Tóm lược Kinh Thánh sách thứ 37: A-ghê","href":"/blog/2026-09-20-tom-luoc-a-ghe","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-ghê (tiếng Hê-bơ-rơ là Chaggai - חַגַּי, nghĩa là \"Lễ Hội\" hoặc \"Đầy Niềm Vui Lễ Hội\",...","tags":["christianity"]},{"id":"blog-2026-09-19-tom-luoc-so-pho-ni","title":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni","href":"/blog/2026-09-19-tom-luoc-so-pho-ni","group":"Blog","icon":"bi-file-text","description":"Sô-phô-ni là sách thứ 36 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-18-tom-luoc-ha-ba-cuc","title":"Tóm lược Kinh Thánh sách thứ 35: Ha-ba-cúc","href":"/blog/2026-09-18-tom-luoc-ha-ba-cuc","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ha-ba-cúc (tiếng Hê-bơ-rơ là Chavaqquq - חֲבַקּוּק, có gốc từ động từ chabaq nghĩa là \"Ôm Ấp\",...","tags":["christianity"]},{"id":"blog-2026-09-17-tom-luoc-na-hum","title":"Tóm lược Kinh Thánh sách thứ 34: Na-hum","href":"/blog/2026-09-17-tom-luoc-na-hum","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Na-hum (tiếng Hê-bơ-rơ là Nachum - נַחוּם, nghĩa là \"Sự An Ủi\" hay \"Đấng An Ủi\") là...","tags":["christianity"]},{"id":"blog-2026-09-16-tom-luoc-mi-che","title":"Tóm lược Kinh Thánh sách thứ 33: Mi-chê","href":"/blog/2026-09-16-tom-luoc-mi-che","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Mi-chê (tiếng Hê-bơ-rơ là Mikhayahu - מִיכָיָהוּ, nghĩa là \"Ai Giống Như CHÚA?\" hay \"Ai So Sánh...","tags":["christianity"]},{"id":"blog-2026-09-15-dumbphobia-20-rl-techniques","title":"DumbPhobia#020: The Evolution of Reinforcement Learning","href":"/blog/2026-09-15-dumbphobia-20-rl-techniques","group":"Blog","icon":"bi-file-text","description":"Reinforcement Learning has evolved from relatively simple tabular algorithms into systems that combine deep neural networks, generative models, large offline...","tags":["system-design"]},{"id":"blog-2026-09-15-tom-luoc-gio-na","title":"Tóm lược Kinh Thánh sách thứ 32: Giô-na","href":"/blog/2026-09-15-tom-luoc-gio-na","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-na (tiếng Hê-bơ-rơ là Yonah - יוֹנָה, nghĩa là \"Chim Bồ Câu\") là cuốn sách thứ ba...","tags":["christianity"]},{"id":"blog-2026-09-14-tom-luoc-ap-dia","title":"Tóm lược Kinh Thánh sách thứ 31: Áp-đia","href":"/blog/2026-09-14-tom-luoc-ap-dia","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là Ovadyah - עֹבַדְיָה, nghĩa là \"Người Phục Vụ CHÚA\" hay \"Tôi Tớ của...","tags":["christianity"]},{"id":"blog-2026-09-13-tom-luoc-a-mot","title":"Tóm lược Kinh Thánh sách thứ 30: A-mốt","href":"/blog/2026-09-13-tom-luoc-a-mot","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là Amos - עָמוֹס, nghĩa là \"Người Gánh Vác\" hay \"Gánh Nặng\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-12-tom-luoc-gio-en","title":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên","href":"/blog/2026-09-12-tom-luoc-gio-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là Yoel - יוֹאֵל, nghĩa là \"CHÚA là Đức Chúa Trời\" hay \"Yahweh là...","tags":["christianity"]},{"id":"blog-2026-09-11-tom-luoc-o-se","title":"Tóm lược Kinh Thánh sách thứ 28: Ô-sê","href":"/blog/2026-09-11-tom-luoc-o-se","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là Hoshea - הוֹשֵׁעַ, nghĩa là \"Sự Cứu Rỗi\" hay \"Đấng Cứu Giúp\" —...","tags":["christianity"]},{"id":"blog-2026-09-10-tom-luoc-da-ni-en","title":"Tóm lược Kinh Thánh sách thứ 27: Đa-ni-ên","href":"/blog/2026-09-10-tom-luoc-da-ni-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Đa-ni-ên (tiếng Hê-bơ-rơ là Daniyyel - דָּנִיֵּאל, nghĩa là \"Đức Chúa Trời là Đấng Phán Xét tôi\"...","tags":["christianity"]},{"id":"blog-2026-09-09-tom-luoc-e-xe-chien","title":"Tóm lược Kinh Thánh sách thứ 26: Ê-xê-chi-ên","href":"/blog/2026-09-09-tom-luoc-e-xe-chien","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-xê-chi-ên (tiếng Hê-bơ-rơ là Yechezqel - יְחֶזְקֵאל, nghĩa là \"Đức Chúa Trời Thêm Sức\" hay \"Đức Chúa...","tags":["christianity"]},{"id":"blog-2026-09-08-dumbphobia-19-cqrs","title":"DumbPhobia#019: Command Query Responsibility Segregation","href":"/blog/2026-09-08-dumbphobia-19-cqrs","group":"Blog","icon":"bi-file-text","description":"CQRS stands for Command Query Responsibility Segregation. It is an architectural pattern that separates operations that change system state from...","tags":["system-design"]},{"id":"blog-2026-09-08-tom-luoc-ca-thuong","title":"Tóm lược Kinh Thánh sách thứ 25: Ca Thương","href":"/blog/2026-09-08-tom-luoc-ca-thuong","group":"Blog","icon":"bi-file-text","description":"Sách Ca Thương (tiếng Hê-bơ-rơ là Eikhah - אֵיכָה, nghĩa là \"Than ôi! Sao đành đoạn...!\" hay Kinot - Điếu...","tags":["christianity"]},{"id":"blog-2026-09-07-dumbphobia-18-wcag-2-dot-2","title":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2","href":"/blog/2026-09-07-dumbphobia-18-wcag-2-dot-2","group":"Blog","icon":"bi-file-text","description":"WCAG — Web Content Accessibility Guidelines is the W3C standard for making websites and web applications accessible to users with...","tags":["system-design"]},{"id":"blog-2026-09-07-tom-luoc-gie-re-mi","title":"Tóm lược Kinh Thánh sách thứ 24: Giê-rê-mi","href":"/blog/2026-09-07-tom-luoc-gie-re-mi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giê-rê-mi (tiếng Hê-bơ-rơ là Yirmeyahu - יִרְמְיָהוּ, nghĩa là \"CHÚA Nâng Cao\" hay \"CHÚA Thành Lập\") là...","tags":["christianity"]},{"id":"blog-2026-09-06-tom-luoc-e-sai","title":"Tóm lược Kinh Thánh sách thứ 23: Ê-sai","href":"/blog/2026-09-06-tom-luoc-e-sai","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-sai (tiếng Hê-bơ-rơ là Yeshayahu - יְשַׁעְיָהוּ, nghĩa là \"Sự Cứu Rỗi Thuộc Về CHÚA\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-05-tom-luoc-nha-ca","title":"Tóm lược Kinh Thánh sách thứ 22: Nhã Ca","href":"/blog/2026-09-05-tom-luoc-nha-ca","group":"Blog","icon":"bi-file-text","description":"Sách Nhã Ca (tiếng Hê-bơ-rơ là Shir Hashirim - שִׁיר הַשִּׁירִים, nghĩa là \"Bài Ca của các Bài Ca\" hay...","tags":["christianity"]},{"id":"blog-2026-09-04-tom-luoc-truyen-dao","title":"Tóm lược Kinh Thánh sách thứ 21: Truyền Đạo","href":"/blog/2026-09-04-tom-luoc-truyen-dao","group":"Blog","icon":"bi-file-text","description":"Sách Truyền Đạo (tiếng Hê-bơ-rơ là Qoheleth - קֹהֶלֶת, nghĩa là \"Người Giảng Thuyết\", \"Người Triệu Tập Hội Chúng\"; tiếng...","tags":["christianity"]},{"id":"blog-2026-09-03-tom-luoc-cham-ngon","title":"Tóm lược Kinh Thánh sách thứ 20: Châm Ngôn","href":"/blog/2026-09-03-tom-luoc-cham-ngon","group":"Blog","icon":"bi-file-text","description":"Sách Châm Ngôn (tiếng Hê-bơ-rơ là Mishlei - מִשְלֵי) là cuốn sách thứ hai mươi trong Kinh Thánh, đại diện...","tags":["christianity"]},{"id":"blog-2026-09-02-tom-luoc-thi-thien","title":"Tóm lược Kinh Thánh sách thứ 19: Thi Thiên","href":"/blog/2026-09-02-tom-luoc-thi-thien","group":"Blog","icon":"bi-file-text","description":"Sách Thi Thiên (tiếng Hê-bơ-rơ là Tehillim - תְּהִלִּים, nghĩa là \"Những Lời Ca Ngợi\"; tiếng Hy Lạp trong bản...","tags":["christianity"]},{"id":"blog-2026-09-01-tom-luoc-giop","title":"Tóm lược Kinh Thánh sách thứ 18: Gióp","href":"/blog/2026-09-01-tom-luoc-giop","group":"Blog","icon":"bi-file-text","description":"Sách Gióp là cuốn sách thứ mười tám trong Kinh Thánh, mở đầu cho khối Văn Thơ và Văn Chương...","tags":["christianity"]},{"id":"blog-2026-08-31-tom-luoc-e-xo-te","title":"Tóm lược Kinh Thánh sách thứ 17: Ê-xơ-tê","href":"/blog/2026-08-31-tom-luoc-e-xo-te","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-tê là cuốn sách thứ mười bảy trong Kinh Thánh và là sách cuối cùng khép lại khối Sách...","tags":["christianity"]},{"id":"blog-2026-08-30-tom-luoc-ne-he-mi","title":"Tóm lược Kinh Thánh sách thứ 16: Nê-hê-mi","href":"/blog/2026-08-30-tom-luoc-ne-he-mi","group":"Blog","icon":"bi-file-text","description":"Sách Nê-hê-mi tiếp nối dòng lịch sử từ sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ, cả hai hợp...","tags":["christianity"]},{"id":"blog-2026-08-29-tom-luoc-e-xo-ra","title":"Tóm lược Kinh Thánh sách thứ 15: Ê-xơ-ra","href":"/blog/2026-08-29-tom-luoc-e-xo-ra","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ nằm chung một cuộn sách duy nhất với sách Nê-hê-mi) mở...","tags":["christianity"]},{"id":"blog-2026-08-28-tom-luoc-2-su-ky","title":"Tóm lược Kinh Thánh sách thứ 14: 2 Sử Ký","href":"/blog/2026-08-28-tom-luoc-2-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sử Ký tiếp nối mạch lịch sử từ 1 Sử Ký, trong nguyên bản tiếng Hê-bơ-rơ là cuốn...","tags":["christianity"]},{"id":"blog-2026-08-27-tom-luoc-1-su-ky","title":"Tóm lược Kinh Thánh sách thứ 13: 1 Sử Ký","href":"/blog/2026-08-27-tom-luoc-1-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sử Ký (trong nguyên bản tiếng Hê-bơ-rơ nằm chung một cuộn sách với 2 Sử Ký mang tên...","tags":["christianity"]},{"id":"blog-2026-08-26-tom-luoc-2-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 12: 2 Các Vua","href":"/blog/2026-08-26-tom-luoc-2-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 2 Các Vua tiếp nối mạch lịch sử bi tráng của dân tộc Do Thái, bao quát một giai...","tags":["christianity"]},{"id":"blog-2026-08-25-tom-luoc-1-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 11: 1 Các Vua","href":"/blog/2026-08-25-tom-luoc-1-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 1 Các Vua (nguyên thủy trong Kinh Thánh Hê-bơ-rơ nằm chung một cuộn sách với 2 Các Vua mang...","tags":["christianity"]},{"id":"blog-2026-08-24-tom-luoc-2-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 10: 2 Sa-mu-ên","href":"/blog/2026-08-24-tom-luoc-2-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sa-mu-ên tiếp nối trọn vẹn mạch lịch sử từ 1 Sa-mu-ên, tập trung toàn bộ vào triều đại...","tags":["christianity"]},{"id":"blog-2026-08-23-tom-luoc-1-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 9: 1 Sa-mu-ên","href":"/blog/2026-08-23-tom-luoc-1-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sa-mu-ên (cùng với 2 Sa-mu-ên, nguyên thủy trong Kinh Thánh Hê-bơ-rơ là một cuốn sách duy nhất mang...","tags":["christianity"]},{"id":"blog-2026-08-22-tom-luoc-ru-to","title":"Tóm lược Kinh Thánh sách thứ 8: Ru-tơ","href":"/blog/2026-08-22-tom-luoc-ru-to","group":"Blog","icon":"bi-file-text","description":"Sách Ru-tơ là cuốn sách thứ tám trong Kinh Thánh Cựu Ước. Mở đầu bằng cụm từ định vị lịch...","tags":["christianity"]},{"id":"blog-2026-08-21-tom-luoc-cac-quan-xet","title":"Tóm lược Kinh Thánh sách thứ 7: Các Quan Xét","href":"/blog/2026-08-21-tom-luoc-cac-quan-xet","group":"Blog","icon":"bi-file-text","description":"Sách Các Quan Xét (tiếng Hê-bơ-rơ: Shoftim - שֹׁפְטִים, nghĩa là \"Các Đấng Phán Xét\", \"Các Lãnh Tụ\" hay \"Những...","tags":["christianity"]},{"id":"blog-2026-08-20-tom-luoc-gio-sue","title":"Tóm lược Kinh Thánh sách thứ 6: Giô-suê","href":"/blog/2026-08-20-tom-luoc-gio-sue","group":"Blog","icon":"bi-file-text","description":"Sách Giô-suê mở đầu cho phần Sách Lịch Sử trong quy điển Cựu Ước (thuộc nhóm Tiền Tiên Tri trong...","tags":["christianity"]},{"id":"blog-2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","title":"Tóm lược Kinh Thánh sách thứ 5: Phục Truyền Luật Lệ Ký","href":"/blog/2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","group":"Blog","icon":"bi-file-text","description":"Phục Truyền Luật Lệ Ký là sách thứ năm và cũng là cuốn sách khép lại bộ Ngũ Kinh Môi-se...","tags":["christianity"]},{"id":"blog-2026-08-18-tom-luoc-dan-so-ky","title":"Tóm lược Kinh Thánh sách thứ 4: Dân Số Ký","href":"/blog/2026-08-18-tom-luoc-dan-so-ky","group":"Blog","icon":"bi-file-text","description":"Dân Số Ký là sách thứ tư trong Ngũ Kinh Môi-se, tiếp nối ngay sau biến cố lập giao ước...","tags":["christianity"]},{"id":"blog-2026-08-17-tom-luoc-le-vi-ky","title":"Tóm lược Kinh Thánh sách thứ 3: Lê-vi Ký","href":"/blog/2026-08-17-tom-luoc-le-vi-ky","group":"Blog","icon":"bi-file-text","description":"Lê-vi Ký thường bị xem là một trong những sách khó đọc nhất Kinh Thánh vì phần lớn nội dung...","tags":["christianity"]},{"id":"blog-2026-08-16-tom-luoc-xuat-hanh","title":"Tóm lược Kinh Thánh sách thứ 2: Xuất Hành","href":"/blog/2026-08-16-tom-luoc-xuat-hanh","group":"Blog","icon":"bi-file-text","description":"Sách Xuất Hành tiếp nối câu chuyện Sáng Thế Ký: gia đình bảy mươi người của Gia-cốp đến Ai Cập...","tags":["christianity"]},{"id":"blog-2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","title":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi","href":"/blog/2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","group":"Blog","icon":"bi-file-text","description":"Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng...","tags":["automotive","learning"]},{"id":"blog-2026-08-15-tom-luoc-sang-the-ky","title":"Tóm lược Kinh Thánh sách thứ 1: Sáng Thế Ký","href":"/blog/2026-08-15-tom-luoc-sang-the-ky","group":"Blog","icon":"bi-file-text","description":"Sáng Thế ký là một trong 5 sách Ngũ Kinh, nguồn gốc của mọi tôn giáo Abrahamic, là Lời của...","tags":["christianity"]},{"id":"blog-2026-08-14-dumbphobia-16-adas","title":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving","href":"/blog/2026-08-14-dumbphobia-16-adas","group":"Blog","icon":"bi-file-text","description":"Modern vehicles are rapidly evolving from machines controlled entirely by humans into intelligent systems capable of perceiving their surroundings, predicting...","tags":["system"]},{"id":"blog-2026-08-04-dumbphobia-15-disaster-recovery-plan","title":"DumbPhobia#015 Disaster Recovery Plan","href":"/blog/2026-08-04-dumbphobia-15-disaster-recovery-plan","group":"Blog","icon":"bi-file-text","description":"A Disaster Recovery Plan, commonly called a DRP, is a documented technical process for restoring IT systems, applications, infrastructure, and...","tags":["system"]},{"id":"blog-2026-07-09-dumbphobia-14-image-formats","title":"DumbPhobia#014 Image Formats","href":"/blog/2026-07-09-dumbphobia-14-image-formats","group":"Blog","icon":"bi-file-text","description":"Digital images look simple on the screen, but each image format is built from a different scientific idea. Some formats...","tags":["frontend","system"]},{"id":"blog-2026-06-21-bay","title":"Bẫy","href":"/blog/2026-06-21-bay","group":"Blog","icon":"bi-file-text","description":"Có sự khác biệt rõ ràng về nhu cầu, mong muốn, khát vọng và sở thích, mỗi khái niệm trả...","tags":["christianity"]},{"id":"blog-2026-05-24-nguoi-cha-theo-kinh-thanh","title":"Người Cha Theo Kinh Thánh","href":"/blog/2026-05-24-nguoi-cha-theo-kinh-thanh","group":"Blog","icon":"bi-file-text","description":"Ghi chép từ bài giảng Be A Man - Biblical Manhood Explained trong lúc tìm kiếm về Biblical Manhood.","tags":["christianity"]},{"id":"blog-2026-04-13-dumbphobia-13-the-radio-framework","title":"DumbPhobia#013 The RADIO Framework","href":"/blog/2026-04-13-dumbphobia-13-the-radio-framework","group":"Blog","icon":"bi-file-text","description":"---","tags":["frontend","system"]},{"id":"blog-2026-04-10-dumbphobia-12-rbac-and-abac","title":"DumbPhobia#012 RBAC and ABAC","href":"/blog/2026-04-10-dumbphobia-12-rbac-and-abac","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-04-09-dumbphobia-11-acid-in-dbms","title":"DumbPhobia#011 ACID Principles in DBMS","href":"/blog/2026-04-09-dumbphobia-11-acid-in-dbms","group":"Blog","icon":"bi-file-text","description":"Before ACID makes sense, you need to understand what a transaction is.","tags":["system-design"]},{"id":"blog-2026-04-08-dumbphobia-10-cap-theorem","title":"DumbPhobia#010 CAP Theorem","href":"/blog/2026-04-08-dumbphobia-10-cap-theorem","group":"Blog","icon":"bi-file-text","description":"Formally proposed by Eric Brewer in 2000 and later proved by Gilbert and Lynch in 2002, CAP theorem states:","tags":["system-design"]},{"id":"blog-2026-04-07-dumbphobia-9-es6","title":"DumbPhobia#009 ECMAScript 6","href":"/blog/2026-04-07-dumbphobia-9-es6","group":"Blog","icon":"bi-file-text","description":"ES6, officially called ECMAScript 2015, was the largest single update to JavaScript in its history. Released in June 2015, it...","tags":["frontend"]},{"id":"blog-2026-04-06-dumbphobia-8-solid-principles","title":"DumbPhobia#008 SOLID Principles","href":"/blog/2026-04-06-dumbphobia-8-solid-principles","group":"Blog","icon":"bi-file-text","description":"SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert...","tags":["frontend"]},{"id":"blog-2026-04-05-dumbphobia-7-web-rendering-strategies","title":"DumbPhobia#007 Web Rendering Strategies","href":"/blog/2026-04-05-dumbphobia-7-web-rendering-strategies","group":"Blog","icon":"bi-file-text","description":"A rendering strategy defines where and when your HTML is generated. Every web application has to answer:","tags":["frontend","rendering"]},{"id":"blog-2026-04-04-dumbphobia-6-react-hooks","title":"DumbPhobia#006 30 React Hooks","href":"/blog/2026-04-04-dumbphobia-6-react-hooks","group":"Blog","icon":"bi-file-text","description":"|  | Hook | Category |","tags":["react","frontend"]},{"id":"blog-2026-04-03-dumbphobia-5-frontend-system-design-concepts","title":"DumbPhobia#005 14 Essential Frontend System Design Concepts","href":"/blog/2026-04-03-dumbphobia-5-frontend-system-design-concepts","group":"Blog","icon":"bi-file-text","description":"Before anything else, decide how your application renders content. There are five main strategies:","tags":["frontend","system"]},{"id":"blog-2026-04-02-dumbphobia-4-react-core-concepts","title":"DumbPhobia#004 React Core Concepts","href":"/blog/2026-04-02-dumbphobia-4-react-core-concepts","group":"Blog","icon":"bi-file-text","description":"Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs,...","tags":["react","frontend"]},{"id":"blog-2026-04-01-dumbphobia-3-15-frontend-mental-models","title":"DumbPhobia#003 15 Mental Models Every Senior Frontend Engineer Has Mastered","href":"/blog/2026-04-01-dumbphobia-3-15-frontend-mental-models","group":"Blog","icon":"bi-file-text","description":"The critical rendering path describes every step a browser takes to go from raw HTML, CSS, and JavaScript to actual...","tags":["frontend","engineering"]},{"id":"blog-2026-03-23-dumbphobia-2-rbac-and-abac-methods","title":"DumbPhobia#002 RBAC and ABAC methods","href":"/blog/2026-03-23-dumbphobia-2-rbac-and-abac-methods","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-03-09-dumbphobia-1-rest-apis","title":"DumbPhobia#001 REST APIs","href":"/blog/2026-03-09-dumbphobia-1-rest-apis","group":"Blog","icon":"bi-file-text","description":"REST (Representational State Transfer) APIs are widely used for communication between systems such as web applications, mobile apps, and backend...","tags":["programming","fullstack"]},{"id":"blog-2026-02-24-chao-bac-ninh","title":"Chào Bắc Ninh","href":"/blog/2026-02-24-chao-bac-ninh","group":"Blog","icon":"bi-file-text","description":"24-02-2026 ngồi trên chuyến xe cuối cùng, nhìn những món đồ cuối cùng chuyển đi khỏi ngôi nhà thân thương...","tags":["reflection","journey"]},{"id":"blog-2026-02-21-dieu-ran-thu-nam","title":"Điều răn thứ NĂM","href":"/blog/2026-02-21-dieu-ran-thu-nam","group":"Blog","icon":"bi-file-text","description":"1. Vai trò của hiếu kinh trong đời sống xã hội Trung Quốc, THS. NGUYỄN THỊ KIỀU MINH | Nghiên...","tags":["growth","disipleship"]},{"id":"blog-2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","title":"Quan điểm Cơ Đốc về ĐẠO ĐỨC NGHỀ","href":"/blog/2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","group":"Blog","icon":"bi-file-text","description":"Dựa theo Goodheart-Willcox Workplace Expectations, các nhà tuyển dụng hiện đại mong muốn nhân viên đi làm đúng giờ mỗi...","tags":["growth","disipleship"]},{"id":"blog-2026-02-10-toi-loi","title":"Tội lỗi","href":"/blog/2026-02-10-toi-loi","group":"Blog","icon":"bi-file-text","description":"Đã bao giờ bạn nói dối? Đã bao giờ bạn vượt đèn đỏ trong lúc vội vã đến chỗ làm?...","tags":["chritianity","disipleship"]},{"id":"blog-2025-08-31-nha-la-noi-con-tim-huong-ve","title":"Nhà Là Nơi Con Tim Hướng Về","href":"/blog/2025-08-31-nha-la-noi-con-tim-huong-ve","group":"Blog","icon":"bi-file-text","description":"Đây là những dòng thơ xuất hiện trong series Ginny & Georgia giữa lúc Ginny, nữ chính, đang đối diện...","tags":["life","reflection"]},{"id":"blog-2025-05-01-xung-dang-ben-em","title":"Xứng đáng bên em","href":"/blog/2025-05-01-xung-dang-ben-em","group":"Blog","icon":"bi-file-text","description":"\"Nếu số phận đã định tình yêu chúng ta không sẽ có kết quả, vậy tất cả những điều đang...","tags":["life","reflection"]},{"id":"blog-2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","title":"Cầu nguyện từ các sách thư tín của Phao-lô","href":"/blog/2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","group":"Blog","icon":"bi-file-text","description":"Con người đầy tội lỗi và bị chia cắt khỏi sự sống, sự thật - Đức Chúa TrờiVì tình yêu...","tags":["christianity","discipleship"]},{"id":"blog-2025-02-04-Tet-tuoi-23","title":"Tết tuổi 23","href":"/blog/2025-02-04-Tet-tuoi-23","group":"Blog","icon":"bi-file-text","description":"Xuân 2025 thật là xuân đáng nhớ, nó bắt đầu với cảm giác chẳng màng đến về nhà vì nỗi...","tags":["reflection","growth"]},{"id":"blog-2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","title":"Hun đúc, nuôi dưỡng chí khí độc lập ra sao?","href":"/blog/2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","group":"Blog","icon":"bi-file-text","description":"Phần Ba trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","title":"Câu Chuyện Người Cha Và Hai Con Trai - Người Em","href":"/blog/2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ dụ ngôn \"Đứa con hoang đàng\" mà Chúa Giê-xu đã dạy cho các môn đệ,...","tags":["christianity","devotional"]},{"id":"blog-2024-11-07-ki-luat-thuoc-linh-phan-hai","title":"Kỷ Luật Thuộc Linh (phần 2)","href":"/blog/2024-11-07-ki-luat-thuoc-linh-phan-hai","group":"Blog","icon":"bi-file-text","description":"Như Kinh Thánh cho chúng ta biết, Chúa Giê-xu không tổ chức bất kỳ hội thảo cầu nguyện nào, không...","tags":["christianity","discipleship"]},{"id":"blog-2024-11-02-ki-luat-thuoc-linh-phan-mot","title":"Kỷ Luật Thuộc Linh (phần 1)","href":"/blog/2024-11-02-ki-luat-thuoc-linh-phan-mot","group":"Blog","icon":"bi-file-text","description":"Khi nhắc đến từ \"học\" với một số người, sẽ dễ thấy họ rùng mình khi nhớ lại những ngày...","tags":["christianity","discipleship"]},{"id":"blog-2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","title":"Người chịu thiệt thòi nhất là những kẻ vô học","href":"/blog/2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","group":"Blog","icon":"bi-file-text","description":"Phần Hai trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","title":"Trời không tạo ra người đứng trên người","href":"/blog/2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","group":"Blog","icon":"bi-file-text","description":"Phần Một trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-08-28-phuoc","title":"Phước","href":"/blog/2024-08-28-phuoc","group":"Blog","icon":"bi-file-text","description":"Khái niệm \"Phước\" vượt qua ranh giới văn hóa, mang nhiều ý nghĩa khác nhau trong các xã hội đa...","tags":["devotional","discipleship"]},{"id":"blog-2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","title":"Con người và thẩm mỹ","href":"/blog/2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","group":"Blog","icon":"bi-file-text","description":"- Zangwill, Nick, \"Aesthetic Judgment\", The Stanford Encyclopedia of Philosophy (Summer 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.),...","tags":["learning"]},{"id":"blog-2024-08-15-tinh-yeu-la-gi","title":"Tình yêu là gì?","href":"/blog/2024-08-15-tinh-yeu-la-gi","group":"Blog","icon":"bi-file-text","description":"Tình yêu, từ ngàn đời nay, đã trở thành nguồn cảm hứng vô tận cho văn chương, nghệ thuật và...","tags":["learning","devotional"]},{"id":"blog-2024-08-10-su-song-cai-chet-va-khon-ngoan","title":"Sự sống, Cái chết và Khôn ngoan","href":"/blog/2024-08-10-su-song-cai-chet-va-khon-ngoan","group":"Blog","icon":"bi-file-text","description":"Danh thơm tiếng tốt gắn liền với ngày chết, vì biết rằng con người là không toàn hảo, cuộc đời...","tags":["christianity","devotional"]},{"id":"blog-2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","title":"Làm thế nào để làm chủ THÓI QUEN?","href":"/blog/2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ sách \"Sức mạnh của thói quen\" của tác giả Charles Duhigg.","tags":["learning","growth"]},{"id":"blog-2023-11-27-dich-95-luan-de-cua-martin-luther","title":"Dịch 95 luận đề của Martin Luther (1517)","href":"/blog/2023-11-27-dich-95-luan-de-cua-martin-luther","group":"Blog","icon":"bi-file-text","description":"1. Đức Chúa và Thầy Giê-xu Christ của chúng ta, khi Ngài nói Poenitentiam agite [\"Ăn năn\"], ý muốn rằng...","tags":["chritianity"]},{"id":"blog-2023-11-14-xep-bac-cap-bac","title":"Xếp bậc cấp bậc","href":"/blog/2023-11-14-xep-bac-cap-bac","group":"Blog","icon":"bi-file-text","description":"Hệ thống cấp bậc là một khái niệm bắt nguồn từ văn hóa trò chơi điện tử trong đó các...","tags":["forfun"]},{"id":"blog-2023-10-30-vi-sao-tin-chua","title":"Vì sao tin Chúa?","href":"/blog/2023-10-30-vi-sao-tin-chua","group":"Blog","icon":"bi-file-text","description":"Làm thế nào tôi biết được Chúa tồn tại? Tôi không thể nhìn, nghe, đụng, ngửi và nếm Chúa; tôi...","tags":["testimony","faith"]},{"id":"proj-anchi","title":"Anchi Tracker","href":"/portfolio/anchi","group":"Projects","icon":"bi-briefcase","description":"A private personal finance web application featuring RBAC, audit timelines, budget templates, and dynamic financial health dashboards.","tags":["Next.js","NestJS","PostgreSQL","TypeORM","Tailwind CSS","Zod"]},{"id":"proj-anhoc","title":"Anhoc Gamify","href":"/portfolio/anhoc","group":"Projects","icon":"bi-briefcase","description":"An AI-augmented math learning application for students, featuring timed auto-graded tests, gamified XP shop, and Gemini AI Chatbot.","tags":["Next.js","Express","FastAPI","Google Gemini","Redis","BullMQ","PostgreSQL"]},{"id":"proj-bit-heroes","title":"Familiar Fusion Atlas","href":"/portfolio/bit-heroes","group":"Projects","icon":"bi-briefcase","description":"A static fusion tracking and loadout database for the game Bit Heroes, synced with Fandom snapshots.","tags":["Next.js","React","Static Site Export","Node.js parser","GitHub Pages"]},{"id":"proj-blueoc-timesheet","title":"BlueOC Timesheet","href":"/portfolio/blueoc-timesheet","group":"Projects","icon":"bi-briefcase","description":"An internal full-stack employee timesheet and HR portal solving automated check-ins and multi-level leave approval flows.","tags":["React 18","Express 4","PostgreSQL","Azure AD SSO","AWS S3","Vite"]},{"id":"proj-blueoc-website","title":"BlueOC Website","href":"/portfolio/blueoc-website","group":"Projects","icon":"bi-briefcase","description":"The primary multilingual landing website for BlueOC Technology, featuring localized routing, solution grids, case studies, and Strapi CMS.","tags":["Next.js","React","Tailwind CSS","Strapi CMS","TypeScript","EmailJS"]},{"id":"proj-httlnc","title":"HTNC Platform","href":"/portfolio/httlnc","group":"Projects","icon":"bi-briefcase","description":"A monorepo platform designed for learning, event management, and fellowship within Christian church networks.","tags":["Next.js","NestJS","PostgreSQL","Redis","monorepo (pnpm)"]},{"id":"proj-pss","title":"Aurora PSS Analytics","href":"/portfolio/pss","group":"Projects","icon":"bi-briefcase","description":"A React analytics and ship-building exploration platform for the MMO game Pixel Starships.","tags":["React","Vite","Tailwind CSS","Local Storage","API integration"]},{"id":"proj-song-collections","title":"Song Collections","href":"/portfolio/song-collections","group":"Projects","icon":"bi-briefcase","description":"A real-time search and projection web application for Christian hymns, optimized for desktop and mobile devices.","tags":["React","Create React App","LocalStorage","Excel integration"]},{"id":"proj-yahsaka","title":"Yahsaka Ecosystem","href":"/portfolio/yahsaka","group":"Projects","icon":"bi-briefcase","description":"A multi-platform employee time tracking and workplace management ecosystem supporting multi-organization configurations and GPS spatial-data check-ins.","tags":["Laravel 8","Flutter","React 19","Stripe","PostgreSQL","Riverpod"]}]}],"$L7"]}]}]]}]]}],{"children":["$L8",{"children":["$L9",{"children":["$La",{"children":["$Lb",{},null,false,false]},null,false,false]},null,false,false]},null,false,false]},null,false,false],"$Lc",false]],"m":"$undefined","G":["$d",[]],"S":true}
+e:I[3569,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+f:I[92206,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+10:I[73183,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+11:I[21666,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+13:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"MetadataBoundary"]
+7:["$","$Le",null,{}]
+8:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2c371ea474e7e952.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"className":"app-layout","children":[["$","$Lf",null,{}],["$","$L10",null,{}],["$","main",null,{"className":"main-content","children":[["$","$L11",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]]}]
+9:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+b:["$","$1","c",{"children":["$L12",[["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}]
+c:["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":"$L19"}]}]}],null]}]
+1a:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1b:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1c:T499c,
+> Authorization is one of the most under-designed parts of frontend architecture. Understanding RBAC and ABAC — and when to use each — is the difference between a secure, scalable app and one that leaks permissions under edge cases.
+
+## What is Access Control?
+
+Access control answers one question: **can this user do this thing?**
+
+Authentication (who are you?) is a separate concern. Access control is what happens *after* — once you know who the user is, you need to decide what they're allowed to see and do.
+
+There are many access control models, but two dominate modern application design:
+
+| Model | Full Name | Core idea |
+|---|---|---|
+| **RBAC** | Role-Based Access Control | Permissions are assigned to roles; users get roles |
+| **ABAC** | Attribute-Based Access Control | Permissions are determined by evaluating attributes of user, resource, and environment |
+
+---
+
+## RBAC — Role-Based Access Control
+
+### How it works
+
+In RBAC, every user is assigned one or more **roles**. Every role carries a defined set of **permissions**. Access is granted by checking whether the user's role includes the required permission.
+
+```
+User → has Role(s) → Role has Permission(s) → Permission grants Action on Resource
+```
+
+### Core concepts
+
+**Role** — a named collection of permissions:
+```
+admin      → can do everything
+editor     → can create, read, update content
+viewer     → can only read content
+moderator  → can read content, delete comments
+billing    → can read/update billing info only
+```
+
+**Permission** — a specific action on a specific resource:
+```
+posts:create
+posts:read
+posts:update
+posts:delete
+users:manage
+billing:read
+billing:update
+```
+
+**Assignment** — the link between user and role:
+```
+Alice → [admin]
+Bob   → [editor, billing]
+Carol → [viewer]
+```
+
+### Implementation example
+
+**Data model:**
+
+```typescript
+type Permission =
+  | 'posts:create'
+  | 'posts:read'
+  | 'posts:update'
+  | 'posts:delete'
+  | 'users:manage'
+  | 'billing:read'
+  | 'billing:update';
+
+type Role = 'admin' | 'editor' | 'viewer' | 'moderator' | 'billing';
+
+const ROLE_PERMISSIONS: Record<Role, Permission[]> = {
+  admin:     ['posts:create', 'posts:read', 'posts:update', 'posts:delete', 'users:manage', 'billing:read', 'billing:update'],
+  editor:    ['posts:create', 'posts:read', 'posts:update'],
+  viewer:    ['posts:read'],
+  moderator: ['posts:read', 'posts:delete'],
+  billing:   ['billing:read', 'billing:update'],
+};
+```
+
+**Permission check function:**
+
+```typescript
+interface User {
+  id: string;
+  roles: Role[];
+}
+
+function hasPermission(user: User, permission: Permission): boolean {
+  return user.roles.some(role =>
+    ROLE_PERMISSIONS[role]?.includes(permission)
+  );
+}
+
+// Usage
+const user = { id: '1', roles: ['editor'] };
+
+hasPermission(user, 'posts:create'); // true
+hasPermission(user, 'posts:delete'); // false
+hasPermission(user, 'users:manage'); // false
+```
+
+**React integration — permission-aware components:**
+
+```tsx
+function usePermission(permission: Permission): boolean {
+  const { user } = useAuth();
+  return hasPermission(user, permission);
+}
+
+// Guard component
+function PermissionGate({ permission, children, fallback = null }) {
+  const allowed = usePermission(permission);
+  return allowed ? children : fallback;
+}
+
+// Usage in UI
+function PostActions({ post }) {
+  return (
+    <div>
+      <PermissionGate permission="posts:update">
+        <EditButton post={post} />
+      </PermissionGate>
+
+      <PermissionGate
+        permission="posts:delete"
+        fallback={<p>You cannot delete this post.</p>}
+      >
+        <DeleteButton post={post} />
+      </PermissionGate>
+    </div>
+  );
+}
+```
+
+**Route-level protection:**
+
+```tsx
+function ProtectedRoute({ permission, children }) {
+  const allowed = usePermission(permission);
+  if (!allowed) return <Navigate to="/unauthorized" replace />;
+  return children;
+}
+
+// In router
+<Route
+  path="/admin/users"
+  element={
+    <ProtectedRoute permission="users:manage">
+      <UserManagementPage />
+    </ProtectedRoute>
+  }
+/>
+```
+
+### Hierarchical RBAC
+
+Roles can inherit from other roles to avoid duplicating permissions:
+
+```typescript
+const ROLE_HIERARCHY: Record<Role, Role[]> = {
+  admin:     ['admin', 'editor', 'viewer', 'moderator', 'billing'],
+  editor:    ['editor', 'viewer'],
+  moderator: ['moderator', 'viewer'],
+  viewer:    ['viewer'],
+  billing:   ['billing'],
+};
+
+function getEffectivePermissions(role: Role): Permission[] {
+  const inheritedRoles = ROLE_HIERARCHY[role];
+  return [...new Set(inheritedRoles.flatMap(r => ROLE_PERMISSIONS[r]))];
+}
+```
+
+### Use cases
+
+- SaaS applications with clear user tiers (Free, Pro, Admin)
+- CMS platforms (Author, Editor, Publisher, Admin)
+- Internal tools where team structure maps cleanly to roles
+- E-commerce admin panels (Support, Finance, Operations)
+- Any application where permissions are stable and roles are well-defined
+
+### Pros
+
+- **Simple to understand** — roles are intuitive; everyone on the team can reason about them
+- **Easy to audit** — "what can an editor do?" has a clear, static answer
+- **Low performance overhead** — permission check is a simple array lookup
+- **Easy to implement** — no complex policy engine needed
+- **Works well with JWTs** — roles can be embedded directly in the token payload
+
+### Cons
+
+- **Not granular enough** for complex scenarios — "editor can update *their own* posts but not others'" breaks RBAC
+- **Role explosion** — edge cases lead to creating many narrow roles (editor-of-team-A, editor-of-team-B)
+- **Static by nature** — permissions are baked into role definitions, not evaluated at runtime
+- **Poor fit for multi-tenancy** — same role may need different permissions in different organizations
+- **Doesn't account for context** — time of day, device, location are invisible to RBAC
+
+---
+
+## ABAC — Attribute-Based Access Control
+
+### How it works
+
+In ABAC, access is determined by evaluating a **policy** that considers attributes from multiple sources:
+
+```
+Access = Policy(Subject attributes + Resource attributes + Action + Environment)
+```
+
+Instead of asking *"does this user have the right role?"*, ABAC asks *"given everything we know about this user, this resource, and this context, should access be granted?"*
+
+### Core concepts
+
+**Subject attributes** — properties of the user making the request:
+```
+userId, role, department, clearanceLevel, teamId, isPremiumSubscriber, location
+```
+
+**Resource attributes** — properties of the thing being accessed:
+```
+ownerId, classification, teamId, status, createdAt, sensitivityLevel, region
+```
+
+**Action** — what is being attempted:
+```
+read, create, update, delete, publish, export, share
+```
+
+**Environment attributes** — contextual conditions:
+```
+currentTime, ipAddress, deviceType, isVPN, requestOrigin
+```
+
+**Policy** — the rule that combines all of the above:
+```
+ALLOW update post IF
+  user.id === post.ownerId
+  OR (user.role === 'editor' AND user.teamId === post.teamId)
+  AND post.status !== 'published'
+  AND environment.time BETWEEN '09:00' AND '18:00'
+```
+
+### Implementation example
+
+**Policy engine:**
+
+```typescript
+interface SubjectAttributes {
+  id: string;
+  role: string;
+  teamId: string;
+  department: string;
+  isPremium: boolean;
+}
+
+interface ResourceAttributes {
+  ownerId: string;
+  teamId: string;
+  status: 'draft' | 'review' | 'published' | 'archived';
+  classification: 'public' | 'internal' | 'confidential';
+}
+
+interface EnvironmentAttributes {
+  time: Date;
+  ipAddress: string;
+  deviceType: 'mobile' | 'desktop';
+}
+
+interface PolicyContext {
+  subject: SubjectAttributes;
+  resource: ResourceAttributes;
+  action: string;
+  environment: EnvironmentAttributes;
+}
+
+// Individual policy functions
+const policies = {
+  'post:update': ({ subject, resource, environment }: PolicyContext): boolean => {
+    const isOwner = subject.id === resource.ownerId;
+    const isTeamEditor = subject.role === 'editor' && subject.teamId === resource.teamId;
+    const isEditable = resource.status !== 'published' && resource.status !== 'archived';
+    const isBusinessHours =
+      environment.time.getHours() >= 9 && environment.time.getHours() <= 18;
+
+    return (isOwner || isTeamEditor) && isEditable && isBusinessHours;
+  },
+
+  'post:delete': ({ subject, resource }: PolicyContext): boolean => {
+    const isOwner = subject.id === resource.ownerId;
+    const isAdmin = subject.role === 'admin';
+    const isDraft = resource.status === 'draft';
+
+    return isAdmin || (isOwner && isDraft);
+  },
+
+  'document:read': ({ subject, resource }: PolicyContext): boolean => {
+    if (resource.classification === 'public') return true;
+    if (resource.classification === 'internal') return subject.department !== undefined;
+    if (resource.classification === 'confidential') return subject.role === 'admin';
+    return false;
+  },
+};
+
+// Policy evaluation engine
+function evaluate(action: string, context: Omit<PolicyContext, 'action'>): boolean {
+  const policy = policies[action];
+  if (!policy) return false; // deny by default
+  return policy({ ...context, action });
+}
+```
+
+**Usage:**
+
+```typescript
+const canUpdate = evaluate('post:update', {
+  subject:     { id: 'user-1', role: 'editor', teamId: 'team-A', department: 'content', isPremium: true },
+  resource:    { ownerId: 'user-2', teamId: 'team-A', status: 'draft', classification: 'internal' },
+  environment: { time: new Date(), ipAddress: '192.168.1.1', deviceType: 'desktop' },
+});
+```
+
+**React integration:**
+
+```tsx
+function useAbac(action: string, resource: ResourceAttributes): boolean {
+  const { user, environment } = useAuth();
+
+  return useMemo(() =>
+    evaluate(action, {
+      subject: user,
+      resource,
+      environment,
+    }),
+    [action, resource, user, environment]
+  );
+}
+
+function PostEditor({ post }) {
+  const canUpdate = useAbac('post:update', post);
+  const canDelete = useAbac('post:delete', post);
+
+  return (
+    <div>
+      {canUpdate && <EditButton post={post} />}
+      {canDelete && <DeleteButton post={post} />}
+    </div>
+  );
+}
+```
+
+### Real-world ABAC policy patterns
+
+**Ownership:**
+```typescript
+// User can only edit their own resources
+const ownershipPolicy = ({ subject, resource }) =>
+  subject.id === resource.ownerId;
+```
+
+**Team-scoped access:**
+```typescript
+// User can access resources belonging to their team
+const teamScopedPolicy = ({ subject, resource }) =>
+  subject.teamId === resource.teamId;
+```
+
+**Subscription-gated features:**
+```typescript
+// Premium feature — only available to paying users
+const premiumPolicy = ({ subject }) => subject.isPremium === true;
+```
+
+**Time-based restrictions:**
+```typescript
+// Access only during business hours
+const businessHoursPolicy = ({ environment }) => {
+  const hour = environment.time.getHours();
+  return hour >= 9 && hour < 18;
+};
+```
+
+**Sensitivity-based access:**
+```typescript
+// Confidential documents require elevated clearance
+const sensitivityPolicy = ({ subject, resource }) => {
+  const clearanceLevels = { public: 0, internal: 1, confidential: 2 };
+  return subject.clearanceLevel >= clearanceLevels[resource.classification];
+};
+```
+
+### Use cases
+
+- **Multi-tenant SaaS** — same role, different permissions per organization
+- **Healthcare / legal / finance** — document sensitivity and clearance levels
+- **Content platforms** — creators can edit only their own content
+- **Enterprise applications** — department and team-scoped access
+- **Compliance-heavy systems** — GDPR data access, audit requirements
+- **Time or location-sensitive access** — IP-restricted or hours-restricted resources
+
+### Pros
+
+- **Extremely granular** — can express virtually any access rule
+- **Context-aware** — environment attributes (time, location, device) can influence decisions
+- **Scales with complexity** — adding a new attribute doesn't require new roles
+- **Handles ownership naturally** — `user.id === resource.ownerId` is a first-class check
+- **Better for multi-tenancy** — same policy engine, different attribute values per tenant
+
+### Cons
+
+- **Significantly more complex** to implement and reason about
+- **Harder to audit** — "what can Alice do?" requires running the policy engine against every resource
+- **Performance overhead** — each check evaluates a policy function rather than a simple lookup
+- **Testing surface is larger** — policies have many input combinations to cover
+- **Steeper learning curve** for new team members
+
+---
+
+## RBAC vs. ABAC Side by Side
+
+| Dimension | RBAC | ABAC |
+|---|---|---|
+| **Core concept** | User → Role → Permissions | Policy(User + Resource + Action + Environment) |
+| **Granularity** | Coarse-grained | Fine-grained |
+| **Complexity** | Low | High |
+| **Performance** | Fast (array lookup) | Slower (policy evaluation) |
+| **Auditability** | Easy ("what does admin do?") | Hard (depends on context) |
+| **Ownership rules** | Awkward | Natural |
+| **Multi-tenancy** | Difficult | Handles well |
+| **Context-awareness** | None | Full (time, IP, device) |
+| **Best for** | Clear user tiers, stable permissions | Complex, dynamic, or context-dependent rules |
+| **Common in** | SaaS tiers, CMS, admin tools | Enterprise, healthcare, finance, multi-tenant apps |
+
+---
+
+## Hybrid Approach: RBAC + ABAC
+
+In practice, most production systems use **both**. Roles provide the coarse-grained structure; attribute policies handle the edge cases.
+
+```typescript
+function canAccess(
+  user: SubjectAttributes,
+  resource: ResourceAttributes,
+  action: string,
+  environment: EnvironmentAttributes
+): boolean {
+
+  // Layer 1: RBAC — coarse gate
+  // Admins can always proceed; viewers can never write
+  if (user.role === 'admin') return true;
+  if (action.includes('delete') && user.role === 'viewer') return false;
+
+  // Layer 2: ABAC — fine-grained evaluation
+  return evaluate(action, { subject: user, resource, environment });
+}
+```
+
+**Common hybrid patterns:**
+
+```
+Role check (RBAC)       → Is this user even allowed to attempt this action type?
+Ownership check (ABAC)  → Is this their own resource?
+Team check (ABAC)       → Does the resource belong to their team?
+Sensitivity check (ABAC)→ Does their clearance level cover this resource?
+Environment check (ABAC)→ Are they on an approved network / within hours?
+```
+
+---
+
+## Frontend vs. Backend Authorization
+
+A critical point that is often misunderstood:
+
+> **Frontend authorization controls what users see. Backend authorization controls what they can do. Both are required.**
+
+Frontend checks (hiding buttons, guarding routes) are a **UX convenience**, not a security mechanism. A user can always open DevTools and manipulate the DOM or call your API directly.
+
+```
+Frontend (UX layer)        Backend (security layer)
+─────────────────────────  ──────────────────────────────
+Hide delete button    ←→   Reject DELETE /posts/:id if unauthorized
+Redirect from /admin  ←→   Return 403 on any /admin/* endpoint
+Disable edit form     ←→   Reject PUT /posts/:id if not owner
+```
+
+Both layers should run the same permission logic — the frontend for experience, the backend for enforcement.
+
+---
+
+## Security Best Practices
+
+**Never trust client-side role data for enforcement:**
+```typescript
+// ❌ Don't read roles from localStorage — user can edit this
+const role = localStorage.getItem('role');
+
+// ✅ Roles come from verified JWT or server session only
+const { user } = useAuth(); // decoded from verified server-signed token
+```
+
+**Deny by default:**
+```typescript
+// ❌ Optimistic — allow unless explicitly denied
+function canAccess(action) {
+  if (DENIED_ACTIONS.includes(action)) return false;
+  return true;
+}
+
+// ✅ Pessimistic — deny unless explicitly allowed
+function canAccess(action) {
+  if (ALLOWED_ACTIONS.includes(action)) return true;
+  return false;
+}
+```
+
+**Keep authorization logic server-side for sensitive operations:**
+```typescript
+// Always re-check on the server — frontend check is for UX only
+async function deletePost(postId: string) {
+  const response = await api.delete(`/posts/${postId}`);
+  // Server independently verifies ownership + permissions
+  if (response.status === 403) throw new Error('Unauthorized');
+}
+```
+
+**Log and audit access decisions:**
+```typescript
+function evaluate(action: string, context: PolicyContext): boolean {
+  const result = policies[action]?.(context) ?? false;
+
+  // Log every access decision for audit trail
+  auditLog.record({
+    action,
+    subjectId: context.subject.id,
+    resourceId: context.resource.id,
+    result,
+    timestamp: new Date(),
+  });
+
+  return result;
+}
+```
+
+---
+
+## Quick Reference Card
+
+```
+RBAC — Role-Based Access Control
+  ├─ Model:      User → Role(s) → Permission(s)
+  ├─ Check:      user.roles.some(r => rolePermissions[r].includes(permission))
+  ├─ Strength:   Simple, fast, auditable
+  ├─ Weakness:   No context, no ownership, role explosion at scale
+  └─ Use when:   Clear user tiers, stable permissions, simple apps
+
+ABAC — Attribute-Based Access Control
+  ├─ Model:      Policy(subject + resource + action + environment)
+  ├─ Check:      policy[action]({ subject, resource, environment })
+  ├─ Strength:   Granular, context-aware, handles ownership + tenancy
+  ├─ Weakness:   Complex, harder to audit, slower evaluation
+  └─ Use when:   Ownership rules, multi-tenancy, compliance, dynamic contexts
+
+Hybrid (recommended for production)
+  ├─ Layer 1:    RBAC coarse gate (role allows this action type?)
+  └─ Layer 2:    ABAC fine-grained check (specific resource + context)
+
+Security rules (always)
+  ├─ Deny by default — allow only what's explicitly permitted
+  ├─ Never trust client-side role data for enforcement
+  ├─ Mirror all frontend checks on the backend
+  └─ Audit every access decision in sensitive systems
+```
+
+---
+
+> Authorization is not a feature you add at the end — it's a design decision that touches your data model, your API contracts, your component architecture, and your deployment infrastructure. Getting it right from the start is always cheaper than retrofitting it later.
+12:["$","main",null,{"className":"post-layout","children":[["$","$L1a",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L1b",null,{"title":"DumbPhobia#012 RBAC and ABAC","date":"$D2026-04-10T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$1c"}],"$L1d","$L1e"]}],"$L1f"]}]
+20:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+7d:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+7e:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1d:["$","div",null,{"className":"blog-content","children":[["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"Authorization is one of the most under-designed parts of frontend architecture. Understanding RBAC and ABAC — and when to use each — is the difference between a secure, scalable app and one that leaks permissions under edge cases."}],"\n"]}],"\n",["$","h2","h2-0",{"id":"what-is-access-control","children":"What is Access Control?"}],"\n",["$","p","p-0",{"children":["Access control answers one question: ",["$","strong","strong-0",{"children":"can this user do this thing?"}]]}],"\n",["$","p","p-1",{"children":["Authentication (who are you?) is a separate concern. Access control is what happens ",["$","em","em-0",{"children":"after"}]," — once you know who the user is, you need to decide what they're allowed to see and do."]}],"\n",["$","p","p-2",{"children":"There are many access control models, but two dominate modern application design:"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Model"}],["$","th","th-1",{"children":"Full Name"}],["$","th","th-2",{"children":"Core idea"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"RBAC"}]}],["$","td","td-1",{"children":"Role-Based Access Control"}],["$","td","td-2",{"children":"Permissions are assigned to roles; users get roles"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"ABAC"}]}],["$","td","td-1",{"children":"Attribute-Based Access Control"}],["$","td","td-2",{"children":"Permissions are determined by evaluating attributes of user, resource, and environment"}]]}]]}]]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-1",{"id":"rbac-role-based-access-control","children":"RBAC — Role-Based Access Control"}],"\n",["$","h3","h3-0",{"id":"how-it-works","children":"How it works"}],"\n",["$","p","p-3",{"children":["In RBAC, every user is assigned one or more ",["$","strong","strong-0",{"children":"roles"}],". Every role carries a defined set of ",["$","strong","strong-1",{"children":"permissions"}],". Access is granted by checking whether the user's role includes the required permission."]}],"\n",["$","$L20","pre-0,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"User → has Role(s) → Role has Permission(s) → Permission grants Action on Resource\n"}],"position":{"start":{"line":25,"column":1,"offset":1157},"end":{"line":27,"column":4,"offset":1249}}},"children":"User → has Role(s) → Role has Permission(s) → Permission grants Action on Resource\n"}],"\n",["$","h3","h3-1",{"id":"core-concepts","children":"Core concepts"}],"\n",["$","p","p-4",{"children":[["$","strong","strong-0",{"children":"Role"}]," — a named collection of permissions:"]}],"\n",["$","$L20","pre-1,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"admin      → can do everything\r\neditor     → can create, read, update content\r\nviewer     → can only read content\r\nmoderator  → can read content, delete comments\r\nbilling    → can read/update billing info only\n"}],"position":{"start":{"line":32,"column":1,"offset":1321},"end":{"line":38,"column":4,"offset":1540}}},"children":"admin      → can do everything\r\neditor     → can create, read, update content\r\nviewer     → can only read content\r\nmoderator  → can read content, delete comments\r\nbilling    → can read/update billing info only\n"}],"\n",["$","p","p-5",{"children":[["$","strong","strong-0",{"children":"Permission"}]," — a specific action on a specific resource:"]}],"\n",["$","$L20","pre-2,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"posts:create\r\nposts:read\r\nposts:update\r\nposts:delete\r\nusers:manage\r\nbilling:read\r\nbilling:update\n"}],"position":{"start":{"line":41,"column":1,"offset":1604},"end":{"line":49,"column":4,"offset":1710}}},"children":"posts:create\r\nposts:read\r\nposts:update\r\nposts:delete\r\nusers:manage\r\nbilling:read\r\nbilling:update\n"}],"\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c"]}]
+1e:["$","$L7d",null,{"previousPost":{"title":"DumbPhobia#013 The RADIO Framework","date":"Apr 13, 2026","category":"journal","categories":[],"tags":["frontend","system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-13-dumbphobia-13-the-radio-framework","excerpt":"---","image":"/assets/post-covers/dumbphobia-radio.jpg","imageAlt":"DumbPhobia#013 The RADIO Framework cover image","primaryTag":"frontend","dateIso":"2026-04-12"},"nextPost":{"title":"DumbPhobia#011 ACID Principles in DBMS","date":"Apr 9, 2026","category":"journal","categories":[],"tags":["system-design"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-09-dumbphobia-11-acid-in-dbms","excerpt":"Before ACID makes sense, you need to understand what a transaction is.","image":"/assets/post-covers/dumbphobia-acid.jpg","imageAlt":"DumbPhobia#011 ACID Principles in DBMS cover image","primaryTag":"system-design","dateIso":"2026-04-08"},"hrefBase":"/blog"}]
+1f:["$","$L7e",null,{"headings":[{"text":"What is Access Control?","id":"what-is-access-control","level":2},{"text":"RBAC — Role-Based Access Control","id":"rbac-role-based-access-control","level":2},{"text":"How it works","id":"how-it-works","level":3},{"text":"Core concepts","id":"core-concepts","level":3},{"text":"Implementation example","id":"implementation-example","level":3},{"text":"Hierarchical RBAC","id":"hierarchical-rbac","level":3},{"text":"Use cases","id":"use-cases","level":3},{"text":"Pros","id":"pros","level":3},{"text":"Cons","id":"cons","level":3},{"text":"ABAC — Attribute-Based Access Control","id":"abac-attribute-based-access-control","level":2},{"text":"How it works","id":"how-it-works-2","level":3},{"text":"Core concepts","id":"core-concepts-2","level":3},{"text":"Implementation example","id":"implementation-example-2","level":3},{"text":"Real-world ABAC policy patterns","id":"real-world-abac-policy-patterns","level":3},{"text":"Use cases","id":"use-cases-2","level":3},{"text":"Pros","id":"pros-2","level":3},{"text":"Cons","id":"cons-2","level":3},{"text":"RBAC vs. ABAC Side by Side","id":"rbac-vs-abac-side-by-side","level":2},{"text":"Hybrid Approach: RBAC + ABAC","id":"hybrid-approach-rbac-abac","level":2},{"text":"Frontend vs. Backend Authorization","id":"frontend-vs-backend-authorization","level":2},{"text":"Security Best Practices","id":"security-best-practices","level":2},{"text":"Quick Reference Card","id":"quick-reference-card","level":2}]}]
+21:["$","p","p-6",{"children":[["$","strong","strong-0",{"children":"Assignment"}]," — the link between user and role:"]}]
+22:["$","$L20","pre-3,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Alice → [admin]\r\nBob   → [editor, billing]\r\nCarol → [viewer]\n"}],"position":{"start":{"line":52,"column":1,"offset":1764},"end":{"line":56,"column":4,"offset":1834}}},"children":"Alice → [admin]\r\nBob   → [editor, billing]\r\nCarol → [viewer]\n"}]
+23:["$","h3","h3-2",{"id":"implementation-example","children":"Implementation example"}]
+24:["$","p","p-7",{"children":["$","strong","strong-0",{"children":"Data model:"}]}]
+25:["$","$L20","pre-4,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"type Permission =\r\n  | 'posts:create'\r\n  | 'posts:read'\r\n  | 'posts:update'\r\n  | 'posts:delete'\r\n  | 'users:manage'\r\n  | 'billing:read'\r\n  | 'billing:update';\r\n\r\ntype Role = 'admin' | 'editor' | 'viewer' | 'moderator' | 'billing';\r\n\r\nconst ROLE_PERMISSIONS: Record<Role, Permission[]> = {\r\n  admin:     ['posts:create', 'posts:read', 'posts:update', 'posts:delete', 'users:manage', 'billing:read', 'billing:update'],\r\n  editor:    ['posts:create', 'posts:read', 'posts:update'],\r\n  viewer:    ['posts:read'],\r\n  moderator: ['posts:read', 'posts:delete'],\r\n  billing:   ['billing:read', 'billing:update'],\r\n};\n"}],"position":{"start":{"line":62,"column":1,"offset":1887},"end":{"line":81,"column":4,"offset":2515}}},"children":"type Permission =\r\n  | 'posts:create'\r\n  | 'posts:read'\r\n  | 'posts:update'\r\n  | 'posts:delete'\r\n  | 'users:manage'\r\n  | 'billing:read'\r\n  | 'billing:update';\r\n\r\ntype Role = 'admin' | 'editor' | 'viewer' | 'moderator' | 'billing';\r\n\r\nconst ROLE_PERMISSIONS: Record<Role, Permission[]> = {\r\n  admin:     ['posts:create', 'posts:read', 'posts:update', 'posts:delete', 'users:manage', 'billing:read', 'billing:update'],\r\n  editor:    ['posts:create', 'posts:read', 'posts:update'],\r\n  viewer:    ['posts:read'],\r\n  moderator: ['posts:read', 'posts:delete'],\r\n  billing:   ['billing:read', 'billing:update'],\r\n};\n"}]
+26:["$","p","p-8",{"children":["$","strong","strong-0",{"children":"Permission check function:"}]}]
+27:["$","$L20","pre-5,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"interface User {\r\n  id: string;\r\n  roles: Role[];\r\n}\r\n\r\nfunction hasPermission(user: User, permission: Permission): boolean {\r\n  return user.roles.some(role =>\r\n    ROLE_PERMISSIONS[role]?.includes(permission)\r\n  );\r\n}\r\n\r\n// Usage\r\nconst user = { id: '1', roles: ['editor'] };\r\n\r\nhasPermission(user, 'posts:create'); // true\r\nhasPermission(user, 'posts:delete'); // false\r\nhasPermission(user, 'users:manage'); // false\n"}],"position":{"start":{"line":85,"column":1,"offset":2553},"end":{"line":103,"column":4,"offset":2991}}},"children":"interface User {\r\n  id: string;\r\n  roles: Role[];\r\n}\r\n\r\nfunction hasPermission(user: User, permission: Permission): boolean {\r\n  return user.roles.some(role =>\r\n    ROLE_PERMISSIONS[role]?.includes(permission)\r\n  );\r\n}\r\n\r\n// Usage\r\nconst user = { id: '1', roles: ['editor'] };\r\n\r\nhasPermission(user, 'posts:create'); // true\r\nhasPermission(user, 'posts:delete'); // false\r\nhasPermission(user, 'users:manage'); // false\n"}]
+28:["$","p","p-9",{"children":["$","strong","strong-0",{"children":"React integration — permission-aware components:"}]}]
+29:["$","$L20","pre-6,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"function usePermission(permission: Permission): boolean {\r\n  const { user } = useAuth();\r\n  return hasPermission(user, permission);\r\n}\r\n\r\n// Guard component\r\nfunction PermissionGate({ permission, children, fallback = null }) {\r\n  const allowed = usePermission(permission);\r\n  return allowed ? children : fallback;\r\n}\r\n\r\n// Usage in UI\r\nfunction PostActions({ post }) {\r\n  return (\r\n    <div>\r\n      <PermissionGate permission=\"posts:update\">\r\n        <EditButton post={post} />\r\n      </PermissionGate>\r\n\r\n      <PermissionGate\r\n        permission=\"posts:delete\"\r\n        fallback={<p>You cannot delete this post.</p>}\r\n      >\r\n        <DeleteButton post={post} />\r\n      </PermissionGate>\r\n    </div>\r\n  );\r\n}\n"}],"position":{"start":{"line":107,"column":1,"offset":3051},"end":{"line":136,"column":4,"offset":3775}}},"children":"function usePermission(permission: Permission): boolean {\r\n  const { user } = useAuth();\r\n  return hasPermission(user, permission);\r\n}\r\n\r\n// Guard component\r\nfunction PermissionGate({ permission, children, fallback = null }) {\r\n  const allowed = usePermission(permission);\r\n  return allowed ? children : fallback;\r\n}\r\n\r\n// Usage in UI\r\nfunction PostActions({ post }) {\r\n  return (\r\n    <div>\r\n      <PermissionGate permission=\"posts:update\">\r\n        <EditButton post={post} />\r\n      </PermissionGate>\r\n\r\n      <PermissionGate\r\n        permission=\"posts:delete\"\r\n        fallback={<p>You cannot delete this post.</p>}\r\n      >\r\n        <DeleteButton post={post} />\r\n      </PermissionGate>\r\n    </div>\r\n  );\r\n}\n"}]
+2a:["$","p","p-10",{"children":["$","strong","strong-0",{"children":"Route-level protection:"}]}]
+2b:["$","$L20","pre-7,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"function ProtectedRoute({ permission, children }) {\r\n  const allowed = usePermission(permission);\r\n  if (!allowed) return <Navigate to=\"/unauthorized\" replace />;\r\n  return children;\r\n}\r\n\r\n// In router\r\n<Route\r\n  path=\"/admin/users\"\r\n  element={\r\n    <ProtectedRoute permission=\"users:manage\">\r\n      <UserManagementPage />\r\n    </ProtectedRoute>\r\n  }\r\n/>\n"}],"position":{"start":{"line":140,"column":1,"offset":3810},"end":{"line":156,"column":4,"offset":4178}}},"children":"function ProtectedRoute({ permission, children }) {\r\n  const allowed = usePermission(permission);\r\n  if (!allowed) return <Navigate to=\"/unauthorized\" replace />;\r\n  return children;\r\n}\r\n\r\n// In router\r\n<Route\r\n  path=\"/admin/users\"\r\n  element={\r\n    <ProtectedRoute permission=\"users:manage\">\r\n      <UserManagementPage />\r\n    </ProtectedRoute>\r\n  }\r\n/>\n"}]
+2c:["$","h3","h3-3",{"id":"hierarchical-rbac","children":"Hierarchical RBAC"}]
+2d:["$","p","p-11",{"children":"Roles can inherit from other roles to avoid duplicating permissions:"}]
+2e:["$","$L20","pre-8,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"const ROLE_HIERARCHY: Record<Role, Role[]> = {\r\n  admin:     ['admin', 'editor', 'viewer', 'moderator', 'billing'],\r\n  editor:    ['editor', 'viewer'],\r\n  moderator: ['moderator', 'viewer'],\r\n  viewer:    ['viewer'],\r\n  billing:   ['billing'],\r\n};\r\n\r\nfunction getEffectivePermissions(role: Role): Permission[] {\r\n  const inheritedRoles = ROLE_HIERARCHY[role];\r\n  return [...new Set(inheritedRoles.flatMap(r => ROLE_PERMISSIONS[r]))];\r\n}\n"}],"position":{"start":{"line":162,"column":1,"offset":4279},"end":{"line":175,"column":4,"offset":4735}}},"children":"const ROLE_HIERARCHY: Record<Role, Role[]> = {\r\n  admin:     ['admin', 'editor', 'viewer', 'moderator', 'billing'],\r\n  editor:    ['editor', 'viewer'],\r\n  moderator: ['moderator', 'viewer'],\r\n  viewer:    ['viewer'],\r\n  billing:   ['billing'],\r\n};\r\n\r\nfunction getEffectivePermissions(role: Role): Permission[] {\r\n  const inheritedRoles = ROLE_HIERARCHY[role];\r\n  return [...new Set(inheritedRoles.flatMap(r => ROLE_PERMISSIONS[r]))];\r\n}\n"}]
+2f:["$","h3","h3-4",{"id":"use-cases","children":"Use cases"}]
+30:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"SaaS applications with clear user tiers (Free, Pro, Admin)"}],"\n",["$","li","li-1",{"children":"CMS platforms (Author, Editor, Publisher, Admin)"}],"\n",["$","li","li-2",{"children":"Internal tools where team structure maps cleanly to roles"}],"\n",["$","li","li-3",{"children":"E-commerce admin panels (Support, Finance, Operations)"}],"\n",["$","li","li-4",{"children":"Any application where permissions are stable and roles are well-defined"}],"\n"]}]
+31:["$","h3","h3-5",{"id":"pros","children":"Pros"}]
+32:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Simple to understand"}]," — roles are intuitive; everyone on the team can reason about them"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Easy to audit"}]," — \"what can an editor do?\" has a clear, static answer"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Low performance overhead"}]," — permission check is a simple array lookup"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Easy to implement"}]," — no complex policy engine needed"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Works well with JWTs"}]," — roles can be embedded directly in the token payload"]}],"\n"]}]
+33:["$","h3","h3-6",{"id":"cons","children":"Cons"}]
+34:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Not granular enough"}]," for complex scenarios — \"editor can update ",["$","em","em-0",{"children":"their own"}]," posts but not others'\" breaks RBAC"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Role explosion"}]," — edge cases lead to creating many narrow roles (editor-of-team-A, editor-of-team-B)"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Static by nature"}]," — permissions are baked into role definitions, not evaluated at runtime"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Poor fit for multi-tenancy"}]," — same role may need different permissions in different organizations"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Doesn't account for context"}]," — time of day, device, location are invisible to RBAC"]}],"\n"]}]
+35:["$","hr","hr-1",{}]
+36:["$","h2","h2-2",{"id":"abac-attribute-based-access-control","children":"ABAC — Attribute-Based Access Control"}]
+37:["$","h3","h3-7",{"id":"how-it-works-2","children":"How it works"}]
+38:["$","p","p-12",{"children":["In ABAC, access is determined by evaluating a ",["$","strong","strong-0",{"children":"policy"}]," that considers attributes from multiple sources:"]}]
+39:["$","$L20","pre-9,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access = Policy(Subject attributes + Resource attributes + Action + Environment)\n"}],"position":{"start":{"line":209,"column":1,"offset":6173},"end":{"line":211,"column":4,"offset":6263}}},"children":"Access = Policy(Subject attributes + Resource attributes + Action + Environment)\n"}]
+3a:["$","p","p-13",{"children":["Instead of asking ",["$","em","em-0",{"children":"\"does this user have the right role?\""}],", ABAC asks ",["$","em","em-1",{"children":"\"given everything we know about this user, this resource, and this context, should access be granted?\""}]]}]
+3b:["$","h3","h3-8",{"id":"core-concepts-2","children":"Core concepts"}]
+3c:["$","p","p-14",{"children":[["$","strong","strong-0",{"children":"Subject attributes"}]," — properties of the user making the request:"]}]
+3d:["$","$L20","pre-10,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"userId, role, department, clearanceLevel, teamId, isPremiumSubscriber, location\n"}],"position":{"start":{"line":218,"column":1,"offset":6534},"end":{"line":220,"column":4,"offset":6623}}},"children":"userId, role, department, clearanceLevel, teamId, isPremiumSubscriber, location\n"}]
+3e:["$","p","p-15",{"children":[["$","strong","strong-0",{"children":"Resource attributes"}]," — properties of the thing being accessed:"]}]
+3f:["$","$L20","pre-11,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"ownerId, classification, teamId, status, createdAt, sensitivityLevel, region\n"}],"position":{"start":{"line":223,"column":1,"offset":6694},"end":{"line":225,"column":4,"offset":6780}}},"children":"ownerId, classification, teamId, status, createdAt, sensitivityLevel, region\n"}]
+40:["$","p","p-16",{"children":[["$","strong","strong-0",{"children":"Action"}]," — what is being attempted:"]}]
+41:["$","$L20","pre-12,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"read, create, update, delete, publish, export, share\n"}],"position":{"start":{"line":228,"column":1,"offset":6823},"end":{"line":230,"column":4,"offset":6885}}},"children":"read, create, update, delete, publish, export, share\n"}]
+42:["$","p","p-17",{"children":[["$","strong","strong-0",{"children":"Environment attributes"}]," — contextual conditions:"]}]
+43:["$","$L20","pre-13,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"currentTime, ipAddress, deviceType, isVPN, requestOrigin\n"}],"position":{"start":{"line":233,"column":1,"offset":6942},"end":{"line":235,"column":4,"offset":7008}}},"children":"currentTime, ipAddress, deviceType, isVPN, requestOrigin\n"}]
+44:["$","p","p-18",{"children":[["$","strong","strong-0",{"children":"Policy"}]," — the rule that combines all of the above:"]}]
+45:["$","$L20","pre-14,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"ALLOW update post IF\r\n  user.id === post.ownerId\r\n  OR (user.role === 'editor' AND user.teamId === post.teamId)\r\n  AND post.status !== 'published'\r\n  AND environment.time BETWEEN '09:00' AND '18:00'\n"}],"position":{"start":{"line":238,"column":1,"offset":7067},"end":{"line":244,"column":4,"offset":7275}}},"children":"ALLOW update post IF\r\n  user.id === post.ownerId\r\n  OR (user.role === 'editor' AND user.teamId === post.teamId)\r\n  AND post.status !== 'published'\r\n  AND environment.time BETWEEN '09:00' AND '18:00'\n"}]
+46:["$","h3","h3-9",{"id":"implementation-example-2","children":"Implementation example"}]
+47:["$","p","p-19",{"children":["$","strong","strong-0",{"children":"Policy engine:"}]}]
+7f:T7e0,interface SubjectAttributes {
+  id: string;
+  role: string;
+  teamId: string;
+  department: string;
+  isPremium: boolean;
+}
+
+interface ResourceAttributes {
+  ownerId: string;
+  teamId: string;
+  status: 'draft' | 'review' | 'published' | 'archived';
+  classification: 'public' | 'internal' | 'confidential';
+}
+
+interface EnvironmentAttributes {
+  time: Date;
+  ipAddress: string;
+  deviceType: 'mobile' | 'desktop';
+}
+
+interface PolicyContext {
+  subject: SubjectAttributes;
+  resource: ResourceAttributes;
+  action: string;
+  environment: EnvironmentAttributes;
+}
+
+// Individual policy functions
+const policies = {
+  'post:update': ({ subject, resource, environment }: PolicyContext): boolean => {
+    const isOwner = subject.id === resource.ownerId;
+    const isTeamEditor = subject.role === 'editor' && subject.teamId === resource.teamId;
+    const isEditable = resource.status !== 'published' && resource.status !== 'archived';
+    const isBusinessHours =
+      environment.time.getHours() >= 9 && environment.time.getHours() <= 18;
+
+    return (isOwner || isTeamEditor) && isEditable && isBusinessHours;
+  },
+
+  'post:delete': ({ subject, resource }: PolicyContext): boolean => {
+    const isOwner = subject.id === resource.ownerId;
+    const isAdmin = subject.role === 'admin';
+    const isDraft = resource.status === 'draft';
+
+    return isAdmin || (isOwner && isDraft);
+  },
+
+  'document:read': ({ subject, resource }: PolicyContext): boolean => {
+    if (resource.classification === 'public') return true;
+    if (resource.classification === 'internal') return subject.department !== undefined;
+    if (resource.classification === 'confidential') return subject.role === 'admin';
+    return false;
+  },
+};
+
+// Policy evaluation engine
+function evaluate(action: string, context: Omit<PolicyContext, 'action'>): boolean {
+  const policy = policies[action];
+  if (!policy) return false; // deny by default
+  return policy({ ...context, action });
+}
+80:T7e0,interface SubjectAttributes {
+  id: string;
+  role: string;
+  teamId: string;
+  department: string;
+  isPremium: boolean;
+}
+
+interface ResourceAttributes {
+  ownerId: string;
+  teamId: string;
+  status: 'draft' | 'review' | 'published' | 'archived';
+  classification: 'public' | 'internal' | 'confidential';
+}
+
+interface EnvironmentAttributes {
+  time: Date;
+  ipAddress: string;
+  deviceType: 'mobile' | 'desktop';
+}
+
+interface PolicyContext {
+  subject: SubjectAttributes;
+  resource: ResourceAttributes;
+  action: string;
+  environment: EnvironmentAttributes;
+}
+
+// Individual policy functions
+const policies = {
+  'post:update': ({ subject, resource, environment }: PolicyContext): boolean => {
+    const isOwner = subject.id === resource.ownerId;
+    const isTeamEditor = subject.role === 'editor' && subject.teamId === resource.teamId;
+    const isEditable = resource.status !== 'published' && resource.status !== 'archived';
+    const isBusinessHours =
+      environment.time.getHours() >= 9 && environment.time.getHours() <= 18;
+
+    return (isOwner || isTeamEditor) && isEditable && isBusinessHours;
+  },
+
+  'post:delete': ({ subject, resource }: PolicyContext): boolean => {
+    const isOwner = subject.id === resource.ownerId;
+    const isAdmin = subject.role === 'admin';
+    const isDraft = resource.status === 'draft';
+
+    return isAdmin || (isOwner && isDraft);
+  },
+
+  'document:read': ({ subject, resource }: PolicyContext): boolean => {
+    if (resource.classification === 'public') return true;
+    if (resource.classification === 'internal') return subject.department !== undefined;
+    if (resource.classification === 'confidential') return subject.role === 'admin';
+    return false;
+  },
+};
+
+// Policy evaluation engine
+function evaluate(action: string, context: Omit<PolicyContext, 'action'>): boolean {
+  const policy = policies[action];
+  if (!policy) return false; // deny by default
+  return policy({ ...context, action });
+}
+48:["$","$L20","pre-15,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"$7f"}],"position":{"start":{"line":250,"column":1,"offset":7331},"end":{"line":313,"column":4,"offset":9366}}},"children":"$80"}]
+49:["$","p","p-20",{"children":["$","strong","strong-0",{"children":"Usage:"}]}]
+4a:["$","$L20","pre-16,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"const canUpdate = evaluate('post:update', {\r\n  subject:     { id: 'user-1', role: 'editor', teamId: 'team-A', department: 'content', isPremium: true },\r\n  resource:    { ownerId: 'user-2', teamId: 'team-A', status: 'draft', classification: 'internal' },\r\n  environment: { time: new Date(), ipAddress: '192.168.1.1', deviceType: 'desktop' },\r\n});\n"}],"position":{"start":{"line":317,"column":1,"offset":9384},"end":{"line":323,"column":4,"offset":9749}}},"children":"const canUpdate = evaluate('post:update', {\r\n  subject:     { id: 'user-1', role: 'editor', teamId: 'team-A', department: 'content', isPremium: true },\r\n  resource:    { ownerId: 'user-2', teamId: 'team-A', status: 'draft', classification: 'internal' },\r\n  environment: { time: new Date(), ipAddress: '192.168.1.1', deviceType: 'desktop' },\r\n});\n"}]
+4b:["$","p","p-21",{"children":["$","strong","strong-0",{"children":"React integration:"}]}]
+4c:["$","$L20","pre-17,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"function useAbac(action: string, resource: ResourceAttributes): boolean {\r\n  const { user, environment } = useAuth();\r\n\r\n  return useMemo(() =>\r\n    evaluate(action, {\r\n      subject: user,\r\n      resource,\r\n      environment,\r\n    }),\r\n    [action, resource, user, environment]\r\n  );\r\n}\r\n\r\nfunction PostEditor({ post }) {\r\n  const canUpdate = useAbac('post:update', post);\r\n  const canDelete = useAbac('post:delete', post);\r\n\r\n  return (\r\n    <div>\r\n      {canUpdate && <EditButton post={post} />}\r\n      {canDelete && <DeleteButton post={post} />}\r\n    </div>\r\n  );\r\n}\n"}],"position":{"start":{"line":327,"column":1,"offset":9779},"end":{"line":352,"column":4,"offset":10362}}},"children":"function useAbac(action: string, resource: ResourceAttributes): boolean {\r\n  const { user, environment } = useAuth();\r\n\r\n  return useMemo(() =>\r\n    evaluate(action, {\r\n      subject: user,\r\n      resource,\r\n      environment,\r\n    }),\r\n    [action, resource, user, environment]\r\n  );\r\n}\r\n\r\nfunction PostEditor({ post }) {\r\n  const canUpdate = useAbac('post:update', post);\r\n  const canDelete = useAbac('post:delete', post);\r\n\r\n  return (\r\n    <div>\r\n      {canUpdate && <EditButton post={post} />}\r\n      {canDelete && <DeleteButton post={post} />}\r\n    </div>\r\n  );\r\n}\n"}]
+4d:["$","h3","h3-10",{"id":"real-world-abac-policy-patterns","children":"Real-world ABAC policy patterns"}]
+4e:["$","p","p-22",{"children":["$","strong","strong-0",{"children":"Ownership:"}]}]
+4f:["$","$L20","pre-18,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// User can only edit their own resources\r\nconst ownershipPolicy = ({ subject, resource }) =>\r\n  subject.id === resource.ownerId;\n"}],"position":{"start":{"line":357,"column":1,"offset":10421},"end":{"line":361,"column":4,"offset":10570}}},"children":"// User can only edit their own resources\r\nconst ownershipPolicy = ({ subject, resource }) =>\r\n  subject.id === resource.ownerId;\n"}]
+50:["$","p","p-23",{"children":["$","strong","strong-0",{"children":"Team-scoped access:"}]}]
+51:["$","$L20","pre-19,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// User can access resources belonging to their team\r\nconst teamScopedPolicy = ({ subject, resource }) =>\r\n  subject.teamId === resource.teamId;\n"}],"position":{"start":{"line":364,"column":1,"offset":10599},"end":{"line":368,"column":4,"offset":10763}}},"children":"// User can access resources belonging to their team\r\nconst teamScopedPolicy = ({ subject, resource }) =>\r\n  subject.teamId === resource.teamId;\n"}]
+52:["$","p","p-24",{"children":["$","strong","strong-0",{"children":"Subscription-gated features:"}]}]
+53:["$","$L20","pre-20,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// Premium feature — only available to paying users\r\nconst premiumPolicy = ({ subject }) => subject.isPremium === true;\n"}],"position":{"start":{"line":371,"column":1,"offset":10801},"end":{"line":374,"column":4,"offset":10940}}},"children":"// Premium feature — only available to paying users\r\nconst premiumPolicy = ({ subject }) => subject.isPremium === true;\n"}]
+54:["$","p","p-25",{"children":["$","strong","strong-0",{"children":"Time-based restrictions:"}]}]
+55:["$","$L20","pre-21,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// Access only during business hours\r\nconst businessHoursPolicy = ({ environment }) => {\r\n  const hour = environment.time.getHours();\r\n  return hour >= 9 && hour < 18;\r\n};\n"}],"position":{"start":{"line":377,"column":1,"offset":10974},"end":{"line":383,"column":4,"offset":11165}}},"children":"// Access only during business hours\r\nconst businessHoursPolicy = ({ environment }) => {\r\n  const hour = environment.time.getHours();\r\n  return hour >= 9 && hour < 18;\r\n};\n"}]
+56:["$","p","p-26",{"children":["$","strong","strong-0",{"children":"Sensitivity-based access:"}]}]
+57:["$","$L20","pre-22,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// Confidential documents require elevated clearance\r\nconst sensitivityPolicy = ({ subject, resource }) => {\r\n  const clearanceLevels = { public: 0, internal: 1, confidential: 2 };\r\n  return subject.clearanceLevel >= clearanceLevels[resource.classification];\r\n};\n"}],"position":{"start":{"line":386,"column":1,"offset":11200},"end":{"line":392,"column":4,"offset":11482}}},"children":"// Confidential documents require elevated clearance\r\nconst sensitivityPolicy = ({ subject, resource }) => {\r\n  const clearanceLevels = { public: 0, internal: 1, confidential: 2 };\r\n  return subject.clearanceLevel >= clearanceLevels[resource.classification];\r\n};\n"}]
+58:["$","h3","h3-11",{"id":"use-cases-2","children":"Use cases"}]
+59:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Multi-tenant SaaS"}]," — same role, different permissions per organization"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Healthcare / legal / finance"}]," — document sensitivity and clearance levels"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Content platforms"}]," — creators can edit only their own content"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Enterprise applications"}]," — department and team-scoped access"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Compliance-heavy systems"}]," — GDPR data access, audit requirements"]}],"\n",["$","li","li-5",{"children":[["$","strong","strong-0",{"children":"Time or location-sensitive access"}]," — IP-restricted or hours-restricted resources"]}],"\n"]}]
+5a:["$","h3","h3-12",{"id":"pros-2","children":"Pros"}]
+5b:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Extremely granular"}]," — can express virtually any access rule"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Context-aware"}]," — environment attributes (time, location, device) can influence decisions"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Scales with complexity"}]," — adding a new attribute doesn't require new roles"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Handles ownership naturally"}]," — ",["$","$L20","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"user.id === resource.ownerId","position":{"start":{"line":408,"column":37,"offset":12245},"end":{"line":408,"column":67,"offset":12275}}}],"position":{"start":{"line":408,"column":37,"offset":12245},"end":{"line":408,"column":67,"offset":12275}}},"children":"user.id === resource.ownerId"}]," is a first-class check"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Better for multi-tenancy"}]," — same policy engine, different attribute values per tenant"]}],"\n"]}]
+5c:["$","h3","h3-13",{"id":"cons-2","children":"Cons"}]
+5d:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Significantly more complex"}]," to implement and reason about"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Harder to audit"}]," — \"what can Alice do?\" requires running the policy engine against every resource"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Performance overhead"}]," — each check evaluates a policy function rather than a simple lookup"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Testing surface is larger"}]," — policies have many input combinations to cover"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Steeper learning curve"}]," for new team members"]}],"\n"]}]
+5e:["$","hr","hr-2",{}]
+5f:["$","h2","h2-3",{"id":"rbac-vs-abac-side-by-side","children":"RBAC vs. ABAC Side by Side"}]
+60:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Dimension"}],["$","th","th-1",{"children":"RBAC"}],["$","th","th-2",{"children":"ABAC"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Core concept"}]}],["$","td","td-1",{"children":"User → Role → Permissions"}],["$","td","td-2",{"children":"Policy(User + Resource + Action + Environment)"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Granularity"}]}],["$","td","td-1",{"children":"Coarse-grained"}],["$","td","td-2",{"children":"Fine-grained"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Complexity"}]}],["$","td","td-1",{"children":"Low"}],["$","td","td-2",{"children":"High"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Performance"}]}],["$","td","td-1",{"children":"Fast (array lookup)"}],["$","td","td-2",{"children":"Slower (policy evaluation)"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Auditability"}]}],["$","td","td-1",{"children":"Easy (\"what does admin do?\")"}],["$","td","td-2",{"children":"Hard (depends on context)"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Ownership rules"}]}],["$","td","td-1",{"children":"Awkward"}],["$","td","td-2",{"children":"Natural"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Multi-tenancy"}]}],["$","td","td-1",{"children":"Difficult"}],["$","td","td-2",{"children":"Handles well"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Context-awareness"}]}],["$","td","td-1",{"children":"None"}],["$","td","td-2",{"children":"Full (time, IP, device)"}]]}],["$","tr","tr-8",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Best for"}]}],["$","td","td-1",{"children":"Clear user tiers, stable permissions"}],["$","td","td-2",{"children":"Complex, dynamic, or context-dependent rules"}]]}],["$","tr","tr-9",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Common in"}]}],["$","td","td-1",{"children":"SaaS tiers, CMS, admin tools"}],["$","td","td-2",{"children":"Enterprise, healthcare, finance, multi-tenant apps"}]]}]]}]]}]
+61:["$","hr","hr-3",{}]
+62:["$","h2","h2-4",{"id":"hybrid-approach-rbac-abac","children":"Hybrid Approach: RBAC + ABAC"}]
+63:["$","p","p-27",{"children":["In practice, most production systems use ",["$","strong","strong-0",{"children":"both"}],". Roles provide the coarse-grained structure; attribute policies handle the edge cases."]}]
+64:["$","$L20","pre-23,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"function canAccess(\r\n  user: SubjectAttributes,\r\n  resource: ResourceAttributes,\r\n  action: string,\r\n  environment: EnvironmentAttributes\r\n): boolean {\r\n\r\n  // Layer 1: RBAC — coarse gate\r\n  // Admins can always proceed; viewers can never write\r\n  if (user.role === 'admin') return true;\r\n  if (action.includes('delete') && user.role === 'viewer') return false;\r\n\r\n  // Layer 2: ABAC — fine-grained evaluation\r\n  return evaluate(action, { subject: user, resource, environment });\r\n}\n"}],"position":{"start":{"line":442,"column":1,"offset":13774},"end":{"line":458,"column":4,"offset":14276}}},"children":"function canAccess(\r\n  user: SubjectAttributes,\r\n  resource: ResourceAttributes,\r\n  action: string,\r\n  environment: EnvironmentAttributes\r\n): boolean {\r\n\r\n  // Layer 1: RBAC — coarse gate\r\n  // Admins can always proceed; viewers can never write\r\n  if (user.role === 'admin') return true;\r\n  if (action.includes('delete') && user.role === 'viewer') return false;\r\n\r\n  // Layer 2: ABAC — fine-grained evaluation\r\n  return evaluate(action, { subject: user, resource, environment });\r\n}\n"}]
+65:["$","p","p-28",{"children":["$","strong","strong-0",{"children":"Common hybrid patterns:"}]}]
+66:["$","$L20","pre-24,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Role check (RBAC)       → Is this user even allowed to attempt this action type?\r\nOwnership check (ABAC)  → Is this their own resource?\r\nTeam check (ABAC)       → Does the resource belong to their team?\r\nSensitivity check (ABAC)→ Does their clearance level cover this resource?\r\nEnvironment check (ABAC)→ Are they on an approved network / within hours?\n"}],"position":{"start":{"line":462,"column":1,"offset":14311},"end":{"line":468,"column":4,"offset":14673}}},"children":"Role check (RBAC)       → Is this user even allowed to attempt this action type?\r\nOwnership check (ABAC)  → Is this their own resource?\r\nTeam check (ABAC)       → Does the resource belong to their team?\r\nSensitivity check (ABAC)→ Does their clearance level cover this resource?\r\nEnvironment check (ABAC)→ Are they on an approved network / within hours?\n"}]
+67:["$","hr","hr-4",{}]
+68:["$","h2","h2-5",{"id":"frontend-vs-backend-authorization","children":"Frontend vs. Backend Authorization"}]
+69:["$","p","p-29",{"children":"A critical point that is often misunderstood:"}]
+6a:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":["$","strong","strong-0",{"children":"Frontend authorization controls what users see. Backend authorization controls what they can do. Both are required."}]}],"\n"]}]
+6b:["$","p","p-30",{"children":["Frontend checks (hiding buttons, guarding routes) are a ",["$","strong","strong-0",{"children":"UX convenience"}],", not a security mechanism. A user can always open DevTools and manipulate the DOM or call your API directly."]}]
+6c:["$","$L20","pre-25,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Frontend (UX layer)        Backend (security layer)\r\n─────────────────────────  ──────────────────────────────\r\nHide delete button    ←→   Reject DELETE /posts/:id if unauthorized\r\nRedirect from /admin  ←→   Return 403 on any /admin/* endpoint\r\nDisable edit form     ←→   Reject PUT /posts/:id if not owner\n"}],"position":{"start":{"line":480,"column":1,"offset":15086},"end":{"line":486,"column":4,"offset":15402}}},"children":"Frontend (UX layer)        Backend (security layer)\r\n─────────────────────────  ──────────────────────────────\r\nHide delete button    ←→   Reject DELETE /posts/:id if unauthorized\r\nRedirect from /admin  ←→   Return 403 on any /admin/* endpoint\r\nDisable edit form     ←→   Reject PUT /posts/:id if not owner\n"}]
+6d:["$","p","p-31",{"children":"Both layers should run the same permission logic — the frontend for experience, the backend for enforcement."}]
+6e:["$","hr","hr-5",{}]
+6f:["$","h2","h2-6",{"id":"security-best-practices","children":"Security Best Practices"}]
+70:["$","p","p-32",{"children":["$","strong","strong-0",{"children":"Never trust client-side role data for enforcement:"}]}]
+71:["$","$L20","pre-26,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// ❌ Don't read roles from localStorage — user can edit this\r\nconst role = localStorage.getItem('role');\r\n\r\n// ✅ Roles come from verified JWT or server session only\r\nconst { user } = useAuth(); // decoded from verified server-signed token\n"}],"position":{"start":{"line":495,"column":1,"offset":15611},"end":{"line":501,"column":4,"offset":15869}}},"children":"// ❌ Don't read roles from localStorage — user can edit this\r\nconst role = localStorage.getItem('role');\r\n\r\n// ✅ Roles come from verified JWT or server session only\r\nconst { user } = useAuth(); // decoded from verified server-signed token\n"}]
+72:["$","p","p-33",{"children":["$","strong","strong-0",{"children":"Deny by default:"}]}]
+73:["$","$L20","pre-27,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// ❌ Optimistic — allow unless explicitly denied\r\nfunction canAccess(action) {\r\n  if (DENIED_ACTIONS.includes(action)) return false;\r\n  return true;\r\n}\r\n\r\n// ✅ Pessimistic — deny unless explicitly allowed\r\nfunction canAccess(action) {\r\n  if (ALLOWED_ACTIONS.includes(action)) return true;\r\n  return false;\r\n}\n"}],"position":{"start":{"line":504,"column":1,"offset":15895},"end":{"line":516,"column":4,"offset":16223}}},"children":"// ❌ Optimistic — allow unless explicitly denied\r\nfunction canAccess(action) {\r\n  if (DENIED_ACTIONS.includes(action)) return false;\r\n  return true;\r\n}\r\n\r\n// ✅ Pessimistic — deny unless explicitly allowed\r\nfunction canAccess(action) {\r\n  if (ALLOWED_ACTIONS.includes(action)) return true;\r\n  return false;\r\n}\n"}]
+74:["$","p","p-34",{"children":["$","strong","strong-0",{"children":"Keep authorization logic server-side for sensitive operations:"}]}]
+75:["$","$L20","pre-28,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// Always re-check on the server — frontend check is for UX only\r\nasync function deletePost(postId: string) {\r\n  const response = await api.delete(`/posts/${postId}`);\r\n  // Server independently verifies ownership + permissions\r\n  if (response.status === 403) throw new Error('Unauthorized');\r\n}\n"}],"position":{"start":{"line":519,"column":1,"offset":16295},"end":{"line":526,"column":4,"offset":16610}}},"children":"// Always re-check on the server — frontend check is for UX only\r\nasync function deletePost(postId: string) {\r\n  const response = await api.delete(`/posts/${postId}`);\r\n  // Server independently verifies ownership + permissions\r\n  if (response.status === 403) throw new Error('Unauthorized');\r\n}\n"}]
+76:["$","p","p-35",{"children":["$","strong","strong-0",{"children":"Log and audit access decisions:"}]}]
+77:["$","$L20","pre-29,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"function evaluate(action: string, context: PolicyContext): boolean {\r\n  const result = policies[action]?.(context) ?? false;\r\n\r\n  // Log every access decision for audit trail\r\n  auditLog.record({\r\n    action,\r\n    subjectId: context.subject.id,\r\n    resourceId: context.resource.id,\r\n    result,\r\n    timestamp: new Date(),\r\n  });\r\n\r\n  return result;\r\n}\n"}],"position":{"start":{"line":529,"column":1,"offset":16651},"end":{"line":544,"column":4,"offset":17024}}},"children":"function evaluate(action: string, context: PolicyContext): boolean {\r\n  const result = policies[action]?.(context) ?? false;\r\n\r\n  // Log every access decision for audit trail\r\n  auditLog.record({\r\n    action,\r\n    subjectId: context.subject.id,\r\n    resourceId: context.resource.id,\r\n    result,\r\n    timestamp: new Date(),\r\n  });\r\n\r\n  return result;\r\n}\n"}]
+78:["$","hr","hr-6",{}]
+79:["$","h2","h2-7",{"id":"quick-reference-card","children":"Quick Reference Card"}]
+81:T4cf,RBAC — Role-Based Access Control
+  ├─ Model:      User → Role(s) → Permission(s)
+  ├─ Check:      user.roles.some(r => rolePermissions[r].includes(permission))
+  ├─ Strength:   Simple, fast, auditable
+  ├─ Weakness:   No context, no ownership, role explosion at scale
+  └─ Use when:   Clear user tiers, stable permissions, simple apps
+
+ABAC — Attribute-Based Access Control
+  ├─ Model:      Policy(subject + resource + action + environment)
+  ├─ Check:      policy[action]({ subject, resource, environment })
+  ├─ Strength:   Granular, context-aware, handles ownership + tenancy
+  ├─ Weakness:   Complex, harder to audit, slower evaluation
+  └─ Use when:   Ownership rules, multi-tenancy, compliance, dynamic contexts
+
+Hybrid (recommended for production)
+  ├─ Layer 1:    RBAC coarse gate (role allows this action type?)
+  └─ Layer 2:    ABAC fine-grained check (specific resource + context)
+
+Security rules (always)
+  ├─ Deny by default — allow only what's explicitly permitted
+  ├─ Never trust client-side role data for enforcement
+  ├─ Mirror all frontend checks on the backend
+  └─ Audit every access decision in sensitive systems
+82:T4cf,RBAC — Role-Based Access Control
+  ├─ Model:      User → Role(s) → Permission(s)
+  ├─ Check:      user.roles.some(r => rolePermissions[r].includes(permission))
+  ├─ Strength:   Simple, fast, auditable
+  ├─ Weakness:   No context, no ownership, role explosion at scale
+  └─ Use when:   Clear user tiers, stable permissions, simple apps
+
+ABAC — Attribute-Based Access Control
+  ├─ Model:      Policy(subject + resource + action + environment)
+  ├─ Check:      policy[action]({ subject, resource, environment })
+  ├─ Strength:   Granular, context-aware, handles ownership + tenancy
+  ├─ Weakness:   Complex, harder to audit, slower evaluation
+  └─ Use when:   Ownership rules, multi-tenancy, compliance, dynamic contexts
+
+Hybrid (recommended for production)
+  ├─ Layer 1:    RBAC coarse gate (role allows this action type?)
+  └─ Layer 2:    ABAC fine-grained check (specific resource + context)
+
+Security rules (always)
+  ├─ Deny by default — allow only what's explicitly permitted
+  ├─ Never trust client-side role data for enforcement
+  ├─ Mirror all frontend checks on the backend
+  └─ Audit every access decision in sensitive systems
+7a:["$","$L20","pre-30,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"$81"}],"position":{"start":{"line":550,"column":1,"offset":17062},"end":{"line":574,"column":4,"offset":18228}}},"children":"$82"}]
+7b:["$","hr","hr-7",{}]
+7c:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":"Authorization is not a feature you add at the end — it's a design decision that touches your data model, your API contracts, your component architecture, and your deployment infrastructure. Getting it right from the start is always cheaper than retrofitting it later."}],"\n"]}]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+83:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"IconMark"]
+15:null
+19:[["$","title","0",{"children":"DumbPhobia#012 RBAC and ABAC"}],["$","link","1",{"rel":"alternate","type":"application/rss+xml","href":"https://anddoanf.github.io/rss.xml"}],["$","meta","2",{"property":"og:title","content":"DumbPhobia#012 RBAC and ABAC"}],["$","meta","3",{"property":"og:image","content":"https://anddoanf.github.io/assets/post-covers/dumbphobia-rbac.jpg"}],["$","meta","4",{"property":"og:type","content":"article"}],["$","meta","5",{"property":"article:published_time","content":"2026-04-10T00:00:00.000Z"}],["$","meta","6",{"property":"article:author","content":"An Doan"}],["$","meta","7",{"property":"article:tag","content":"frontend"}],["$","meta","8",{"property":"article:tag","content":"system"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"DumbPhobia#012 RBAC and ABAC"}],["$","meta","11",{"name":"twitter:image","content":"https://anddoanf.github.io/assets/post-covers/dumbphobia-rbac.jpg"}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.7735bbc3.ico","sizes":"26x32","type":"image/x-icon"}],["$","link","13",{"rel":"icon","href":"app/favicon.ico"}],["$","$L83","14",{}]]

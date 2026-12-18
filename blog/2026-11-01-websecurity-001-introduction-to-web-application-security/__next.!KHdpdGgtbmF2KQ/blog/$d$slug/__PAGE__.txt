@@ -1,0 +1,201 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+2e:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+2f:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+30:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+31:"$Sreact.suspense"
+33:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4:T268e,
+## 1. Introduction
+
+A web application connects people to data and actions through browsers, APIs, and backend services. Security means designing and operating that system so only the right people can access the right data and perform the right actions, even when requests are unexpected or hostile.
+
+This matters for more than login pages. A small flaw in a search endpoint, file upload, deployment setting, or account recovery flow can expose personal data, interrupt a service, or let someone act with another user’s authority. Web application security is the practice of reducing those risks throughout design, implementation, deployment, and maintenance.
+
+## 2. Fundamentals
+
+### Security goals
+
+Three familiar goals provide a starting point:
+
+- **Confidentiality:** information is available only to authorized users and systems.
+- **Integrity:** data and operations cannot be changed without authorization.
+- **Availability:** users can access the service when they need it.
+
+Real applications also need authenticity, accountability, privacy, and resilience. For example, a payment service must protect payment details, preserve transaction correctness, remain available, and provide enough records to investigate disputes.
+
+### The request path
+
+A browser request may pass through DNS, a CDN or reverse proxy, a web server, application code, identity services, and databases or external APIs. Each component interprets some part of the request and relies on assumptions made by the components before it.
+
+The browser is controlled by the user. Client-side checks improve usability, but they cannot establish authority: a user can edit a request or call an API without using the interface. The server must validate data and enforce authentication and authorization on every protected operation.
+
+### Risk as a practical question
+
+When reviewing a possible weakness, ask:
+
+1. What asset or security goal is affected?
+2. Who could reach the relevant feature, and under what conditions?
+3. What could that person cause the system to do or reveal?
+4. What safeguards limit likelihood or impact?
+
+This keeps security discussions tied to real application behavior instead of treating every unusual response as equally serious.
+
+## 3. Vulnerability
+
+A vulnerability is a weakness in design, implementation, configuration, or operation that can violate a security goal. Common causes include trusting client-controlled values, missing access checks, unsafe interpretation of input, excessive permissions, leaked secrets, and inconsistent behavior between components.
+
+The same underlying mistake can produce different outcomes. A missing object-level authorization check might expose one user’s profile to another user. In a multi-tenant system, the same class of flaw might cross an organization boundary and disclose many records. Context determines impact.
+
+Security controls also fail when they exist only in one layer. Hiding an administrator link in the interface does not protect the corresponding endpoint. A frontend validation rule does not prevent a direct API request with an unexpected value. Controls should be enforced at the trusted boundary where the protected action occurs.
+
+## 4. Attack scenario
+
+Imagine a project-management application with a page at `/projects/42`. The interface displays projects belonging to the signed-in user. A request to the backend retrieves a project using its numeric ID.
+
+If the backend checks only that the user is signed in, a user may change the ID and receive a different project. The number is not the root problem; the missing ownership check is. The server should load the project and confirm that the current identity is allowed to view it before returning any project data.
+
+This example illustrates a general review habit: identify the protected resource, the caller, and the server-side rule connecting them. Do not infer authorization from a page being hidden, an identifier being hard to guess, or a request originating from the expected interface.
+
+## 5. Technical demonstration
+
+The following small Express example shows the difference between authentication and authorization. It is illustrative code for a local learning project; it is not a complete production authentication system.
+
+### Insecure pattern
+
+```js
+app.get("/api/projects/:id", requireLogin, async (req, res) => {
+  const project = await db.project.findUnique({
+    where: { id: req.params.id },
+  });
+
+  if (!project) return res.sendStatus(404);
+  return res.json(project);
+});
+```
+
+`requireLogin` confirms an identity, but the handler never checks whether that identity may read the selected project.
+
+### Safer pattern
+
+```js
+app.get("/api/projects/:id", requireLogin, async (req, res) => {
+  const project = await db.project.findFirst({
+    where: {
+      id: req.params.id,
+      ownerId: req.user.id,
+    },
+  });
+
+  if (!project) return res.sendStatus(404);
+  return res.json({ id: project.id, name: project.name });
+});
+```
+
+The query scopes access to the current user and the response includes only the fields needed by this endpoint. A real application may use shared policy functions, organization membership, or role rules, but the access decision must still be enforced by trusted server-side code.
+
+### Safe local exercise
+
+In a deliberately local sample application, create two test accounts and one project per account. Sign in as the first account and request both project IDs. Confirm the first request succeeds and the second does not reveal the other account’s project. Repeat after changing the UI state or sending the request directly, so the test verifies the server rule rather than the interface.
+
+Only perform this test on systems you own or have explicit permission to assess. Use synthetic data and avoid sending requests to public targets.
+
+## 6. Impact
+
+The consequences depend on the affected asset and reachable action. A flaw may expose private information, modify records, enable unauthorized transactions, compromise accounts, or make a service unavailable. It can also create secondary costs: incident response, recovery work, regulatory obligations, loss of customer trust, and interruption to normal operations.
+
+Describe impact precisely. State whose data or capability is affected, what preconditions are required, and what evidence supports the conclusion. Avoid claiming access or consequences that were not verified.
+
+## 7. Prevention
+
+- Define security requirements alongside product behavior and data classification.
+- Enforce authentication and authorization on the server for every protected action and resource.
+- Validate input according to business rules and encode output for its specific context.
+- Use maintained frameworks and libraries, secure configuration, and least-privilege service accounts.
+- Keep secrets out of source code and client bundles; use controlled secret storage and rotation.
+- Design safe failure behavior, audit important security events, and avoid logging credentials or tokens.
+- Review dependencies, deployment changes, and third-party integrations as part of the application’s lifecycle.
+- Use layered safeguards so one missed check does not automatically expose every asset.
+
+No checklist or scanner can prove an application secure in every context. Controls should be selected based on the system’s architecture, users, data, and threats, then revisited as those conditions change.
+
+## 8. Detection and testing
+
+Security work combines different methods because each finds different classes of weakness:
+
+- **Design review and threat modeling** identify risky assumptions and trust boundaries before implementation.
+- **Code review** examines whether sensitive operations enforce the intended rules.
+- **Automated analysis** can find known patterns, vulnerable dependencies, and some configuration problems.
+- **Dynamic testing** checks the running application’s behavior using defined test accounts and expected outcomes.
+- **Operational monitoring** helps detect abuse and failures that were not apparent during development.
+
+The [OWASP Web Security Testing Guide](https://wstg.owasp.org/) provides testing methods and objectives; it is a guide to adapt to scope and context, not a substitute for understanding the application. The [OWASP Application Security Verification Standard](https://asvs.owasp.org/) provides security requirements teams can use when designing and verifying controls.
+
+For each test, record the requirement, setup, action, expected result, actual result, and evidence. Keep the test within its approved scope and use accounts and data chosen for the exercise.
+
+## 9. Checklist
+
+- [ ] Identify the application’s important data, actions, and availability needs.
+- [ ] Sketch the request path and mark components that cross trust boundaries.
+- [ ] Confirm which decisions are made by the client and which are enforced by the server.
+- [ ] Check that each sensitive action has an explicit authentication and authorization rule.
+- [ ] Use a safe local environment with synthetic data for hands-on demonstrations.
+- [ ] Record verified behavior, impact, and remediation clearly.
+- [ ] Reassess controls when features, dependencies, or deployment architecture change.
+
+## 10. References
+
+- [OWASP Web Security Testing Guide](https://wstg.owasp.org/) — testing framework and test techniques.
+- [OWASP Application Security Verification Standard](https://asvs.owasp.org/) — application security requirements.
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/) — awareness document on prominent web application risk categories.
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) — practical implementation guidance for common controls.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Next: WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP](/blog/2026-11-10-websecurity-002-how-the-web-works)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#001: Introduction to Web Application Security","date":"$D2026-11-01T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"A web application connects people to data and actions through browsers, APIs, and backend services. Security means designing and operating that system so only the right people can access the right data and perform the right actions, even when requests are unexpected or hostile."}],"\n",["$","p","p-1",{"children":"This matters for more than login pages. A small flaw in a search endpoint, file upload, deployment setting, or account recovery flow can expose personal data, interrupt a service, or let someone act with another user’s authority. Web application security is the practice of reducing those risks throughout design, implementation, deployment, and maintenance."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","h3","h3-0",{"id":"security-goals","children":"Security goals"}],"\n",["$","p","p-2",{"children":"Three familiar goals provide a starting point:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Confidentiality:"}]," information is available only to authorized users and systems."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Integrity:"}]," data and operations cannot be changed without authorization."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Availability:"}]," users can access the service when they need it."]}],"\n"]}],"\n",["$","p","p-3",{"children":"Real applications also need authenticity, accountability, privacy, and resilience. For example, a payment service must protect payment details, preserve transaction correctness, remain available, and provide enough records to investigate disputes."}],"\n",["$","h3","h3-1",{"id":"the-request-path","children":"The request path"}],"\n",["$","p","p-4",{"children":"A browser request may pass through DNS, a CDN or reverse proxy, a web server, application code, identity services, and databases or external APIs. Each component interprets some part of the request and relies on assumptions made by the components before it."}],"\n",["$","p","p-5",{"children":"The browser is controlled by the user. Client-side checks improve usability, but they cannot establish authority: a user can edit a request or call an API without using the interface. The server must validate data and enforce authentication and authorization on every protected operation."}],"\n",["$","h3","h3-2",{"id":"risk-as-a-practical-question","children":"Risk as a practical question"}],"\n",["$","p","p-6",{"children":"When reviewing a possible weakness, ask:"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":"What asset or security goal is affected?"}],"\n",["$","li","li-1",{"children":"Who could reach the relevant feature, and under what conditions?"}],"\n",["$","li","li-2",{"children":"What could that person cause the system to do or reveal?"}],"\n",["$","li","li-3",{"children":"What safeguards limit likelihood or impact?"}],"\n"]}],"\n",["$","p","p-7",{"children":"This keeps security discussions tied to real application behavior instead of treating every unusual response as equally serious."}],"\n",["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}],"\n",["$","p","p-8",{"children":"A vulnerability is a weakness in design, implementation, configuration, or operation that can violate a security goal. Common causes include trusting client-controlled values, missing access checks, unsafe interpretation of input, excessive permissions, leaked secrets, and inconsistent behavior between components."}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d"]}]
+6:["$","$L2e",null,{"previousPost":{"title":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP","date":"Nov 2, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-02-websecurity-002-how-the-web-works","excerpt":"Follow a browser request through DNS, transport, TLS, and HTTP to understand where security controls belong.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP cover image","primaryTag":"programming","dateIso":"2026-11-01"},"nextPost":{"title":"DumbPhobia#021: OpenID Connect (OIDC) with Keycloak","date":"Oct 30, 2026","category":"journal","categories":[],"tags":["system-design"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-10-30-dumbphobia-21-oidc-with-keycloak","excerpt":"Technical article · Authentication and security · Intermediate · 12–15 min read","image":"/assets/post-covers/OIDC.webp","imageAlt":"DumbPhobia#021: OpenID Connect (OIDC) with Keycloak cover image","primaryTag":"system-design","dateIso":"2026-10-29"},"hrefBase":"/blog"}]
+7:["$","$L2f",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Security goals","id":"security-goals","level":3},{"text":"The request path","id":"the-request-path","level":3},{"text":"Risk as a practical question","id":"risk-as-a-practical-question","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Insecure pattern","id":"insecure-pattern","level":3},{"text":"Safer pattern","id":"safer-pattern","level":3},{"text":"Safe local exercise","id":"safe-local-exercise","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L30",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
+b:["$","p","p-9",{"children":"The same underlying mistake can produce different outcomes. A missing object-level authorization check might expose one user’s profile to another user. In a multi-tenant system, the same class of flaw might cross an organization boundary and disclose many records. Context determines impact."}]
+c:["$","p","p-10",{"children":"Security controls also fail when they exist only in one layer. Hiding an administrator link in the interface does not protect the corresponding endpoint. A frontend validation rule does not prevent a direct API request with an unexpected value. Controls should be enforced at the trusted boundary where the protected action occurs."}]
+d:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+e:["$","p","p-11",{"children":["Imagine a project-management application with a page at ",["$","$L33","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/projects/42","position":{"start":{"line":47,"column":57,"offset":3271},"end":{"line":47,"column":71,"offset":3285}}}],"position":{"start":{"line":47,"column":57,"offset":3271},"end":{"line":47,"column":71,"offset":3285}}},"children":"/projects/42"}],". The interface displays projects belonging to the signed-in user. A request to the backend retrieves a project using its numeric ID."]}]
+f:["$","p","p-12",{"children":"If the backend checks only that the user is signed in, a user may change the ID and receive a different project. The number is not the root problem; the missing ownership check is. The server should load the project and confirm that the current identity is allowed to view it before returning any project data."}]
+10:["$","p","p-13",{"children":"This example illustrates a general review habit: identify the protected resource, the caller, and the server-side rule connecting them. Do not infer authorization from a page being hidden, an identifier being hard to guess, or a request originating from the expected interface."}]
+11:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+12:["$","p","p-14",{"children":"The following small Express example shows the difference between authentication and authorization. It is illustrative code for a local learning project; it is not a complete production authentication system."}]
+13:["$","h3","h3-3",{"id":"insecure-pattern","children":"Insecure pattern"}]
+14:["$","$L33","pre-0,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"app.get(\"/api/projects/:id\", requireLogin, async (req, res) => {\n  const project = await db.project.findUnique({\n    where: { id: req.params.id },\n  });\n\n  if (!project) return res.sendStatus(404);\n  return res.json(project);\n});\n"}],"position":{"start":{"line":59,"column":1,"offset":4273},"end":{"line":68,"column":4,"offset":4512}}},"children":"app.get(\"/api/projects/:id\", requireLogin, async (req, res) => {\n  const project = await db.project.findUnique({\n    where: { id: req.params.id },\n  });\n\n  if (!project) return res.sendStatus(404);\n  return res.json(project);\n});\n"}]
+15:["$","p","p-15",{"children":[["$","$L33","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"requireLogin","position":{"start":{"line":70,"column":1,"offset":4514},"end":{"line":70,"column":15,"offset":4528}}}],"position":{"start":{"line":70,"column":1,"offset":4514},"end":{"line":70,"column":15,"offset":4528}}},"children":"requireLogin"}]," confirms an identity, but the handler never checks whether that identity may read the selected project."]}]
+16:["$","h3","h3-4",{"id":"safer-pattern","children":"Safer pattern"}]
+17:["$","$L33","pre-1,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"app.get(\"/api/projects/:id\", requireLogin, async (req, res) => {\n  const project = await db.project.findFirst({\n    where: {\n      id: req.params.id,\n      ownerId: req.user.id,\n    },\n  });\n\n  if (!project) return res.sendStatus(404);\n  return res.json({ id: project.id, name: project.name });\n});\n"}],"position":{"start":{"line":74,"column":1,"offset":4653},"end":{"line":86,"column":4,"offset":4961}}},"children":"app.get(\"/api/projects/:id\", requireLogin, async (req, res) => {\n  const project = await db.project.findFirst({\n    where: {\n      id: req.params.id,\n      ownerId: req.user.id,\n    },\n  });\n\n  if (!project) return res.sendStatus(404);\n  return res.json({ id: project.id, name: project.name });\n});\n"}]
+18:["$","p","p-16",{"children":"The query scopes access to the current user and the response includes only the fields needed by this endpoint. A real application may use shared policy functions, organization membership, or role rules, but the access decision must still be enforced by trusted server-side code."}]
+19:["$","h3","h3-5",{"id":"safe-local-exercise","children":"Safe local exercise"}]
+1a:["$","p","p-17",{"children":"In a deliberately local sample application, create two test accounts and one project per account. Sign in as the first account and request both project IDs. Confirm the first request succeeds and the second does not reveal the other account’s project. Repeat after changing the UI state or sending the request directly, so the test verifies the server rule rather than the interface."}]
+1b:["$","p","p-18",{"children":"Only perform this test on systems you own or have explicit permission to assess. Use synthetic data and avoid sending requests to public targets."}]
+1c:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+1d:["$","p","p-19",{"children":"The consequences depend on the affected asset and reachable action. A flaw may expose private information, modify records, enable unauthorized transactions, compromise accounts, or make a service unavailable. It can also create secondary costs: incident response, recovery work, regulatory obligations, loss of customer trust, and interruption to normal operations."}]
+1e:["$","p","p-20",{"children":"Describe impact precisely. State whose data or capability is affected, what preconditions are required, and what evidence supports the conclusion. Avoid claiming access or consequences that were not verified."}]
+1f:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+20:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Define security requirements alongside product behavior and data classification."}],"\n",["$","li","li-1",{"children":"Enforce authentication and authorization on the server for every protected action and resource."}],"\n",["$","li","li-2",{"children":"Validate input according to business rules and encode output for its specific context."}],"\n",["$","li","li-3",{"children":"Use maintained frameworks and libraries, secure configuration, and least-privilege service accounts."}],"\n",["$","li","li-4",{"children":"Keep secrets out of source code and client bundles; use controlled secret storage and rotation."}],"\n",["$","li","li-5",{"children":"Design safe failure behavior, audit important security events, and avoid logging credentials or tokens."}],"\n",["$","li","li-6",{"children":"Review dependencies, deployment changes, and third-party integrations as part of the application’s lifecycle."}],"\n",["$","li","li-7",{"children":"Use layered safeguards so one missed check does not automatically expose every asset."}],"\n"]}]
+21:["$","p","p-21",{"children":"No checklist or scanner can prove an application secure in every context. Controls should be selected based on the system’s architecture, users, data, and threats, then revisited as those conditions change."}]
+22:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+23:["$","p","p-22",{"children":"Security work combines different methods because each finds different classes of weakness:"}]
+24:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Design review and threat modeling"}]," identify risky assumptions and trust boundaries before implementation."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Code review"}]," examines whether sensitive operations enforce the intended rules."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Automated analysis"}]," can find known patterns, vulnerable dependencies, and some configuration problems."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Dynamic testing"}]," checks the running application’s behavior using defined test accounts and expected outcomes."]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Operational monitoring"}]," helps detect abuse and failures that were not apparent during development."]}],"\n"]}]
+25:["$","p","p-23",{"children":["The ",["$","a","a-0",{"href":"https://wstg.owasp.org/","children":"OWASP Web Security Testing Guide"}]," provides testing methods and objectives; it is a guide to adapt to scope and context, not a substitute for understanding the application. The ",["$","a","a-1",{"href":"https://asvs.owasp.org/","children":"OWASP Application Security Verification Standard"}]," provides security requirements teams can use when designing and verifying controls."]}]
+26:["$","p","p-24",{"children":"For each test, record the requirement, setup, action, expected result, actual result, and evidence. Keep the test within its approved scope and use accounts and data chosen for the exercise."}]
+27:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+28:["$","ul","ul-3",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Identify the application’s important data, actions, and availability needs."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Sketch the request path and mark components that cross trust boundaries."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Confirm which decisions are made by the client and which are enforced by the server."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Check that each sensitive action has an explicit authentication and authorization rule."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Use a safe local environment with synthetic data for hands-on demonstrations."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Record verified behavior, impact, and remediation clearly."]}],"\n",["$","li","li-6",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Reassess controls when features, dependencies, or deployment architecture change."]}],"\n"]}]
+29:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+2a:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://wstg.owasp.org/","children":"OWASP Web Security Testing Guide"}]," — testing framework and test techniques."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://asvs.owasp.org/","children":"OWASP Application Security Verification Standard"}]," — application security requirements."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://owasp.org/www-project-top-ten/","children":"OWASP Top 10"}]," — awareness document on prominent web application risk categories."]}],"\n",["$","li","li-3",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/","children":"OWASP Cheat Sheet Series"}]," — practical implementation guidance for common controls."]}],"\n"]}]
+2b:["$","hr","hr-0",{}]
+2c:["$","p","p-25",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+2d:["$","p","p-26",{"children":["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-002-how-the-web-works","children":"Next: WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP"}]}]
+32:null

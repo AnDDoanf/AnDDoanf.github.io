@@ -1,0 +1,1306 @@
+1:"$Sreact.fragment"
+2:I[50429,["/_next/static/chunks/0214696fdd2cd127.js"],"I18nProvider"]
+3:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+4:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+5:I[36768,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/d0acd1574953bb72.js","/_next/static/chunks/c645d6d4f114b6a7.js"],"default"]
+6:I[39585,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+d:I[68027,[],"default"]
+:HL["/_next/static/chunks/b2583954c9b6a31a.css","style"]
+:HL["/_next/static/chunks/1bb37e236703f06c.css","style"]
+:HL["/_next/static/chunks/3dde50b618e3d11d.css","style"]
+:HL["/_next/static/chunks/54194a1ebfbedc9f.css","style"]
+:HC["/",""]
+0:{"P":null,"b":"fKW3gV4YsACHyvEIXOn84","c":["","blog","2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi"],"q":"","i":false,"f":[[["",{"children":["(with-nav)",{"children":["blog",{"children":[["slug","2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/b2583954c9b6a31a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1bb37e236703f06c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/3dde50b618e3d11d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/54194a1ebfbedc9f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0214696fdd2cd127.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"\n  (() => {\n    let mode = \"light\";\n    let palette = \"solarized\";\n    try {\n      mode = localStorage.getItem(\"theme\") === \"dark\" ? \"dark\" : \"light\";\n      const saved = localStorage.getItem(\"theme-palette\");\n      if ([\"solarized\",\"ocean\",\"forest\",\"rose\",\"lavender\",\"slate\"].includes(saved)) palette = saved;\n    } catch {}\n    document.documentElement.dataset.theme = mode;\n    document.documentElement.dataset.palette = palette;\n  })();\n"}}]}],["$","body",null,{"className":"container","children":["$","$L2",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L6",null,{"items":[{"id":"blog-2026-12-18-co-nhung-cuoc-doi-mau-xam","title":"Có những cuộc đời màu xám","href":"/blog/2026-12-18-co-nhung-cuoc-doi-mau-xam","group":"Blog","icon":"bi-file-text","description":"\"Nếu một đứa trẻ ra đời là một điều kỳ diệu, thì một đứa trẻ tật nguyền ra đời lại...","tags":["life","reflection"]},{"id":"blog-2026-11-15-websecurity-015-webserver-metafiles","title":"WebSecurity#015: Webserver Metafiles: robots.txt, sitemap.xml, and Security Disclosures","href":"/blog/2026-11-15-websecurity-015-webserver-metafiles","group":"Blog","icon":"bi-file-text","description":"Review crawler directives, sitemaps, and security contact files without confusing discovery metadata with access control.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-14-websecurity-014-web-server-fingerprinting","title":"WebSecurity#014: Web Server Fingerprinting","href":"/blog/2026-11-14-websecurity-014-web-server-fingerprinting","group":"Blog","icon":"bi-file-text","description":"Collect server clues, distinguish edge infrastructure from origin software, and verify technology claims before assigning risk.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-13-websecurity-013-search-engine-reconnaissance","title":"WebSecurity#013: Search Engine Reconnaissance and Information Leakage","href":"/blog/2026-11-13-websecurity-013-search-engine-reconnaissance","group":"Blog","icon":"bi-file-text","description":"Review indexed content for unintended disclosure, validate current exposure, and fix publication controls at the source.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-12-websecurity-012-security-principles","title":"WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults","href":"/blog/2026-11-12-websecurity-012-security-principles","group":"Blog","icon":"bi-file-text","description":"Apply four security principles to permissions, layered controls, service identities, and failure behavior.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","title":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity","href":"/blog/2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","group":"Blog","icon":"bi-file-text","description":"Distinguish vulnerability identifiers, technical severity scores, and deployment-specific remediation priorities.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","title":"WebSecurity#010: OWASP Top 10, WSTG, ASVS, and CWE Explained","href":"/blog/2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","group":"Blog","icon":"bi-file-text","description":"Use awareness categories, security requirements, testing methods, and weakness identifiers for their distinct purposes.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-09-websecurity-009-threat-modeling-trust-boundaries","title":"WebSecurity#009: Threat Modeling and Trust Boundaries","href":"/blog/2026-11-09-websecurity-009-threat-modeling-trust-boundaries","group":"Blog","icon":"bi-file-text","description":"Model data flows, identify changes in trust, and turn plausible threats into specific controls and verification tasks.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-08-websecurity-008-web-application-attack-surface","title":"WebSecurity#008: Understanding the Web Application Attack Surface","href":"/blog/2026-11-08-websecurity-008-web-application-attack-surface","group":"Blog","icon":"bi-file-text","description":"Inventory reachable interfaces, data flows, identities, and dependencies to focus security work on exposed trust boundaries.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-07-websecurity-007-authentication-vs-authorization","title":"WebSecurity#007: Authentication vs. Authorization","href":"/blog/2026-11-07-websecurity-007-authentication-vs-authorization","group":"Blog","icon":"bi-file-text","description":"Separate identity verification from permission checks and enforce both at the server's protected operations.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-06-websecurity-006-cookies-sessions-browser-storage","title":"WebSecurity#006: Cookies, Sessions, and Browser Storage","href":"/blog/2026-11-06-websecurity-006-cookies-sessions-browser-storage","group":"Blog","icon":"bi-file-text","description":"Compare cookie and storage behavior, understand session lifecycles, and choose protections for browser-held state.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-05-websecurity-005-cors","title":"WebSecurity#005: Cross-Origin Resource Sharing (CORS)","href":"/blog/2026-11-05-websecurity-005-cors","group":"Blog","icon":"bi-file-text","description":"Configure deliberate cross-origin access with exact origin rules, preflight handling, credentials, and cache awareness.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-04-websecurity-004-same-origin-policy","title":"WebSecurity#004: Same-Origin Policy (SOP)","href":"/blog/2026-11-04-websecurity-004-same-origin-policy","group":"Blog","icon":"bi-file-text","description":"Learn how origins restrict browser reads, why cross-origin requests can still happen, and where SOP needs supporting controls.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-03-websecurity-003-browser-security-model","title":"WebSecurity#003: Understanding the Browser Security Model","href":"/blog/2026-11-03-websecurity-003-browser-security-model","group":"Blog","icon":"bi-file-text","description":"Understand origins, execution contexts, browser permissions, and the limits of client-side protection.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-02-websecurity-002-how-the-web-works","title":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP","href":"/blog/2026-11-02-websecurity-002-how-the-web-works","group":"Blog","icon":"bi-file-text","description":"Follow a browser request through DNS, transport, TLS, and HTTP to understand where security controls belong.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-01-websecurity-001-introduction-to-web-application-security","title":"WebSecurity#001: Introduction to Web Application Security","href":"/blog/2026-11-01-websecurity-001-introduction-to-web-application-security","group":"Blog","icon":"bi-file-text","description":"Learn what web application security protects, how failures happen, and how to begin testing responsibly.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-10-30-dumbphobia-21-oidc-with-keycloak","title":"DumbPhobia#021: OpenID Connect (OIDC) with Keycloak","href":"/blog/2026-10-30-dumbphobia-21-oidc-with-keycloak","group":"Blog","icon":"bi-file-text","description":"Technical article · Authentication and security · Intermediate · 12–15 min read","tags":["system-design"]},{"id":"blog-2026-10-19-tom-luoc-khai-huyen","title":"Tóm lược Kinh Thánh sách thứ 66: Khải Huyền","href":"/blog/2026-10-19-tom-luoc-khai-huyen","group":"Blog","icon":"bi-file-text","description":"Khải Huyền là sách thứ 66 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-18-tom-luoc-giu-de","title":"Tóm lược Kinh Thánh sách thứ 65: Giu-đe","href":"/blog/2026-10-18-tom-luoc-giu-de","group":"Blog","icon":"bi-file-text","description":"Giu-đe là sách thứ 65 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-17-tom-luoc-3-giang","title":"Tóm lược Kinh Thánh sách thứ 64: 3 Giăng","href":"/blog/2026-10-17-tom-luoc-3-giang","group":"Blog","icon":"bi-file-text","description":"3 Giăng là sách thứ 64 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-16-tom-luoc-2-giang","title":"Tóm lược Kinh Thánh sách thứ 63: 2 Giăng","href":"/blog/2026-10-16-tom-luoc-2-giang","group":"Blog","icon":"bi-file-text","description":"2 Giăng là sách thứ 63 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-15-tom-luoc-1-giang","title":"Tóm lược Kinh Thánh sách thứ 62: 1 Giăng","href":"/blog/2026-10-15-tom-luoc-1-giang","group":"Blog","icon":"bi-file-text","description":"1 Giăng là sách thứ 62 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-14-tom-luoc-2-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 61: 2 Phi-e-rơ","href":"/blog/2026-10-14-tom-luoc-2-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"2 Phi-e-rơ là sách thứ 61 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-13-tom-luoc-1-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 60: 1 Phi-e-rơ","href":"/blog/2026-10-13-tom-luoc-1-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"1 Phi-e-rơ là sách thứ 60 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-12-tom-luoc-gia-co","title":"Tóm lược Kinh Thánh sách thứ 59: Gia-cơ","href":"/blog/2026-10-12-tom-luoc-gia-co","group":"Blog","icon":"bi-file-text","description":"Gia-cơ là sách thứ 59 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-11-tom-luoc-he-bo-ro","title":"Tóm lược Kinh Thánh sách thứ 58: Hê-bơ-rơ","href":"/blog/2026-10-11-tom-luoc-he-bo-ro","group":"Blog","icon":"bi-file-text","description":"Hê-bơ-rơ là sách thứ 58 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-10-tom-luoc-phi-le-mon","title":"Tóm lược Kinh Thánh sách thứ 57: Phi-lê-môn","href":"/blog/2026-10-10-tom-luoc-phi-le-mon","group":"Blog","icon":"bi-file-text","description":"Phi-lê-môn là sách thứ 57 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-09-tom-luoc-tit","title":"Tóm lược Kinh Thánh sách thứ 56: Tít","href":"/blog/2026-10-09-tom-luoc-tit","group":"Blog","icon":"bi-file-text","description":"Tít là sách thứ 56 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-08-tom-luoc-2-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 55: 2 Ti-mô-thê","href":"/blog/2026-10-08-tom-luoc-2-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"2 Ti-mô-thê là sách thứ 55 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-07-tom-luoc-1-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 54: 1 Ti-mô-thê","href":"/blog/2026-10-07-tom-luoc-1-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"1 Ti-mô-thê là sách thứ 54 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 53: 2 Tê-sa-lô-ni-ca","href":"/blog/2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"2 Tê-sa-lô-ni-ca là sách thứ 53 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 52: 1 Tê-sa-lô-ni-ca","href":"/blog/2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"1 Tê-sa-lô-ni-ca là sách thứ 52 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-04-tom-luoc-co-lo-se","title":"Tóm lược Kinh Thánh sách thứ 51: Cô-lô-se","href":"/blog/2026-10-04-tom-luoc-co-lo-se","group":"Blog","icon":"bi-file-text","description":"Cô-lô-se là sách thứ 51 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-03-tom-luoc-phi-lip","title":"Tóm lược Kinh Thánh sách thứ 50: Phi-líp","href":"/blog/2026-10-03-tom-luoc-phi-lip","group":"Blog","icon":"bi-file-text","description":"Phi-líp là sách thứ 50 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-02-tom-luoc-e-phe-so","title":"Tóm lược Kinh Thánh sách thứ 49: Ê-phê-sô","href":"/blog/2026-10-02-tom-luoc-e-phe-so","group":"Blog","icon":"bi-file-text","description":"Ê-phê-sô là sách thứ 49 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-01-tom-luoc-ga-la-ti","title":"Tóm lược Kinh Thánh sách thứ 48: Ga-la-ti","href":"/blog/2026-10-01-tom-luoc-ga-la-ti","group":"Blog","icon":"bi-file-text","description":"Ga-la-ti là sách thứ 48 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-30-tom-luoc-2-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 47: 2 Cô-rinh-tô","href":"/blog/2026-09-30-tom-luoc-2-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"2 Cô-rinh-tô là sách thứ 47 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-29-tom-luoc-1-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 46: 1 Cô-rinh-tô","href":"/blog/2026-09-29-tom-luoc-1-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"1 Cô-rinh-tô là sách thứ 46 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-28-tom-luoc-ro-ma","title":"Tóm lược Kinh Thánh sách thứ 45: Rô-ma","href":"/blog/2026-09-28-tom-luoc-ro-ma","group":"Blog","icon":"bi-file-text","description":"Rô-ma là sách thứ 45 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-27-tom-luoc-cong-vu","title":"Tóm lược Kinh Thánh sách thứ 44: Công Vụ","href":"/blog/2026-09-27-tom-luoc-cong-vu","group":"Blog","icon":"bi-file-text","description":"Công Vụ là sách thứ 44 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-26-tom-luoc-giang","title":"Tóm lược Kinh Thánh sách thứ 43: Giăng","href":"/blog/2026-09-26-tom-luoc-giang","group":"Blog","icon":"bi-file-text","description":"Giăng là sách thứ 43 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-25-tom-luoc-lu-ca","title":"Tóm lược Kinh Thánh sách thứ 42: Lu-ca","href":"/blog/2026-09-25-tom-luoc-lu-ca","group":"Blog","icon":"bi-file-text","description":"Lu-ca là sách thứ 42 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-24-tom-luoc-mac","title":"Tóm lược Kinh Thánh sách thứ 41: Mác","href":"/blog/2026-09-24-tom-luoc-mac","group":"Blog","icon":"bi-file-text","description":"Mác là sách thứ 41 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-23-tom-luoc-ma-thi-o","title":"Tóm lược Kinh Thánh sách thứ 40: Ma-thi-ơ","href":"/blog/2026-09-23-tom-luoc-ma-thi-o","group":"Blog","icon":"bi-file-text","description":"Ma-thi-ơ là sách thứ 40 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-22-mo-uoc-biet-on","title":"Mơ, ước, biết ơn","href":"/blog/2026-09-22-mo-uoc-biet-on","group":"Blog","icon":"bi-file-text","description":"Có người nói người ta thường mơ về những điều sâu kín nhất trong cuộc đời họ. Họ mơ về...","tags":["reflection","journey"]},{"id":"blog-2026-09-22-tom-luoc-ma-la-chi","title":"Tóm lược Kinh Thánh sách thứ 39: Ma-la-chi","href":"/blog/2026-09-22-tom-luoc-ma-la-chi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ma-la-chi (tiếng Hê-bơ-rơ là Mal'akhi - מַלְאָכִי, nghĩa là \"Sứ Giả Của Ta\" hay \"My Messenger\") là...","tags":["christianity"]},{"id":"blog-2026-09-21-tom-luoc-xa-cha-ri","title":"Tóm lược Kinh Thánh sách thứ 38: Xa-cha-ri","href":"/blog/2026-09-21-tom-luoc-xa-cha-ri","group":"Blog","icon":"bi-file-text","description":"Xa-cha-ri là sách thứ 38 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-20-tom-luoc-a-ghe","title":"Tóm lược Kinh Thánh sách thứ 37: A-ghê","href":"/blog/2026-09-20-tom-luoc-a-ghe","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-ghê (tiếng Hê-bơ-rơ là Chaggai - חַגַּי, nghĩa là \"Lễ Hội\" hoặc \"Đầy Niềm Vui Lễ Hội\",...","tags":["christianity"]},{"id":"blog-2026-09-19-tom-luoc-so-pho-ni","title":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni","href":"/blog/2026-09-19-tom-luoc-so-pho-ni","group":"Blog","icon":"bi-file-text","description":"Sô-phô-ni là sách thứ 36 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-18-tom-luoc-ha-ba-cuc","title":"Tóm lược Kinh Thánh sách thứ 35: Ha-ba-cúc","href":"/blog/2026-09-18-tom-luoc-ha-ba-cuc","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ha-ba-cúc (tiếng Hê-bơ-rơ là Chavaqquq - חֲבַקּוּק, có gốc từ động từ chabaq nghĩa là \"Ôm Ấp\",...","tags":["christianity"]},{"id":"blog-2026-09-17-tom-luoc-na-hum","title":"Tóm lược Kinh Thánh sách thứ 34: Na-hum","href":"/blog/2026-09-17-tom-luoc-na-hum","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Na-hum (tiếng Hê-bơ-rơ là Nachum - נַחוּם, nghĩa là \"Sự An Ủi\" hay \"Đấng An Ủi\") là...","tags":["christianity"]},{"id":"blog-2026-09-16-tom-luoc-mi-che","title":"Tóm lược Kinh Thánh sách thứ 33: Mi-chê","href":"/blog/2026-09-16-tom-luoc-mi-che","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Mi-chê (tiếng Hê-bơ-rơ là Mikhayahu - מִיכָיָהוּ, nghĩa là \"Ai Giống Như CHÚA?\" hay \"Ai So Sánh...","tags":["christianity"]},{"id":"blog-2026-09-15-dumbphobia-20-rl-techniques","title":"DumbPhobia#020: The Evolution of Reinforcement Learning","href":"/blog/2026-09-15-dumbphobia-20-rl-techniques","group":"Blog","icon":"bi-file-text","description":"Reinforcement Learning has evolved from relatively simple tabular algorithms into systems that combine deep neural networks, generative models, large offline...","tags":["system-design"]},{"id":"blog-2026-09-15-tom-luoc-gio-na","title":"Tóm lược Kinh Thánh sách thứ 32: Giô-na","href":"/blog/2026-09-15-tom-luoc-gio-na","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-na (tiếng Hê-bơ-rơ là Yonah - יוֹנָה, nghĩa là \"Chim Bồ Câu\") là cuốn sách thứ ba...","tags":["christianity"]},{"id":"blog-2026-09-14-tom-luoc-ap-dia","title":"Tóm lược Kinh Thánh sách thứ 31: Áp-đia","href":"/blog/2026-09-14-tom-luoc-ap-dia","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là Ovadyah - עֹבַדְיָה, nghĩa là \"Người Phục Vụ CHÚA\" hay \"Tôi Tớ của...","tags":["christianity"]},{"id":"blog-2026-09-13-tom-luoc-a-mot","title":"Tóm lược Kinh Thánh sách thứ 30: A-mốt","href":"/blog/2026-09-13-tom-luoc-a-mot","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là Amos - עָמוֹס, nghĩa là \"Người Gánh Vác\" hay \"Gánh Nặng\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-12-tom-luoc-gio-en","title":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên","href":"/blog/2026-09-12-tom-luoc-gio-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là Yoel - יוֹאֵל, nghĩa là \"CHÚA là Đức Chúa Trời\" hay \"Yahweh là...","tags":["christianity"]},{"id":"blog-2026-09-11-tom-luoc-o-se","title":"Tóm lược Kinh Thánh sách thứ 28: Ô-sê","href":"/blog/2026-09-11-tom-luoc-o-se","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là Hoshea - הוֹשֵׁעַ, nghĩa là \"Sự Cứu Rỗi\" hay \"Đấng Cứu Giúp\" —...","tags":["christianity"]},{"id":"blog-2026-09-10-tom-luoc-da-ni-en","title":"Tóm lược Kinh Thánh sách thứ 27: Đa-ni-ên","href":"/blog/2026-09-10-tom-luoc-da-ni-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Đa-ni-ên (tiếng Hê-bơ-rơ là Daniyyel - דָּנִיֵּאל, nghĩa là \"Đức Chúa Trời là Đấng Phán Xét tôi\"...","tags":["christianity"]},{"id":"blog-2026-09-09-tom-luoc-e-xe-chien","title":"Tóm lược Kinh Thánh sách thứ 26: Ê-xê-chi-ên","href":"/blog/2026-09-09-tom-luoc-e-xe-chien","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-xê-chi-ên (tiếng Hê-bơ-rơ là Yechezqel - יְחֶזְקֵאל, nghĩa là \"Đức Chúa Trời Thêm Sức\" hay \"Đức Chúa...","tags":["christianity"]},{"id":"blog-2026-09-08-dumbphobia-19-cqrs","title":"DumbPhobia#019: Command Query Responsibility Segregation","href":"/blog/2026-09-08-dumbphobia-19-cqrs","group":"Blog","icon":"bi-file-text","description":"CQRS stands for Command Query Responsibility Segregation. It is an architectural pattern that separates operations that change system state from...","tags":["system-design"]},{"id":"blog-2026-09-08-tom-luoc-ca-thuong","title":"Tóm lược Kinh Thánh sách thứ 25: Ca Thương","href":"/blog/2026-09-08-tom-luoc-ca-thuong","group":"Blog","icon":"bi-file-text","description":"Sách Ca Thương (tiếng Hê-bơ-rơ là Eikhah - אֵיכָה, nghĩa là \"Than ôi! Sao đành đoạn...!\" hay Kinot - Điếu...","tags":["christianity"]},{"id":"blog-2026-09-07-dumbphobia-18-wcag-2-dot-2","title":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2","href":"/blog/2026-09-07-dumbphobia-18-wcag-2-dot-2","group":"Blog","icon":"bi-file-text","description":"WCAG — Web Content Accessibility Guidelines is the W3C standard for making websites and web applications accessible to users with...","tags":["system-design"]},{"id":"blog-2026-09-07-tom-luoc-gie-re-mi","title":"Tóm lược Kinh Thánh sách thứ 24: Giê-rê-mi","href":"/blog/2026-09-07-tom-luoc-gie-re-mi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giê-rê-mi (tiếng Hê-bơ-rơ là Yirmeyahu - יִרְמְיָהוּ, nghĩa là \"CHÚA Nâng Cao\" hay \"CHÚA Thành Lập\") là...","tags":["christianity"]},{"id":"blog-2026-09-06-tom-luoc-e-sai","title":"Tóm lược Kinh Thánh sách thứ 23: Ê-sai","href":"/blog/2026-09-06-tom-luoc-e-sai","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-sai (tiếng Hê-bơ-rơ là Yeshayahu - יְשַׁעְיָהוּ, nghĩa là \"Sự Cứu Rỗi Thuộc Về CHÚA\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-05-tom-luoc-nha-ca","title":"Tóm lược Kinh Thánh sách thứ 22: Nhã Ca","href":"/blog/2026-09-05-tom-luoc-nha-ca","group":"Blog","icon":"bi-file-text","description":"Sách Nhã Ca (tiếng Hê-bơ-rơ là Shir Hashirim - שִׁיר הַשִּׁירִים, nghĩa là \"Bài Ca của các Bài Ca\" hay...","tags":["christianity"]},{"id":"blog-2026-09-04-tom-luoc-truyen-dao","title":"Tóm lược Kinh Thánh sách thứ 21: Truyền Đạo","href":"/blog/2026-09-04-tom-luoc-truyen-dao","group":"Blog","icon":"bi-file-text","description":"Sách Truyền Đạo (tiếng Hê-bơ-rơ là Qoheleth - קֹהֶלֶת, nghĩa là \"Người Giảng Thuyết\", \"Người Triệu Tập Hội Chúng\"; tiếng...","tags":["christianity"]},{"id":"blog-2026-09-03-tom-luoc-cham-ngon","title":"Tóm lược Kinh Thánh sách thứ 20: Châm Ngôn","href":"/blog/2026-09-03-tom-luoc-cham-ngon","group":"Blog","icon":"bi-file-text","description":"Sách Châm Ngôn (tiếng Hê-bơ-rơ là Mishlei - מִשְלֵי) là cuốn sách thứ hai mươi trong Kinh Thánh, đại diện...","tags":["christianity"]},{"id":"blog-2026-09-02-tom-luoc-thi-thien","title":"Tóm lược Kinh Thánh sách thứ 19: Thi Thiên","href":"/blog/2026-09-02-tom-luoc-thi-thien","group":"Blog","icon":"bi-file-text","description":"Sách Thi Thiên (tiếng Hê-bơ-rơ là Tehillim - תְּהִלִּים, nghĩa là \"Những Lời Ca Ngợi\"; tiếng Hy Lạp trong bản...","tags":["christianity"]},{"id":"blog-2026-09-01-tom-luoc-giop","title":"Tóm lược Kinh Thánh sách thứ 18: Gióp","href":"/blog/2026-09-01-tom-luoc-giop","group":"Blog","icon":"bi-file-text","description":"Sách Gióp là cuốn sách thứ mười tám trong Kinh Thánh, mở đầu cho khối Văn Thơ và Văn Chương...","tags":["christianity"]},{"id":"blog-2026-08-31-tom-luoc-e-xo-te","title":"Tóm lược Kinh Thánh sách thứ 17: Ê-xơ-tê","href":"/blog/2026-08-31-tom-luoc-e-xo-te","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-tê là cuốn sách thứ mười bảy trong Kinh Thánh và là sách cuối cùng khép lại khối Sách...","tags":["christianity"]},{"id":"blog-2026-08-30-tom-luoc-ne-he-mi","title":"Tóm lược Kinh Thánh sách thứ 16: Nê-hê-mi","href":"/blog/2026-08-30-tom-luoc-ne-he-mi","group":"Blog","icon":"bi-file-text","description":"Sách Nê-hê-mi tiếp nối dòng lịch sử từ sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ, cả hai hợp...","tags":["christianity"]},{"id":"blog-2026-08-29-tom-luoc-e-xo-ra","title":"Tóm lược Kinh Thánh sách thứ 15: Ê-xơ-ra","href":"/blog/2026-08-29-tom-luoc-e-xo-ra","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ nằm chung một cuộn sách duy nhất với sách Nê-hê-mi) mở...","tags":["christianity"]},{"id":"blog-2026-08-28-tom-luoc-2-su-ky","title":"Tóm lược Kinh Thánh sách thứ 14: 2 Sử Ký","href":"/blog/2026-08-28-tom-luoc-2-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sử Ký tiếp nối mạch lịch sử từ 1 Sử Ký, trong nguyên bản tiếng Hê-bơ-rơ là cuốn...","tags":["christianity"]},{"id":"blog-2026-08-27-tom-luoc-1-su-ky","title":"Tóm lược Kinh Thánh sách thứ 13: 1 Sử Ký","href":"/blog/2026-08-27-tom-luoc-1-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sử Ký (trong nguyên bản tiếng Hê-bơ-rơ nằm chung một cuộn sách với 2 Sử Ký mang tên...","tags":["christianity"]},{"id":"blog-2026-08-26-tom-luoc-2-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 12: 2 Các Vua","href":"/blog/2026-08-26-tom-luoc-2-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 2 Các Vua tiếp nối mạch lịch sử bi tráng của dân tộc Do Thái, bao quát một giai...","tags":["christianity"]},{"id":"blog-2026-08-25-tom-luoc-1-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 11: 1 Các Vua","href":"/blog/2026-08-25-tom-luoc-1-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 1 Các Vua (nguyên thủy trong Kinh Thánh Hê-bơ-rơ nằm chung một cuộn sách với 2 Các Vua mang...","tags":["christianity"]},{"id":"blog-2026-08-24-tom-luoc-2-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 10: 2 Sa-mu-ên","href":"/blog/2026-08-24-tom-luoc-2-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sa-mu-ên tiếp nối trọn vẹn mạch lịch sử từ 1 Sa-mu-ên, tập trung toàn bộ vào triều đại...","tags":["christianity"]},{"id":"blog-2026-08-23-tom-luoc-1-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 9: 1 Sa-mu-ên","href":"/blog/2026-08-23-tom-luoc-1-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sa-mu-ên (cùng với 2 Sa-mu-ên, nguyên thủy trong Kinh Thánh Hê-bơ-rơ là một cuốn sách duy nhất mang...","tags":["christianity"]},{"id":"blog-2026-08-22-tom-luoc-ru-to","title":"Tóm lược Kinh Thánh sách thứ 8: Ru-tơ","href":"/blog/2026-08-22-tom-luoc-ru-to","group":"Blog","icon":"bi-file-text","description":"Sách Ru-tơ là cuốn sách thứ tám trong Kinh Thánh Cựu Ước. Mở đầu bằng cụm từ định vị lịch...","tags":["christianity"]},{"id":"blog-2026-08-21-tom-luoc-cac-quan-xet","title":"Tóm lược Kinh Thánh sách thứ 7: Các Quan Xét","href":"/blog/2026-08-21-tom-luoc-cac-quan-xet","group":"Blog","icon":"bi-file-text","description":"Sách Các Quan Xét (tiếng Hê-bơ-rơ: Shoftim - שֹׁפְטִים, nghĩa là \"Các Đấng Phán Xét\", \"Các Lãnh Tụ\" hay \"Những...","tags":["christianity"]},{"id":"blog-2026-08-20-tom-luoc-gio-sue","title":"Tóm lược Kinh Thánh sách thứ 6: Giô-suê","href":"/blog/2026-08-20-tom-luoc-gio-sue","group":"Blog","icon":"bi-file-text","description":"Sách Giô-suê mở đầu cho phần Sách Lịch Sử trong quy điển Cựu Ước (thuộc nhóm Tiền Tiên Tri trong...","tags":["christianity"]},{"id":"blog-2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","title":"Tóm lược Kinh Thánh sách thứ 5: Phục Truyền Luật Lệ Ký","href":"/blog/2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","group":"Blog","icon":"bi-file-text","description":"Phục Truyền Luật Lệ Ký là sách thứ năm và cũng là cuốn sách khép lại bộ Ngũ Kinh Môi-se...","tags":["christianity"]},{"id":"blog-2026-08-18-tom-luoc-dan-so-ky","title":"Tóm lược Kinh Thánh sách thứ 4: Dân Số Ký","href":"/blog/2026-08-18-tom-luoc-dan-so-ky","group":"Blog","icon":"bi-file-text","description":"Dân Số Ký là sách thứ tư trong Ngũ Kinh Môi-se, tiếp nối ngay sau biến cố lập giao ước...","tags":["christianity"]},{"id":"blog-2026-08-17-tom-luoc-le-vi-ky","title":"Tóm lược Kinh Thánh sách thứ 3: Lê-vi Ký","href":"/blog/2026-08-17-tom-luoc-le-vi-ky","group":"Blog","icon":"bi-file-text","description":"Lê-vi Ký thường bị xem là một trong những sách khó đọc nhất Kinh Thánh vì phần lớn nội dung...","tags":["christianity"]},{"id":"blog-2026-08-16-tom-luoc-xuat-hanh","title":"Tóm lược Kinh Thánh sách thứ 2: Xuất Hành","href":"/blog/2026-08-16-tom-luoc-xuat-hanh","group":"Blog","icon":"bi-file-text","description":"Sách Xuất Hành tiếp nối câu chuyện Sáng Thế Ký: gia đình bảy mươi người của Gia-cốp đến Ai Cập...","tags":["christianity"]},{"id":"blog-2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","title":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi","href":"/blog/2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","group":"Blog","icon":"bi-file-text","description":"Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng...","tags":["automotive","learning"]},{"id":"blog-2026-08-15-tom-luoc-sang-the-ky","title":"Tóm lược Kinh Thánh sách thứ 1: Sáng Thế Ký","href":"/blog/2026-08-15-tom-luoc-sang-the-ky","group":"Blog","icon":"bi-file-text","description":"Sáng Thế ký là một trong 5 sách Ngũ Kinh, nguồn gốc của mọi tôn giáo Abrahamic, là Lời của...","tags":["christianity"]},{"id":"blog-2026-08-14-dumbphobia-16-adas","title":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving","href":"/blog/2026-08-14-dumbphobia-16-adas","group":"Blog","icon":"bi-file-text","description":"Modern vehicles are rapidly evolving from machines controlled entirely by humans into intelligent systems capable of perceiving their surroundings, predicting...","tags":["system"]},{"id":"blog-2026-08-04-dumbphobia-15-disaster-recovery-plan","title":"DumbPhobia#015 Disaster Recovery Plan","href":"/blog/2026-08-04-dumbphobia-15-disaster-recovery-plan","group":"Blog","icon":"bi-file-text","description":"A Disaster Recovery Plan, commonly called a DRP, is a documented technical process for restoring IT systems, applications, infrastructure, and...","tags":["system"]},{"id":"blog-2026-07-09-dumbphobia-14-image-formats","title":"DumbPhobia#014 Image Formats","href":"/blog/2026-07-09-dumbphobia-14-image-formats","group":"Blog","icon":"bi-file-text","description":"Digital images look simple on the screen, but each image format is built from a different scientific idea. Some formats...","tags":["frontend","system"]},{"id":"blog-2026-06-21-bay","title":"Bẫy","href":"/blog/2026-06-21-bay","group":"Blog","icon":"bi-file-text","description":"Có sự khác biệt rõ ràng về nhu cầu, mong muốn, khát vọng và sở thích, mỗi khái niệm trả...","tags":["christianity"]},{"id":"blog-2026-05-24-nguoi-cha-theo-kinh-thanh","title":"Người Cha Theo Kinh Thánh","href":"/blog/2026-05-24-nguoi-cha-theo-kinh-thanh","group":"Blog","icon":"bi-file-text","description":"Ghi chép từ bài giảng Be A Man - Biblical Manhood Explained trong lúc tìm kiếm về Biblical Manhood.","tags":["christianity"]},{"id":"blog-2026-04-13-dumbphobia-13-the-radio-framework","title":"DumbPhobia#013 The RADIO Framework","href":"/blog/2026-04-13-dumbphobia-13-the-radio-framework","group":"Blog","icon":"bi-file-text","description":"---","tags":["frontend","system"]},{"id":"blog-2026-04-10-dumbphobia-12-rbac-and-abac","title":"DumbPhobia#012 RBAC and ABAC","href":"/blog/2026-04-10-dumbphobia-12-rbac-and-abac","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-04-09-dumbphobia-11-acid-in-dbms","title":"DumbPhobia#011 ACID Principles in DBMS","href":"/blog/2026-04-09-dumbphobia-11-acid-in-dbms","group":"Blog","icon":"bi-file-text","description":"Before ACID makes sense, you need to understand what a transaction is.","tags":["system-design"]},{"id":"blog-2026-04-08-dumbphobia-10-cap-theorem","title":"DumbPhobia#010 CAP Theorem","href":"/blog/2026-04-08-dumbphobia-10-cap-theorem","group":"Blog","icon":"bi-file-text","description":"Formally proposed by Eric Brewer in 2000 and later proved by Gilbert and Lynch in 2002, CAP theorem states:","tags":["system-design"]},{"id":"blog-2026-04-07-dumbphobia-9-es6","title":"DumbPhobia#009 ECMAScript 6","href":"/blog/2026-04-07-dumbphobia-9-es6","group":"Blog","icon":"bi-file-text","description":"ES6, officially called ECMAScript 2015, was the largest single update to JavaScript in its history. Released in June 2015, it...","tags":["frontend"]},{"id":"blog-2026-04-06-dumbphobia-8-solid-principles","title":"DumbPhobia#008 SOLID Principles","href":"/blog/2026-04-06-dumbphobia-8-solid-principles","group":"Blog","icon":"bi-file-text","description":"SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert...","tags":["frontend"]},{"id":"blog-2026-04-05-dumbphobia-7-web-rendering-strategies","title":"DumbPhobia#007 Web Rendering Strategies","href":"/blog/2026-04-05-dumbphobia-7-web-rendering-strategies","group":"Blog","icon":"bi-file-text","description":"A rendering strategy defines where and when your HTML is generated. Every web application has to answer:","tags":["frontend","rendering"]},{"id":"blog-2026-04-04-dumbphobia-6-react-hooks","title":"DumbPhobia#006 30 React Hooks","href":"/blog/2026-04-04-dumbphobia-6-react-hooks","group":"Blog","icon":"bi-file-text","description":"|  | Hook | Category |","tags":["react","frontend"]},{"id":"blog-2026-04-03-dumbphobia-5-frontend-system-design-concepts","title":"DumbPhobia#005 14 Essential Frontend System Design Concepts","href":"/blog/2026-04-03-dumbphobia-5-frontend-system-design-concepts","group":"Blog","icon":"bi-file-text","description":"Before anything else, decide how your application renders content. There are five main strategies:","tags":["frontend","system"]},{"id":"blog-2026-04-02-dumbphobia-4-react-core-concepts","title":"DumbPhobia#004 React Core Concepts","href":"/blog/2026-04-02-dumbphobia-4-react-core-concepts","group":"Blog","icon":"bi-file-text","description":"Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs,...","tags":["react","frontend"]},{"id":"blog-2026-04-01-dumbphobia-3-15-frontend-mental-models","title":"DumbPhobia#003 15 Mental Models Every Senior Frontend Engineer Has Mastered","href":"/blog/2026-04-01-dumbphobia-3-15-frontend-mental-models","group":"Blog","icon":"bi-file-text","description":"The critical rendering path describes every step a browser takes to go from raw HTML, CSS, and JavaScript to actual...","tags":["frontend","engineering"]},{"id":"blog-2026-03-23-dumbphobia-2-rbac-and-abac-methods","title":"DumbPhobia#002 RBAC and ABAC methods","href":"/blog/2026-03-23-dumbphobia-2-rbac-and-abac-methods","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-03-09-dumbphobia-1-rest-apis","title":"DumbPhobia#001 REST APIs","href":"/blog/2026-03-09-dumbphobia-1-rest-apis","group":"Blog","icon":"bi-file-text","description":"REST (Representational State Transfer) APIs are widely used for communication between systems such as web applications, mobile apps, and backend...","tags":["programming","fullstack"]},{"id":"blog-2026-02-24-chao-bac-ninh","title":"Chào Bắc Ninh","href":"/blog/2026-02-24-chao-bac-ninh","group":"Blog","icon":"bi-file-text","description":"24-02-2026 ngồi trên chuyến xe cuối cùng, nhìn những món đồ cuối cùng chuyển đi khỏi ngôi nhà thân thương...","tags":["reflection","journey"]},{"id":"blog-2026-02-21-dieu-ran-thu-nam","title":"Điều răn thứ NĂM","href":"/blog/2026-02-21-dieu-ran-thu-nam","group":"Blog","icon":"bi-file-text","description":"1. Vai trò của hiếu kinh trong đời sống xã hội Trung Quốc, THS. NGUYỄN THỊ KIỀU MINH | Nghiên...","tags":["growth","disipleship"]},{"id":"blog-2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","title":"Quan điểm Cơ Đốc về ĐẠO ĐỨC NGHỀ","href":"/blog/2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","group":"Blog","icon":"bi-file-text","description":"Dựa theo Goodheart-Willcox Workplace Expectations, các nhà tuyển dụng hiện đại mong muốn nhân viên đi làm đúng giờ mỗi...","tags":["growth","disipleship"]},{"id":"blog-2026-02-10-toi-loi","title":"Tội lỗi","href":"/blog/2026-02-10-toi-loi","group":"Blog","icon":"bi-file-text","description":"Đã bao giờ bạn nói dối? Đã bao giờ bạn vượt đèn đỏ trong lúc vội vã đến chỗ làm?...","tags":["chritianity","disipleship"]},{"id":"blog-2025-08-31-nha-la-noi-con-tim-huong-ve","title":"Nhà Là Nơi Con Tim Hướng Về","href":"/blog/2025-08-31-nha-la-noi-con-tim-huong-ve","group":"Blog","icon":"bi-file-text","description":"Đây là những dòng thơ xuất hiện trong series Ginny & Georgia giữa lúc Ginny, nữ chính, đang đối diện...","tags":["life","reflection"]},{"id":"blog-2025-05-01-xung-dang-ben-em","title":"Xứng đáng bên em","href":"/blog/2025-05-01-xung-dang-ben-em","group":"Blog","icon":"bi-file-text","description":"\"Nếu số phận đã định tình yêu chúng ta không sẽ có kết quả, vậy tất cả những điều đang...","tags":["life","reflection"]},{"id":"blog-2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","title":"Cầu nguyện từ các sách thư tín của Phao-lô","href":"/blog/2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","group":"Blog","icon":"bi-file-text","description":"Con người đầy tội lỗi và bị chia cắt khỏi sự sống, sự thật - Đức Chúa TrờiVì tình yêu...","tags":["christianity","discipleship"]},{"id":"blog-2025-02-04-Tet-tuoi-23","title":"Tết tuổi 23","href":"/blog/2025-02-04-Tet-tuoi-23","group":"Blog","icon":"bi-file-text","description":"Xuân 2025 thật là xuân đáng nhớ, nó bắt đầu với cảm giác chẳng màng đến về nhà vì nỗi...","tags":["reflection","growth"]},{"id":"blog-2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","title":"Hun đúc, nuôi dưỡng chí khí độc lập ra sao?","href":"/blog/2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","group":"Blog","icon":"bi-file-text","description":"Phần Ba trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","title":"Câu Chuyện Người Cha Và Hai Con Trai - Người Em","href":"/blog/2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ dụ ngôn \"Đứa con hoang đàng\" mà Chúa Giê-xu đã dạy cho các môn đệ,...","tags":["christianity","devotional"]},{"id":"blog-2024-11-07-ki-luat-thuoc-linh-phan-hai","title":"Kỷ Luật Thuộc Linh (phần 2)","href":"/blog/2024-11-07-ki-luat-thuoc-linh-phan-hai","group":"Blog","icon":"bi-file-text","description":"Như Kinh Thánh cho chúng ta biết, Chúa Giê-xu không tổ chức bất kỳ hội thảo cầu nguyện nào, không...","tags":["christianity","discipleship"]},{"id":"blog-2024-11-02-ki-luat-thuoc-linh-phan-mot","title":"Kỷ Luật Thuộc Linh (phần 1)","href":"/blog/2024-11-02-ki-luat-thuoc-linh-phan-mot","group":"Blog","icon":"bi-file-text","description":"Khi nhắc đến từ \"học\" với một số người, sẽ dễ thấy họ rùng mình khi nhớ lại những ngày...","tags":["christianity","discipleship"]},{"id":"blog-2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","title":"Người chịu thiệt thòi nhất là những kẻ vô học","href":"/blog/2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","group":"Blog","icon":"bi-file-text","description":"Phần Hai trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","title":"Trời không tạo ra người đứng trên người","href":"/blog/2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","group":"Blog","icon":"bi-file-text","description":"Phần Một trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-08-28-phuoc","title":"Phước","href":"/blog/2024-08-28-phuoc","group":"Blog","icon":"bi-file-text","description":"Khái niệm \"Phước\" vượt qua ranh giới văn hóa, mang nhiều ý nghĩa khác nhau trong các xã hội đa...","tags":["devotional","discipleship"]},{"id":"blog-2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","title":"Con người và thẩm mỹ","href":"/blog/2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","group":"Blog","icon":"bi-file-text","description":"- Zangwill, Nick, \"Aesthetic Judgment\", The Stanford Encyclopedia of Philosophy (Summer 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.),...","tags":["learning"]},{"id":"blog-2024-08-15-tinh-yeu-la-gi","title":"Tình yêu là gì?","href":"/blog/2024-08-15-tinh-yeu-la-gi","group":"Blog","icon":"bi-file-text","description":"Tình yêu, từ ngàn đời nay, đã trở thành nguồn cảm hứng vô tận cho văn chương, nghệ thuật và...","tags":["learning","devotional"]},{"id":"blog-2024-08-10-su-song-cai-chet-va-khon-ngoan","title":"Sự sống, Cái chết và Khôn ngoan","href":"/blog/2024-08-10-su-song-cai-chet-va-khon-ngoan","group":"Blog","icon":"bi-file-text","description":"Danh thơm tiếng tốt gắn liền với ngày chết, vì biết rằng con người là không toàn hảo, cuộc đời...","tags":["christianity","devotional"]},{"id":"blog-2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","title":"Làm thế nào để làm chủ THÓI QUEN?","href":"/blog/2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ sách \"Sức mạnh của thói quen\" của tác giả Charles Duhigg.","tags":["learning","growth"]},{"id":"blog-2023-11-27-dich-95-luan-de-cua-martin-luther","title":"Dịch 95 luận đề của Martin Luther (1517)","href":"/blog/2023-11-27-dich-95-luan-de-cua-martin-luther","group":"Blog","icon":"bi-file-text","description":"1. Đức Chúa và Thầy Giê-xu Christ của chúng ta, khi Ngài nói Poenitentiam agite [\"Ăn năn\"], ý muốn rằng...","tags":["chritianity"]},{"id":"blog-2023-11-14-xep-bac-cap-bac","title":"Xếp bậc cấp bậc","href":"/blog/2023-11-14-xep-bac-cap-bac","group":"Blog","icon":"bi-file-text","description":"Hệ thống cấp bậc là một khái niệm bắt nguồn từ văn hóa trò chơi điện tử trong đó các...","tags":["forfun"]},{"id":"blog-2023-10-30-vi-sao-tin-chua","title":"Vì sao tin Chúa?","href":"/blog/2023-10-30-vi-sao-tin-chua","group":"Blog","icon":"bi-file-text","description":"Làm thế nào tôi biết được Chúa tồn tại? Tôi không thể nhìn, nghe, đụng, ngửi và nếm Chúa; tôi...","tags":["testimony","faith"]},{"id":"proj-anchi","title":"Anchi Tracker","href":"/portfolio/anchi","group":"Projects","icon":"bi-briefcase","description":"A private personal finance web application featuring RBAC, audit timelines, budget templates, and dynamic financial health dashboards.","tags":["Next.js","NestJS","PostgreSQL","TypeORM","Tailwind CSS","Zod"]},{"id":"proj-anhoc","title":"Anhoc Gamify","href":"/portfolio/anhoc","group":"Projects","icon":"bi-briefcase","description":"An AI-augmented math learning application for students, featuring timed auto-graded tests, gamified XP shop, and Gemini AI Chatbot.","tags":["Next.js","Express","FastAPI","Google Gemini","Redis","BullMQ","PostgreSQL"]},{"id":"proj-bit-heroes","title":"Familiar Fusion Atlas","href":"/portfolio/bit-heroes","group":"Projects","icon":"bi-briefcase","description":"A static fusion tracking and loadout database for the game Bit Heroes, synced with Fandom snapshots.","tags":["Next.js","React","Static Site Export","Node.js parser","GitHub Pages"]},{"id":"proj-blueoc-timesheet","title":"BlueOC Timesheet","href":"/portfolio/blueoc-timesheet","group":"Projects","icon":"bi-briefcase","description":"An internal full-stack employee timesheet and HR portal solving automated check-ins and multi-level leave approval flows.","tags":["React 18","Express 4","PostgreSQL","Azure AD SSO","AWS S3","Vite"]},{"id":"proj-blueoc-website","title":"BlueOC Website","href":"/portfolio/blueoc-website","group":"Projects","icon":"bi-briefcase","description":"The primary multilingual landing website for BlueOC Technology, featuring localized routing, solution grids, case studies, and Strapi CMS.","tags":["Next.js","React","Tailwind CSS","Strapi CMS","TypeScript","EmailJS"]},{"id":"proj-httlnc","title":"HTNC Platform","href":"/portfolio/httlnc","group":"Projects","icon":"bi-briefcase","description":"A monorepo platform designed for learning, event management, and fellowship within Christian church networks.","tags":["Next.js","NestJS","PostgreSQL","Redis","monorepo (pnpm)"]},{"id":"proj-pss","title":"Aurora PSS Analytics","href":"/portfolio/pss","group":"Projects","icon":"bi-briefcase","description":"A React analytics and ship-building exploration platform for the MMO game Pixel Starships.","tags":["React","Vite","Tailwind CSS","Local Storage","API integration"]},{"id":"proj-song-collections","title":"Song Collections","href":"/portfolio/song-collections","group":"Projects","icon":"bi-briefcase","description":"A real-time search and projection web application for Christian hymns, optimized for desktop and mobile devices.","tags":["React","Create React App","LocalStorage","Excel integration"]},{"id":"proj-yahsaka","title":"Yahsaka Ecosystem","href":"/portfolio/yahsaka","group":"Projects","icon":"bi-briefcase","description":"A multi-platform employee time tracking and workplace management ecosystem supporting multi-organization configurations and GPS spatial-data check-ins.","tags":["Laravel 8","Flutter","React 19","Stripe","PostgreSQL","Riverpod"]}]}],"$L7"]}]}]]}]]}],{"children":["$L8",{"children":["$L9",{"children":["$La",{"children":["$Lb",{},null,false,false]},null,false,false]},null,false,false]},null,false,false]},null,false,false],"$Lc",false]],"m":"$undefined","G":["$d",[]],"S":true}
+e:I[3569,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+f:I[92206,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+10:I[73183,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+11:I[21666,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+13:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"MetadataBoundary"]
+7:["$","$Le",null,{}]
+8:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2c371ea474e7e952.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"className":"app-layout","children":[["$","$Lf",null,{}],["$","$L10",null,{}],["$","main",null,{"className":"main-content","children":[["$","$L11",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]]}]
+9:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+b:["$","$1","c",{"children":["$L12",[["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}]
+c:["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":"$L19"}]}]}],null]}]
+1a:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1b:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1c:Ta739,
+Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng các bảng thông số xe thường đưa ra hàng chục số đo, chữ viết tắt, chỉ số động cơ và các tuyên bố về hiệu suất mà không giải thích rõ chúng có ý nghĩa gì.
+
+Hiểu được những thông số này giúp bạn nhìn xa hơn vẻ ngoài, quảng cáo và lời chào hàng của người bán. Quan trọng hơn, nó giúp bạn chọn được một chiếc xe phù hợp với điều kiện đường sá, gia đình, thói quen lái xe, ngân sách và kỳ vọng bảo dưỡng lâu dài.
+
+Bài viết này giải thích những thông số xe hơi quan trọng nhất và cách mỗi thông số ảnh hưởng đến việc lái xe trong thực tế. Dựa trên video [này](https://youtu.be/CXW5ZLBwLwo?si=NCSdX1YxdSUmlgzm). 
+
+## 1. Kích Thước Xe
+
+Kích thước tổng thể của một chiếc xe thường bao gồm:
+
+* Chiều dài
+* Chiều rộng
+* Chiều cao
+* Chiều dài cơ sở (khoảng cách trục bánh xe)
+* Bán kính quay vòng tối thiểu
+* Khoảng sáng gầm xe
+
+Những số đo này ảnh hưởng đến không gian khoang xe, độ ổn định, khả năng cơ động, mức độ khó khi đỗ xe và sự phù hợp với các điều kiện đường sá khác nhau.
+
+### Chiều dài xe
+
+Chiều dài xe được đo từ điểm trước cùng đến điểm sau cùng của xe.
+
+Một chiếc xe dài hơn thường mang lại:
+
+* Nhiều không gian hành khách và hành lý hơn
+* Độ ổn định tốt hơn khi chạy đường thẳng
+* Cảm giác vững vàng hơn ở tốc độ cao
+* Nhiều chỗ ngồi bổ sung hơn
+
+Tuy nhiên, xe dài thường khó đỗ, khó xoay trở và khó di chuyển trong đường phố hẹp hơn.
+
+Một chiếc xe ngắn hơn nhìn chung phù hợp hơn với môi trường đô thị đông đúc. Xe dễ dàng lọt vào các chỗ đỗ nhỏ, di chuyển trên đường hẹp và quay đầu gấp. Với những người chủ yếu lái xe trong thành phố, kích thước gọn gàng có thể có giá trị hơn cả không gian khoang xe rộng rãi.
+
+### Chiều rộng xe
+
+Chiều rộng thường được đo qua thân xe, không tính gương chiếu hậu hai bên trừ khi có ghi chú khác.
+
+Một chiếc xe rộng hơn có thể mang lại:
+
+* Nhiều không gian cho vai hơn
+* Sự thoải mái hơn cho hành khách ngồi sau
+* Độ ổn định ngang tốt hơn
+* Ít chao đảo thân xe hơn khi vào cua
+
+Nhược điểm là một chiếc xe rộng có thể bất tiện khi đi vào ngõ hẹp, ga-ra nhỏ và bãi đỗ xe đông đúc.
+
+Trước khi mua, hãy đo lối vào ga-ra hoặc chỗ đỗ xe của bạn. Hãy nhớ rằng chiều rộng công bố có thể không tính gương chiếu hậu, vì vậy không gian thực tế cần thiết có thể lớn hơn đáng kể.
+
+### Chiều cao xe
+
+Chiều cao ảnh hưởng đến không gian trên đầu, tầm nhìn khi lái, khí động học và trọng tâm của xe.
+
+Những xe cao hơn như SUV và MPV thường mang lại:
+
+* Nhiều không gian trên đầu hơn
+* Vị trí ngồi cao hơn
+* Tầm nhìn ra ngoài tốt hơn
+* Việc lên xuống xe dễ dàng hơn
+* Cảm giác tự tin hơn trên đường gồ ghề
+
+Tuy nhiên, thân xe cao hơn thường tạo ra trọng tâm cao hơn. Điều này có thể làm tăng độ nghiêng thân xe và giảm độ ổn định khi đổi hướng đột ngột hoặc vào cua nhanh.
+
+Những xe thấp hơn, đặc biệt là sedan và xe thể thao, nhìn chung có cảm giác ổn định và khí động học tốt hơn. Chúng có thể mang lại khả năng vận hành tốt hơn ở tốc độ cao nhưng khoảng sáng gầm thấp hơn và vị trí lái thấp hơn.
+
+### Chiều dài cơ sở
+
+Chiều dài cơ sở là khoảng cách giữa tâm bánh trước và tâm bánh sau.
+
+Chiều dài cơ sở lớn thường góp phần:
+
+* Nhiều không gian để chân cho hàng ghế sau hơn
+* Độ ổn định tốt hơn khi chạy đường thẳng
+* Chuyến đi êm ái hơn khi qua gồ ghề
+* Khoang xe rộng rãi hơn
+
+Chiều dài cơ sở ngắn thường khiến xe:
+
+* Dễ quay vòng hơn
+* Linh hoạt hơn trong thành phố
+* Dễ đỗ xe hơn
+* Phản hồi vô-lăng nhạy hơn
+
+Không nên đánh giá chiều dài cơ sở một cách độc lập. Một chiếc xe dài với hệ thống lái được thiết kế tốt vẫn có thể khá linh hoạt, trong khi một chiếc xe ngắn hơn với góc đánh lái hạn chế có thể có bán kính quay vòng bất ngờ lớn.
+
+### Bán kính quay vòng tối thiểu
+
+Bán kính quay vòng tối thiểu cho biết xe cần bao nhiêu không gian để hoàn thành một cú quay gấp.
+
+Bán kính quay vòng nhỏ hữu ích cho:
+
+* Đường phố đô thị
+* Bãi đỗ xe ngầm
+* Đường dân sinh hẹp
+* Quay đầu xe
+* Các thao tác đỗ xe thường xuyên
+
+Chiều dài xe, chiều dài cơ sở, độ rộng lốp, góc đánh lái và cấu hình hệ dẫn động đều có thể ảnh hưởng đến bán kính quay vòng. Những xe có hệ thống lái bánh sau có thể đạt bán kính quay vòng nhỏ hơn dù thân xe lớn, mặc dù các hệ thống như vậy làm tăng độ phức tạp cơ khí và chi phí sửa chữa.
+
+## 2. Khoảng Sáng Gầm Xe
+
+Khoảng sáng gầm xe là khoảng cách theo phương thẳng đứng giữa mặt đường và bộ phận quan trọng thấp nhất bên dưới xe.
+
+Khoảng sáng gầm cao hữu ích cho:
+
+* Đường ngập nước
+* Gờ giảm tốc
+* Đường nông thôn
+* Ổ gà
+* Khu vực đang thi công
+* Lái xe off-road nhẹ
+
+Khoảng sáng gầm thấp mang lại một số lợi thế:
+
+* Trọng tâm thấp hơn
+* Độ ổn định tốt hơn ở tốc độ cao
+* Giảm độ nghiêng thân xe
+* Khí động học được cải thiện
+* Một số hành khách dễ lên xuống hơn
+
+Tuy nhiên, một chiếc xe thấp dễ bị cọ gầm, cản trước hoặc hệ thống xả trên các con dốc và đường gồ ghề hơn.
+
+Với việc lái xe trong đô thị trên đường được bảo trì tốt, khoảng sáng gầm vừa phải hoặc thấp có thể đã đủ. Với những khu vực đường xấu hoặc thường xuyên ngập nước, khoảng sáng gầm bổ sung có thể quan trọng hơn nhiều so với khả năng vận hành thể thao.
+
+## 3. Trọng Lượng Không Tải, Tổng Trọng Lượng Và Tải Trọng
+
+Bảng thông số có thể bao gồm nhiều số đo trọng lượng khác nhau.
+
+### Trọng lượng không tải
+
+Trọng lượng không tải là trọng lượng của xe cùng trang thiết bị và các loại chất lỏng vận hành cần thiết cho việc sử dụng thông thường, nhưng thường không bao gồm hành khách hoặc hàng hóa.
+
+Một chiếc xe nặng hơn thường có cảm giác ổn định và chắc chắn hơn, nhưng thường đòi hỏi:
+
+* Nhiều nhiên liệu hoặc năng lượng điện hơn
+* Hệ thống phanh mạnh hơn
+* Các bộ phận treo mạnh mẽ hơn
+* Nhiều công suất động cơ hơn để đạt được cùng khả năng tăng tốc
+
+Một chiếc xe nhẹ hơn có thể tăng tốc và dừng dễ dàng hơn với động cơ nhỏ hơn, nhưng những xe cực nhẹ có thể kém ổn định hơn trong gió mạnh hoặc ở tốc độ cao.
+
+### Tổng trọng lượng xe
+
+Tổng trọng lượng xe là trọng lượng tối đa được phép của toàn bộ xe, bao gồm:
+
+* Hành khách
+* Hành lý
+* Nhiên liệu
+* Phụ kiện
+* Hàng hóa bổ sung
+
+Sự chênh lệch giữa tổng trọng lượng xe và trọng lượng không tải cho biết ước tính về tải trọng chuyên chở của xe.
+
+Việc chở quá tải ảnh hưởng đến phanh, nhiệt độ lốp, độ bền của hệ thống treo, phản hồi vô-lăng và độ an toàn tổng thể. Những người mua thường xuyên chở bảy hành khách hoặc hàng hóa nặng nên chú ý đến tải trọng, chứ không chỉ số lượng ghế.
+
+## 4. Dung Tích Khoang Hành Lý
+
+Dung tích khoang hành lý thường được đo bằng lít.
+
+Dung tích thông thường phụ thuộc nhiều vào thiết kế xe:
+
+* Hatchback nhỏ thường có không gian hành lý khiêm tốn.
+* Sedan thường có khoang hành lý sâu nhưng kém linh hoạt hơn.
+* SUV và MPV có thể có nhiều không gian chứa đồ theo chiều dọc hơn.
+* Xe bảy chỗ có thể có rất ít không gian hành lý khi sử dụng hết các hàng ghế.
+
+Con số lít được công bố không nói lên toàn bộ câu chuyện. Hãy kiểm tra thêm:
+
+* Hình dạng của khoang chứa đồ
+* Độ cao của sàn khoang chứa đồ
+* Độ rộng của cửa mở
+* Vòm bánh xe có làm giảm không gian sử dụng hay không
+* Ghế sau có gập phẳng được không
+* Ghế gập theo tỷ lệ 60:40 hay 50:50
+
+Đối với các gia đình, ghế gập linh hoạt có thể hữu ích hơn một chút so với con số dung tích chứa đồ cao hơn được công bố.
+
+## 5. Các Loại Động Cơ
+
+Xe hiện đại có thể sử dụng động cơ xăng, dầu diesel, hybrid, hybrid sạc điện (plug-in hybrid), thuần điện (battery-electric) hoặc các hệ truyền động điện hóa khác.
+
+Mỗi loại có ưu điểm và sự đánh đổi khác nhau.
+
+### Động cơ xăng
+
+Động cơ xăng vẫn phổ biến vì chúng mang lại sự cân bằng giữa:
+
+* Vận hành êm ái
+* Bảo dưỡng quen thuộc
+* Hiệu suất chấp nhận được
+* Dịch vụ sửa chữa phổ biến rộng rãi
+* Chi phí ban đầu thấp hơn một số lựa chọn điện hóa khác
+
+Phù hợp với người mua có thói quen lái xe đa dạng, muốn một hệ truyền động thông thường được hỗ trợ rộng rãi.
+
+### Động cơ diesel
+
+Động cơ diesel nổi tiếng với mô-men xoắn mạnh ở tốc độ thấp và hiệu quả nhiên liệu khi đi đường dài.
+
+Chúng thường phù hợp với:
+
+* SUV cỡ lớn
+* Xe bán tải
+* Chở hàng nặng
+* Đi đường cao tốc thường xuyên
+* Kéo rơ-moóc
+* Cung đường đồi núi
+
+Nhược điểm có thể bao gồm nhiều tiếng ồn hơn, thiết bị kiểm soát khí thải bổ sung và chi phí sửa chữa có thể đắt đỏ khi hệ thống diesel hiện đại không được bảo dưỡng tốt.
+
+### Xe hybrid
+
+Một xe hybrid thông thường kết hợp động cơ đốt trong với mô-tơ điện và pin.
+
+Xe hybrid đặc biệt hiệu quả trong giao thông dừng-chạy liên tục vì chúng có thể thu hồi năng lượng khi phanh và sử dụng mô-tơ điện ở tốc độ thấp.
+
+Đây là lựa chọn hấp dẫn cho người lái muốn tiêu thụ ít nhiên liệu hơn mà không phụ thuộc hoàn toàn vào hạ tầng sạc công cộng.
+
+### Xe hybrid sạc điện (plug-in hybrid)
+
+Một xe plug-in hybrid có pin lớn hơn có thể sạc từ bên ngoài. Xe có thể di chuyển một quãng đường giới hạn bằng điện trước khi động cơ đốt trong trở nên cần thiết.
+
+Lợi ích thực sự phụ thuộc nhiều vào thói quen sạc điện. Một chiếc plug-in hybrid ít khi được sạc có thể mang theo trọng lượng và độ phức tạp của hai hệ thống động lực mà không đạt được hiệu quả như kỳ vọng.
+
+### Xe thuần điện (battery-electric)
+
+Xe điện sử dụng mô-tơ điện được cấp năng lượng bởi pin.
+
+Những ưu điểm chính bao gồm:
+
+* Mô-men xoắn tức thì
+* Vận hành êm ái
+* Không phát thải khí thải
+* Ít bộ phận động cơ thông thường hơn
+* Chi phí năng lượng vận hành hàng ngày có thể thấp hơn
+
+Nhược điểm tiềm ẩn bao gồm:
+
+* Khả năng tiếp cận trạm sạc
+* Thời gian sạc
+* Chi phí thay pin
+* Quãng đường di chuyển thay đổi
+* Việc lên kế hoạch sạc điện cho hành trình dài
+* Điều kiện bán lại hoặc sửa chữa chưa chắc chắn ở các thị trường đang phát triển
+
+Loại động cơ phù hợp phụ thuộc vào quãng đường di chuyển hàng ngày, khả năng tiếp cận trạm sạc, hạ tầng địa phương, giá nhiên liệu, quy định pháp luật và kế hoạch sở hữu lâu dài. Tài liệu gốc cũng khuyến nghị tương tự: nên chọn hệ truyền động phù hợp với điều kiện vận hành thực tế thay vì coi một công nghệ nào đó là vượt trội tuyệt đối.
+
+## 6. Số Lượng Xi-Lanh
+
+Trong động cơ đốt trong, xi-lanh là các buồng nơi nhiên liệu và không khí được đốt cháy để tạo ra công suất.
+
+Các cấu hình phổ biến bao gồm:
+
+* 3 xi-lanh
+* 4 xi-lanh
+* 6 xi-lanh
+* 8 xi-lanh
+
+### Động cơ 3 xi-lanh
+
+Động cơ 3 xi-lanh nhỏ gọn, nhẹ và thường tiết kiệm nhiên liệu. Loại này phổ biến trên các xe nhỏ và động cơ tăng áp cỡ nhỏ.
+
+So với động cơ 4 xi-lanh, chúng có thể tạo ra nhiều rung động hơn do cấu trúc thứ tự nổ vốn không cân bằng tự nhiên. Các nhà sản xuất thường sử dụng trục cân bằng và chân máy để giảm hiệu ứng này.
+
+### Động cơ 4 xi-lanh
+
+Động cơ 4 xi-lanh là lựa chọn phổ biến nhất trên xe khách thông thường.
+
+Chúng thường mang lại sự cân bằng tốt giữa:
+
+* Độ êm ái
+* Tiết kiệm nhiên liệu
+* Chi phí sản xuất
+* Công suất
+* Độ tin cậy
+* Hiệu quả bố trí không gian
+
+Đối với hầu hết xe gia đình và SUV cỡ nhỏ, 4 xi-lanh là đủ dùng.
+
+### Động cơ 6 và 8 xi-lanh
+
+Động cơ có 6 hoặc 8 xi-lanh nhìn chung êm ái hơn và có khả năng tạo ra nhiều công suất hơn, nhưng chúng cũng:
+
+* Lớn hơn
+* Nặng hơn
+* Phức tạp hơn
+* Đắt đỏ hơn
+* Kém tiết kiệm nhiên liệu hơn
+
+Chúng chủ yếu xuất hiện trên xe sang, xe thể thao, SUV cỡ lớn và các mẫu xe hiệu suất cao.
+
+Nhiều xi-lanh hơn không tự động khiến xe tốt hơn. Với việc lái xe trong thành phố thông thường, một động cơ hiện đại nhỏ hơn có thể thực tế hơn.
+
+## 7. Dung Tích Xi-Lanh (Dung Tích Động Cơ)
+
+Dung tích động cơ là tổng thể tích bên trong của tất cả các xi-lanh. Thường được thể hiện bằng lít hoặc phân khối (cc).
+
+Ví dụ:
+
+* 1.000 cc tương đương khoảng 1,0 lít.
+* 1.500 cc tương đương khoảng 1,5 lít.
+* 2.000 cc tương đương khoảng 2,0 lít.
+
+Một động cơ lớn hơn thường có thể đốt nhiều nhiên liệu và không khí hơn trong mỗi chu trình vận hành, giúp nó có tiềm năng tạo ra nhiều công suất và mô-men xoắn hơn.
+
+Tuy nhiên, dung tích động cơ đơn thuần không quyết định hiệu suất.
+
+Một động cơ 1.5 lít tăng áp hiện đại có thể tạo ra nhiều công suất hơn một động cơ 2.0 lít hút khí tự nhiên đời cũ. Trọng lượng xe, khả năng tăng áp, công nghệ phun nhiên liệu, tỷ số nén, hiệu chỉnh phần mềm, hộp số và hỗ trợ điện đều cần được xem xét.
+
+Dung tích lớn hơn nhìn chung có nghĩa là:
+
+* Tiềm năng công suất lớn hơn
+* Tiềm năng mô-men xoắn lớn hơn
+* Tiêu hao nhiên liệu cao hơn
+* Thuế phí cao hơn ở một số thị trường
+* Trọng lượng động cơ lớn hơn
+* Chi phí sở hữu cao hơn
+
+Dung tích nhỏ hơn nhìn chung có nghĩa là:
+
+* Tiết kiệm nhiên liệu tốt hơn
+* Chi phí mua hoặc thuế phí thấp hơn
+* Trọng lượng nhẹ hơn
+* Hiệu suất kém "nhàn nhã" hơn khi chở đầy tải
+
+## 8. Động Cơ Tăng Áp Và Hút Khí Tự Nhiên
+
+Động cơ hút khí tự nhiên hút không khí vào xi-lanh bằng áp suất khí quyển.
+
+Ưu điểm phổ biến bao gồm:
+
+* Phản hồi chân ga dễ đoán
+* Cấu tạo đơn giản hơn
+* Cung cấp công suất tuyến tính
+* Độ phức tạp sửa chữa có thể thấp hơn
+
+Động cơ tăng áp sử dụng khí thải để dẫn động một turbine nén thêm không khí vào động cơ.
+
+Tăng áp cho phép một động cơ nhỏ hơn tạo ra công suất tương đương với một động cơ hút khí tự nhiên lớn hơn. Quá trình này thường được gọi là "downsizing" (thu nhỏ dung tích).
+
+Động cơ tăng áp có thể mang lại:
+
+* Mô-men xoắn cao hơn từ dung tích nhỏ hơn
+* Khả năng tăng tốc mạnh mẽ hơn
+* Hiệu suất tốt hơn ở vùng cao (độ cao lớn)
+* Hiệu quả được cải thiện trong một số điều kiện
+
+Tuy nhiên, chúng cũng có thể liên quan đến:
+
+* Nhiều nhiệt hơn
+* Độ phức tạp cơ khí lớn hơn
+* Yêu cầu làm mát và bôi trơn bổ sung
+* Độ trễ turbo (turbo lag) tiềm ẩn
+* Chi phí sửa chữa đắt đỏ hơn
+
+Động cơ tăng áp không tự động tiết kiệm hơn. Mức tiêu hao nhiên liệu vẫn tăng mạnh khi người lái thường xuyên sử dụng lực tăng áp và đòi hỏi công suất cao.
+
+## 9. Hệ Thống Phun Nhiên Liệu
+
+Hệ thống phun nhiên liệu kiểm soát cách nhiên liệu được đưa vào động cơ đốt trong.
+
+Các hệ thống phổ biến bao gồm:
+
+### Phun đa điểm
+
+Phun đa điểm sử dụng các kim phun riêng biệt gần cổng nạp của xi-lanh.
+
+Được sử dụng rộng rãi vì:
+
+* Đáng tin cậy
+* Chi phí tương đối phải chăng
+* Dễ bảo dưỡng hơn
+* Sạch hơn và chính xác hơn so với bộ chế hòa khí cũ
+
+### Phun trực tiếp
+
+Phun trực tiếp phun nhiên liệu trực tiếp vào buồng đốt ở áp suất cao.
+
+Lợi ích tiềm năng bao gồm:
+
+* Kiểm soát quá trình đốt cháy tốt hơn
+* Công suất cao hơn
+* Hiệu quả được cải thiện
+* Khả năng tương thích tốt hơn với tăng áp
+
+Tuy nhiên, hệ thống phun trực tiếp phức tạp hơn và có thể nhạy cảm hơn với chất lượng nhiên liệu và hiện tượng tích tụ carbon.
+
+Khi so sánh các xe, loại hệ thống phun nhiên liệu thường ít quan trọng hơn độ tin cậy tổng thể của thiết kế động cơ cụ thể.
+
+## 10. Các Loại Hộp Số
+
+Hộp số điều chỉnh mối quan hệ giữa tốc độ động cơ và tốc độ bánh xe. Nó cho phép động cơ vận hành hiệu quả trong khi xe tăng tốc, leo dốc, chạy đường trường hoặc lùi.
+
+### Hộp số sàn (số tay)
+
+Hộp số sàn yêu cầu người lái tự chọn cấp số và điều khiển ly hợp (côn).
+
+Ưu điểm bao gồm:
+
+* Khả năng kiểm soát của người lái tốt hơn
+* Độ phức tạp cơ khí thấp hơn
+* Chi phí mua thấp hơn
+* Chi phí sửa chữa có thể thấp hơn
+* Cảm giác lái trực tiếp hơn
+
+Nhược điểm bao gồm:
+
+* Tốn nhiều công sức hơn khi kẹt xe
+* Cần thời gian để làm quen
+* Hao mòn ly hợp
+* Kém tiện lợi hơn
+
+### Hộp số tự động truyền thống
+
+Hộp số tự động thông thường thường sử dụng bộ biến mô (torque converter) và các tỷ số truyền cố định.
+
+Được biết đến với:
+
+* Vận hành êm ái
+* Độ bền tốt ở các thiết kế đã được kiểm chứng
+* Dễ sử dụng
+* Rất phù hợp với xe cỡ lớn
+
+Hộp số tự động hiện đại có thể có sáu, tám, chín hoặc mười cấp số. Nhiều cấp số hơn có thể giúp động cơ duy trì gần dải hoạt động hiệu quả, mặc dù chất lượng hiệu chỉnh quan trọng hơn số lượng cấp số.
+
+### Hộp số vô cấp (CVT)
+
+Hộp số vô cấp, hay CVT, thay đổi tỷ số truyền liên tục thay vì chuyển qua các cấp số cố định.
+
+Ưu điểm bao gồm:
+
+* Tăng tốc êm ái
+* Hiệu quả nhiên liệu tốt
+* Lái xe đô thị thoải mái
+* Vận hành đơn giản
+
+Nhược điểm có thể bao gồm:
+
+* Cảm giác động cơ "gào" khi tăng tốc mạnh
+* Cảm giác phản hồi kém trực tiếp hơn
+* Độ bền lâu dài khác nhau tùy nhà sản xuất
+* Khả năng chịu mô-men xoắn cao hạn chế ở một số thiết kế
+
+### Hộp số ly hợp kép
+
+Hộp số ly hợp kép sử dụng hai ly hợp, thường phân tách các cấp số lẻ và chẵn.
+
+Ưu điểm bao gồm:
+
+* Chuyển số rất nhanh
+* Khả năng tăng tốc mạnh mẽ
+* Truyền công suất trực tiếp
+* Đặc tính lái thể thao
+
+Nhược điểm có thể bao gồm:
+
+* Độ trễ ở tốc độ thấp
+* Tích tụ nhiệt khi kẹt xe
+* Chi phí sửa chữa đắt đỏ
+* Độ phức tạp cơ khí lớn hơn
+
+Không có loại hộp số nào là tốt nhất trong mọi trường hợp. CVT có thể phù hợp với việc lái xe thành phố thư thái, trong khi hộp số tự động truyền thống có thể được ưa chuộng hơn vì độ êm ái và khả năng sử dụng cho công việc nặng. Hộp số ly hợp kép có thể hấp dẫn những người lái xe thiên về hiệu suất.
+
+## 11. Công Suất (Mã Lực)
+
+Mã lực đo lường tốc độ động cơ có thể thực hiện công việc. Nó liên quan mật thiết đến khả năng duy trì tốc độ và tiếp tục tăng tốc ở tốc độ cao hơn của xe.
+
+Một mã lực cơ học tương đương khoảng 0,746 kilowatt.
+
+Mã lực cao hơn thường hỗ trợ:
+
+* Tăng tốc nhanh hơn
+* Tốc độ tối đa tiềm năng cao hơn
+* Vượt xe dễ dàng hơn
+* Hiệu suất tốt hơn khi chở nặng
+
+Tuy nhiên, mã lực không thể được xem xét độc lập với:
+
+* Trọng lượng xe
+* Mô-men xoắn
+* Tỷ số truyền hộp số
+* Khí động học
+* Độ bám đường
+* Lốp xe
+
+Một chiếc xe nhẹ với công suất khiêm tốn có thể có cảm giác nhanh hơn một chiếc SUV nặng với động cơ lớn hơn nhiều.
+
+Với việc lái xe đô thị thông thường, công suất cực cao là không cần thiết. Với việc vượt xe trên cao tốc, đường đồi núi hoặc xe chở đầy tải, công suất bổ sung có thể mang lại một khoảng an toàn hữu ích.
+
+## 12. Mô-Men Xoắn
+
+Mô-men xoắn là một lực quay, thường được đo bằng newton-mét.
+
+Nói một cách đơn giản, mô-men xoắn mô tả lực kéo tức thời của động cơ hoặc mô-tơ.
+
+Mô-men xoắn cao hữu ích cho:
+
+* Khởi hành từ điểm dừng
+* Chở hàng nặng
+* Leo dốc
+* Kéo rơ-moóc
+* Tăng tốc mà không cần vòng tua máy quá cao
+
+Động cơ diesel thường tạo ra mô-men xoắn mạnh ở tốc độ động cơ tương đối thấp. Mô-tơ điện có thể tạo ra mô-men xoắn đáng kể gần như ngay lập tức, điều này giải thích cho khả năng phản hồi nhanh khi khởi hành từ điểm dừng.
+
+Mã lực và mô-men xoắn có mối liên hệ toán học thông qua tốc độ động cơ. Mô-men xoắn đóng góp mạnh vào cảm giác tăng tốc ban đầu, trong khi công suất ngày càng quan trọng hơn khi tốc độ tăng lên.
+
+Một quy tắc hữu ích là:
+
+> Mô-men xoắn giúp xe tăng tốc và kéo; công suất giúp xe tiếp tục tăng tốc và duy trì tốc độ cao hơn.
+
+Tài liệu gốc cảnh báo người mua không nên đánh giá hiệu suất chỉ dựa vào mã lực, vì cách mô-men xoắn được truyền tải và đặc tính hộp số ảnh hưởng mạnh đến cảm giác lái xe hàng ngày.
+
+## 13. Cấu Hình Hệ Dẫn Động
+
+Hệ dẫn động quyết định bánh xe nào nhận công suất.
+
+### Dẫn động cầu trước (FWD)
+
+Trong xe dẫn động cầu trước, các bánh trước vừa lái vừa nhận công suất động cơ.
+
+Ưu điểm bao gồm:
+
+* Chi phí sản xuất thấp hơn
+* Bố trí không gian hiệu quả
+* Trọng lượng nhẹ hơn
+* Không gian khoang xe tốt
+* Đặc tính vận hành dễ đoán
+* Độ bám đường tốt trong nhiều điều kiện thông thường
+
+Nhược điểm bao gồm:
+
+* Hiện tượng thiếu lái (understeer) khi vào cua gắt
+* Cảm giác lái giảm khi tăng tốc mạnh
+* Khả năng phù hợp hạn chế với công suất cực cao
+
+Dẫn động cầu trước thực tế và phù hợp với hầu hết xe gia đình.
+
+### Dẫn động cầu sau (RWD)
+
+Trong xe dẫn động cầu sau, các bánh sau cung cấp lực đẩy trong khi bánh trước đảm nhiệm việc lái.
+
+Ưu điểm bao gồm:
+
+* Cân bằng tốt hơn
+* Khả năng tăng tốc mạnh mẽ
+* Cảm giác lái tự nhiên hơn
+* Phù hợp hơn với việc lái xe hiệu suất cao
+* Phân bổ trọng lượng tốt hơn khi tăng tốc
+
+Nhược điểm bao gồm:
+
+* Độ phức tạp cơ khí cao hơn
+* Trọng lượng lớn hơn
+* Hiệu quả bố trí nội thất kém hơn
+* Khả năng thừa lái (oversteer) cao hơn trên đường trơn trượt
+
+Dẫn động cầu sau phổ biến trên xe thể thao, sedan sang trọng truyền thống, xe bán tải và SUV khung gầm rời (body-on-frame).
+
+### Dẫn động bốn bánh toàn thời gian (AWD)
+
+Dẫn động bốn bánh toàn thời gian có thể tự động phân phối công suất đến cả bốn bánh.
+
+Nó có thể cải thiện:
+
+* Độ bám đường khi trời mưa
+* Độ ổn định trên bề mặt trơn trượt
+* Khả năng tăng tốc
+* Sự tự tin trên bề mặt rời rạc (như cát, sỏi)
+* Độ bám khi vào cua trong một số điều kiện
+
+Nhược điểm bao gồm:
+
+* Trọng lượng bổ sung
+* Chi phí mua cao hơn
+* Tiêu hao nhiên liệu tăng
+* Nhiều bộ phận truyền động cần bảo dưỡng hơn
+
+Dẫn động bốn bánh toàn thời gian cải thiện độ bám đường, nhưng không rút ngắn quãng đường phanh theo cách mà lốp xe và hệ thống phanh phù hợp có thể làm được.
+
+### Dẫn động bốn bánh bán thời gian
+
+Dẫn động bốn bánh bán thời gian phổ biến trên xe bán tải và SUV off-road.
+
+Người lái có thể chọn các chế độ như:
+
+* Dẫn động hai bánh
+* Dẫn động bốn bánh dải cao (high-range)
+* Dẫn động bốn bánh dải thấp (low-range)
+
+Số dải thấp rất có giá trị cho việc leo dốc, đi qua bùn lầy, đá, cát và địa hình khó khăn.
+
+Hệ thống dẫn động bốn bánh bán thời gian nhìn chung không nên sử dụng trên đường khô, độ bám cao trừ khi nhà sản xuất cho phép cụ thể, vì hệ dẫn động có thể không cho phép đủ chênh lệch tốc độ giữa trục trước và trục sau.
+
+## 14. Kết Cấu Khung Gầm Rời Và Khung Liền Khối
+
+### Kết cấu khung liền khối (Unibody)
+
+Trong xe khung liền khối, thân xe và khung kết cấu hoạt động như một cấu trúc tích hợp duy nhất.
+
+Ưu điểm bao gồm:
+
+* Trọng lượng nhẹ hơn
+* Hiệu quả nhiên liệu tốt hơn
+* Khả năng vận hành chính xác hơn
+* Quản lý năng lượng va chạm được cải thiện
+* Nhiều không gian nội thất hơn
+* Sự thoải mái tốt hơn trên đường trải nhựa
+
+Hầu hết xe khách và crossover đô thị sử dụng kết cấu khung liền khối.
+
+### Kết cấu khung gầm rời (Body-on-Frame)
+
+Trong xe khung gầm rời, thân xe được lắp trên một khung kết cấu riêng biệt.
+
+Ưu điểm bao gồm:
+
+* Khả năng chịu tải mạnh
+* Độ bền cao
+* Khả năng kéo rơ-moóc
+* Phù hợp với việc sử dụng off-road nặng
+* Dễ cải tạo cho mục đích thương mại hơn
+
+Nhược điểm bao gồm:
+
+* Trọng lượng lớn hơn
+* Trọng tâm cao hơn
+* Khả năng vận hành kém chính xác hơn
+* Chuyển động thân xe tăng lên
+* Hiệu quả nhiên liệu thấp hơn
+
+Đối với sử dụng gia đình thông thường, một chiếc crossover khung liền khối thường thoải mái và hiệu quả hơn. Đối với việc kéo tải nặng, công việc thương mại hoặc đi off-road nghiêm túc, kết cấu khung gầm rời có thể phù hợp hơn. Tài liệu được tải lên cũng phân biệt tương tự giữa xe khách khung liền khối hiện đại và xe bán tải, SUV off-road khung gầm rời nặng hơn.
+
+## 15. Hệ Thống Treo
+
+Hệ thống treo kết nối bánh xe với kết cấu của xe. Nó hấp thụ va chạm từ mặt đường, giữ cho lốp xe tiếp xúc với mặt đường và kiểm soát chuyển động của thân xe.
+
+### Treo phụ thuộc
+
+Trong hệ thống treo phụ thuộc, hai bánh xe trên cùng một trục được liên kết cơ khí với nhau.
+
+Ưu điểm bao gồm:
+
+* Độ bền cao
+* Khả năng chịu tải
+* Độ bền lâu dài
+* Cấu tạo cho công việc nặng đơn giản hơn
+
+Nhược điểm bao gồm:
+
+* Sự thoải mái khi di chuyển giảm
+* Nhiều chuyển động được truyền qua trục hơn
+* Kiểm soát kém chính xác hơn trên đường gồ ghề
+
+Phổ biến trên xe tải, xe bán tải và một số xe off-road.
+
+### Treo độc lập
+
+Hệ thống treo độc lập cho phép mỗi bánh xe di chuyển ít ảnh hưởng đến bánh xe đối diện hơn.
+
+Ưu điểm bao gồm:
+
+* Sự thoải mái khi di chuyển tốt hơn
+* Tiếp xúc lốp xe được cải thiện
+* Khả năng vận hành tốt hơn
+* Kiểm soát bánh xe chính xác hơn
+
+Hầu hết xe khách hiện đại sử dụng treo trước độc lập, và nhiều xe cũng sử dụng treo sau độc lập.
+
+### Treo MacPherson
+
+Treo MacPherson nhỏ gọn, nhẹ và tiết kiệm chi phí.
+
+Phổ biến trên xe cỡ nhỏ và trung bình vì đòi hỏi tương đối ít không gian. Hình học của nó có thể kém tinh vi hơn các hệ thống đắt tiền hơn, nhưng vận hành tốt cho việc sử dụng hàng ngày.
+
+### Treo tay đòn kép (Double-wishbone)
+
+Treo tay đòn kép sử dụng các tay đòn trên và dưới để kiểm soát chuyển động bánh xe.
+
+Có thể mang lại:
+
+* Kiểm soát góc bánh xe tốt hơn
+* Hiệu suất vào cua mạnh
+* Độ bền off-road tốt khi được thiết kế đúng cách
+* Tính linh hoạt tinh chỉnh lớn hơn
+
+Nhược điểm bao gồm chi phí và yêu cầu không gian tăng lên.
+
+### Treo đa liên kết (Multi-link)
+
+Treo đa liên kết sử dụng nhiều liên kết riêng biệt để kiểm soát chính xác chuyển động bánh xe.
+
+Có thể cân bằng rất tốt giữa sự thoải mái và khả năng vận hành, nhưng phức tạp và tốn kém hơn khi sửa chữa vì có nhiều tay đòn, khớp nối và điểm lắp đặt hơn.
+
+### Treo khí nén
+
+Treo khí nén thay thế lò xo thông thường bằng các buồng khí.
+
+Ưu điểm bao gồm:
+
+* Độ cao gầm xe có thể điều chỉnh
+* Sự thoải mái xuất sắc
+* Tự động cân bằng tải trọng
+* Độ cứng có thể điều chỉnh
+
+Nhược điểm bao gồm:
+
+* Chi phí sửa chữa cao
+* Rò rỉ khí
+* Hỏng máy nén khí
+* Độ phức tạp về điện tử
+
+Một hệ thống treo tinh vi có thể mang lại trải nghiệm lái tuyệt vời khi hoạt động bình thường, nhưng chi phí sửa chữa lâu dài nên được tính đến trong quyết định mua xe.
+
+## 16. Cách Đọc Kích Cỡ Lốp Xe
+
+Một chiếc lốp được ghi **185/60 R15** chứa ba số đo chính.
+
+### 185: Độ rộng lốp
+
+Con số đầu tiên thể hiện độ rộng gần đúng của lốp tính bằng milimét.
+
+Lốp rộng hơn có thể mang lại:
+
+* Độ bám đường khô tốt hơn
+* Vào cua tốt hơn
+* Hiệu suất phanh mạnh hơn
+
+Chúng cũng có thể tạo ra:
+
+* Nhiều tiếng ồn từ mặt đường hơn
+* Lực cản lăn nhiều hơn
+* Tiêu hao nhiên liệu cao hơn
+* Nguy cơ trượt nước (aquaplaning) lớn hơn nếu khả năng thoát nước không đủ
+
+### 60: Tỷ lệ khung (Aspect ratio)
+
+Con số thứ hai thể hiện chiều cao thành lốp theo tỷ lệ phần trăm so với độ rộng lốp.
+
+Với lốp 185/60:
+
+* Độ rộng: 185 mm
+* Chiều cao thành lốp: khoảng 60% của 185 mm
+* Chiều cao thành lốp: khoảng 111 mm
+
+Thành lốp cao hơn nhìn chung mang lại:
+
+* Sự thoải mái khi di chuyển tốt hơn
+* Khả năng bảo vệ tốt hơn khỏi ổ gà
+* Nguy cơ hỏng vành xe thấp hơn
+
+Thành lốp thấp hơn nhìn chung mang lại:
+
+* Phản hồi vô-lăng sắc bén hơn
+* Ít biến dạng lốp hơn
+* Vẻ ngoài thể thao hơn
+
+Tuy nhiên, lốp thành thấp (low-profile) kém thoải mái hơn và dễ bị hỏng bởi ổ gà hơn.
+
+### R15: Đường kính vành xe
+
+Con số cuối cùng thể hiện đường kính vành xe tính bằng inch.
+
+Vành xe lớn hơn thường được kết hợp với lốp có thành thấp hơn. Chúng có thể cải thiện vẻ ngoài và phản hồi lái nhưng thường làm giảm sự thoải mái và tăng chi phí thay thế.
+
+Việc thay đổi kích cỡ vành xe cần được thực hiện cẩn thận. Đường kính tổng thể của lốp phải giữ gần với thông số ban đầu để tránh ảnh hưởng đến:
+
+* Độ chính xác của đồng hồ tốc độ
+* Khoảng sáng gầm xe
+* Tỷ số truyền
+* Hoạt động của hệ thống treo
+* Các hệ thống an toàn điện tử
+
+## 17. Hệ Thống Phanh
+
+Phanh chuyển đổi động năng của xe thành nhiệt thông qua ma sát.
+
+### Phanh đĩa
+
+Phanh đĩa sử dụng má phanh ép vào một đĩa quay.
+
+Ưu điểm bao gồm:
+
+* Hiệu suất phanh mạnh
+* Tản nhiệt tốt hơn
+* Phản hồi ổn định
+* Khả năng chống mờ phanh (brake fade) tốt hơn
+
+Hầu hết xe hiện đại sử dụng phanh đĩa ít nhất ở các bánh trước.
+
+### Phanh tang trống
+
+Phanh tang trống sử dụng guốc phanh ép ra ngoài vào bề mặt bên trong của một trống phanh.
+
+Ưu điểm bao gồm:
+
+* Chi phí thấp hơn
+* Tích hợp tốt với phanh tay
+* Được bảo vệ khỏi bụi bẩn bên ngoài
+
+Nhược điểm bao gồm:
+
+* Tản nhiệt kém hiệu quả hơn
+* Hiệu suất giảm khi phanh mạnh liên tục
+* Phản hồi chậm hơn so với nhiều hệ thống phanh đĩa
+
+Phanh tang trống ở bánh sau không tự động là không an toàn. Trên một chiếc xe nhẹ, công suất thấp, phanh tang trống được thiết kế đúng cách có thể là đủ. Toàn bộ hệ thống phanh quan trọng hơn việc liệu cả bốn bánh có dùng phanh đĩa hay không.
+
+### Hệ thống phanh và cân bằng điện tử
+
+Các công nghệ an toàn quan trọng bao gồm:
+
+* ABS: ngăn bánh xe bị bó cứng khi phanh gấp
+* EBD: phân phối lực phanh giữa các bánh
+* Hỗ trợ phanh khẩn cấp (Brake Assist): tăng lực phanh khi phanh khẩn cấp
+* ESC (Cân bằng điện tử): giúp khắc phục hiện tượng mất ổn định
+* Kiểm soát lực kéo (Traction Control): giảm hiện tượng trượt bánh quá mức
+
+Trang bị an toàn nên được ưu tiên hơn các tính năng trang trí, màn hình lớn và vành xe cỡ lớn.
+
+## 18. Khả Năng Tăng Tốc 0-100 km/h
+
+Chỉ số 0–100 km/h đo lường tốc độ xe tăng tốc từ vị trí đứng yên lên 100 km/h.
+
+Nó phụ thuộc vào:
+
+* Công suất
+* Mô-men xoắn
+* Trọng lượng xe
+* Tỷ số truyền
+* Độ bám lốp
+* Hệ dẫn động
+* Điều kiện khởi hành
+* Bề mặt đường
+
+Thời gian càng thấp cho thấy khả năng tăng tốc càng nhanh.
+
+Tuy nhiên, con số này không phải lúc nào cũng là thước đo hữu ích cho sự phù hợp trong sử dụng hàng ngày. Một chiếc xe gia đình không cần khả năng tăng tốc như siêu xe. Những câu hỏi liên quan hơn bao gồm:
+
+* Xe có thể nhập làn cao tốc an toàn không?
+* Xe có thể vượt xe khác một cách tự tin không?
+* Xe có phản hồi tốt khi chở đầy tải không?
+* Khả năng tăng tốc có êm ái và dễ đoán không?
+* Lốp xe và phanh có kiểm soát được công suất sẵn có không?
+
+Các con số của nhà sản xuất thường được đo trong điều kiện lý tưởng, vì vậy hiệu suất thực tế có thể khác biệt.
+
+## 19. Mức Tiêu Hao Nhiên Liệu
+
+Mức tiêu hao nhiên liệu thường được thể hiện bằng lít trên 100 kilômét.
+
+Con số càng thấp cho thấy hiệu quả nhiên liệu càng tốt.
+
+Nhà sản xuất có thể cung cấp các con số riêng biệt cho:
+
+* Lái xe trong đô thị
+* Lái xe ngoài đô thị hoặc trên cao tốc
+* Lái xe hỗn hợp
+
+Mức tiêu hao thực tế phụ thuộc vào:
+
+* Giao thông
+* Phong cách lái xe
+* Tải trọng xe
+* Áp suất lốp
+* Thời tiết
+* Việc sử dụng điều hòa
+* Độ dốc đường
+* Tình trạng động cơ
+* Tốc độ trung bình
+
+Một động cơ lớn không phải lúc nào cũng tiêu hao nhiên liệu nhiều hơn đáng kể trong mọi điều kiện, nhưng trọng lượng xe, khí động học, tổn thất truyền động và thói quen lái xe ảnh hưởng mạnh đến kết quả cuối cùng.
+
+Xe hybrid thường vận hành đặc biệt tốt trong giao thông đô thị, trong khi xe diesel có thể hiệu quả trên các hành trình dài. Xe xăng nhỏ cũng có thể đạt mức tiêu hao thấp nhờ trọng lượng nhẹ.
+
+Khi ước tính chi phí sở hữu, hãy tính mức tiêu hao nhiên liệu dựa trên quãng đường thực tế hàng năm của bạn thay vì chỉ dựa vào con số quảng cáo.
+
+## 20. Không Đánh Giá Thông Số Một Cách Riêng Lẻ
+
+Một bảng thông số nên được hiểu như một hệ thống hoàn chỉnh.
+
+Ví dụ:
+
+* Công suất cao kém ấn tượng hơn trên một chiếc xe cực nặng.
+* Vành xe lớn có thể cải thiện vẻ ngoài nhưng giảm sự thoải mái khi di chuyển.
+* Khoảng sáng gầm cao giúp ích trên đường xấu nhưng có thể làm tăng độ nghiêng thân xe.
+* Dẫn động bốn bánh cải thiện độ bám đường nhưng làm tăng trọng lượng và tiêu hao nhiên liệu.
+* Chiều dài cơ sở lớn mang lại sự thoải mái nhưng có thể giảm khả năng cơ động.
+* Động cơ nhỏ tăng áp có thể mạnh mẽ nhưng phức tạp hơn về mặt cơ khí.
+* Treo khí nén tiên tiến có thể thoải mái nhưng tốn kém khi sửa chữa.
+
+Mọi lợi thế kỹ thuật thường đi kèm với một sự đánh đổi.
+
+## Danh Sách Kiểm Tra Thực Tế Khi Mua Xe
+
+Trước khi chọn xe, hãy trả lời những câu hỏi sau:
+
+### Môi trường lái xe
+
+* Xe sẽ chủ yếu được sử dụng trong thành phố không?
+* Đường sá có hẹp không?
+* Gờ giảm tốc, ổ gà hoặc ngập nước có phổ biến không?
+* Xe có thường xuyên di chuyển trên cao tốc không?
+* Khả năng đi off-road có thực sự cần thiết không?
+
+### Nhu cầu hành khách và hàng hóa
+
+* Thông thường có bao nhiêu người sẽ di chuyển trên xe?
+* Cả bảy ghế có thực sự được sử dụng không?
+* Không gian để chân hàng ghế sau có quan trọng không?
+* Lượng hành lý chở theo là bao nhiêu?
+* Ghế sau gập được có cần thiết không?
+
+### Yêu cầu về hiệu suất
+
+* Xe có thường xuyên chở đầy tải không?
+* Xe có kéo rơ-moóc không?
+* Xe có leo dốc không?
+* Khả năng vượt xe nhanh có quan trọng không?
+* Khả năng tăng tốc thể thao có phải ưu tiên không?
+
+### Chi phí sở hữu
+
+* Chi phí nhiên liệu hoặc điện dự kiến là bao nhiêu?
+* Lốp thay thế đắt đến mức nào?
+* Động cơ hoặc hộp số có khó sửa chữa không?
+* Phụ tùng và thợ sửa chữa có tay nghề có sẵn không?
+* Hệ thống treo hoặc hệ dẫn động tiên tiến có làm tăng chi phí bảo dưỡng không?
+
+### An toàn
+
+* Xe có ABS không?
+* Xe có hệ thống cân bằng điện tử không?
+* Xe có bao nhiêu túi khí?
+* Lốp xe có phù hợp không?
+* Xe có hệ thống đèn chiếu sáng và phanh hiệu quả không?
+* Xe có kết quả thử nghiệm va chạm đáng tin cậy không?
+
+## Kết Luận
+
+Chiếc xe tốt nhất không nhất thiết phải là chiếc lớn nhất, nhanh nhất, mạnh nhất hoặc tiên tiến nhất về công nghệ.
+
+Đó là chiếc xe có kích thước, hệ truyền động, hộp số, hệ thống treo, hệ thống an toàn, chi phí vận hành và khả năng chuyên chở thực tế phù hợp nhất với cuộc sống thực tế của bạn.
+
+Một người lái xe trong thành phố có thể được hưởng lợi nhiều hơn từ kích thước gọn gàng và bán kính quay vòng nhỏ so với dẫn động bốn bánh. Một gia đình đông người có thể coi trọng không gian hàng ghế sau và dung tích hành lý hơn khả năng tăng tốc. Một người lái xe đường dài có thể ưu tiên sự thoải mái, hiệu quả và độ ổn định ở tốc độ cao. Người thường xuyên di chuyển qua địa hình gồ ghề có thể cần khoảng sáng gầm cao, lốp xe bền chắc và khung gầm chắc chắn.
+
+Khi bạn hiểu cách đọc thông số kỹ thuật, một bảng thông số xe hơi sẽ không còn là một tập hợp con số khó hiểu nữa. Nó trở thành một công cụ thực tế để nhận diện những sự đánh đổi, so sánh các dòng xe một cách công bằng, và đưa ra quyết định mua xe tốt hơn về lâu dài.
+12:["$","main",null,{"className":"post-layout","children":[["$","$L1a",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L1b",null,{"title":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi","date":"$D2026-08-15T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$1c"}],"$L1d","$L1e"]}],"$L1f"]}]
+15f:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+160:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1d:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":"Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng các bảng thông số xe thường đưa ra hàng chục số đo, chữ viết tắt, chỉ số động cơ và các tuyên bố về hiệu suất mà không giải thích rõ chúng có ý nghĩa gì."}],"\n",["$","p","p-1",{"children":"Hiểu được những thông số này giúp bạn nhìn xa hơn vẻ ngoài, quảng cáo và lời chào hàng của người bán. Quan trọng hơn, nó giúp bạn chọn được một chiếc xe phù hợp với điều kiện đường sá, gia đình, thói quen lái xe, ngân sách và kỳ vọng bảo dưỡng lâu dài."}],"\n",["$","p","p-2",{"children":["Bài viết này giải thích những thông số xe hơi quan trọng nhất và cách mỗi thông số ảnh hưởng đến việc lái xe trong thực tế. Dựa trên video ",["$","a","a-0",{"href":"https://youtu.be/CXW5ZLBwLwo?si=NCSdX1YxdSUmlgzm","children":"này"}],"."]}],"\n",["$","h2","h2-0",{"id":"1-k-ch-th-c-xe","children":"1. Kích Thước Xe"}],"\n",["$","p","p-3",{"children":"Kích thước tổng thể của một chiếc xe thường bao gồm:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Chiều dài"}],"\n",["$","li","li-1",{"children":"Chiều rộng"}],"\n",["$","li","li-2",{"children":"Chiều cao"}],"\n",["$","li","li-3",{"children":"Chiều dài cơ sở (khoảng cách trục bánh xe)"}],"\n",["$","li","li-4",{"children":"Bán kính quay vòng tối thiểu"}],"\n",["$","li","li-5",{"children":"Khoảng sáng gầm xe"}],"\n"]}],"\n",["$","p","p-4",{"children":"Những số đo này ảnh hưởng đến không gian khoang xe, độ ổn định, khả năng cơ động, mức độ khó khi đỗ xe và sự phù hợp với các điều kiện đường sá khác nhau."}],"\n",["$","h3","h3-0",{"id":"chi-u-d-i-xe","children":"Chiều dài xe"}],"\n",["$","p","p-5",{"children":"Chiều dài xe được đo từ điểm trước cùng đến điểm sau cùng của xe."}],"\n",["$","p","p-6",{"children":"Một chiếc xe dài hơn thường mang lại:"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Nhiều không gian hành khách và hành lý hơn"}],"\n",["$","li","li-1",{"children":"Độ ổn định tốt hơn khi chạy đường thẳng"}],"\n",["$","li","li-2",{"children":"Cảm giác vững vàng hơn ở tốc độ cao"}],"\n",["$","li","li-3",{"children":"Nhiều chỗ ngồi bổ sung hơn"}],"\n"]}],"\n",["$","p","p-7",{"children":"Tuy nhiên, xe dài thường khó đỗ, khó xoay trở và khó di chuyển trong đường phố hẹp hơn."}],"\n",["$","p","p-8",{"children":"Một chiếc xe ngắn hơn nhìn chung phù hợp hơn với môi trường đô thị đông đúc. Xe dễ dàng lọt vào các chỗ đỗ nhỏ, di chuyển trên đường hẹp và quay đầu gấp. Với những người chủ yếu lái xe trong thành phố, kích thước gọn gàng có thể có giá trị hơn cả không gian khoang xe rộng rãi."}],"\n",["$","h3","h3-1",{"id":"chi-u-r-ng-xe","children":"Chiều rộng xe"}],"\n",["$","p","p-9",{"children":"Chiều rộng thường được đo qua thân xe, không tính gương chiếu hậu hai bên trừ khi có ghi chú khác."}],"\n",["$","p","p-10",{"children":"Một chiếc xe rộng hơn có thể mang lại:"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Nhiều không gian cho vai hơn"}],"\n",["$","li","li-1",{"children":"Sự thoải mái hơn cho hành khách ngồi sau"}],"\n",["$","li","li-2",{"children":"Độ ổn định ngang tốt hơn"}],"\n",["$","li","li-3",{"children":"Ít chao đảo thân xe hơn khi vào cua"}],"\n"]}],"\n",["$","p","p-11",{"children":"Nhược điểm là một chiếc xe rộng có thể bất tiện khi đi vào ngõ hẹp, ga-ra nhỏ và bãi đỗ xe đông đúc."}],"\n",["$","p","p-12",{"children":"Trước khi mua, hãy đo lối vào ga-ra hoặc chỗ đỗ xe của bạn. Hãy nhớ rằng chiều rộng công bố có thể không tính gương chiếu hậu, vì vậy không gian thực tế cần thiết có thể lớn hơn đáng kể."}],"\n",["$","h3","h3-2",{"id":"chi-u-cao-xe","children":"Chiều cao xe"}],"\n",["$","p","p-13",{"children":"Chiều cao ảnh hưởng đến không gian trên đầu, tầm nhìn khi lái, khí động học và trọng tâm của xe."}],"\n",["$","p","p-14",{"children":"Những xe cao hơn như SUV và MPV thường mang lại:"}],"\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89","\n","$L8a","\n","$L8b","\n","$L8c","\n","$L8d","\n","$L8e","\n","$L8f","\n","$L90","\n","$L91","\n","$L92","\n","$L93","\n","$L94","\n","$L95","\n","$L96","\n","$L97","\n","$L98","\n","$L99","\n","$L9a","\n","$L9b","\n","$L9c","\n","$L9d","\n","$L9e","\n","$L9f","\n","$La0","\n","$La1","\n","$La2","\n","$La3","\n","$La4","\n","$La5","\n","$La6","\n","$La7","\n","$La8","\n","$La9","\n","$Laa","\n","$Lab","\n","$Lac","\n","$Lad","\n","$Lae","\n","$Laf","\n","$Lb0","\n","$Lb1","\n","$Lb2","\n","$Lb3","\n","$Lb4","\n","$Lb5","\n","$Lb6","\n","$Lb7","\n","$Lb8","\n","$Lb9","\n","$Lba","\n","$Lbb","\n","$Lbc","\n","$Lbd","\n","$Lbe","\n","$Lbf","\n","$Lc0","\n","$Lc1","\n","$Lc2","\n","$Lc3","\n","$Lc4","\n","$Lc5","\n","$Lc6","\n","$Lc7","\n","$Lc8","\n","$Lc9","\n","$Lca","\n","$Lcb","\n","$Lcc","\n","$Lcd","\n","$Lce","\n","$Lcf","\n","$Ld0","\n","$Ld1","\n","$Ld2","\n","$Ld3","\n","$Ld4","\n","$Ld5","\n","$Ld6","\n","$Ld7","\n","$Ld8","\n","$Ld9","\n","$Lda","\n","$Ldb","\n","$Ldc","\n","$Ldd","\n","$Lde","\n","$Ldf","\n","$Le0","\n","$Le1","\n","$Le2","\n","$Le3","\n","$Le4","\n","$Le5","\n","$Le6","\n","$Le7","\n","$Le8","\n","$Le9","\n","$Lea","\n","$Leb","\n","$Lec","\n","$Led","\n","$Lee","\n","$Lef","\n","$Lf0","\n","$Lf1","\n","$Lf2","\n","$Lf3","\n","$Lf4","\n","$Lf5","\n","$Lf6","\n","$Lf7","\n","$Lf8","\n","$Lf9","\n","$Lfa","\n","$Lfb","\n","$Lfc","\n","$Lfd","\n","$Lfe","\n","$Lff","\n","$L100","\n","$L101","\n","$L102","\n","$L103","\n","$L104","\n","$L105","\n","$L106","\n","$L107","\n","$L108","\n","$L109","\n","$L10a","\n","$L10b","\n","$L10c","\n","$L10d","\n","$L10e","\n","$L10f","\n","$L110","\n","$L111","\n","$L112","\n","$L113","\n","$L114","\n","$L115","\n","$L116","\n","$L117","\n","$L118","\n","$L119","\n","$L11a","\n","$L11b","\n","$L11c","\n","$L11d","\n","$L11e","\n","$L11f","\n","$L120","\n","$L121","\n","$L122","\n","$L123","\n","$L124","\n","$L125","\n","$L126","\n","$L127","\n","$L128","\n","$L129","\n","$L12a","\n","$L12b","\n","$L12c","\n","$L12d","\n","$L12e","\n","$L12f","\n","$L130","\n","$L131","\n","$L132","\n","$L133","\n","$L134","\n","$L135","\n","$L136","\n","$L137","\n","$L138","\n","$L139","\n","$L13a","\n","$L13b","\n","$L13c","\n","$L13d","\n","$L13e","\n","$L13f","\n","$L140","\n","$L141","\n","$L142","\n","$L143","\n","$L144","\n","$L145","\n","$L146","\n","$L147","\n","$L148","\n","$L149","\n","$L14a","\n","$L14b","\n","$L14c","\n","$L14d","\n","$L14e","\n","$L14f","\n","$L150","\n","$L151","\n","$L152","\n","$L153","\n","$L154","\n","$L155","\n","$L156","\n","$L157","\n","$L158","\n","$L159","\n","$L15a","\n","$L15b","\n","$L15c","\n","$L15d","\n","$L15e"]}]
+1e:["$","$L15f",null,{"previousPost":{"title":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2","date":"Sep 7, 2026","category":"journal","categories":[],"tags":["system-design"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-07-dumbphobia-18-wcag-2-dot-2","excerpt":"WCAG — Web Content Accessibility Guidelines is the W3C standard for making websites and web applications accessible to users with...","image":"/assets/post-covers/wcag.png","imageAlt":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2 cover image","primaryTag":"system-design","dateIso":"2026-09-06"},"nextPost":{"title":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving","date":"Aug 14, 2026","category":"journal","categories":[],"tags":["system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-08-14-dumbphobia-16-adas","excerpt":"Modern vehicles are rapidly evolving from machines controlled entirely by humans into intelligent systems capable of perceiving their surroundings, predicting...","image":"/assets/post-covers/ADAS-Working.png","imageAlt":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving cover image","primaryTag":"system","dateIso":"2026-08-13"},"hrefBase":"/blog"}]
+1f:["$","$L160",null,{"headings":[{"text":"1. Kích Thước Xe","id":"1-k-ch-th-c-xe","level":2},{"text":"Chiều dài xe","id":"chi-u-d-i-xe","level":3},{"text":"Chiều rộng xe","id":"chi-u-r-ng-xe","level":3},{"text":"Chiều cao xe","id":"chi-u-cao-xe","level":3},{"text":"Chiều dài cơ sở","id":"chi-u-d-i-c-s","level":3},{"text":"Bán kính quay vòng tối thiểu","id":"b-n-k-nh-quay-v-ng-t-i-thi-u","level":3},{"text":"2. Khoảng Sáng Gầm Xe","id":"2-kho-ng-s-ng-g-m-xe","level":2},{"text":"3. Trọng Lượng Không Tải, Tổng Trọng Lượng Và Tải Trọng","id":"3-tr-ng-l-ng-kh-ng-t-i-t-ng-tr-ng-l-ng-v-t-i-tr-ng","level":2},{"text":"Trọng lượng không tải","id":"tr-ng-l-ng-kh-ng-t-i","level":3},{"text":"Tổng trọng lượng xe","id":"t-ng-tr-ng-l-ng-xe","level":3},{"text":"4. Dung Tích Khoang Hành Lý","id":"4-dung-t-ch-khoang-h-nh-l","level":2},{"text":"5. Các Loại Động Cơ","id":"5-c-c-lo-i-ng-c","level":2},{"text":"Động cơ xăng","id":"ng-c-x-ng","level":3},{"text":"Động cơ diesel","id":"ng-c-diesel","level":3},{"text":"Xe hybrid","id":"xe-hybrid","level":3},{"text":"Xe hybrid sạc điện (plug-in hybrid)","id":"xe-hybrid-s-c-i-n-plug-in-hybrid","level":3},{"text":"Xe thuần điện (battery-electric)","id":"xe-thu-n-i-n-battery-electric","level":3},{"text":"6. Số Lượng Xi-Lanh","id":"6-s-l-ng-xi-lanh","level":2},{"text":"Động cơ 3 xi-lanh","id":"ng-c-3-xi-lanh","level":3},{"text":"Động cơ 4 xi-lanh","id":"ng-c-4-xi-lanh","level":3},{"text":"Động cơ 6 và 8 xi-lanh","id":"ng-c-6-v-8-xi-lanh","level":3},{"text":"7. Dung Tích Xi-Lanh (Dung Tích Động Cơ)","id":"7-dung-t-ch-xi-lanh-dung-t-ch-ng-c","level":2},{"text":"8. Động Cơ Tăng Áp Và Hút Khí Tự Nhiên","id":"8-ng-c-t-ng-p-v-h-t-kh-t-nhi-n","level":2},{"text":"9. Hệ Thống Phun Nhiên Liệu","id":"9-h-th-ng-phun-nhi-n-li-u","level":2},{"text":"Phun đa điểm","id":"phun-a-i-m","level":3},{"text":"Phun trực tiếp","id":"phun-tr-c-ti-p","level":3},{"text":"10. Các Loại Hộp Số","id":"10-c-c-lo-i-h-p-s","level":2},{"text":"Hộp số sàn (số tay)","id":"h-p-s-s-n-s-tay","level":3},{"text":"Hộp số tự động truyền thống","id":"h-p-s-t-ng-truy-n-th-ng","level":3},{"text":"Hộp số vô cấp (CVT)","id":"h-p-s-v-c-p-cvt","level":3},{"text":"Hộp số ly hợp kép","id":"h-p-s-ly-h-p-k-p","level":3},{"text":"11. Công Suất (Mã Lực)","id":"11-c-ng-su-t-m-l-c","level":2},{"text":"12. Mô-Men Xoắn","id":"12-m-men-xo-n","level":2},{"text":"13. Cấu Hình Hệ Dẫn Động","id":"13-c-u-h-nh-h-d-n-ng","level":2},{"text":"Dẫn động cầu trước (FWD)","id":"d-n-ng-c-u-tr-c-fwd","level":3},{"text":"Dẫn động cầu sau (RWD)","id":"d-n-ng-c-u-sau-rwd","level":3},{"text":"Dẫn động bốn bánh toàn thời gian (AWD)","id":"d-n-ng-b-n-b-nh-to-n-th-i-gian-awd","level":3},{"text":"Dẫn động bốn bánh bán thời gian","id":"d-n-ng-b-n-b-nh-b-n-th-i-gian","level":3},{"text":"14. Kết Cấu Khung Gầm Rời Và Khung Liền Khối","id":"14-k-t-c-u-khung-g-m-r-i-v-khung-li-n-kh-i","level":2},{"text":"Kết cấu khung liền khối (Unibody)","id":"k-t-c-u-khung-li-n-kh-i-unibody","level":3},{"text":"Kết cấu khung gầm rời (Body-on-Frame)","id":"k-t-c-u-khung-g-m-r-i-body-on-frame","level":3},{"text":"15. Hệ Thống Treo","id":"15-h-th-ng-treo","level":2},{"text":"Treo phụ thuộc","id":"treo-ph-thu-c","level":3},{"text":"Treo độc lập","id":"treo-c-l-p","level":3},{"text":"Treo MacPherson","id":"treo-macpherson","level":3},{"text":"Treo tay đòn kép (Double-wishbone)","id":"treo-tay-n-k-p-double-wishbone","level":3},{"text":"Treo đa liên kết (Multi-link)","id":"treo-a-li-n-k-t-multi-link","level":3},{"text":"Treo khí nén","id":"treo-kh-n-n","level":3},{"text":"16. Cách Đọc Kích Cỡ Lốp Xe","id":"16-c-ch-c-k-ch-c-l-p-xe","level":2},{"text":"185: Độ rộng lốp","id":"185-r-ng-l-p","level":3},{"text":"60: Tỷ lệ khung (Aspect ratio)","id":"60-t-l-khung-aspect-ratio","level":3},{"text":"R15: Đường kính vành xe","id":"r15-ng-k-nh-v-nh-xe","level":3},{"text":"17. Hệ Thống Phanh","id":"17-h-th-ng-phanh","level":2},{"text":"Phanh đĩa","id":"phanh-a","level":3},{"text":"Phanh tang trống","id":"phanh-tang-tr-ng","level":3},{"text":"Hệ thống phanh và cân bằng điện tử","id":"h-th-ng-phanh-v-c-n-b-ng-i-n-t","level":3},{"text":"18. Khả Năng Tăng Tốc 0-100 km/h","id":"18-kh-n-ng-t-ng-t-c-0-100-km-h","level":2},{"text":"19. Mức Tiêu Hao Nhiên Liệu","id":"19-m-c-ti-u-hao-nhi-n-li-u","level":2},{"text":"20. Không Đánh Giá Thông Số Một Cách Riêng Lẻ","id":"20-kh-ng-nh-gi-th-ng-s-m-t-c-ch-ri-ng-l","level":2},{"text":"Danh Sách Kiểm Tra Thực Tế Khi Mua Xe","id":"danh-s-ch-ki-m-tra-th-c-t-khi-mua-xe","level":2},{"text":"Môi trường lái xe","id":"m-i-tr-ng-l-i-xe","level":3},{"text":"Nhu cầu hành khách và hàng hóa","id":"nhu-c-u-h-nh-kh-ch-v-h-ng-h-a","level":3},{"text":"Yêu cầu về hiệu suất","id":"y-u-c-u-v-hi-u-su-t","level":3},{"text":"Chi phí sở hữu","id":"chi-ph-s-h-u","level":3},{"text":"An toàn","id":"an-to-n","level":3},{"text":"Kết Luận","id":"k-t-lu-n","level":2}]}]
+20:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Nhiều không gian trên đầu hơn"}],"\n",["$","li","li-1",{"children":"Vị trí ngồi cao hơn"}],"\n",["$","li","li-2",{"children":"Tầm nhìn ra ngoài tốt hơn"}],"\n",["$","li","li-3",{"children":"Việc lên xuống xe dễ dàng hơn"}],"\n",["$","li","li-4",{"children":"Cảm giác tự tin hơn trên đường gồ ghề"}],"\n"]}]
+21:["$","p","p-15",{"children":"Tuy nhiên, thân xe cao hơn thường tạo ra trọng tâm cao hơn. Điều này có thể làm tăng độ nghiêng thân xe và giảm độ ổn định khi đổi hướng đột ngột hoặc vào cua nhanh."}]
+22:["$","p","p-16",{"children":"Những xe thấp hơn, đặc biệt là sedan và xe thể thao, nhìn chung có cảm giác ổn định và khí động học tốt hơn. Chúng có thể mang lại khả năng vận hành tốt hơn ở tốc độ cao nhưng khoảng sáng gầm thấp hơn và vị trí lái thấp hơn."}]
+23:["$","h3","h3-3",{"id":"chi-u-d-i-c-s","children":"Chiều dài cơ sở"}]
+24:["$","p","p-17",{"children":"Chiều dài cơ sở là khoảng cách giữa tâm bánh trước và tâm bánh sau."}]
+25:["$","p","p-18",{"children":"Chiều dài cơ sở lớn thường góp phần:"}]
+26:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Nhiều không gian để chân cho hàng ghế sau hơn"}],"\n",["$","li","li-1",{"children":"Độ ổn định tốt hơn khi chạy đường thẳng"}],"\n",["$","li","li-2",{"children":"Chuyến đi êm ái hơn khi qua gồ ghề"}],"\n",["$","li","li-3",{"children":"Khoang xe rộng rãi hơn"}],"\n"]}]
+27:["$","p","p-19",{"children":"Chiều dài cơ sở ngắn thường khiến xe:"}]
+28:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":"Dễ quay vòng hơn"}],"\n",["$","li","li-1",{"children":"Linh hoạt hơn trong thành phố"}],"\n",["$","li","li-2",{"children":"Dễ đỗ xe hơn"}],"\n",["$","li","li-3",{"children":"Phản hồi vô-lăng nhạy hơn"}],"\n"]}]
+29:["$","p","p-20",{"children":"Không nên đánh giá chiều dài cơ sở một cách độc lập. Một chiếc xe dài với hệ thống lái được thiết kế tốt vẫn có thể khá linh hoạt, trong khi một chiếc xe ngắn hơn với góc đánh lái hạn chế có thể có bán kính quay vòng bất ngờ lớn."}]
+2a:["$","h3","h3-4",{"id":"b-n-k-nh-quay-v-ng-t-i-thi-u","children":"Bán kính quay vòng tối thiểu"}]
+2b:["$","p","p-21",{"children":"Bán kính quay vòng tối thiểu cho biết xe cần bao nhiêu không gian để hoàn thành một cú quay gấp."}]
+2c:["$","p","p-22",{"children":"Bán kính quay vòng nhỏ hữu ích cho:"}]
+2d:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"Đường phố đô thị"}],"\n",["$","li","li-1",{"children":"Bãi đỗ xe ngầm"}],"\n",["$","li","li-2",{"children":"Đường dân sinh hẹp"}],"\n",["$","li","li-3",{"children":"Quay đầu xe"}],"\n",["$","li","li-4",{"children":"Các thao tác đỗ xe thường xuyên"}],"\n"]}]
+2e:["$","p","p-23",{"children":"Chiều dài xe, chiều dài cơ sở, độ rộng lốp, góc đánh lái và cấu hình hệ dẫn động đều có thể ảnh hưởng đến bán kính quay vòng. Những xe có hệ thống lái bánh sau có thể đạt bán kính quay vòng nhỏ hơn dù thân xe lớn, mặc dù các hệ thống như vậy làm tăng độ phức tạp cơ khí và chi phí sửa chữa."}]
+2f:["$","h2","h2-1",{"id":"2-kho-ng-s-ng-g-m-xe","children":"2. Khoảng Sáng Gầm Xe"}]
+30:["$","p","p-24",{"children":"Khoảng sáng gầm xe là khoảng cách theo phương thẳng đứng giữa mặt đường và bộ phận quan trọng thấp nhất bên dưới xe."}]
+31:["$","p","p-25",{"children":"Khoảng sáng gầm cao hữu ích cho:"}]
+32:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Đường ngập nước"}],"\n",["$","li","li-1",{"children":"Gờ giảm tốc"}],"\n",["$","li","li-2",{"children":"Đường nông thôn"}],"\n",["$","li","li-3",{"children":"Ổ gà"}],"\n",["$","li","li-4",{"children":"Khu vực đang thi công"}],"\n",["$","li","li-5",{"children":"Lái xe off-road nhẹ"}],"\n"]}]
+33:["$","p","p-26",{"children":"Khoảng sáng gầm thấp mang lại một số lợi thế:"}]
+34:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":"Trọng tâm thấp hơn"}],"\n",["$","li","li-1",{"children":"Độ ổn định tốt hơn ở tốc độ cao"}],"\n",["$","li","li-2",{"children":"Giảm độ nghiêng thân xe"}],"\n",["$","li","li-3",{"children":"Khí động học được cải thiện"}],"\n",["$","li","li-4",{"children":"Một số hành khách dễ lên xuống hơn"}],"\n"]}]
+35:["$","p","p-27",{"children":"Tuy nhiên, một chiếc xe thấp dễ bị cọ gầm, cản trước hoặc hệ thống xả trên các con dốc và đường gồ ghề hơn."}]
+36:["$","p","p-28",{"children":"Với việc lái xe trong đô thị trên đường được bảo trì tốt, khoảng sáng gầm vừa phải hoặc thấp có thể đã đủ. Với những khu vực đường xấu hoặc thường xuyên ngập nước, khoảng sáng gầm bổ sung có thể quan trọng hơn nhiều so với khả năng vận hành thể thao."}]
+37:["$","h2","h2-2",{"id":"3-tr-ng-l-ng-kh-ng-t-i-t-ng-tr-ng-l-ng-v-t-i-tr-ng","children":"3. Trọng Lượng Không Tải, Tổng Trọng Lượng Và Tải Trọng"}]
+38:["$","p","p-29",{"children":"Bảng thông số có thể bao gồm nhiều số đo trọng lượng khác nhau."}]
+39:["$","h3","h3-5",{"id":"tr-ng-l-ng-kh-ng-t-i","children":"Trọng lượng không tải"}]
+3a:["$","p","p-30",{"children":"Trọng lượng không tải là trọng lượng của xe cùng trang thiết bị và các loại chất lỏng vận hành cần thiết cho việc sử dụng thông thường, nhưng thường không bao gồm hành khách hoặc hàng hóa."}]
+3b:["$","p","p-31",{"children":"Một chiếc xe nặng hơn thường có cảm giác ổn định và chắc chắn hơn, nhưng thường đòi hỏi:"}]
+3c:["$","ul","ul-9",{"children":["\n",["$","li","li-0",{"children":"Nhiều nhiên liệu hoặc năng lượng điện hơn"}],"\n",["$","li","li-1",{"children":"Hệ thống phanh mạnh hơn"}],"\n",["$","li","li-2",{"children":"Các bộ phận treo mạnh mẽ hơn"}],"\n",["$","li","li-3",{"children":"Nhiều công suất động cơ hơn để đạt được cùng khả năng tăng tốc"}],"\n"]}]
+3d:["$","p","p-32",{"children":"Một chiếc xe nhẹ hơn có thể tăng tốc và dừng dễ dàng hơn với động cơ nhỏ hơn, nhưng những xe cực nhẹ có thể kém ổn định hơn trong gió mạnh hoặc ở tốc độ cao."}]
+3e:["$","h3","h3-6",{"id":"t-ng-tr-ng-l-ng-xe","children":"Tổng trọng lượng xe"}]
+3f:["$","p","p-33",{"children":"Tổng trọng lượng xe là trọng lượng tối đa được phép của toàn bộ xe, bao gồm:"}]
+40:["$","ul","ul-10",{"children":["\n",["$","li","li-0",{"children":"Hành khách"}],"\n",["$","li","li-1",{"children":"Hành lý"}],"\n",["$","li","li-2",{"children":"Nhiên liệu"}],"\n",["$","li","li-3",{"children":"Phụ kiện"}],"\n",["$","li","li-4",{"children":"Hàng hóa bổ sung"}],"\n"]}]
+41:["$","p","p-34",{"children":"Sự chênh lệch giữa tổng trọng lượng xe và trọng lượng không tải cho biết ước tính về tải trọng chuyên chở của xe."}]
+42:["$","p","p-35",{"children":"Việc chở quá tải ảnh hưởng đến phanh, nhiệt độ lốp, độ bền của hệ thống treo, phản hồi vô-lăng và độ an toàn tổng thể. Những người mua thường xuyên chở bảy hành khách hoặc hàng hóa nặng nên chú ý đến tải trọng, chứ không chỉ số lượng ghế."}]
+43:["$","h2","h2-3",{"id":"4-dung-t-ch-khoang-h-nh-l","children":"4. Dung Tích Khoang Hành Lý"}]
+44:["$","p","p-36",{"children":"Dung tích khoang hành lý thường được đo bằng lít."}]
+45:["$","p","p-37",{"children":"Dung tích thông thường phụ thuộc nhiều vào thiết kế xe:"}]
+46:["$","ul","ul-11",{"children":["\n",["$","li","li-0",{"children":"Hatchback nhỏ thường có không gian hành lý khiêm tốn."}],"\n",["$","li","li-1",{"children":"Sedan thường có khoang hành lý sâu nhưng kém linh hoạt hơn."}],"\n",["$","li","li-2",{"children":"SUV và MPV có thể có nhiều không gian chứa đồ theo chiều dọc hơn."}],"\n",["$","li","li-3",{"children":"Xe bảy chỗ có thể có rất ít không gian hành lý khi sử dụng hết các hàng ghế."}],"\n"]}]
+47:["$","p","p-38",{"children":"Con số lít được công bố không nói lên toàn bộ câu chuyện. Hãy kiểm tra thêm:"}]
+48:["$","ul","ul-12",{"children":["\n",["$","li","li-0",{"children":"Hình dạng của khoang chứa đồ"}],"\n",["$","li","li-1",{"children":"Độ cao của sàn khoang chứa đồ"}],"\n",["$","li","li-2",{"children":"Độ rộng của cửa mở"}],"\n",["$","li","li-3",{"children":"Vòm bánh xe có làm giảm không gian sử dụng hay không"}],"\n",["$","li","li-4",{"children":"Ghế sau có gập phẳng được không"}],"\n",["$","li","li-5",{"children":"Ghế gập theo tỷ lệ 60:40 hay 50:50"}],"\n"]}]
+49:["$","p","p-39",{"children":"Đối với các gia đình, ghế gập linh hoạt có thể hữu ích hơn một chút so với con số dung tích chứa đồ cao hơn được công bố."}]
+4a:["$","h2","h2-4",{"id":"5-c-c-lo-i-ng-c","children":"5. Các Loại Động Cơ"}]
+4b:["$","p","p-40",{"children":"Xe hiện đại có thể sử dụng động cơ xăng, dầu diesel, hybrid, hybrid sạc điện (plug-in hybrid), thuần điện (battery-electric) hoặc các hệ truyền động điện hóa khác."}]
+4c:["$","p","p-41",{"children":"Mỗi loại có ưu điểm và sự đánh đổi khác nhau."}]
+4d:["$","h3","h3-7",{"id":"ng-c-x-ng","children":"Động cơ xăng"}]
+4e:["$","p","p-42",{"children":"Động cơ xăng vẫn phổ biến vì chúng mang lại sự cân bằng giữa:"}]
+4f:["$","ul","ul-13",{"children":["\n",["$","li","li-0",{"children":"Vận hành êm ái"}],"\n",["$","li","li-1",{"children":"Bảo dưỡng quen thuộc"}],"\n",["$","li","li-2",{"children":"Hiệu suất chấp nhận được"}],"\n",["$","li","li-3",{"children":"Dịch vụ sửa chữa phổ biến rộng rãi"}],"\n",["$","li","li-4",{"children":"Chi phí ban đầu thấp hơn một số lựa chọn điện hóa khác"}],"\n"]}]
+50:["$","p","p-43",{"children":"Phù hợp với người mua có thói quen lái xe đa dạng, muốn một hệ truyền động thông thường được hỗ trợ rộng rãi."}]
+51:["$","h3","h3-8",{"id":"ng-c-diesel","children":"Động cơ diesel"}]
+52:["$","p","p-44",{"children":"Động cơ diesel nổi tiếng với mô-men xoắn mạnh ở tốc độ thấp và hiệu quả nhiên liệu khi đi đường dài."}]
+53:["$","p","p-45",{"children":"Chúng thường phù hợp với:"}]
+54:["$","ul","ul-14",{"children":["\n",["$","li","li-0",{"children":"SUV cỡ lớn"}],"\n",["$","li","li-1",{"children":"Xe bán tải"}],"\n",["$","li","li-2",{"children":"Chở hàng nặng"}],"\n",["$","li","li-3",{"children":"Đi đường cao tốc thường xuyên"}],"\n",["$","li","li-4",{"children":"Kéo rơ-moóc"}],"\n",["$","li","li-5",{"children":"Cung đường đồi núi"}],"\n"]}]
+55:["$","p","p-46",{"children":"Nhược điểm có thể bao gồm nhiều tiếng ồn hơn, thiết bị kiểm soát khí thải bổ sung và chi phí sửa chữa có thể đắt đỏ khi hệ thống diesel hiện đại không được bảo dưỡng tốt."}]
+56:["$","h3","h3-9",{"id":"xe-hybrid","children":"Xe hybrid"}]
+57:["$","p","p-47",{"children":"Một xe hybrid thông thường kết hợp động cơ đốt trong với mô-tơ điện và pin."}]
+58:["$","p","p-48",{"children":"Xe hybrid đặc biệt hiệu quả trong giao thông dừng-chạy liên tục vì chúng có thể thu hồi năng lượng khi phanh và sử dụng mô-tơ điện ở tốc độ thấp."}]
+59:["$","p","p-49",{"children":"Đây là lựa chọn hấp dẫn cho người lái muốn tiêu thụ ít nhiên liệu hơn mà không phụ thuộc hoàn toàn vào hạ tầng sạc công cộng."}]
+5a:["$","h3","h3-10",{"id":"xe-hybrid-s-c-i-n-plug-in-hybrid","children":"Xe hybrid sạc điện (plug-in hybrid)"}]
+5b:["$","p","p-50",{"children":"Một xe plug-in hybrid có pin lớn hơn có thể sạc từ bên ngoài. Xe có thể di chuyển một quãng đường giới hạn bằng điện trước khi động cơ đốt trong trở nên cần thiết."}]
+5c:["$","p","p-51",{"children":"Lợi ích thực sự phụ thuộc nhiều vào thói quen sạc điện. Một chiếc plug-in hybrid ít khi được sạc có thể mang theo trọng lượng và độ phức tạp của hai hệ thống động lực mà không đạt được hiệu quả như kỳ vọng."}]
+5d:["$","h3","h3-11",{"id":"xe-thu-n-i-n-battery-electric","children":"Xe thuần điện (battery-electric)"}]
+5e:["$","p","p-52",{"children":"Xe điện sử dụng mô-tơ điện được cấp năng lượng bởi pin."}]
+5f:["$","p","p-53",{"children":"Những ưu điểm chính bao gồm:"}]
+60:["$","ul","ul-15",{"children":["\n",["$","li","li-0",{"children":"Mô-men xoắn tức thì"}],"\n",["$","li","li-1",{"children":"Vận hành êm ái"}],"\n",["$","li","li-2",{"children":"Không phát thải khí thải"}],"\n",["$","li","li-3",{"children":"Ít bộ phận động cơ thông thường hơn"}],"\n",["$","li","li-4",{"children":"Chi phí năng lượng vận hành hàng ngày có thể thấp hơn"}],"\n"]}]
+61:["$","p","p-54",{"children":"Nhược điểm tiềm ẩn bao gồm:"}]
+62:["$","ul","ul-16",{"children":["\n",["$","li","li-0",{"children":"Khả năng tiếp cận trạm sạc"}],"\n",["$","li","li-1",{"children":"Thời gian sạc"}],"\n",["$","li","li-2",{"children":"Chi phí thay pin"}],"\n",["$","li","li-3",{"children":"Quãng đường di chuyển thay đổi"}],"\n",["$","li","li-4",{"children":"Việc lên kế hoạch sạc điện cho hành trình dài"}],"\n",["$","li","li-5",{"children":"Điều kiện bán lại hoặc sửa chữa chưa chắc chắn ở các thị trường đang phát triển"}],"\n"]}]
+63:["$","p","p-55",{"children":"Loại động cơ phù hợp phụ thuộc vào quãng đường di chuyển hàng ngày, khả năng tiếp cận trạm sạc, hạ tầng địa phương, giá nhiên liệu, quy định pháp luật và kế hoạch sở hữu lâu dài. Tài liệu gốc cũng khuyến nghị tương tự: nên chọn hệ truyền động phù hợp với điều kiện vận hành thực tế thay vì coi một công nghệ nào đó là vượt trội tuyệt đối."}]
+64:["$","h2","h2-5",{"id":"6-s-l-ng-xi-lanh","children":"6. Số Lượng Xi-Lanh"}]
+65:["$","p","p-56",{"children":"Trong động cơ đốt trong, xi-lanh là các buồng nơi nhiên liệu và không khí được đốt cháy để tạo ra công suất."}]
+66:["$","p","p-57",{"children":"Các cấu hình phổ biến bao gồm:"}]
+67:["$","ul","ul-17",{"children":["\n",["$","li","li-0",{"children":"3 xi-lanh"}],"\n",["$","li","li-1",{"children":"4 xi-lanh"}],"\n",["$","li","li-2",{"children":"6 xi-lanh"}],"\n",["$","li","li-3",{"children":"8 xi-lanh"}],"\n"]}]
+68:["$","h3","h3-12",{"id":"ng-c-3-xi-lanh","children":"Động cơ 3 xi-lanh"}]
+69:["$","p","p-58",{"children":"Động cơ 3 xi-lanh nhỏ gọn, nhẹ và thường tiết kiệm nhiên liệu. Loại này phổ biến trên các xe nhỏ và động cơ tăng áp cỡ nhỏ."}]
+6a:["$","p","p-59",{"children":"So với động cơ 4 xi-lanh, chúng có thể tạo ra nhiều rung động hơn do cấu trúc thứ tự nổ vốn không cân bằng tự nhiên. Các nhà sản xuất thường sử dụng trục cân bằng và chân máy để giảm hiệu ứng này."}]
+6b:["$","h3","h3-13",{"id":"ng-c-4-xi-lanh","children":"Động cơ 4 xi-lanh"}]
+6c:["$","p","p-60",{"children":"Động cơ 4 xi-lanh là lựa chọn phổ biến nhất trên xe khách thông thường."}]
+6d:["$","p","p-61",{"children":"Chúng thường mang lại sự cân bằng tốt giữa:"}]
+6e:["$","ul","ul-18",{"children":["\n",["$","li","li-0",{"children":"Độ êm ái"}],"\n",["$","li","li-1",{"children":"Tiết kiệm nhiên liệu"}],"\n",["$","li","li-2",{"children":"Chi phí sản xuất"}],"\n",["$","li","li-3",{"children":"Công suất"}],"\n",["$","li","li-4",{"children":"Độ tin cậy"}],"\n",["$","li","li-5",{"children":"Hiệu quả bố trí không gian"}],"\n"]}]
+6f:["$","p","p-62",{"children":"Đối với hầu hết xe gia đình và SUV cỡ nhỏ, 4 xi-lanh là đủ dùng."}]
+70:["$","h3","h3-14",{"id":"ng-c-6-v-8-xi-lanh","children":"Động cơ 6 và 8 xi-lanh"}]
+71:["$","p","p-63",{"children":"Động cơ có 6 hoặc 8 xi-lanh nhìn chung êm ái hơn và có khả năng tạo ra nhiều công suất hơn, nhưng chúng cũng:"}]
+72:["$","ul","ul-19",{"children":["\n",["$","li","li-0",{"children":"Lớn hơn"}],"\n",["$","li","li-1",{"children":"Nặng hơn"}],"\n",["$","li","li-2",{"children":"Phức tạp hơn"}],"\n",["$","li","li-3",{"children":"Đắt đỏ hơn"}],"\n",["$","li","li-4",{"children":"Kém tiết kiệm nhiên liệu hơn"}],"\n"]}]
+73:["$","p","p-64",{"children":"Chúng chủ yếu xuất hiện trên xe sang, xe thể thao, SUV cỡ lớn và các mẫu xe hiệu suất cao."}]
+74:["$","p","p-65",{"children":"Nhiều xi-lanh hơn không tự động khiến xe tốt hơn. Với việc lái xe trong thành phố thông thường, một động cơ hiện đại nhỏ hơn có thể thực tế hơn."}]
+75:["$","h2","h2-6",{"id":"7-dung-t-ch-xi-lanh-dung-t-ch-ng-c","children":"7. Dung Tích Xi-Lanh (Dung Tích Động Cơ)"}]
+76:["$","p","p-66",{"children":"Dung tích động cơ là tổng thể tích bên trong của tất cả các xi-lanh. Thường được thể hiện bằng lít hoặc phân khối (cc)."}]
+77:["$","p","p-67",{"children":"Ví dụ:"}]
+78:["$","ul","ul-20",{"children":["\n",["$","li","li-0",{"children":"1.000 cc tương đương khoảng 1,0 lít."}],"\n",["$","li","li-1",{"children":"1.500 cc tương đương khoảng 1,5 lít."}],"\n",["$","li","li-2",{"children":"2.000 cc tương đương khoảng 2,0 lít."}],"\n"]}]
+79:["$","p","p-68",{"children":"Một động cơ lớn hơn thường có thể đốt nhiều nhiên liệu và không khí hơn trong mỗi chu trình vận hành, giúp nó có tiềm năng tạo ra nhiều công suất và mô-men xoắn hơn."}]
+7a:["$","p","p-69",{"children":"Tuy nhiên, dung tích động cơ đơn thuần không quyết định hiệu suất."}]
+7b:["$","p","p-70",{"children":"Một động cơ 1.5 lít tăng áp hiện đại có thể tạo ra nhiều công suất hơn một động cơ 2.0 lít hút khí tự nhiên đời cũ. Trọng lượng xe, khả năng tăng áp, công nghệ phun nhiên liệu, tỷ số nén, hiệu chỉnh phần mềm, hộp số và hỗ trợ điện đều cần được xem xét."}]
+7c:["$","p","p-71",{"children":"Dung tích lớn hơn nhìn chung có nghĩa là:"}]
+7d:["$","ul","ul-21",{"children":["\n",["$","li","li-0",{"children":"Tiềm năng công suất lớn hơn"}],"\n",["$","li","li-1",{"children":"Tiềm năng mô-men xoắn lớn hơn"}],"\n",["$","li","li-2",{"children":"Tiêu hao nhiên liệu cao hơn"}],"\n",["$","li","li-3",{"children":"Thuế phí cao hơn ở một số thị trường"}],"\n",["$","li","li-4",{"children":"Trọng lượng động cơ lớn hơn"}],"\n",["$","li","li-5",{"children":"Chi phí sở hữu cao hơn"}],"\n"]}]
+7e:["$","p","p-72",{"children":"Dung tích nhỏ hơn nhìn chung có nghĩa là:"}]
+7f:["$","ul","ul-22",{"children":["\n",["$","li","li-0",{"children":"Tiết kiệm nhiên liệu tốt hơn"}],"\n",["$","li","li-1",{"children":"Chi phí mua hoặc thuế phí thấp hơn"}],"\n",["$","li","li-2",{"children":"Trọng lượng nhẹ hơn"}],"\n",["$","li","li-3",{"children":"Hiệu suất kém \"nhàn nhã\" hơn khi chở đầy tải"}],"\n"]}]
+80:["$","h2","h2-7",{"id":"8-ng-c-t-ng-p-v-h-t-kh-t-nhi-n","children":"8. Động Cơ Tăng Áp Và Hút Khí Tự Nhiên"}]
+81:["$","p","p-73",{"children":"Động cơ hút khí tự nhiên hút không khí vào xi-lanh bằng áp suất khí quyển."}]
+82:["$","p","p-74",{"children":"Ưu điểm phổ biến bao gồm:"}]
+83:["$","ul","ul-23",{"children":["\n",["$","li","li-0",{"children":"Phản hồi chân ga dễ đoán"}],"\n",["$","li","li-1",{"children":"Cấu tạo đơn giản hơn"}],"\n",["$","li","li-2",{"children":"Cung cấp công suất tuyến tính"}],"\n",["$","li","li-3",{"children":"Độ phức tạp sửa chữa có thể thấp hơn"}],"\n"]}]
+84:["$","p","p-75",{"children":"Động cơ tăng áp sử dụng khí thải để dẫn động một turbine nén thêm không khí vào động cơ."}]
+85:["$","p","p-76",{"children":"Tăng áp cho phép một động cơ nhỏ hơn tạo ra công suất tương đương với một động cơ hút khí tự nhiên lớn hơn. Quá trình này thường được gọi là \"downsizing\" (thu nhỏ dung tích)."}]
+86:["$","p","p-77",{"children":"Động cơ tăng áp có thể mang lại:"}]
+87:["$","ul","ul-24",{"children":["\n",["$","li","li-0",{"children":"Mô-men xoắn cao hơn từ dung tích nhỏ hơn"}],"\n",["$","li","li-1",{"children":"Khả năng tăng tốc mạnh mẽ hơn"}],"\n",["$","li","li-2",{"children":"Hiệu suất tốt hơn ở vùng cao (độ cao lớn)"}],"\n",["$","li","li-3",{"children":"Hiệu quả được cải thiện trong một số điều kiện"}],"\n"]}]
+88:["$","p","p-78",{"children":"Tuy nhiên, chúng cũng có thể liên quan đến:"}]
+89:["$","ul","ul-25",{"children":["\n",["$","li","li-0",{"children":"Nhiều nhiệt hơn"}],"\n",["$","li","li-1",{"children":"Độ phức tạp cơ khí lớn hơn"}],"\n",["$","li","li-2",{"children":"Yêu cầu làm mát và bôi trơn bổ sung"}],"\n",["$","li","li-3",{"children":"Độ trễ turbo (turbo lag) tiềm ẩn"}],"\n",["$","li","li-4",{"children":"Chi phí sửa chữa đắt đỏ hơn"}],"\n"]}]
+8a:["$","p","p-79",{"children":"Động cơ tăng áp không tự động tiết kiệm hơn. Mức tiêu hao nhiên liệu vẫn tăng mạnh khi người lái thường xuyên sử dụng lực tăng áp và đòi hỏi công suất cao."}]
+8b:["$","h2","h2-8",{"id":"9-h-th-ng-phun-nhi-n-li-u","children":"9. Hệ Thống Phun Nhiên Liệu"}]
+8c:["$","p","p-80",{"children":"Hệ thống phun nhiên liệu kiểm soát cách nhiên liệu được đưa vào động cơ đốt trong."}]
+8d:["$","p","p-81",{"children":"Các hệ thống phổ biến bao gồm:"}]
+8e:["$","h3","h3-15",{"id":"phun-a-i-m","children":"Phun đa điểm"}]
+8f:["$","p","p-82",{"children":"Phun đa điểm sử dụng các kim phun riêng biệt gần cổng nạp của xi-lanh."}]
+90:["$","p","p-83",{"children":"Được sử dụng rộng rãi vì:"}]
+91:["$","ul","ul-26",{"children":["\n",["$","li","li-0",{"children":"Đáng tin cậy"}],"\n",["$","li","li-1",{"children":"Chi phí tương đối phải chăng"}],"\n",["$","li","li-2",{"children":"Dễ bảo dưỡng hơn"}],"\n",["$","li","li-3",{"children":"Sạch hơn và chính xác hơn so với bộ chế hòa khí cũ"}],"\n"]}]
+92:["$","h3","h3-16",{"id":"phun-tr-c-ti-p","children":"Phun trực tiếp"}]
+93:["$","p","p-84",{"children":"Phun trực tiếp phun nhiên liệu trực tiếp vào buồng đốt ở áp suất cao."}]
+94:["$","p","p-85",{"children":"Lợi ích tiềm năng bao gồm:"}]
+95:["$","ul","ul-27",{"children":["\n",["$","li","li-0",{"children":"Kiểm soát quá trình đốt cháy tốt hơn"}],"\n",["$","li","li-1",{"children":"Công suất cao hơn"}],"\n",["$","li","li-2",{"children":"Hiệu quả được cải thiện"}],"\n",["$","li","li-3",{"children":"Khả năng tương thích tốt hơn với tăng áp"}],"\n"]}]
+96:["$","p","p-86",{"children":"Tuy nhiên, hệ thống phun trực tiếp phức tạp hơn và có thể nhạy cảm hơn với chất lượng nhiên liệu và hiện tượng tích tụ carbon."}]
+97:["$","p","p-87",{"children":"Khi so sánh các xe, loại hệ thống phun nhiên liệu thường ít quan trọng hơn độ tin cậy tổng thể của thiết kế động cơ cụ thể."}]
+98:["$","h2","h2-9",{"id":"10-c-c-lo-i-h-p-s","children":"10. Các Loại Hộp Số"}]
+99:["$","p","p-88",{"children":"Hộp số điều chỉnh mối quan hệ giữa tốc độ động cơ và tốc độ bánh xe. Nó cho phép động cơ vận hành hiệu quả trong khi xe tăng tốc, leo dốc, chạy đường trường hoặc lùi."}]
+9a:["$","h3","h3-17",{"id":"h-p-s-s-n-s-tay","children":"Hộp số sàn (số tay)"}]
+9b:["$","p","p-89",{"children":"Hộp số sàn yêu cầu người lái tự chọn cấp số và điều khiển ly hợp (côn)."}]
+9c:["$","p","p-90",{"children":"Ưu điểm bao gồm:"}]
+9d:["$","ul","ul-28",{"children":["\n",["$","li","li-0",{"children":"Khả năng kiểm soát của người lái tốt hơn"}],"\n",["$","li","li-1",{"children":"Độ phức tạp cơ khí thấp hơn"}],"\n",["$","li","li-2",{"children":"Chi phí mua thấp hơn"}],"\n",["$","li","li-3",{"children":"Chi phí sửa chữa có thể thấp hơn"}],"\n",["$","li","li-4",{"children":"Cảm giác lái trực tiếp hơn"}],"\n"]}]
+9e:["$","p","p-91",{"children":"Nhược điểm bao gồm:"}]
+9f:["$","ul","ul-29",{"children":["\n",["$","li","li-0",{"children":"Tốn nhiều công sức hơn khi kẹt xe"}],"\n",["$","li","li-1",{"children":"Cần thời gian để làm quen"}],"\n",["$","li","li-2",{"children":"Hao mòn ly hợp"}],"\n",["$","li","li-3",{"children":"Kém tiện lợi hơn"}],"\n"]}]
+a0:["$","h3","h3-18",{"id":"h-p-s-t-ng-truy-n-th-ng","children":"Hộp số tự động truyền thống"}]
+a1:["$","p","p-92",{"children":"Hộp số tự động thông thường thường sử dụng bộ biến mô (torque converter) và các tỷ số truyền cố định."}]
+a2:["$","p","p-93",{"children":"Được biết đến với:"}]
+a3:["$","ul","ul-30",{"children":["\n",["$","li","li-0",{"children":"Vận hành êm ái"}],"\n",["$","li","li-1",{"children":"Độ bền tốt ở các thiết kế đã được kiểm chứng"}],"\n",["$","li","li-2",{"children":"Dễ sử dụng"}],"\n",["$","li","li-3",{"children":"Rất phù hợp với xe cỡ lớn"}],"\n"]}]
+a4:["$","p","p-94",{"children":"Hộp số tự động hiện đại có thể có sáu, tám, chín hoặc mười cấp số. Nhiều cấp số hơn có thể giúp động cơ duy trì gần dải hoạt động hiệu quả, mặc dù chất lượng hiệu chỉnh quan trọng hơn số lượng cấp số."}]
+a5:["$","h3","h3-19",{"id":"h-p-s-v-c-p-cvt","children":"Hộp số vô cấp (CVT)"}]
+a6:["$","p","p-95",{"children":"Hộp số vô cấp, hay CVT, thay đổi tỷ số truyền liên tục thay vì chuyển qua các cấp số cố định."}]
+a7:["$","p","p-96",{"children":"Ưu điểm bao gồm:"}]
+a8:["$","ul","ul-31",{"children":["\n",["$","li","li-0",{"children":"Tăng tốc êm ái"}],"\n",["$","li","li-1",{"children":"Hiệu quả nhiên liệu tốt"}],"\n",["$","li","li-2",{"children":"Lái xe đô thị thoải mái"}],"\n",["$","li","li-3",{"children":"Vận hành đơn giản"}],"\n"]}]
+a9:["$","p","p-97",{"children":"Nhược điểm có thể bao gồm:"}]
+aa:["$","ul","ul-32",{"children":["\n",["$","li","li-0",{"children":"Cảm giác động cơ \"gào\" khi tăng tốc mạnh"}],"\n",["$","li","li-1",{"children":"Cảm giác phản hồi kém trực tiếp hơn"}],"\n",["$","li","li-2",{"children":"Độ bền lâu dài khác nhau tùy nhà sản xuất"}],"\n",["$","li","li-3",{"children":"Khả năng chịu mô-men xoắn cao hạn chế ở một số thiết kế"}],"\n"]}]
+ab:["$","h3","h3-20",{"id":"h-p-s-ly-h-p-k-p","children":"Hộp số ly hợp kép"}]
+ac:["$","p","p-98",{"children":"Hộp số ly hợp kép sử dụng hai ly hợp, thường phân tách các cấp số lẻ và chẵn."}]
+ad:["$","p","p-99",{"children":"Ưu điểm bao gồm:"}]
+ae:["$","ul","ul-33",{"children":["\n",["$","li","li-0",{"children":"Chuyển số rất nhanh"}],"\n",["$","li","li-1",{"children":"Khả năng tăng tốc mạnh mẽ"}],"\n",["$","li","li-2",{"children":"Truyền công suất trực tiếp"}],"\n",["$","li","li-3",{"children":"Đặc tính lái thể thao"}],"\n"]}]
+af:["$","p","p-100",{"children":"Nhược điểm có thể bao gồm:"}]
+b0:["$","ul","ul-34",{"children":["\n",["$","li","li-0",{"children":"Độ trễ ở tốc độ thấp"}],"\n",["$","li","li-1",{"children":"Tích tụ nhiệt khi kẹt xe"}],"\n",["$","li","li-2",{"children":"Chi phí sửa chữa đắt đỏ"}],"\n",["$","li","li-3",{"children":"Độ phức tạp cơ khí lớn hơn"}],"\n"]}]
+b1:["$","p","p-101",{"children":"Không có loại hộp số nào là tốt nhất trong mọi trường hợp. CVT có thể phù hợp với việc lái xe thành phố thư thái, trong khi hộp số tự động truyền thống có thể được ưa chuộng hơn vì độ êm ái và khả năng sử dụng cho công việc nặng. Hộp số ly hợp kép có thể hấp dẫn những người lái xe thiên về hiệu suất."}]
+b2:["$","h2","h2-10",{"id":"11-c-ng-su-t-m-l-c","children":"11. Công Suất (Mã Lực)"}]
+b3:["$","p","p-102",{"children":"Mã lực đo lường tốc độ động cơ có thể thực hiện công việc. Nó liên quan mật thiết đến khả năng duy trì tốc độ và tiếp tục tăng tốc ở tốc độ cao hơn của xe."}]
+b4:["$","p","p-103",{"children":"Một mã lực cơ học tương đương khoảng 0,746 kilowatt."}]
+b5:["$","p","p-104",{"children":"Mã lực cao hơn thường hỗ trợ:"}]
+b6:["$","ul","ul-35",{"children":["\n",["$","li","li-0",{"children":"Tăng tốc nhanh hơn"}],"\n",["$","li","li-1",{"children":"Tốc độ tối đa tiềm năng cao hơn"}],"\n",["$","li","li-2",{"children":"Vượt xe dễ dàng hơn"}],"\n",["$","li","li-3",{"children":"Hiệu suất tốt hơn khi chở nặng"}],"\n"]}]
+b7:["$","p","p-105",{"children":"Tuy nhiên, mã lực không thể được xem xét độc lập với:"}]
+b8:["$","ul","ul-36",{"children":["\n",["$","li","li-0",{"children":"Trọng lượng xe"}],"\n",["$","li","li-1",{"children":"Mô-men xoắn"}],"\n",["$","li","li-2",{"children":"Tỷ số truyền hộp số"}],"\n",["$","li","li-3",{"children":"Khí động học"}],"\n",["$","li","li-4",{"children":"Độ bám đường"}],"\n",["$","li","li-5",{"children":"Lốp xe"}],"\n"]}]
+b9:["$","p","p-106",{"children":"Một chiếc xe nhẹ với công suất khiêm tốn có thể có cảm giác nhanh hơn một chiếc SUV nặng với động cơ lớn hơn nhiều."}]
+ba:["$","p","p-107",{"children":"Với việc lái xe đô thị thông thường, công suất cực cao là không cần thiết. Với việc vượt xe trên cao tốc, đường đồi núi hoặc xe chở đầy tải, công suất bổ sung có thể mang lại một khoảng an toàn hữu ích."}]
+bb:["$","h2","h2-11",{"id":"12-m-men-xo-n","children":"12. Mô-Men Xoắn"}]
+bc:["$","p","p-108",{"children":"Mô-men xoắn là một lực quay, thường được đo bằng newton-mét."}]
+bd:["$","p","p-109",{"children":"Nói một cách đơn giản, mô-men xoắn mô tả lực kéo tức thời của động cơ hoặc mô-tơ."}]
+be:["$","p","p-110",{"children":"Mô-men xoắn cao hữu ích cho:"}]
+bf:["$","ul","ul-37",{"children":["\n",["$","li","li-0",{"children":"Khởi hành từ điểm dừng"}],"\n",["$","li","li-1",{"children":"Chở hàng nặng"}],"\n",["$","li","li-2",{"children":"Leo dốc"}],"\n",["$","li","li-3",{"children":"Kéo rơ-moóc"}],"\n",["$","li","li-4",{"children":"Tăng tốc mà không cần vòng tua máy quá cao"}],"\n"]}]
+c0:["$","p","p-111",{"children":"Động cơ diesel thường tạo ra mô-men xoắn mạnh ở tốc độ động cơ tương đối thấp. Mô-tơ điện có thể tạo ra mô-men xoắn đáng kể gần như ngay lập tức, điều này giải thích cho khả năng phản hồi nhanh khi khởi hành từ điểm dừng."}]
+c1:["$","p","p-112",{"children":"Mã lực và mô-men xoắn có mối liên hệ toán học thông qua tốc độ động cơ. Mô-men xoắn đóng góp mạnh vào cảm giác tăng tốc ban đầu, trong khi công suất ngày càng quan trọng hơn khi tốc độ tăng lên."}]
+c2:["$","p","p-113",{"children":"Một quy tắc hữu ích là:"}]
+c3:["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"Mô-men xoắn giúp xe tăng tốc và kéo; công suất giúp xe tiếp tục tăng tốc và duy trì tốc độ cao hơn."}],"\n"]}]
+c4:["$","p","p-114",{"children":"Tài liệu gốc cảnh báo người mua không nên đánh giá hiệu suất chỉ dựa vào mã lực, vì cách mô-men xoắn được truyền tải và đặc tính hộp số ảnh hưởng mạnh đến cảm giác lái xe hàng ngày."}]
+c5:["$","h2","h2-12",{"id":"13-c-u-h-nh-h-d-n-ng","children":"13. Cấu Hình Hệ Dẫn Động"}]
+c6:["$","p","p-115",{"children":"Hệ dẫn động quyết định bánh xe nào nhận công suất."}]
+c7:["$","h3","h3-21",{"id":"d-n-ng-c-u-tr-c-fwd","children":"Dẫn động cầu trước (FWD)"}]
+c8:["$","p","p-116",{"children":"Trong xe dẫn động cầu trước, các bánh trước vừa lái vừa nhận công suất động cơ."}]
+c9:["$","p","p-117",{"children":"Ưu điểm bao gồm:"}]
+ca:["$","ul","ul-38",{"children":["\n",["$","li","li-0",{"children":"Chi phí sản xuất thấp hơn"}],"\n",["$","li","li-1",{"children":"Bố trí không gian hiệu quả"}],"\n",["$","li","li-2",{"children":"Trọng lượng nhẹ hơn"}],"\n",["$","li","li-3",{"children":"Không gian khoang xe tốt"}],"\n",["$","li","li-4",{"children":"Đặc tính vận hành dễ đoán"}],"\n",["$","li","li-5",{"children":"Độ bám đường tốt trong nhiều điều kiện thông thường"}],"\n"]}]
+cb:["$","p","p-118",{"children":"Nhược điểm bao gồm:"}]
+cc:["$","ul","ul-39",{"children":["\n",["$","li","li-0",{"children":"Hiện tượng thiếu lái (understeer) khi vào cua gắt"}],"\n",["$","li","li-1",{"children":"Cảm giác lái giảm khi tăng tốc mạnh"}],"\n",["$","li","li-2",{"children":"Khả năng phù hợp hạn chế với công suất cực cao"}],"\n"]}]
+cd:["$","p","p-119",{"children":"Dẫn động cầu trước thực tế và phù hợp với hầu hết xe gia đình."}]
+ce:["$","h3","h3-22",{"id":"d-n-ng-c-u-sau-rwd","children":"Dẫn động cầu sau (RWD)"}]
+cf:["$","p","p-120",{"children":"Trong xe dẫn động cầu sau, các bánh sau cung cấp lực đẩy trong khi bánh trước đảm nhiệm việc lái."}]
+d0:["$","p","p-121",{"children":"Ưu điểm bao gồm:"}]
+d1:["$","ul","ul-40",{"children":["\n",["$","li","li-0",{"children":"Cân bằng tốt hơn"}],"\n",["$","li","li-1",{"children":"Khả năng tăng tốc mạnh mẽ"}],"\n",["$","li","li-2",{"children":"Cảm giác lái tự nhiên hơn"}],"\n",["$","li","li-3",{"children":"Phù hợp hơn với việc lái xe hiệu suất cao"}],"\n",["$","li","li-4",{"children":"Phân bổ trọng lượng tốt hơn khi tăng tốc"}],"\n"]}]
+d2:["$","p","p-122",{"children":"Nhược điểm bao gồm:"}]
+d3:["$","ul","ul-41",{"children":["\n",["$","li","li-0",{"children":"Độ phức tạp cơ khí cao hơn"}],"\n",["$","li","li-1",{"children":"Trọng lượng lớn hơn"}],"\n",["$","li","li-2",{"children":"Hiệu quả bố trí nội thất kém hơn"}],"\n",["$","li","li-3",{"children":"Khả năng thừa lái (oversteer) cao hơn trên đường trơn trượt"}],"\n"]}]
+d4:["$","p","p-123",{"children":"Dẫn động cầu sau phổ biến trên xe thể thao, sedan sang trọng truyền thống, xe bán tải và SUV khung gầm rời (body-on-frame)."}]
+d5:["$","h3","h3-23",{"id":"d-n-ng-b-n-b-nh-to-n-th-i-gian-awd","children":"Dẫn động bốn bánh toàn thời gian (AWD)"}]
+d6:["$","p","p-124",{"children":"Dẫn động bốn bánh toàn thời gian có thể tự động phân phối công suất đến cả bốn bánh."}]
+d7:["$","p","p-125",{"children":"Nó có thể cải thiện:"}]
+d8:["$","ul","ul-42",{"children":["\n",["$","li","li-0",{"children":"Độ bám đường khi trời mưa"}],"\n",["$","li","li-1",{"children":"Độ ổn định trên bề mặt trơn trượt"}],"\n",["$","li","li-2",{"children":"Khả năng tăng tốc"}],"\n",["$","li","li-3",{"children":"Sự tự tin trên bề mặt rời rạc (như cát, sỏi)"}],"\n",["$","li","li-4",{"children":"Độ bám khi vào cua trong một số điều kiện"}],"\n"]}]
+d9:["$","p","p-126",{"children":"Nhược điểm bao gồm:"}]
+da:["$","ul","ul-43",{"children":["\n",["$","li","li-0",{"children":"Trọng lượng bổ sung"}],"\n",["$","li","li-1",{"children":"Chi phí mua cao hơn"}],"\n",["$","li","li-2",{"children":"Tiêu hao nhiên liệu tăng"}],"\n",["$","li","li-3",{"children":"Nhiều bộ phận truyền động cần bảo dưỡng hơn"}],"\n"]}]
+db:["$","p","p-127",{"children":"Dẫn động bốn bánh toàn thời gian cải thiện độ bám đường, nhưng không rút ngắn quãng đường phanh theo cách mà lốp xe và hệ thống phanh phù hợp có thể làm được."}]
+dc:["$","h3","h3-24",{"id":"d-n-ng-b-n-b-nh-b-n-th-i-gian","children":"Dẫn động bốn bánh bán thời gian"}]
+dd:["$","p","p-128",{"children":"Dẫn động bốn bánh bán thời gian phổ biến trên xe bán tải và SUV off-road."}]
+de:["$","p","p-129",{"children":"Người lái có thể chọn các chế độ như:"}]
+df:["$","ul","ul-44",{"children":["\n",["$","li","li-0",{"children":"Dẫn động hai bánh"}],"\n",["$","li","li-1",{"children":"Dẫn động bốn bánh dải cao (high-range)"}],"\n",["$","li","li-2",{"children":"Dẫn động bốn bánh dải thấp (low-range)"}],"\n"]}]
+e0:["$","p","p-130",{"children":"Số dải thấp rất có giá trị cho việc leo dốc, đi qua bùn lầy, đá, cát và địa hình khó khăn."}]
+e1:["$","p","p-131",{"children":"Hệ thống dẫn động bốn bánh bán thời gian nhìn chung không nên sử dụng trên đường khô, độ bám cao trừ khi nhà sản xuất cho phép cụ thể, vì hệ dẫn động có thể không cho phép đủ chênh lệch tốc độ giữa trục trước và trục sau."}]
+e2:["$","h2","h2-13",{"id":"14-k-t-c-u-khung-g-m-r-i-v-khung-li-n-kh-i","children":"14. Kết Cấu Khung Gầm Rời Và Khung Liền Khối"}]
+e3:["$","h3","h3-25",{"id":"k-t-c-u-khung-li-n-kh-i-unibody","children":"Kết cấu khung liền khối (Unibody)"}]
+e4:["$","p","p-132",{"children":"Trong xe khung liền khối, thân xe và khung kết cấu hoạt động như một cấu trúc tích hợp duy nhất."}]
+e5:["$","p","p-133",{"children":"Ưu điểm bao gồm:"}]
+e6:["$","ul","ul-45",{"children":["\n",["$","li","li-0",{"children":"Trọng lượng nhẹ hơn"}],"\n",["$","li","li-1",{"children":"Hiệu quả nhiên liệu tốt hơn"}],"\n",["$","li","li-2",{"children":"Khả năng vận hành chính xác hơn"}],"\n",["$","li","li-3",{"children":"Quản lý năng lượng va chạm được cải thiện"}],"\n",["$","li","li-4",{"children":"Nhiều không gian nội thất hơn"}],"\n",["$","li","li-5",{"children":"Sự thoải mái tốt hơn trên đường trải nhựa"}],"\n"]}]
+e7:["$","p","p-134",{"children":"Hầu hết xe khách và crossover đô thị sử dụng kết cấu khung liền khối."}]
+e8:["$","h3","h3-26",{"id":"k-t-c-u-khung-g-m-r-i-body-on-frame","children":"Kết cấu khung gầm rời (Body-on-Frame)"}]
+e9:["$","p","p-135",{"children":"Trong xe khung gầm rời, thân xe được lắp trên một khung kết cấu riêng biệt."}]
+ea:["$","p","p-136",{"children":"Ưu điểm bao gồm:"}]
+eb:["$","ul","ul-46",{"children":["\n",["$","li","li-0",{"children":"Khả năng chịu tải mạnh"}],"\n",["$","li","li-1",{"children":"Độ bền cao"}],"\n",["$","li","li-2",{"children":"Khả năng kéo rơ-moóc"}],"\n",["$","li","li-3",{"children":"Phù hợp với việc sử dụng off-road nặng"}],"\n",["$","li","li-4",{"children":"Dễ cải tạo cho mục đích thương mại hơn"}],"\n"]}]
+ec:["$","p","p-137",{"children":"Nhược điểm bao gồm:"}]
+ed:["$","ul","ul-47",{"children":["\n",["$","li","li-0",{"children":"Trọng lượng lớn hơn"}],"\n",["$","li","li-1",{"children":"Trọng tâm cao hơn"}],"\n",["$","li","li-2",{"children":"Khả năng vận hành kém chính xác hơn"}],"\n",["$","li","li-3",{"children":"Chuyển động thân xe tăng lên"}],"\n",["$","li","li-4",{"children":"Hiệu quả nhiên liệu thấp hơn"}],"\n"]}]
+ee:["$","p","p-138",{"children":"Đối với sử dụng gia đình thông thường, một chiếc crossover khung liền khối thường thoải mái và hiệu quả hơn. Đối với việc kéo tải nặng, công việc thương mại hoặc đi off-road nghiêm túc, kết cấu khung gầm rời có thể phù hợp hơn. Tài liệu được tải lên cũng phân biệt tương tự giữa xe khách khung liền khối hiện đại và xe bán tải, SUV off-road khung gầm rời nặng hơn."}]
+ef:["$","h2","h2-14",{"id":"15-h-th-ng-treo","children":"15. Hệ Thống Treo"}]
+f0:["$","p","p-139",{"children":"Hệ thống treo kết nối bánh xe với kết cấu của xe. Nó hấp thụ va chạm từ mặt đường, giữ cho lốp xe tiếp xúc với mặt đường và kiểm soát chuyển động của thân xe."}]
+f1:["$","h3","h3-27",{"id":"treo-ph-thu-c","children":"Treo phụ thuộc"}]
+f2:["$","p","p-140",{"children":"Trong hệ thống treo phụ thuộc, hai bánh xe trên cùng một trục được liên kết cơ khí với nhau."}]
+f3:["$","p","p-141",{"children":"Ưu điểm bao gồm:"}]
+f4:["$","ul","ul-48",{"children":["\n",["$","li","li-0",{"children":"Độ bền cao"}],"\n",["$","li","li-1",{"children":"Khả năng chịu tải"}],"\n",["$","li","li-2",{"children":"Độ bền lâu dài"}],"\n",["$","li","li-3",{"children":"Cấu tạo cho công việc nặng đơn giản hơn"}],"\n"]}]
+f5:["$","p","p-142",{"children":"Nhược điểm bao gồm:"}]
+f6:["$","ul","ul-49",{"children":["\n",["$","li","li-0",{"children":"Sự thoải mái khi di chuyển giảm"}],"\n",["$","li","li-1",{"children":"Nhiều chuyển động được truyền qua trục hơn"}],"\n",["$","li","li-2",{"children":"Kiểm soát kém chính xác hơn trên đường gồ ghề"}],"\n"]}]
+f7:["$","p","p-143",{"children":"Phổ biến trên xe tải, xe bán tải và một số xe off-road."}]
+f8:["$","h3","h3-28",{"id":"treo-c-l-p","children":"Treo độc lập"}]
+f9:["$","p","p-144",{"children":"Hệ thống treo độc lập cho phép mỗi bánh xe di chuyển ít ảnh hưởng đến bánh xe đối diện hơn."}]
+fa:["$","p","p-145",{"children":"Ưu điểm bao gồm:"}]
+fb:["$","ul","ul-50",{"children":["\n",["$","li","li-0",{"children":"Sự thoải mái khi di chuyển tốt hơn"}],"\n",["$","li","li-1",{"children":"Tiếp xúc lốp xe được cải thiện"}],"\n",["$","li","li-2",{"children":"Khả năng vận hành tốt hơn"}],"\n",["$","li","li-3",{"children":"Kiểm soát bánh xe chính xác hơn"}],"\n"]}]
+fc:["$","p","p-146",{"children":"Hầu hết xe khách hiện đại sử dụng treo trước độc lập, và nhiều xe cũng sử dụng treo sau độc lập."}]
+fd:["$","h3","h3-29",{"id":"treo-macpherson","children":"Treo MacPherson"}]
+fe:["$","p","p-147",{"children":"Treo MacPherson nhỏ gọn, nhẹ và tiết kiệm chi phí."}]
+ff:["$","p","p-148",{"children":"Phổ biến trên xe cỡ nhỏ và trung bình vì đòi hỏi tương đối ít không gian. Hình học của nó có thể kém tinh vi hơn các hệ thống đắt tiền hơn, nhưng vận hành tốt cho việc sử dụng hàng ngày."}]
+100:["$","h3","h3-30",{"id":"treo-tay-n-k-p-double-wishbone","children":"Treo tay đòn kép (Double-wishbone)"}]
+101:["$","p","p-149",{"children":"Treo tay đòn kép sử dụng các tay đòn trên và dưới để kiểm soát chuyển động bánh xe."}]
+102:["$","p","p-150",{"children":"Có thể mang lại:"}]
+103:["$","ul","ul-51",{"children":["\n",["$","li","li-0",{"children":"Kiểm soát góc bánh xe tốt hơn"}],"\n",["$","li","li-1",{"children":"Hiệu suất vào cua mạnh"}],"\n",["$","li","li-2",{"children":"Độ bền off-road tốt khi được thiết kế đúng cách"}],"\n",["$","li","li-3",{"children":"Tính linh hoạt tinh chỉnh lớn hơn"}],"\n"]}]
+104:["$","p","p-151",{"children":"Nhược điểm bao gồm chi phí và yêu cầu không gian tăng lên."}]
+105:["$","h3","h3-31",{"id":"treo-a-li-n-k-t-multi-link","children":"Treo đa liên kết (Multi-link)"}]
+106:["$","p","p-152",{"children":"Treo đa liên kết sử dụng nhiều liên kết riêng biệt để kiểm soát chính xác chuyển động bánh xe."}]
+107:["$","p","p-153",{"children":"Có thể cân bằng rất tốt giữa sự thoải mái và khả năng vận hành, nhưng phức tạp và tốn kém hơn khi sửa chữa vì có nhiều tay đòn, khớp nối và điểm lắp đặt hơn."}]
+108:["$","h3","h3-32",{"id":"treo-kh-n-n","children":"Treo khí nén"}]
+109:["$","p","p-154",{"children":"Treo khí nén thay thế lò xo thông thường bằng các buồng khí."}]
+10a:["$","p","p-155",{"children":"Ưu điểm bao gồm:"}]
+10b:["$","ul","ul-52",{"children":["\n",["$","li","li-0",{"children":"Độ cao gầm xe có thể điều chỉnh"}],"\n",["$","li","li-1",{"children":"Sự thoải mái xuất sắc"}],"\n",["$","li","li-2",{"children":"Tự động cân bằng tải trọng"}],"\n",["$","li","li-3",{"children":"Độ cứng có thể điều chỉnh"}],"\n"]}]
+10c:["$","p","p-156",{"children":"Nhược điểm bao gồm:"}]
+10d:["$","ul","ul-53",{"children":["\n",["$","li","li-0",{"children":"Chi phí sửa chữa cao"}],"\n",["$","li","li-1",{"children":"Rò rỉ khí"}],"\n",["$","li","li-2",{"children":"Hỏng máy nén khí"}],"\n",["$","li","li-3",{"children":"Độ phức tạp về điện tử"}],"\n"]}]
+10e:["$","p","p-157",{"children":"Một hệ thống treo tinh vi có thể mang lại trải nghiệm lái tuyệt vời khi hoạt động bình thường, nhưng chi phí sửa chữa lâu dài nên được tính đến trong quyết định mua xe."}]
+10f:["$","h2","h2-15",{"id":"16-c-ch-c-k-ch-c-l-p-xe","children":"16. Cách Đọc Kích Cỡ Lốp Xe"}]
+110:["$","p","p-158",{"children":["Một chiếc lốp được ghi ",["$","strong","strong-0",{"children":"185/60 R15"}]," chứa ba số đo chính."]}]
+111:["$","h3","h3-33",{"id":"185-r-ng-l-p","children":"185: Độ rộng lốp"}]
+112:["$","p","p-159",{"children":"Con số đầu tiên thể hiện độ rộng gần đúng của lốp tính bằng milimét."}]
+113:["$","p","p-160",{"children":"Lốp rộng hơn có thể mang lại:"}]
+114:["$","ul","ul-54",{"children":["\n",["$","li","li-0",{"children":"Độ bám đường khô tốt hơn"}],"\n",["$","li","li-1",{"children":"Vào cua tốt hơn"}],"\n",["$","li","li-2",{"children":"Hiệu suất phanh mạnh hơn"}],"\n"]}]
+115:["$","p","p-161",{"children":"Chúng cũng có thể tạo ra:"}]
+116:["$","ul","ul-55",{"children":["\n",["$","li","li-0",{"children":"Nhiều tiếng ồn từ mặt đường hơn"}],"\n",["$","li","li-1",{"children":"Lực cản lăn nhiều hơn"}],"\n",["$","li","li-2",{"children":"Tiêu hao nhiên liệu cao hơn"}],"\n",["$","li","li-3",{"children":"Nguy cơ trượt nước (aquaplaning) lớn hơn nếu khả năng thoát nước không đủ"}],"\n"]}]
+117:["$","h3","h3-34",{"id":"60-t-l-khung-aspect-ratio","children":"60: Tỷ lệ khung (Aspect ratio)"}]
+118:["$","p","p-162",{"children":"Con số thứ hai thể hiện chiều cao thành lốp theo tỷ lệ phần trăm so với độ rộng lốp."}]
+119:["$","p","p-163",{"children":"Với lốp 185/60:"}]
+11a:["$","ul","ul-56",{"children":["\n",["$","li","li-0",{"children":"Độ rộng: 185 mm"}],"\n",["$","li","li-1",{"children":"Chiều cao thành lốp: khoảng 60% của 185 mm"}],"\n",["$","li","li-2",{"children":"Chiều cao thành lốp: khoảng 111 mm"}],"\n"]}]
+11b:["$","p","p-164",{"children":"Thành lốp cao hơn nhìn chung mang lại:"}]
+11c:["$","ul","ul-57",{"children":["\n",["$","li","li-0",{"children":"Sự thoải mái khi di chuyển tốt hơn"}],"\n",["$","li","li-1",{"children":"Khả năng bảo vệ tốt hơn khỏi ổ gà"}],"\n",["$","li","li-2",{"children":"Nguy cơ hỏng vành xe thấp hơn"}],"\n"]}]
+11d:["$","p","p-165",{"children":"Thành lốp thấp hơn nhìn chung mang lại:"}]
+11e:["$","ul","ul-58",{"children":["\n",["$","li","li-0",{"children":"Phản hồi vô-lăng sắc bén hơn"}],"\n",["$","li","li-1",{"children":"Ít biến dạng lốp hơn"}],"\n",["$","li","li-2",{"children":"Vẻ ngoài thể thao hơn"}],"\n"]}]
+11f:["$","p","p-166",{"children":"Tuy nhiên, lốp thành thấp (low-profile) kém thoải mái hơn và dễ bị hỏng bởi ổ gà hơn."}]
+120:["$","h3","h3-35",{"id":"r15-ng-k-nh-v-nh-xe","children":"R15: Đường kính vành xe"}]
+121:["$","p","p-167",{"children":"Con số cuối cùng thể hiện đường kính vành xe tính bằng inch."}]
+122:["$","p","p-168",{"children":"Vành xe lớn hơn thường được kết hợp với lốp có thành thấp hơn. Chúng có thể cải thiện vẻ ngoài và phản hồi lái nhưng thường làm giảm sự thoải mái và tăng chi phí thay thế."}]
+123:["$","p","p-169",{"children":"Việc thay đổi kích cỡ vành xe cần được thực hiện cẩn thận. Đường kính tổng thể của lốp phải giữ gần với thông số ban đầu để tránh ảnh hưởng đến:"}]
+124:["$","ul","ul-59",{"children":["\n",["$","li","li-0",{"children":"Độ chính xác của đồng hồ tốc độ"}],"\n",["$","li","li-1",{"children":"Khoảng sáng gầm xe"}],"\n",["$","li","li-2",{"children":"Tỷ số truyền"}],"\n",["$","li","li-3",{"children":"Hoạt động của hệ thống treo"}],"\n",["$","li","li-4",{"children":"Các hệ thống an toàn điện tử"}],"\n"]}]
+125:["$","h2","h2-16",{"id":"17-h-th-ng-phanh","children":"17. Hệ Thống Phanh"}]
+126:["$","p","p-170",{"children":"Phanh chuyển đổi động năng của xe thành nhiệt thông qua ma sát."}]
+127:["$","h3","h3-36",{"id":"phanh-a","children":"Phanh đĩa"}]
+128:["$","p","p-171",{"children":"Phanh đĩa sử dụng má phanh ép vào một đĩa quay."}]
+129:["$","p","p-172",{"children":"Ưu điểm bao gồm:"}]
+12a:["$","ul","ul-60",{"children":["\n",["$","li","li-0",{"children":"Hiệu suất phanh mạnh"}],"\n",["$","li","li-1",{"children":"Tản nhiệt tốt hơn"}],"\n",["$","li","li-2",{"children":"Phản hồi ổn định"}],"\n",["$","li","li-3",{"children":"Khả năng chống mờ phanh (brake fade) tốt hơn"}],"\n"]}]
+12b:["$","p","p-173",{"children":"Hầu hết xe hiện đại sử dụng phanh đĩa ít nhất ở các bánh trước."}]
+12c:["$","h3","h3-37",{"id":"phanh-tang-tr-ng","children":"Phanh tang trống"}]
+12d:["$","p","p-174",{"children":"Phanh tang trống sử dụng guốc phanh ép ra ngoài vào bề mặt bên trong của một trống phanh."}]
+12e:["$","p","p-175",{"children":"Ưu điểm bao gồm:"}]
+12f:["$","ul","ul-61",{"children":["\n",["$","li","li-0",{"children":"Chi phí thấp hơn"}],"\n",["$","li","li-1",{"children":"Tích hợp tốt với phanh tay"}],"\n",["$","li","li-2",{"children":"Được bảo vệ khỏi bụi bẩn bên ngoài"}],"\n"]}]
+130:["$","p","p-176",{"children":"Nhược điểm bao gồm:"}]
+131:["$","ul","ul-62",{"children":["\n",["$","li","li-0",{"children":"Tản nhiệt kém hiệu quả hơn"}],"\n",["$","li","li-1",{"children":"Hiệu suất giảm khi phanh mạnh liên tục"}],"\n",["$","li","li-2",{"children":"Phản hồi chậm hơn so với nhiều hệ thống phanh đĩa"}],"\n"]}]
+132:["$","p","p-177",{"children":"Phanh tang trống ở bánh sau không tự động là không an toàn. Trên một chiếc xe nhẹ, công suất thấp, phanh tang trống được thiết kế đúng cách có thể là đủ. Toàn bộ hệ thống phanh quan trọng hơn việc liệu cả bốn bánh có dùng phanh đĩa hay không."}]
+133:["$","h3","h3-38",{"id":"h-th-ng-phanh-v-c-n-b-ng-i-n-t","children":"Hệ thống phanh và cân bằng điện tử"}]
+134:["$","p","p-178",{"children":"Các công nghệ an toàn quan trọng bao gồm:"}]
+135:["$","ul","ul-63",{"children":["\n",["$","li","li-0",{"children":"ABS: ngăn bánh xe bị bó cứng khi phanh gấp"}],"\n",["$","li","li-1",{"children":"EBD: phân phối lực phanh giữa các bánh"}],"\n",["$","li","li-2",{"children":"Hỗ trợ phanh khẩn cấp (Brake Assist): tăng lực phanh khi phanh khẩn cấp"}],"\n",["$","li","li-3",{"children":"ESC (Cân bằng điện tử): giúp khắc phục hiện tượng mất ổn định"}],"\n",["$","li","li-4",{"children":"Kiểm soát lực kéo (Traction Control): giảm hiện tượng trượt bánh quá mức"}],"\n"]}]
+136:["$","p","p-179",{"children":"Trang bị an toàn nên được ưu tiên hơn các tính năng trang trí, màn hình lớn và vành xe cỡ lớn."}]
+137:["$","h2","h2-17",{"id":"18-kh-n-ng-t-ng-t-c-0-100-km-h","children":"18. Khả Năng Tăng Tốc 0-100 km/h"}]
+138:["$","p","p-180",{"children":"Chỉ số 0–100 km/h đo lường tốc độ xe tăng tốc từ vị trí đứng yên lên 100 km/h."}]
+139:["$","p","p-181",{"children":"Nó phụ thuộc vào:"}]
+13a:["$","ul","ul-64",{"children":["\n",["$","li","li-0",{"children":"Công suất"}],"\n",["$","li","li-1",{"children":"Mô-men xoắn"}],"\n",["$","li","li-2",{"children":"Trọng lượng xe"}],"\n",["$","li","li-3",{"children":"Tỷ số truyền"}],"\n",["$","li","li-4",{"children":"Độ bám lốp"}],"\n",["$","li","li-5",{"children":"Hệ dẫn động"}],"\n",["$","li","li-6",{"children":"Điều kiện khởi hành"}],"\n",["$","li","li-7",{"children":"Bề mặt đường"}],"\n"]}]
+13b:["$","p","p-182",{"children":"Thời gian càng thấp cho thấy khả năng tăng tốc càng nhanh."}]
+13c:["$","p","p-183",{"children":"Tuy nhiên, con số này không phải lúc nào cũng là thước đo hữu ích cho sự phù hợp trong sử dụng hàng ngày. Một chiếc xe gia đình không cần khả năng tăng tốc như siêu xe. Những câu hỏi liên quan hơn bao gồm:"}]
+13d:["$","ul","ul-65",{"children":["\n",["$","li","li-0",{"children":"Xe có thể nhập làn cao tốc an toàn không?"}],"\n",["$","li","li-1",{"children":"Xe có thể vượt xe khác một cách tự tin không?"}],"\n",["$","li","li-2",{"children":"Xe có phản hồi tốt khi chở đầy tải không?"}],"\n",["$","li","li-3",{"children":"Khả năng tăng tốc có êm ái và dễ đoán không?"}],"\n",["$","li","li-4",{"children":"Lốp xe và phanh có kiểm soát được công suất sẵn có không?"}],"\n"]}]
+13e:["$","p","p-184",{"children":"Các con số của nhà sản xuất thường được đo trong điều kiện lý tưởng, vì vậy hiệu suất thực tế có thể khác biệt."}]
+13f:["$","h2","h2-18",{"id":"19-m-c-ti-u-hao-nhi-n-li-u","children":"19. Mức Tiêu Hao Nhiên Liệu"}]
+140:["$","p","p-185",{"children":"Mức tiêu hao nhiên liệu thường được thể hiện bằng lít trên 100 kilômét."}]
+141:["$","p","p-186",{"children":"Con số càng thấp cho thấy hiệu quả nhiên liệu càng tốt."}]
+142:["$","p","p-187",{"children":"Nhà sản xuất có thể cung cấp các con số riêng biệt cho:"}]
+143:["$","ul","ul-66",{"children":["\n",["$","li","li-0",{"children":"Lái xe trong đô thị"}],"\n",["$","li","li-1",{"children":"Lái xe ngoài đô thị hoặc trên cao tốc"}],"\n",["$","li","li-2",{"children":"Lái xe hỗn hợp"}],"\n"]}]
+144:["$","p","p-188",{"children":"Mức tiêu hao thực tế phụ thuộc vào:"}]
+145:["$","ul","ul-67",{"children":["\n",["$","li","li-0",{"children":"Giao thông"}],"\n",["$","li","li-1",{"children":"Phong cách lái xe"}],"\n",["$","li","li-2",{"children":"Tải trọng xe"}],"\n",["$","li","li-3",{"children":"Áp suất lốp"}],"\n",["$","li","li-4",{"children":"Thời tiết"}],"\n",["$","li","li-5",{"children":"Việc sử dụng điều hòa"}],"\n",["$","li","li-6",{"children":"Độ dốc đường"}],"\n",["$","li","li-7",{"children":"Tình trạng động cơ"}],"\n",["$","li","li-8",{"children":"Tốc độ trung bình"}],"\n"]}]
+146:["$","p","p-189",{"children":"Một động cơ lớn không phải lúc nào cũng tiêu hao nhiên liệu nhiều hơn đáng kể trong mọi điều kiện, nhưng trọng lượng xe, khí động học, tổn thất truyền động và thói quen lái xe ảnh hưởng mạnh đến kết quả cuối cùng."}]
+147:["$","p","p-190",{"children":"Xe hybrid thường vận hành đặc biệt tốt trong giao thông đô thị, trong khi xe diesel có thể hiệu quả trên các hành trình dài. Xe xăng nhỏ cũng có thể đạt mức tiêu hao thấp nhờ trọng lượng nhẹ."}]
+148:["$","p","p-191",{"children":"Khi ước tính chi phí sở hữu, hãy tính mức tiêu hao nhiên liệu dựa trên quãng đường thực tế hàng năm của bạn thay vì chỉ dựa vào con số quảng cáo."}]
+149:["$","h2","h2-19",{"id":"20-kh-ng-nh-gi-th-ng-s-m-t-c-ch-ri-ng-l","children":"20. Không Đánh Giá Thông Số Một Cách Riêng Lẻ"}]
+14a:["$","p","p-192",{"children":"Một bảng thông số nên được hiểu như một hệ thống hoàn chỉnh."}]
+14b:["$","p","p-193",{"children":"Ví dụ:"}]
+14c:["$","ul","ul-68",{"children":["\n",["$","li","li-0",{"children":"Công suất cao kém ấn tượng hơn trên một chiếc xe cực nặng."}],"\n",["$","li","li-1",{"children":"Vành xe lớn có thể cải thiện vẻ ngoài nhưng giảm sự thoải mái khi di chuyển."}],"\n",["$","li","li-2",{"children":"Khoảng sáng gầm cao giúp ích trên đường xấu nhưng có thể làm tăng độ nghiêng thân xe."}],"\n",["$","li","li-3",{"children":"Dẫn động bốn bánh cải thiện độ bám đường nhưng làm tăng trọng lượng và tiêu hao nhiên liệu."}],"\n",["$","li","li-4",{"children":"Chiều dài cơ sở lớn mang lại sự thoải mái nhưng có thể giảm khả năng cơ động."}],"\n",["$","li","li-5",{"children":"Động cơ nhỏ tăng áp có thể mạnh mẽ nhưng phức tạp hơn về mặt cơ khí."}],"\n",["$","li","li-6",{"children":"Treo khí nén tiên tiến có thể thoải mái nhưng tốn kém khi sửa chữa."}],"\n"]}]
+14d:["$","p","p-194",{"children":"Mọi lợi thế kỹ thuật thường đi kèm với một sự đánh đổi."}]
+14e:["$","h2","h2-20",{"id":"danh-s-ch-ki-m-tra-th-c-t-khi-mua-xe","children":"Danh Sách Kiểm Tra Thực Tế Khi Mua Xe"}]
+14f:["$","p","p-195",{"children":"Trước khi chọn xe, hãy trả lời những câu hỏi sau:"}]
+150:["$","h3","h3-39",{"id":"m-i-tr-ng-l-i-xe","children":"Môi trường lái xe"}]
+151:["$","ul","ul-69",{"children":["\n",["$","li","li-0",{"children":"Xe sẽ chủ yếu được sử dụng trong thành phố không?"}],"\n",["$","li","li-1",{"children":"Đường sá có hẹp không?"}],"\n",["$","li","li-2",{"children":"Gờ giảm tốc, ổ gà hoặc ngập nước có phổ biến không?"}],"\n",["$","li","li-3",{"children":"Xe có thường xuyên di chuyển trên cao tốc không?"}],"\n",["$","li","li-4",{"children":"Khả năng đi off-road có thực sự cần thiết không?"}],"\n"]}]
+152:["$","h3","h3-40",{"id":"nhu-c-u-h-nh-kh-ch-v-h-ng-h-a","children":"Nhu cầu hành khách và hàng hóa"}]
+153:["$","ul","ul-70",{"children":["\n",["$","li","li-0",{"children":"Thông thường có bao nhiêu người sẽ di chuyển trên xe?"}],"\n",["$","li","li-1",{"children":"Cả bảy ghế có thực sự được sử dụng không?"}],"\n",["$","li","li-2",{"children":"Không gian để chân hàng ghế sau có quan trọng không?"}],"\n",["$","li","li-3",{"children":"Lượng hành lý chở theo là bao nhiêu?"}],"\n",["$","li","li-4",{"children":"Ghế sau gập được có cần thiết không?"}],"\n"]}]
+154:["$","h3","h3-41",{"id":"y-u-c-u-v-hi-u-su-t","children":"Yêu cầu về hiệu suất"}]
+155:["$","ul","ul-71",{"children":["\n",["$","li","li-0",{"children":"Xe có thường xuyên chở đầy tải không?"}],"\n",["$","li","li-1",{"children":"Xe có kéo rơ-moóc không?"}],"\n",["$","li","li-2",{"children":"Xe có leo dốc không?"}],"\n",["$","li","li-3",{"children":"Khả năng vượt xe nhanh có quan trọng không?"}],"\n",["$","li","li-4",{"children":"Khả năng tăng tốc thể thao có phải ưu tiên không?"}],"\n"]}]
+156:["$","h3","h3-42",{"id":"chi-ph-s-h-u","children":"Chi phí sở hữu"}]
+157:["$","ul","ul-72",{"children":["\n",["$","li","li-0",{"children":"Chi phí nhiên liệu hoặc điện dự kiến là bao nhiêu?"}],"\n",["$","li","li-1",{"children":"Lốp thay thế đắt đến mức nào?"}],"\n",["$","li","li-2",{"children":"Động cơ hoặc hộp số có khó sửa chữa không?"}],"\n",["$","li","li-3",{"children":"Phụ tùng và thợ sửa chữa có tay nghề có sẵn không?"}],"\n",["$","li","li-4",{"children":"Hệ thống treo hoặc hệ dẫn động tiên tiến có làm tăng chi phí bảo dưỡng không?"}],"\n"]}]
+158:["$","h3","h3-43",{"id":"an-to-n","children":"An toàn"}]
+159:["$","ul","ul-73",{"children":["\n",["$","li","li-0",{"children":"Xe có ABS không?"}],"\n",["$","li","li-1",{"children":"Xe có hệ thống cân bằng điện tử không?"}],"\n",["$","li","li-2",{"children":"Xe có bao nhiêu túi khí?"}],"\n",["$","li","li-3",{"children":"Lốp xe có phù hợp không?"}],"\n",["$","li","li-4",{"children":"Xe có hệ thống đèn chiếu sáng và phanh hiệu quả không?"}],"\n",["$","li","li-5",{"children":"Xe có kết quả thử nghiệm va chạm đáng tin cậy không?"}],"\n"]}]
+15a:["$","h2","h2-21",{"id":"k-t-lu-n","children":"Kết Luận"}]
+15b:["$","p","p-196",{"children":"Chiếc xe tốt nhất không nhất thiết phải là chiếc lớn nhất, nhanh nhất, mạnh nhất hoặc tiên tiến nhất về công nghệ."}]
+15c:["$","p","p-197",{"children":"Đó là chiếc xe có kích thước, hệ truyền động, hộp số, hệ thống treo, hệ thống an toàn, chi phí vận hành và khả năng chuyên chở thực tế phù hợp nhất với cuộc sống thực tế của bạn."}]
+15d:["$","p","p-198",{"children":"Một người lái xe trong thành phố có thể được hưởng lợi nhiều hơn từ kích thước gọn gàng và bán kính quay vòng nhỏ so với dẫn động bốn bánh. Một gia đình đông người có thể coi trọng không gian hàng ghế sau và dung tích hành lý hơn khả năng tăng tốc. Một người lái xe đường dài có thể ưu tiên sự thoải mái, hiệu quả và độ ổn định ở tốc độ cao. Người thường xuyên di chuyển qua địa hình gồ ghề có thể cần khoảng sáng gầm cao, lốp xe bền chắc và khung gầm chắc chắn."}]
+15e:["$","p","p-199",{"children":"Khi bạn hiểu cách đọc thông số kỹ thuật, một bảng thông số xe hơi sẽ không còn là một tập hợp con số khó hiểu nữa. Nó trở thành một công cụ thực tế để nhận diện những sự đánh đổi, so sánh các dòng xe một cách công bằng, và đưa ra quyết định mua xe tốt hơn về lâu dài."}]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+161:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"IconMark"]
+15:null
+19:[["$","title","0",{"children":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi"}],["$","link","1",{"rel":"alternate","type":"application/rss+xml","href":"https://anddoanf.github.io/rss.xml"}],["$","meta","2",{"property":"og:title","content":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi"}],["$","meta","3",{"property":"og:image","content":"https://anddoanf.github.io/assets/post-covers/thong-so-xe.webp"}],["$","meta","4",{"property":"og:type","content":"article"}],["$","meta","5",{"property":"article:published_time","content":"2026-08-15T00:00:00.000Z"}],["$","meta","6",{"property":"article:author","content":"An Doan"}],["$","meta","7",{"property":"article:tag","content":"automotive"}],["$","meta","8",{"property":"article:tag","content":"learning"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi"}],["$","meta","11",{"name":"twitter:image","content":"https://anddoanf.github.io/assets/post-covers/thong-so-xe.webp"}],["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.7735bbc3.ico","sizes":"26x32","type":"image/x-icon"}],["$","link","13",{"rel":"icon","href":"app/favicon.ico"}],["$","$L161","14",{}]]

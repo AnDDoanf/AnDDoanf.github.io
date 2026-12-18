@@ -1,0 +1,316 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+48:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+49:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4a:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+4b:"$Sreact.suspense"
+4d:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4:T23be,
+> Whether you're prepping for a system design interview or just want to build faster, more scalable apps — these are the concepts that matter.
+
+## 1. Web Rendering Strategies
+
+Before anything else, decide how your application renders content. There are five main strategies:
+
+| Strategy | How it works | Best for |
+|---|---|---|
+| **SSG** — Static Site Generation | Pages pre-built at build time | Fastest load; content that rarely changes |
+| **ISR** — Incremental Static Regeneration | Updates static pages on demand, no full rebuild | Content that changes occasionally |
+| **SSR** — Server-Side Rendering | Page generated fresh on each request | Dynamic, personalized content |
+| **CSR** — Client-Side Rendering | Blank HTML shell loads first, then JS fetches and renders data | Highly interactive apps |
+| **PPR** — Partial Pre-Rendering | Mix of pre-rendered static and dynamic content on the same page | High-performance pages with some dynamic regions |
+
+Choosing the right strategy is the foundation everything else builds on.
+
+---
+
+## 2. Micro Frontends & Module Federation
+
+As a frontend grows, deployments become riskier — larger codebases mean small changes can break more things. **Micro frontends** solve this by splitting the application into independent, separately deployable pieces.
+
+Each micro frontend can have its own rendering strategy:
+- Product pages → SSG
+- Checkout → SSR
+- Chat / live features → CSR
+
+The key tool is **Webpack 5 Module Federation**, which dynamically loads different micro frontend applications into the same page at runtime. Teams can work, deploy, and scale independently.
+
+---
+
+## 3. Web Performance Metrics & Tools
+
+Before optimizing, identify what's actually slow. Three main tools:
+
+- **Chrome DevTools Performance Tab** — tracks First Contentful Paint (FCP) and Time to Interactive (TTI)
+- **React DevTools Profiler** — shows which components re-render too often and where slowdowns occur
+- **Datadog / Lighthouse / WebPageTest** — detailed breakdowns across different devices and network speeds
+
+Measure first, then fix.
+
+---
+
+## 4. Memoization Hooks
+
+One of the biggest performance killers in React is **unnecessary re-renders**. When a parent component re-renders, all its children re-render too — unless you prevent it.
+
+| Hook | What it does |
+|---|---|
+| `React.memo` | Wraps a component so it only re-renders if props change |
+| `useCallback` | Memoizes a function reference to prevent recreation on every render |
+| `useMemo` | Caches the result of an expensive calculation |
+
+```jsx
+// Memoized component
+const Chart = React.memo(({ data }) => <LineChart data={data} />);
+
+// Memoized function
+const handleClick = useCallback(() => doSomething(id), [id]);
+
+// Memoized calculation
+const total = useMemo(() => items.reduce((sum, i) => sum + i.price, 0), [items]);
+```
+
+Use Chrome DevTools and React Profiler to visually identify which components are causing unnecessary re-renders.
+
+---
+
+## 5. Lazy Loading
+
+Loading too many components at once forces users to wait before seeing anything. **Lazy loading** defers components until they're actually needed:
+
+```jsx
+import { lazy, Suspense } from 'react';
+
+const Analytics = lazy(() => import('./Analytics'));
+
+function Dashboard() {
+  return (
+    <Suspense fallback={<Spinner />}>
+      <Analytics />
+    </Suspense>
+  );
+}
+```
+
+Instead of loading charts and analytics on startup, load them only when the user navigates to that section. This reduces initial bundle size and makes the app feel significantly faster.
+
+---
+
+## 6. Tree Shaking, Mobile Optimization & Accessibility
+
+Additional performance improvements to layer in:
+
+- **Tree shaking** — remove unused code from your JavaScript bundle at build time, reducing its size
+- **Bundle splitting** — divide the bundle into smaller chunks for faster page loads
+- **Skeleton screens / spinners / notifications** — show loading states to keep the UI feeling responsive
+- **Mobile & accessibility optimization** — ensure the app works well on small screens and for all users
+
+---
+
+## 7. State Management for Reducing API Calls
+
+Making too many redundant network requests slows down any application. **Client-side state management** can cache server responses so the same data doesn't need to be fetched repeatedly:
+
+**Without caching:**
+```
+GET /trainings → render list
+DELETE /training/1 → server updates
+GET /trainings → fetch list again  ← redundant
+```
+
+**With state management cache:**
+```
+GET /trainings → store in cache → render from cache
+DELETE /training/1 → update cache locally → no follow-up GET needed
+```
+
+After a mutation (add, update, delete), update the local cache directly instead of re-fetching. One important caveat: cached data can go **stale** if other users are modifying the same records. Set a cache expiration policy to periodically refresh.
+
+---
+
+## 8. API Caching with Expiration (React Query)
+
+**React Query's `useQuery`** formalizes the caching + expiration pattern:
+
+```jsx
+const { data } = useQuery({
+  queryKey: ['trainings'],
+  queryFn: fetchTrainings,
+  staleTime: 60 * 1000, // cache valid for 60 seconds
+});
+```
+
+**Flow:**
+1. Query fires → check if data exists in cache and is not expired
+2. If valid → return cached data immediately (no network call)
+3. If expired → fetch from server → store in cache → return fresh data
+
+`staleTime` controls how long data is considered fresh before triggering a re-fetch. This dramatically cuts the number of API calls without sacrificing data freshness.
+
+---
+
+## 9. GraphQL for Reducing Over-Fetching
+
+REST APIs often return more data than the client needs. **GraphQL** lets the client specify exactly which fields it wants:
+
+```graphql
+# Instead of fetching the full product object...
+query {
+  product(id: "1") {
+    name
+    price
+    # skipping: stock, imageUrl, description, etc.
+  }
+}
+```
+
+Less data transferred = faster responses. The **Apollo Client** also includes built-in in-memory caching: if the same query fires again, Apollo checks the cache first before hitting the server.
+
+---
+
+## 10. Rate Limiting & Debouncing
+
+Some user interactions (like search input) trigger a new API call on every keystroke — resulting in dozens of unnecessary requests per second. **Debouncing** waits until the user stops typing before firing the request:
+
+```jsx
+import { debounce } from 'lodash';
+
+const fetchResults = debounce(async (query) => {
+  const data = await api.search(query);
+  setResults(data);
+}, 500); // wait 500ms after last keystroke
+
+<input onChange={(e) => fetchResults(e.target.value)} />
+```
+
+**Debounce** waits for a pause in events before executing. **Throttle** executes at a maximum rate (e.g., once per 500ms regardless of event frequency). Both can be applied on the client or server side.
+
+---
+
+## 11. Filters & Pagination
+
+Sending all data from server to client at once is inefficient. Filtering and pagination limit what gets sent:
+
+- **Filters** — let users narrow down results server-side before data is returned
+- **Pagination** — break large datasets into pages, loading only what's needed
+
+There are two pagination approaches, each with tradeoffs:
+
+### Offset Pagination
+
+```
+GET /products?page=2&pageSize=10
+```
+
+Server uses SQL `OFFSET` and `LIMIT` to skip and take records.
+
+**Pros:** Users can jump to any page; easy to show total page count.
+
+**Cons:** If records are added or deleted between page loads, results can shift — causing duplicates or skipped items.
+
+---
+
+### Cursor Pagination
+
+```
+GET /products?cursor=1234&limit=10
+```
+
+The cursor is a unique sequential value (ID or timestamp). The server fetches records relative to that cursor position.
+
+**Pros:** Stable — additions or deletions elsewhere don't affect the current window. More efficient for large datasets (jumps directly to the record).
+
+**Cons:** Users can't jump to a specific page number; cursor must be unique and sequential.
+
+---
+
+## How It All Connects
+
+```
+Rendering Strategy        →  how content is delivered
+  └─ Micro Frontends      →  how the app scales across teams
+
+Measure Performance       →  find the bottlenecks first
+  └─ Memoization          →  fix unnecessary re-renders
+  └─ Lazy Loading         →  fix heavy initial bundle
+  └─ Tree Shaking         →  reduce bundle size further
+
+API & Data Efficiency     →  reduce network overhead
+  └─ State Management     →  cache responses client-side
+  └─ React Query          →  add expiration to cached data
+  └─ GraphQL              →  fetch only what you need
+  └─ Debounce / Throttle  →  reduce request frequency
+  └─ Pagination           →  reduce response payload size
+```
+
+Each concept builds on the one before it. Start with the right rendering strategy, measure what's slow, then systematically reduce unnecessary work — both on the client and across the network.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#005 14 Essential Frontend System Design Concepts","date":"$D2026-04-03T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"Whether you're prepping for a system design interview or just want to build faster, more scalable apps — these are the concepts that matter."}],"\n"]}],"\n",["$","h2","h2-0",{"id":"1-web-rendering-strategies","children":"1. Web Rendering Strategies"}],"\n",["$","p","p-0",{"children":"Before anything else, decide how your application renders content. There are five main strategies:"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Strategy"}],["$","th","th-1",{"children":"How it works"}],["$","th","th-2",{"children":"Best for"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":[["$","strong","strong-0",{"children":"SSG"}]," — Static Site Generation"]}],["$","td","td-1",{"children":"Pages pre-built at build time"}],["$","td","td-2",{"children":"Fastest load; content that rarely changes"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":[["$","strong","strong-0",{"children":"ISR"}]," — Incremental Static Regeneration"]}],["$","td","td-1",{"children":"Updates static pages on demand, no full rebuild"}],["$","td","td-2",{"children":"Content that changes occasionally"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":[["$","strong","strong-0",{"children":"SSR"}]," — Server-Side Rendering"]}],["$","td","td-1",{"children":"Page generated fresh on each request"}],["$","td","td-2",{"children":"Dynamic, personalized content"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":[["$","strong","strong-0",{"children":"CSR"}]," — Client-Side Rendering"]}],["$","td","td-1",{"children":"Blank HTML shell loads first, then JS fetches and renders data"}],["$","td","td-2",{"children":"Highly interactive apps"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":[["$","strong","strong-0",{"children":"PPR"}]," — Partial Pre-Rendering"]}],["$","td","td-1",{"children":"Mix of pre-rendered static and dynamic content on the same page"}],["$","td","td-2",{"children":"High-performance pages with some dynamic regions"}]]}]]}]]}],"\n",["$","p","p-1",{"children":"Choosing the right strategy is the foundation everything else builds on."}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-1",{"id":"2-micro-frontends-module-federation","children":"2. Micro Frontends & Module Federation"}],"\n",["$","p","p-2",{"children":["As a frontend grows, deployments become riskier — larger codebases mean small changes can break more things. ",["$","strong","strong-0",{"children":"Micro frontends"}]," solve this by splitting the application into independent, separately deployable pieces."]}],"\n",["$","p","p-3",{"children":"Each micro frontend can have its own rendering strategy:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Product pages → SSG"}],"\n",["$","li","li-1",{"children":"Checkout → SSR"}],"\n",["$","li","li-2",{"children":"Chat / live features → CSR"}],"\n"]}],"\n",["$","p","p-4",{"children":["The key tool is ",["$","strong","strong-0",{"children":"Webpack 5 Module Federation"}],", which dynamically loads different micro frontend applications into the same page at runtime. Teams can work, deploy, and scale independently."]}],"\n",["$","hr","hr-1",{}],"\n",["$","h2","h2-2",{"id":"3-web-performance-metrics-tools","children":"3. Web Performance Metrics & Tools"}],"\n",["$","p","p-5",{"children":"Before optimizing, identify what's actually slow. Three main tools:"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Chrome DevTools Performance Tab"}]," — tracks First Contentful Paint (FCP) and Time to Interactive (TTI)"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"React DevTools Profiler"}]," — shows which components re-render too often and where slowdowns occur"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Datadog / Lighthouse / WebPageTest"}]," — detailed breakdowns across different devices and network speeds"]}],"\n"]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47"]}]
+6:["$","$L48",null,{"previousPost":{"title":"DumbPhobia#006 30 React Hooks","date":"Apr 4, 2026","category":"journal","categories":[],"tags":["react","frontend"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-04-dumbphobia-6-react-hooks","excerpt":"|  | Hook | Category |","image":"/assets/post-covers/dumbphobia-react.jpg","imageAlt":"DumbPhobia#006 30 React Hooks cover image","primaryTag":"react","dateIso":"2026-04-03"},"nextPost":{"title":"DumbPhobia#004 React Core Concepts","date":"Apr 2, 2026","category":"journal","categories":[],"tags":["react","frontend"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-02-dumbphobia-4-react-core-concepts","excerpt":"Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs,...","image":"/assets/post-covers/dumbphobia-react.jpg","imageAlt":"DumbPhobia#004 React Core Concepts cover image","primaryTag":"react","dateIso":"2026-04-01"},"hrefBase":"/blog"}]
+7:["$","$L49",null,{"headings":[{"text":"1. Web Rendering Strategies","id":"1-web-rendering-strategies","level":2},{"text":"2. Micro Frontends & Module Federation","id":"2-micro-frontends-module-federation","level":2},{"text":"3. Web Performance Metrics & Tools","id":"3-web-performance-metrics-tools","level":2},{"text":"4. Memoization Hooks","id":"4-memoization-hooks","level":2},{"text":"5. Lazy Loading","id":"5-lazy-loading","level":2},{"text":"6. Tree Shaking, Mobile Optimization & Accessibility","id":"6-tree-shaking-mobile-optimization-accessibility","level":2},{"text":"7. State Management for Reducing API Calls","id":"7-state-management-for-reducing-api-calls","level":2},{"text":"8. API Caching with Expiration (React Query)","id":"8-api-caching-with-expiration-react-query","level":2},{"text":"9. GraphQL for Reducing Over-Fetching","id":"9-graphql-for-reducing-over-fetching","level":2},{"text":"10. Rate Limiting & Debouncing","id":"10-rate-limiting-debouncing","level":2},{"text":"11. Filters & Pagination","id":"11-filters-pagination","level":2},{"text":"Offset Pagination","id":"offset-pagination","level":3},{"text":"Cursor Pagination","id":"cursor-pagination","level":3},{"text":"How It All Connects","id":"how-it-all-connects","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L4a",null,{"children":["$","$4b",null,{"name":"Next.MetadataOutlet","children":"$@4c"}]}]
+b:["$","p","p-6",{"children":"Measure first, then fix."}]
+c:["$","hr","hr-2",{}]
+d:["$","h2","h2-3",{"id":"4-memoization-hooks","children":"4. Memoization Hooks"}]
+e:["$","p","p-7",{"children":["One of the biggest performance killers in React is ",["$","strong","strong-0",{"children":"unnecessary re-renders"}],". When a parent component re-renders, all its children re-render too — unless you prevent it."]}]
+f:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Hook"}],["$","th","th-1",{"children":"What it does"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","$L4d","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"React.memo","position":{"start":{"line":51,"column":3,"offset":2363},"end":{"line":51,"column":15,"offset":2375}}}],"position":{"start":{"line":51,"column":3,"offset":2363},"end":{"line":51,"column":15,"offset":2375}}},"children":"React.memo"}]}],["$","td","td-1",{"children":"Wraps a component so it only re-renders if props change"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","$L4d","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useCallback","position":{"start":{"line":52,"column":3,"offset":2439},"end":{"line":52,"column":16,"offset":2452}}}],"position":{"start":{"line":52,"column":3,"offset":2439},"end":{"line":52,"column":16,"offset":2452}}},"children":"useCallback"}]}],["$","td","td-1",{"children":"Memoizes a function reference to prevent recreation on every render"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","$L4d","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useMemo","position":{"start":{"line":53,"column":3,"offset":2528},"end":{"line":53,"column":12,"offset":2537}}}],"position":{"start":{"line":53,"column":3,"offset":2528},"end":{"line":53,"column":12,"offset":2537}}},"children":"useMemo"}]}],["$","td","td-1",{"children":"Caches the result of an expensive calculation"}]]}]]}]]}]
+10:["$","$L4d","pre-0,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"// Memoized component\r\nconst Chart = React.memo(({ data }) => <LineChart data={data} />);\r\n\r\n// Memoized function\r\nconst handleClick = useCallback(() => doSomething(id), [id]);\r\n\r\n// Memoized calculation\r\nconst total = useMemo(() => items.reduce((sum, i) => sum + i.price, 0), [items]);\n"}],"position":{"start":{"line":55,"column":1,"offset":2591},"end":{"line":64,"column":4,"offset":2890}}},"children":"// Memoized component\r\nconst Chart = React.memo(({ data }) => <LineChart data={data} />);\r\n\r\n// Memoized function\r\nconst handleClick = useCallback(() => doSomething(id), [id]);\r\n\r\n// Memoized calculation\r\nconst total = useMemo(() => items.reduce((sum, i) => sum + i.price, 0), [items]);\n"}]
+11:["$","p","p-8",{"children":"Use Chrome DevTools and React Profiler to visually identify which components are causing unnecessary re-renders."}]
+12:["$","hr","hr-3",{}]
+13:["$","h2","h2-4",{"id":"5-lazy-loading","children":"5. Lazy Loading"}]
+14:["$","p","p-9",{"children":["Loading too many components at once forces users to wait before seeing anything. ",["$","strong","strong-0",{"children":"Lazy loading"}]," defers components until they're actually needed:"]}]
+15:["$","$L4d","pre-1,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"import { lazy, Suspense } from 'react';\r\n\r\nconst Analytics = lazy(() => import('./Analytics'));\r\n\r\nfunction Dashboard() {\r\n  return (\r\n    <Suspense fallback={<Spinner />}>\r\n      <Analytics />\r\n    </Suspense>\r\n  );\r\n}\n"}],"position":{"start":{"line":74,"column":1,"offset":3189},"end":{"line":86,"column":4,"offset":3421}}},"children":"import { lazy, Suspense } from 'react';\r\n\r\nconst Analytics = lazy(() => import('./Analytics'));\r\n\r\nfunction Dashboard() {\r\n  return (\r\n    <Suspense fallback={<Spinner />}>\r\n      <Analytics />\r\n    </Suspense>\r\n  );\r\n}\n"}]
+16:["$","p","p-10",{"children":"Instead of loading charts and analytics on startup, load them only when the user navigates to that section. This reduces initial bundle size and makes the app feel significantly faster."}]
+17:["$","hr","hr-4",{}]
+18:["$","h2","h2-5",{"id":"6-tree-shaking-mobile-optimization-accessibility","children":"6. Tree Shaking, Mobile Optimization & Accessibility"}]
+19:["$","p","p-11",{"children":"Additional performance improvements to layer in:"}]
+1a:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Tree shaking"}]," — remove unused code from your JavaScript bundle at build time, reducing its size"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Bundle splitting"}]," — divide the bundle into smaller chunks for faster page loads"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Skeleton screens / spinners / notifications"}]," — show loading states to keep the UI feeling responsive"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Mobile & accessibility optimization"}]," — ensure the app works well on small screens and for all users"]}],"\n"]}]
+1b:["$","hr","hr-5",{}]
+1c:["$","h2","h2-6",{"id":"7-state-management-for-reducing-api-calls","children":"7. State Management for Reducing API Calls"}]
+1d:["$","p","p-12",{"children":["Making too many redundant network requests slows down any application. ",["$","strong","strong-0",{"children":"Client-side state management"}]," can cache server responses so the same data doesn't need to be fetched repeatedly:"]}]
+1e:["$","p","p-13",{"children":["$","strong","strong-0",{"children":"Without caching:"}]}]
+1f:["$","$L4d","pre-2,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /trainings → render list\r\nDELETE /training/1 → server updates\r\nGET /trainings → fetch list again  ← redundant\n"}],"position":{"start":{"line":108,"column":1,"offset":4403},"end":{"line":112,"column":4,"offset":4526}}},"children":"GET /trainings → render list\r\nDELETE /training/1 → server updates\r\nGET /trainings → fetch list again  ← redundant\n"}]
+20:["$","p","p-14",{"children":["$","strong","strong-0",{"children":"With state management cache:"}]}]
+21:["$","$L4d","pre-3,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /trainings → store in cache → render from cache\r\nDELETE /training/1 → update cache locally → no follow-up GET needed\n"}],"position":{"start":{"line":115,"column":1,"offset":4564},"end":{"line":118,"column":4,"offset":4694}}},"children":"GET /trainings → store in cache → render from cache\r\nDELETE /training/1 → update cache locally → no follow-up GET needed\n"}]
+22:["$","p","p-15",{"children":["After a mutation (add, update, delete), update the local cache directly instead of re-fetching. One important caveat: cached data can go ",["$","strong","strong-0",{"children":"stale"}]," if other users are modifying the same records. Set a cache expiration policy to periodically refresh."]}]
+23:["$","hr","hr-6",{}]
+24:["$","h2","h2-7",{"id":"8-api-caching-with-expiration-react-query","children":"8. API Caching with Expiration (React Query)"}]
+25:["$","p","p-16",{"children":[["$","strong","strong-0",{"children":["React Query's ",["$","$L4d","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useQuery","position":{"start":{"line":126,"column":17,"offset":5024},"end":{"line":126,"column":27,"offset":5034}}}],"position":{"start":{"line":126,"column":17,"offset":5024},"end":{"line":126,"column":27,"offset":5034}}},"children":"useQuery"}]]}]," formalizes the caching + expiration pattern:"]}]
+26:["$","$L4d","pre-4,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"const { data } = useQuery({\r\n  queryKey: ['trainings'],\r\n  queryFn: fetchTrainings,\r\n  staleTime: 60 * 1000, // cache valid for 60 seconds\r\n});\n"}],"position":{"start":{"line":128,"column":1,"offset":5085},"end":{"line":134,"column":4,"offset":5241}}},"children":"const { data } = useQuery({\r\n  queryKey: ['trainings'],\r\n  queryFn: fetchTrainings,\r\n  staleTime: 60 * 1000, // cache valid for 60 seconds\r\n});\n"}]
+27:["$","p","p-17",{"children":["$","strong","strong-0",{"children":"Flow:"}]}]
+28:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":"Query fires → check if data exists in cache and is not expired"}],"\n",["$","li","li-1",{"children":"If valid → return cached data immediately (no network call)"}],"\n",["$","li","li-2",{"children":"If expired → fetch from server → store in cache → return fresh data"}],"\n"]}]
+29:["$","p","p-18",{"children":[["$","$L4d","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"staleTime","position":{"start":{"line":141,"column":1,"offset":5461},"end":{"line":141,"column":12,"offset":5472}}}],"position":{"start":{"line":141,"column":1,"offset":5461},"end":{"line":141,"column":12,"offset":5472}}},"children":"staleTime"}]," controls how long data is considered fresh before triggering a re-fetch. This dramatically cuts the number of API calls without sacrificing data freshness."]}]
+2a:["$","hr","hr-7",{}]
+2b:["$","h2","h2-8",{"id":"9-graphql-for-reducing-over-fetching","children":"9. GraphQL for Reducing Over-Fetching"}]
+2c:["$","p","p-19",{"children":["REST APIs often return more data than the client needs. ",["$","strong","strong-0",{"children":"GraphQL"}]," lets the client specify exactly which fields it wants:"]}]
+2d:["$","$L4d","pre-5,code-0",{"className":"language-graphql","node":{"type":"element","tagName":"code","properties":{"className":["language-graphql"]},"children":[{"type":"text","value":"# Instead of fetching the full product object...\r\nquery {\r\n  product(id: \"1\") {\r\n    name\r\n    price\r\n    # skipping: stock, imageUrl, description, etc.\r\n  }\r\n}\n"}],"position":{"start":{"line":149,"column":1,"offset":5809},"end":{"line":158,"column":4,"offset":5986}}},"children":"# Instead of fetching the full product object...\r\nquery {\r\n  product(id: \"1\") {\r\n    name\r\n    price\r\n    # skipping: stock, imageUrl, description, etc.\r\n  }\r\n}\n"}]
+2e:["$","p","p-20",{"children":["Less data transferred = faster responses. The ",["$","strong","strong-0",{"children":"Apollo Client"}]," also includes built-in in-memory caching: if the same query fires again, Apollo checks the cache first before hitting the server."]}]
+2f:["$","hr","hr-8",{}]
+30:["$","h2","h2-9",{"id":"10-rate-limiting-debouncing","children":"10. Rate Limiting & Debouncing"}]
+31:["$","p","p-21",{"children":["Some user interactions (like search input) trigger a new API call on every keystroke — resulting in dozens of unnecessary requests per second. ",["$","strong","strong-0",{"children":"Debouncing"}]," waits until the user stops typing before firing the request:"]}]
+32:["$","$L4d","pre-6,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"import { debounce } from 'lodash';\r\n\r\nconst fetchResults = debounce(async (query) => {\r\n  const data = await api.search(query);\r\n  setResults(data);\r\n}, 500); // wait 500ms after last keystroke\r\n\r\n<input onChange={(e) => fetchResults(e.target.value)} />\n"}],"position":{"start":{"line":168,"column":1,"offset":6453},"end":{"line":177,"column":4,"offset":6719}}},"children":"import { debounce } from 'lodash';\r\n\r\nconst fetchResults = debounce(async (query) => {\r\n  const data = await api.search(query);\r\n  setResults(data);\r\n}, 500); // wait 500ms after last keystroke\r\n\r\n<input onChange={(e) => fetchResults(e.target.value)} />\n"}]
+33:["$","p","p-22",{"children":[["$","strong","strong-0",{"children":"Debounce"}]," waits for a pause in events before executing. ",["$","strong","strong-1",{"children":"Throttle"}]," executes at a maximum rate (e.g., once per 500ms regardless of event frequency). Both can be applied on the client or server side."]}]
+34:["$","hr","hr-9",{}]
+35:["$","h2","h2-10",{"id":"11-filters-pagination","children":"11. Filters & Pagination"}]
+36:["$","p","p-23",{"children":"Sending all data from server to client at once is inefficient. Filtering and pagination limit what gets sent:"}]
+37:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Filters"}]," — let users narrow down results server-side before data is returned"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Pagination"}]," — break large datasets into pages, loading only what's needed"]}],"\n"]}]
+38:["$","p","p-24",{"children":"There are two pagination approaches, each with tradeoffs:"}]
+39:["$","h3","h3-0",{"id":"offset-pagination","children":"Offset Pagination"}]
+3a:["$","$L4d","pre-7,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /products?page=2&pageSize=10\n"}],"position":{"start":{"line":194,"column":1,"offset":7331},"end":{"line":196,"column":4,"offset":7373}}},"children":"GET /products?page=2&pageSize=10\n"}]
+3b:["$","p","p-25",{"children":["Server uses SQL ",["$","$L4d","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"OFFSET","position":{"start":{"line":198,"column":17,"offset":7393},"end":{"line":198,"column":25,"offset":7401}}}],"position":{"start":{"line":198,"column":17,"offset":7393},"end":{"line":198,"column":25,"offset":7401}}},"children":"OFFSET"}]," and ",["$","$L4d","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"LIMIT","position":{"start":{"line":198,"column":30,"offset":7406},"end":{"line":198,"column":37,"offset":7413}}}],"position":{"start":{"line":198,"column":30,"offset":7406},"end":{"line":198,"column":37,"offset":7413}}},"children":"LIMIT"}]," to skip and take records."]}]
+3c:["$","p","p-26",{"children":[["$","strong","strong-0",{"children":"Pros:"}]," Users can jump to any page; easy to show total page count."]}]
+3d:["$","p","p-27",{"children":[["$","strong","strong-0",{"children":"Cons:"}]," If records are added or deleted between page loads, results can shift — causing duplicates or skipped items."]}]
+3e:["$","hr","hr-10",{}]
+3f:["$","h3","h3-1",{"id":"cursor-pagination","children":"Cursor Pagination"}]
+40:["$","$L4d","pre-8,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /products?cursor=1234&limit=10\n"}],"position":{"start":{"line":208,"column":1,"offset":7669},"end":{"line":210,"column":4,"offset":7713}}},"children":"GET /products?cursor=1234&limit=10\n"}]
+41:["$","p","p-28",{"children":"The cursor is a unique sequential value (ID or timestamp). The server fetches records relative to that cursor position."}]
+42:["$","p","p-29",{"children":[["$","strong","strong-0",{"children":"Pros:"}]," Stable — additions or deletions elsewhere don't affect the current window. More efficient for large datasets (jumps directly to the record)."]}]
+43:["$","p","p-30",{"children":[["$","strong","strong-0",{"children":"Cons:"}]," Users can't jump to a specific page number; cursor must be unique and sequential."]}]
+44:["$","hr","hr-11",{}]
+45:["$","h2","h2-11",{"id":"how-it-all-connects","children":"How It All Connects"}]
+46:["$","$L4d","pre-9,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Rendering Strategy        →  how content is delivered\r\n  └─ Micro Frontends      →  how the app scales across teams\r\n\r\nMeasure Performance       →  find the bottlenecks first\r\n  └─ Memoization          →  fix unnecessary re-renders\r\n  └─ Lazy Loading         →  fix heavy initial bundle\r\n  └─ Tree Shaking         →  reduce bundle size further\r\n\r\nAPI & Data Efficiency     →  reduce network overhead\r\n  └─ State Management     →  cache responses client-side\r\n  └─ React Query          →  add expiration to cached data\r\n  └─ GraphQL              →  fetch only what you need\r\n  └─ Debounce / Throttle  →  reduce request frequency\r\n  └─ Pagination           →  reduce response payload size\n"}],"position":{"start":{"line":222,"column":1,"offset":8122},"end":{"line":237,"column":4,"offset":8818}}},"children":"Rendering Strategy        →  how content is delivered\r\n  └─ Micro Frontends      →  how the app scales across teams\r\n\r\nMeasure Performance       →  find the bottlenecks first\r\n  └─ Memoization          →  fix unnecessary re-renders\r\n  └─ Lazy Loading         →  fix heavy initial bundle\r\n  └─ Tree Shaking         →  reduce bundle size further\r\n\r\nAPI & Data Efficiency     →  reduce network overhead\r\n  └─ State Management     →  cache responses client-side\r\n  └─ React Query          →  add expiration to cached data\r\n  └─ GraphQL              →  fetch only what you need\r\n  └─ Debounce / Throttle  →  reduce request frequency\r\n  └─ Pagination           →  reduce response payload size\n"}]
+47:["$","p","p-31",{"children":"Each concept builds on the one before it. Start with the right rendering strategy, measure what's slow, then systematically reduce unnecessary work — both on the client and across the network."}]
+4c:null

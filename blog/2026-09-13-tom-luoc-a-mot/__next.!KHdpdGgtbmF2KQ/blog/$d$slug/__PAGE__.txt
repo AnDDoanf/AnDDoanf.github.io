@@ -1,0 +1,228 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3f:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+40:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+41:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+42:"$Sreact.suspense"
+4:T42a7,
+Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là *Amos* - עָמוֹס, nghĩa là "Người Gánh Vác" hay "Gánh Nặng") là cuốn sách thứ ba mươi trong Kinh Thánh, đứng thứ ba trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / *Trei Asar*) của Cựu Ước. Tác giả là Tiên tri A-mốt, một người chăn chiên và chăm sóc cây vả rừng xuất thân từ làng Tê-cô-a thuộc Vương quốc phía Nam (Giu-đa).
+
+Vào khoảng những năm 760–750 TCN (hai năm trước trận đại động đất lịch sử được nhắc đến trong Xa-cha-ri 14:5), Đức Chúa Trời đã sai người chăn chiên bình dị này vượt qua biên giới tiến vào kinh đô phồn hoa Bê-tên của Vương quốc phía Bắc (Y-sơ-ra-ên) dưới thời vua Giê-rô-bô-am II. Đây là thời kỳ hoàng kim về mặt quân sự, chính trị và kinh tế của Y-sơ-ra-ên; tuy nhiên, ẩn sau lớp vỏ thịnh vượng rực rỡ và các nghi lễ tôn giáo xa hoa là một **xã hội mục ruỗng đạo đức tột cùng, nơi giới thượng lưu giàu có bóc lột, chà đạp người nghèo khổ không thương tiếc**.
+
+A-mốt bước vào với tư cách là tiếng nói của Công Lý Thánh Khiết, vạch trần ảo tưởng tôn giáo và tuyên bố rằng đặc quyền giao ước không phải là bùa hộ mệnh miễn trừ sự phán xét.
+
+Mạch chính xuyên suốt toàn bộ sách là: **Sự công chính xã hội và Công lý thánh khiết của Đức Chúa Trời (*Mishpat* & *Tzedakah*); đặc quyền được Chúa chọn làm tăng trách nhiệm đạo đức chứ không miễn trừ phán xét; Chúa gớm ghiếc sự thờ phượng hình thức xa hoa khi đi kèm với sự vô cảm trước người nghèo; và đỉnh cao là lời hứa phục hồi "Lều Đa-vít sụp đổ" nơi muôn dân cùng dự phần vào vương quốc của Đấng Mê-si-a.**
+
+Bài viết dưới đây tóm lược toàn diện 9 chương sách A-mốt, phân tích cấu trúc vòng xoáy các bản cáo trạng, 5 khải tượng phán xét, sự ứng nghiệm tại Công đồng Giê-ru-sa-lem (Công Vụ 15) và đúc kết những bài học thực tiễn cho Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo **Kinh Thánh Bản Dịch Mới (NVB)**.
+
+---
+
+## 1. Người Chăn Chiên Tê-cô-a và Tiếng Sư Tử Gầm Từ Si-ôn (Chương 1:1–2)
+
+A-mốt không xuất thân từ trường đào tạo tiên tri chuyên nghiệp và cũng không phải là con cháu của một gia đình thầy tế lễ quyền quý:
+
+> 'Tôi không phải là nhà tiên tri, cũng không phải là con của nhà tiên tri; nhưng tôi là một người chăn súc vật và là người chăm sóc cây vả rừng. Nhưng CHÚA đã bắt lấy tôi khi tôi đang đi sau bầy súc vật, và CHÚA phán cùng tôi: “Hãy đi nói tiên tri cho dân Y-sơ-ra-ên Ta!”' — A-mốt 7:14–15[^4]
+
+Chính nguồn gốc bình dị ngoài hệ thống tôn giáo chính thống đã giúp A-mốt có cái nhìn sắc bén, can đảm vạch trần những điều mà giới tăng lữ hoàng gia muốn che giấu. Sách mở đầu bằng một âm vang rùng rợn làm rung chuyển toàn xứ:
+
+> 'CHÚA gầm vang từ Si-ôn, và từ Giê-ru-sa-lem Ngài phát ra tiếng Ngài!  
+> Các đồng cỏ của những người chăn chiên sẽ than khóc, và đỉnh núi Cạt-mên sẽ bị khô héo!' — A-mốt 1:2[^4]
+
+
+
+---
+
+## 2. Chiến Lược Vòng Xoáy: Phán Xét Bảy Dân Tộc và Cú Đấm Quyết Định trên Y-sơ-ra-ên (Chương 1–2)
+
+A-mốt sử dụng một nghệ thuật hùng biện tài tình: ông công bố bản án trên **bảy dân tộc xung quanh** bằng một điệp khúc pháp lý thần học: *"Vì ba tội ác của... thậm chí vì bốn tội ác, Ta sẽ không hủy bỏ hình phạt!"* (công thức $3+1=4$ ngụ ý tội ác đã tích lũy đầy tràn vượt quá giới hạn khoan dung của Chúa):
+
+1. **Đa-mách (A-ram)**: Tội tàn bạo chiến tranh — dùng bàn cào sắt cào nát xứ Ga-la-át (1:3).
+2. **Ga-xa (Phi-li-tin)**: Tội buôn người — bắt cả đoàn dân lưu đày bán làm nô lệ cho Ê-đôm (1:6).
+3. **Ty-rơ**: Tội bội ước — phá vỡ giao ước anh em, giao nộp dân lưu đày cho Ê-đôm (1:9).
+4. **Ê-đôm**: Tội bất nhân thù hằn — dùng gươm đuổi giết chính anh em ruột thịt mình (Gia-cốp/Ê-sau), dập tắt mọi lòng trắc ẩn (1:11).
+5. **Am-môn**: Tội diệt chủng dã man — mổ bụng đàn bà có thai ở Ga-la-át để mở rộng ranh giới (1:13).
+6. **Mô-áp**: Tội xúc phạm nhân phẩm — thiêu xương vua Ê-đôm thành vôi (2:1).
+7. **Giu-đa**: Tội khinh thường Luật Pháp — lìa bỏ Lời Chúa để chạy theo các thần tượng dối trá (2:4).
+
+### Cú đấm thức tỉnh vào tâm điểm Y-sơ-ra-ên (2:6–16)
+Thính giả Y-sơ-ra-ên tại Bê-tên vỗ tay tán thưởng khi nghe Chúa kết án các kẻ thù truyền kiếp. Nhưng đúng lúc đó, chiếc bẫy ngôn từ khép lại: **Y-sơ-ra-ên chính là mục tiêu phán xét thứ tám và nặng nề nhất!**
+
+Tội lỗi của Y-sơ-ra-ên không chỉ là sự tàn bạo bên ngoài, mà là **sự suy đồi đạo đức và bất công xã hội ghê tởm ngay giữa lòng dân tộc mang danh Chúa**:
+
+> 'Vì ba tội ác của Y-sơ-ra-ên, thậm chí vì bốn tội ác, Ta sẽ không hủy bỏ hình phạt!  
+> **Vì chúng bán người công chính để lấy bạc, và bán kẻ nghèo khó chỉ vì một đôi dép!**  
+> **Chúng chà đạp đầu kẻ nghèo khổ xuống bụi đất, và đẩy người khốn cùng ra khỏi con đường công lý!**' — A-mốt 2:6–7[^4]
+
+Họ phạm tội tà dâm tôn giáo (cha và con cùng đến với một người tớ gái), lấy áo tơi cầm cố của người nghèo làm nệm nằm bên cạnh các bàn thờ ngẫu tượng, và dùng tiền phạt bất công để mua rượu say sưa trong đền thờ các tà thần (2:8).
+
+---
+
+## 3. "Đặc Quyền Đi Kèm Trách Nhiệm" và Tội Ác Giới Thượng Lưu (Chương 3–4)
+
+Dân Y-sơ-ra-ên tự mãn rằng họ là tuyển dân duy nhất của Chúa nên sẽ không bao giờ bị phán xét. Tiên tri đập tan ảo tưởng ấy bằng một nguyên lý thần học cốt lõi:
+
+> **'Trong tất cả các gia tộc trên đất, Ta chỉ biết một mình các con;  
+> VÌ VẬY, TA SẼ TRỪNG PHẠT CÁC CON VỀ MỌI SỰ GIAN ÁC CỦA CÁC CON!'** — A-mốt 3:2[^4]
+
+Được Chúa chọn lựa không phải là đặc quyền để sống buông tuồng, mà là **trách nhiệm làm chứng nhân thánh khiết cho muôn dân**. Tội lỗi của kẻ hiểu biết Lẽ Thật nặng nề hơn gấp bội tội lỗi của kẻ vô tri.
+
+
+
+### Bản cáo trạng những "con bò cái Ba-san" (Chương 4)
+A-mốt dùng hình ảnh châm biếm sâu cay gọi những phụ nữ quý tộc giàu sang tại Sa-ma-ri là *"những con bò cái Ba-san"* — chỉ biết vỗ béo bản thân, xúi giục chồng bóc lột kẻ bần cùng để chu cấp cho những bữa tiệc xa hoa trụy lạc. Họ sẽ bị quân thù dùng móc câu móc vào mũi kéo đi lưu đày!
+
+### Năm lần cảnh báo bị phớt lờ (4:6–12)
+Chúa đã gửi đến năm đòn sửa phạt: đói kém, hạn hán mất mùa, sâu bọ cắn phá, dịch bệnh chiến tranh và hỏa hoạn như thành Sô-đôm; nhưng điệp khúc đau buồn lặp lại năm lần: *"Các con vẫn không trở về cùng Ta, CHÚA phán!"*. Do đó, lời cảnh báo tối hậu vang lên:
+
+> **'HỠI Y-SƠ-RA-ÊN, HÃY CHUẨN BỊ ĐỐI DIỆN VỚI ĐỨC CHÚA TRỜI NGƯƠI!'** — A-mốt 4:12[^4]
+
+---
+
+## 4. "Hãy Để Công Lý Chảy Như Sông" và Sự Ghê Tởm Lễ Hội Giả Hình (Chương 5–6)
+
+Chương 5 mở đầu bằng một bài điếu văn than khóc cho sự sụp đổ của "Thiếu nữ Y-sơ-ra-ên". Giữa khúc ai ca, Chúa vẫn đưa ra con đường sống duy nhất: *"Hãy tìm kiếm Ta thì các con sẽ được sống!"* (5:4, 6, 14).
+
+### Định nghĩa chấn động về Sự Thờ Phượng Thật
+Đức Chúa Trời tuyên bố dứt khoát rằng Ngài ghê tởm thứ tôn giáo ồn ào nhưng thiếu vắng tình yêu thương và sự công chính:
+
+> **'Ta ghét, Ta khinh bỉ các ngày lễ hội của các con! Ta không ngửi thấy mùi hương thơm tho trong các đại hội thánh của các con!  
+> Dù các con dâng lên Ta những của lễ thiêu và lễ vật chay, Ta cũng không thèm chấp nhận...  
+> Hãy cất khỏi Ta tiếng ồn ào của những bài ca các con! Ta không muốn nghe tiếng đàn cầm của các con nữa!  
+> NHƯNG HÃY ĐỂ CÔNG LÝ (*Mishpat*) CHẢY TRÀN NHƯ NƯỚC,  
+> VÀ SỰ CÔNG CHÍNH (*Tzedakah*) TUÔN CHẢY NHƯ DÒNG SUỐI KHÔNG BAO GIỜ CẠN!'** — A-mốt 5:21–24[^4]
+
+
+
+### Bản án cho sự an nhàn vô cảm (Chương 6)
+Khốn thay cho những kẻ sống xa hoa trên đỉnh Sa-ma-ri: nằm trên giường ngà voi, ăn thịt cừu non béo ngậy, tự sáng chế nhạc cụ, uống rượu bằng những bát lớn và xức dầu thơm hảo hạng — nhưng **"chẳng hề đau xót trước sự sụp đổ của nhà Giô-sép!"** (6:4–6). Họ sống vô cảm trước nỗi đau của đồng bào, vì vậy họ sẽ là những người đầu tiên bị dẫn giải đi đày!
+
+---
+
+## 5. Năm Khải Tượng Phán Xét và Cuộc Xung Đột Tại Bê-tên (Chương 7:1 – 9:10)
+
+Từ chương 7, A-mốt nhìn thấy năm khải tượng tiên tri liên tiếp về sự hủy diệt:
+
+
+
+### Cuộc đụng độ lịch sử giữa A-mốt và Thầy tế lễ A-ma-xia (7:10–17)
+Khi nghe A-mốt tiên tri rằng vua Giê-rô-bô-am sẽ chết bởi gươm và Y-sơ-ra-ên sẽ bị lưu đày, **A-ma-xia — thầy tế lễ tối cao phục vụ hoàng gia tại Bê-tên** — đã gửi thư mật tố cáo A-mốt phản quốc lên vua, rồi đích thân đến xua đuổi A-mốt:
+
+> 'A-ma-xia bảo A-mốt: “Hỡi kẻ thấy khải tượng, hãy cút đi! Hãy trốn về đất Giu-đa mà ăn bánh và nói tiên tri tại đó! Nhưng đừng bao giờ nói tiên tri tại Bê-tên nữa, vì đây là đền thánh của vua và là đền thờ của hoàng gia!”' — A-mốt 7:12–13[^4]
+
+A-ma-xia coi Đền Thờ là tài sản của vương triều và tôn giáo chỉ là công cụ phục vụ chính trị. A-mốt hiên ngang đáp trả rằng ông nói tiên tri không phải vì tiền hay nghề nghiệp, mà vì mệnh lệnh tối cao của CHÚA Vạn Quân.
+
+### Nạn Đói Lời Chúa (Chương 8)
+Khải tượng về giỏ quả mùa hè (*Qayits*) báo hiệu ngày tàn (*Qets*) của Y-sơ-ra-ên. Khi dân chúng nôn nóng chờ ngày Sa-bát qua mau để tiếp tục lừa dối cân đo, bán lúa mì cặn cho người nghèo, Chúa tuyên bố hình phạt kinh khiếp nhất:
+
+> **'Kìa, những ngày đang đến, Chúa là CHÚA phán, Ta sẽ giáng một cơn đói kém trên xứ;  
+> Không phải đói bánh, cũng không phải khát nước,  
+> NHƯNG LÀ ĐÓI KHÁT ĐƯỢC NGHE LỜI CỦA CHÚA!'** — A-mốt 8:11[^4]
+
+Con người sẽ lang thang từ biển này sang biển khác, chạy từ bắc sang đông để tìm kiếm Lời Chúa nhưng sẽ không thể tìm thấy!
+
+---
+
+## 6. Lời Hứa Phục Hồi: "Lều Đa-vít Sụp Đổ Được Dựng Lại" (Chương 9:11–15)
+
+Sách A-mốt khép lại bằng một bản hòa ca hy vọng rực rỡ vượt qua bóng tối của sự phán xét:
+
+> **'Trong ngày đó, Ta sẽ dựng lại Lều Của Đa-vít đã bị sụp đổ!  
+> Ta sẽ hàn gắn các chỗ rạn nứt của nó, xây dựng lại những nơi đổ nát của nó, và tái thiết nó như những ngày xưa;  
+> Để chúng chiếm lấy phần còn lại của Ê-đôm và tất cả các dân tộc được gọi bằng Danh Ta! — CHÚA, Đấng làm trọn mọi điều này, phán vậy!'** — A-mốt 9:11–12[^4]
+
+
+
+Mùa màng dư dật đến mức công việc gặt hái và gieo trồng nối tiếp nhau không dứt (9:13). Chúa hứa đem dân Ngài trở về xây lại các thành hoang tàn, trồng lại họ vững chãi trên đất hứa và không bao giờ bị nhổ đi nữa (9:14–15).
+
+---
+
+## 7. Sách A-mốt trong bức tranh cứu chuộc và sự ứng nghiệm Tân Ước
+
+1. **Công Đồng Giê-ru-sa-lem và Cánh Cửa Cứu Rỗi Cho Dân Ngoại (Công Vụ 15)**:
+   - Khi Hội Thánh đầu tiên tranh luận về việc người ngoại bang tin Chúa Giê-xu có phải chịu cắt bì theo luật Do Thái không, **sứ đồ Gia-cơ đã đứng lên trích dẫn nguyên văn A-mốt 9:11–12**:
+   > 'Sau những việc ấy, Ta sẽ trở lại và dựng lại Lều Đa-vít đã sụp đổ... để những người còn lại của nhân loại cùng tất cả các dân tộc được gọi bằng Danh Ta đều tìm kiếm Chúa!' — Công Vụ 15:16–17[^4]
+   - "Lều Đa-vít sụp đổ" được làm trọn nơi **sự phục sinh và thăng thiên của Đức Chúa Jêsus Christ** — Vua Đời Đời thuộc dòng Đa-vít, Đấng mở toang cửa Vương Quốc Thiên Đàng cho muôn dân muôn nước.
+
+2. **Chúa Giê-xu — Đấng Bênh Vực Kẻ Nghèo Khó và Thiết Lập Công Lý Thật**:
+   - Khi Chúa Giê-xu khởi đầu chức vụ tại Na-xa-rét, Ngài tuyên bố: *"Thần của Chúa ngự trên Ta, vì Ngài đã xức dầu cho Ta để truyền giảng Tin Lành cho kẻ nghèo... giải phóng kẻ bị áp bức"* (Lu-ca 4:18–19).
+   - Ngài đanh thép quở trách những người Pha-ri-si hình thức (Ma-thi-ơ 23:23) y như A-mốt năm xưa: nộp một phần mười tỉ mỉ mà bỏ quên những điều trọng yếu trong Luật Pháp là **công lý, lòng thương xót và đức tin**.
+
+3. **Chúa Giê-xu — Bánh Hằng Sống Chấm Dứt Nạn Đói Thuộc Linh**:
+   - Nạn đói Lời Chúa trong A-mốt 8:11 được thỏa đáp trọn vẹn nơi Đấng Christ: *"Ta là Bánh Hằng Sống; ai đến cùng Ta sẽ không hề đói, và ai tin Ta sẽ không hề khát bao giờ!"* (Giăng 6:35).
+
+---
+
+## 8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay
+
+- **Sự Thờ Phượng thật phải tuôn tràn thành Đời Sống Công Chính Xã Hội**: Chúa không chấp nhận những lời ca tụng du dương hay những buổi lễ hoành tráng nếu đời sống hằng ngày của chúng ta vô cảm trước người nghèo khổ, dung dưỡng sự bất công hay gian lận trong công việc kinh doanh. Thờ phượng đẹp lòng Chúa phải đi đôi với việc bênh vực kẻ yếu thế và thực thi công lý.
+- **Ý thức trách nhiệm trước Đặc Ân Thuộc Linh**: Được biết Chúa và nghe Lời Ngài là một ân huệ vô giá, nhưng *"ai được ban cho nhiều thì sẽ bị đòi lại nhiều"* (Lu-ca 12:48). Hãy sống xứng đáng với ơn kêu gọi, đừng lấy danh nghĩa Cơ Đốc nhân làm bình phong cho lối sống buông tuồng.
+- **Can đảm làm chứng nhân cho Lẽ Thật như A-mốt**: Giống như người chăn chiên bình dị bước vào đền thánh của vua để công bố Lời Chúa, Cơ Đốc nhân được kêu gọi giữ vững lập trường Chân Lý, không thỏa hiệp trước áp lực đám đông hay những cấu trúc quyền lực trần thế.
+- **Trân quý Lời Chúa mỗi ngày**: Hãy khao khát học hỏi và sống theo Lời Chúa trong hiện tại, đừng để tâm linh rơi vào tình trạng đói khát Lẽ Thật giữa một thế giới đầy dẫy những triết lý hư không và dối trá.
+
+---
+
+[^1]: Shalom M. Paul (1991). *Amos: A Commentary on the Book of Amos* (Hermeneia: A Critical and Historical Commentary on the Bible). Fortress Press.
+[^2]: J. Alec Motyer (1987). *The Message of Amos: The Day of the Lion* (The Bible Speaks Today - BST). InterVarsity Press.
+[^3]: David Allan Hubbard (1989). *Joel and Amos: An Introduction and Commentary* (Tyndale Old Testament Commentaries - TOTC). InterVarsity Press.
+[^4]: Mọi trích dẫn Kinh Thánh trong bài viết được trích từ **Kinh Thánh Bản Dịch Mới (NVB)**, Vietnamese Bible, Inc.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tóm lược Kinh Thánh sách thứ 30: A-mốt","date":"$D2026-09-13T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là ",["$","em","em-0",{"children":"Amos"}]," - עָמוֹס, nghĩa là \"Người Gánh Vác\" hay \"Gánh Nặng\") là cuốn sách thứ ba mươi trong Kinh Thánh, đứng thứ ba trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / ",["$","em","em-1",{"children":"Trei Asar"}],") của Cựu Ước. Tác giả là Tiên tri A-mốt, một người chăn chiên và chăm sóc cây vả rừng xuất thân từ làng Tê-cô-a thuộc Vương quốc phía Nam (Giu-đa)."]}],"\n",["$","p","p-1",{"children":["Vào khoảng những năm 760–750 TCN (hai năm trước trận đại động đất lịch sử được nhắc đến trong Xa-cha-ri 14:5), Đức Chúa Trời đã sai người chăn chiên bình dị này vượt qua biên giới tiến vào kinh đô phồn hoa Bê-tên của Vương quốc phía Bắc (Y-sơ-ra-ên) dưới thời vua Giê-rô-bô-am II. Đây là thời kỳ hoàng kim về mặt quân sự, chính trị và kinh tế của Y-sơ-ra-ên; tuy nhiên, ẩn sau lớp vỏ thịnh vượng rực rỡ và các nghi lễ tôn giáo xa hoa là một ",["$","strong","strong-0",{"children":"xã hội mục ruỗng đạo đức tột cùng, nơi giới thượng lưu giàu có bóc lột, chà đạp người nghèo khổ không thương tiếc"}],"."]}],"\n",["$","p","p-2",{"children":"A-mốt bước vào với tư cách là tiếng nói của Công Lý Thánh Khiết, vạch trần ảo tưởng tôn giáo và tuyên bố rằng đặc quyền giao ước không phải là bùa hộ mệnh miễn trừ sự phán xét."}],"\n",["$","p","p-3",{"children":["Mạch chính xuyên suốt toàn bộ sách là: ",["$","strong","strong-0",{"children":["Sự công chính xã hội và Công lý thánh khiết của Đức Chúa Trời (",["$","em","em-0",{"children":"Mishpat"}]," & ",["$","em","em-1",{"children":"Tzedakah"}],"); đặc quyền được Chúa chọn làm tăng trách nhiệm đạo đức chứ không miễn trừ phán xét; Chúa gớm ghiếc sự thờ phượng hình thức xa hoa khi đi kèm với sự vô cảm trước người nghèo; và đỉnh cao là lời hứa phục hồi \"Lều Đa-vít sụp đổ\" nơi muôn dân cùng dự phần vào vương quốc của Đấng Mê-si-a."]}]]}],"\n",["$","p","p-4",{"children":["Bài viết dưới đây tóm lược toàn diện 9 chương sách A-mốt, phân tích cấu trúc vòng xoáy các bản cáo trạng, 5 khải tượng phán xét, sự ứng nghiệm tại Công đồng Giê-ru-sa-lem (Công Vụ 15) và đúc kết những bài học thực tiễn cho Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-ng-i-ch-n-chi-n-t-c-a-v-ti-ng-s-t-g-m-t-si-n-ch-ng-1-1-2","children":"1. Người Chăn Chiên Tê-cô-a và Tiếng Sư Tử Gầm Từ Si-ôn (Chương 1:1–2)"}],"\n",["$","p","p-5",{"children":"A-mốt không xuất thân từ trường đào tạo tiên tri chuyên nghiệp và cũng không phải là con cháu của một gia đình thầy tế lễ quyền quý:"}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Tôi không phải là nhà tiên tri, cũng không phải là con của nhà tiên tri; nhưng tôi là một người chăn súc vật và là người chăm sóc cây vả rừng. Nhưng CHÚA đã bắt lấy tôi khi tôi đang đi sau bầy súc vật, và CHÚA phán cùng tôi: “Hãy đi nói tiên tri cho dân Y-sơ-ra-ên Ta!”' — A-mốt 7:14–15",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n",["$","p","p-6",{"children":"Chính nguồn gốc bình dị ngoài hệ thống tôn giáo chính thống đã giúp A-mốt có cái nhìn sắc bén, can đảm vạch trần những điều mà giới tăng lữ hoàng gia muốn che giấu. Sách mở đầu bằng một âm vang rùng rợn làm rung chuyển toàn xứ:"}],"\n",["$","blockquote","blockquote-1",{"children":["\n","$Lb","\n"]}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e"]}]
+6:["$","$L3f",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 31: Áp-đia","date":"Sep 14, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-14-tom-luoc-ap-dia","excerpt":"Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là Ovadyah - עֹבַדְיָה, nghĩa là \"Người Phục Vụ CHÚA\" hay \"Tôi Tớ của...","image":"/assets/post-covers/obadiah.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 31: Áp-đia cover image","primaryTag":"christianity","dateIso":"2026-09-13"},"nextPost":{"title":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên","date":"Sep 12, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-12-tom-luoc-gio-en","excerpt":"Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là Yoel - יוֹאֵל, nghĩa là \"CHÚA là Đức Chúa Trời\" hay \"Yahweh là...","image":"/assets/post-covers/joel.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên cover image","primaryTag":"christianity","dateIso":"2026-09-11"},"hrefBase":"/blog"}]
+7:["$","$L40",null,{"headings":[{"text":"1. Người Chăn Chiên Tê-cô-a và Tiếng Sư Tử Gầm Từ Si-ôn (Chương 1:1–2)","id":"1-ng-i-ch-n-chi-n-t-c-a-v-ti-ng-s-t-g-m-t-si-n-ch-ng-1-1-2","level":2},{"text":"2. Chiến Lược Vòng Xoáy: Phán Xét Bảy Dân Tộc và Cú Đấm Quyết Định trên Y-sơ-ra-ên (Chương 1–2)","id":"2-chi-n-l-c-v-ng-xo-y-ph-n-x-t-b-y-d-n-t-c-v-c-m-quy-t-nh-tr-n-y-s-ra-n-ch-ng-1-2","level":2},{"text":"Cú đấm thức tỉnh vào tâm điểm Y-sơ-ra-ên (2:6–16)","id":"c-m-th-c-t-nh-v-o-t-m-i-m-y-s-ra-n-2-6-16","level":3},{"text":"3. \"Đặc Quyền Đi Kèm Trách Nhiệm\" và Tội Ác Giới Thượng Lưu (Chương 3–4)","id":"3-c-quy-n-i-k-m-tr-ch-nhi-m-v-t-i-c-gi-i-th-ng-l-u-ch-ng-3-4","level":2},{"text":"Bản cáo trạng những \"con bò cái Ba-san\" (Chương 4)","id":"b-n-c-o-tr-ng-nh-ng-con-b-c-i-ba-san-ch-ng-4","level":3},{"text":"Năm lần cảnh báo bị phớt lờ (4:6–12)","id":"n-m-l-n-c-nh-b-o-b-ph-t-l-4-6-12","level":3},{"text":"4. \"Hãy Để Công Lý Chảy Như Sông\" và Sự Ghê Tởm Lễ Hội Giả Hình (Chương 5–6)","id":"4-h-y-c-ng-l-ch-y-nh-s-ng-v-s-gh-t-m-l-h-i-gi-h-nh-ch-ng-5-6","level":2},{"text":"Định nghĩa chấn động về Sự Thờ Phượng Thật","id":"nh-ngh-a-ch-n-ng-v-s-th-ph-ng-th-t","level":3},{"text":"Bản án cho sự an nhàn vô cảm (Chương 6)","id":"b-n-n-cho-s-an-nh-n-v-c-m-ch-ng-6","level":3},{"text":"5. Năm Khải Tượng Phán Xét và Cuộc Xung Đột Tại Bê-tên (Chương 7:1 – 9:10)","id":"5-n-m-kh-i-t-ng-ph-n-x-t-v-cu-c-xung-t-t-i-b-t-n-ch-ng-7-1-9-10","level":2},{"text":"Cuộc đụng độ lịch sử giữa A-mốt và Thầy tế lễ A-ma-xia (7:10–17)","id":"cu-c-ng-l-ch-s-gi-a-a-m-t-v-th-y-t-l-a-ma-xia-7-10-17","level":3},{"text":"Nạn Đói Lời Chúa (Chương 8)","id":"n-n-i-l-i-ch-a-ch-ng-8","level":3},{"text":"6. Lời Hứa Phục Hồi: \"Lều Đa-vít Sụp Đổ Được Dựng Lại\" (Chương 9:11–15)","id":"6-l-i-h-a-ph-c-h-i-l-u-a-v-t-s-p-c-d-ng-l-i-ch-ng-9-11-15","level":2},{"text":"7. Sách A-mốt trong bức tranh cứu chuộc và sự ứng nghiệm Tân Ước","id":"7-s-ch-a-m-t-trong-b-c-tranh-c-u-chu-c-v-s-ng-nghi-m-t-n-c","level":2},{"text":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay","id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L41",null,{"children":["$","$42",null,{"name":"Next.MetadataOutlet","children":"$@43"}]}]
+b:["$","p","p-0",{"children":["'CHÚA gầm vang từ Si-ôn, và từ Giê-ru-sa-lem Ngài phát ra tiếng Ngài!",["$","br","br-0",{}],"\n","Các đồng cỏ của những người chăn chiên sẽ than khóc, và đỉnh núi Cạt-mên sẽ bị khô héo!' — A-mốt 1:2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-2","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}]
+c:["$","hr","hr-1",{}]
+d:["$","h2","h2-1",{"id":"2-chi-n-l-c-v-ng-xo-y-ph-n-x-t-b-y-d-n-t-c-v-c-m-quy-t-nh-tr-n-y-s-ra-n-ch-ng-1-2","children":"2. Chiến Lược Vòng Xoáy: Phán Xét Bảy Dân Tộc và Cú Đấm Quyết Định trên Y-sơ-ra-ên (Chương 1–2)"}]
+e:["$","p","p-7",{"children":["A-mốt sử dụng một nghệ thuật hùng biện tài tình: ông công bố bản án trên ",["$","strong","strong-0",{"children":"bảy dân tộc xung quanh"}]," bằng một điệp khúc pháp lý thần học: ",["$","em","em-0",{"children":"\"Vì ba tội ác của... thậm chí vì bốn tội ác, Ta sẽ không hủy bỏ hình phạt!\""}]," (công thức ",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":[["$","mn","mn-0",{"children":"3"}],["$","mo","mo-0",{"children":"+"}],["$","mn","mn-1",{"children":"1"}],["$","mo","mo-1",{"children":"="}],["$","mn","mn-2",{"children":"4"}]]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"3+1=4"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":[["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.7278em","verticalAlign":"-0.0833em"}}],["$","span","span-1",{"className":"mord","children":"3"}],["$","span","span-2",{"className":"mspace","style":{"marginRight":"0.2222em"}}],["$","span","span-3",{"className":"mbin","children":"+"}],["$","span","span-4",{"className":"mspace","style":{"marginRight":"0.2222em"}}]]}],["$","span","span-1",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.6444em"}}],["$","span","span-1",{"className":"mord","children":"1"}],["$","span","span-2",{"className":"mspace","style":{"marginRight":"0.2778em"}}],["$","span","span-3",{"className":"mrel","children":"="}],["$","span","span-4",{"className":"mspace","style":{"marginRight":"0.2778em"}}]]}],["$","span","span-2",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.6444em"}}],["$","span","span-1",{"className":"mord","children":"4"}]]}]]}]]}]," ngụ ý tội ác đã tích lũy đầy tràn vượt quá giới hạn khoan dung của Chúa):"]}]
+f:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Đa-mách (A-ram)"}],": Tội tàn bạo chiến tranh — dùng bàn cào sắt cào nát xứ Ga-la-át (1:3)."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Ga-xa (Phi-li-tin)"}],": Tội buôn người — bắt cả đoàn dân lưu đày bán làm nô lệ cho Ê-đôm (1:6)."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Ty-rơ"}],": Tội bội ước — phá vỡ giao ước anh em, giao nộp dân lưu đày cho Ê-đôm (1:9)."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Ê-đôm"}],": Tội bất nhân thù hằn — dùng gươm đuổi giết chính anh em ruột thịt mình (Gia-cốp/Ê-sau), dập tắt mọi lòng trắc ẩn (1:11)."]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Am-môn"}],": Tội diệt chủng dã man — mổ bụng đàn bà có thai ở Ga-la-át để mở rộng ranh giới (1:13)."]}],"\n",["$","li","li-5",{"children":[["$","strong","strong-0",{"children":"Mô-áp"}],": Tội xúc phạm nhân phẩm — thiêu xương vua Ê-đôm thành vôi (2:1)."]}],"\n",["$","li","li-6",{"children":[["$","strong","strong-0",{"children":"Giu-đa"}],": Tội khinh thường Luật Pháp — lìa bỏ Lời Chúa để chạy theo các thần tượng dối trá (2:4)."]}],"\n"]}]
+10:["$","h3","h3-0",{"id":"c-m-th-c-t-nh-v-o-t-m-i-m-y-s-ra-n-2-6-16","children":"Cú đấm thức tỉnh vào tâm điểm Y-sơ-ra-ên (2:6–16)"}]
+11:["$","p","p-8",{"children":["Thính giả Y-sơ-ra-ên tại Bê-tên vỗ tay tán thưởng khi nghe Chúa kết án các kẻ thù truyền kiếp. Nhưng đúng lúc đó, chiếc bẫy ngôn từ khép lại: ",["$","strong","strong-0",{"children":"Y-sơ-ra-ên chính là mục tiêu phán xét thứ tám và nặng nề nhất!"}]]}]
+12:["$","p","p-9",{"children":["Tội lỗi của Y-sơ-ra-ên không chỉ là sự tàn bạo bên ngoài, mà là ",["$","strong","strong-0",{"children":"sự suy đồi đạo đức và bất công xã hội ghê tởm ngay giữa lòng dân tộc mang danh Chúa"}],":"]}]
+13:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["'Vì ba tội ác của Y-sơ-ra-ên, thậm chí vì bốn tội ác, Ta sẽ không hủy bỏ hình phạt!",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":"Vì chúng bán người công chính để lấy bạc, và bán kẻ nghèo khó chỉ vì một đôi dép!"}],["$","br","br-1",{}],"\n",["$","strong","strong-1",{"children":"Chúng chà đạp đầu kẻ nghèo khổ xuống bụi đất, và đẩy người khốn cùng ra khỏi con đường công lý!"}],"' — A-mốt 2:6–7",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-3","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+14:["$","p","p-10",{"children":"Họ phạm tội tà dâm tôn giáo (cha và con cùng đến với một người tớ gái), lấy áo tơi cầm cố của người nghèo làm nệm nằm bên cạnh các bàn thờ ngẫu tượng, và dùng tiền phạt bất công để mua rượu say sưa trong đền thờ các tà thần (2:8)."}]
+15:["$","hr","hr-2",{}]
+16:["$","h2","h2-2",{"id":"3-c-quy-n-i-k-m-tr-ch-nhi-m-v-t-i-c-gi-i-th-ng-l-u-ch-ng-3-4","children":"3. \"Đặc Quyền Đi Kèm Trách Nhiệm\" và Tội Ác Giới Thượng Lưu (Chương 3–4)"}]
+17:["$","p","p-11",{"children":"Dân Y-sơ-ra-ên tự mãn rằng họ là tuyển dân duy nhất của Chúa nên sẽ không bao giờ bị phán xét. Tiên tri đập tan ảo tưởng ấy bằng một nguyên lý thần học cốt lõi:"}]
+18:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Trong tất cả các gia tộc trên đất, Ta chỉ biết một mình các con;",["$","br","br-0",{}],"\n","VÌ VẬY, TA SẼ TRỪNG PHẠT CÁC CON VỀ MỌI SỰ GIAN ÁC CỦA CÁC CON!'"]}]," — A-mốt 3:2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+19:["$","p","p-12",{"children":["Được Chúa chọn lựa không phải là đặc quyền để sống buông tuồng, mà là ",["$","strong","strong-0",{"children":"trách nhiệm làm chứng nhân thánh khiết cho muôn dân"}],". Tội lỗi của kẻ hiểu biết Lẽ Thật nặng nề hơn gấp bội tội lỗi của kẻ vô tri."]}]
+1a:["$","h3","h3-1",{"id":"b-n-c-o-tr-ng-nh-ng-con-b-c-i-ba-san-ch-ng-4","children":"Bản cáo trạng những \"con bò cái Ba-san\" (Chương 4)"}]
+1b:["$","p","p-13",{"children":["A-mốt dùng hình ảnh châm biếm sâu cay gọi những phụ nữ quý tộc giàu sang tại Sa-ma-ri là ",["$","em","em-0",{"children":"\"những con bò cái Ba-san\""}]," — chỉ biết vỗ béo bản thân, xúi giục chồng bóc lột kẻ bần cùng để chu cấp cho những bữa tiệc xa hoa trụy lạc. Họ sẽ bị quân thù dùng móc câu móc vào mũi kéo đi lưu đày!"]}]
+1c:["$","h3","h3-2",{"id":"n-m-l-n-c-nh-b-o-b-ph-t-l-4-6-12","children":"Năm lần cảnh báo bị phớt lờ (4:6–12)"}]
+1d:["$","p","p-14",{"children":["Chúa đã gửi đến năm đòn sửa phạt: đói kém, hạn hán mất mùa, sâu bọ cắn phá, dịch bệnh chiến tranh và hỏa hoạn như thành Sô-đôm; nhưng điệp khúc đau buồn lặp lại năm lần: ",["$","em","em-0",{"children":"\"Các con vẫn không trở về cùng Ta, CHÚA phán!\""}],". Do đó, lời cảnh báo tối hậu vang lên:"]}]
+1e:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"'HỠI Y-SƠ-RA-ÊN, HÃY CHUẨN BỊ ĐỐI DIỆN VỚI ĐỨC CHÚA TRỜI NGƯƠI!'"}]," — A-mốt 4:12",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-5","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+1f:["$","hr","hr-3",{}]
+20:["$","h2","h2-3",{"id":"4-h-y-c-ng-l-ch-y-nh-s-ng-v-s-gh-t-m-l-h-i-gi-h-nh-ch-ng-5-6","children":"4. \"Hãy Để Công Lý Chảy Như Sông\" và Sự Ghê Tởm Lễ Hội Giả Hình (Chương 5–6)"}]
+21:["$","p","p-15",{"children":["Chương 5 mở đầu bằng một bài điếu văn than khóc cho sự sụp đổ của \"Thiếu nữ Y-sơ-ra-ên\". Giữa khúc ai ca, Chúa vẫn đưa ra con đường sống duy nhất: ",["$","em","em-0",{"children":"\"Hãy tìm kiếm Ta thì các con sẽ được sống!\""}]," (5:4, 6, 14)."]}]
+22:["$","h3","h3-3",{"id":"nh-ngh-a-ch-n-ng-v-s-th-ph-ng-th-t","children":"Định nghĩa chấn động về Sự Thờ Phượng Thật"}]
+23:["$","p","p-16",{"children":"Đức Chúa Trời tuyên bố dứt khoát rằng Ngài ghê tởm thứ tôn giáo ồn ào nhưng thiếu vắng tình yêu thương và sự công chính:"}]
+24:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Ta ghét, Ta khinh bỉ các ngày lễ hội của các con! Ta không ngửi thấy mùi hương thơm tho trong các đại hội thánh của các con!",["$","br","br-0",{}],"\n","Dù các con dâng lên Ta những của lễ thiêu và lễ vật chay, Ta cũng không thèm chấp nhận...",["$","br","br-1",{}],"\n","Hãy cất khỏi Ta tiếng ồn ào của những bài ca các con! Ta không muốn nghe tiếng đàn cầm của các con nữa!",["$","br","br-2",{}],"\n","NHƯNG HÃY ĐỂ CÔNG LÝ (",["$","em","em-0",{"children":"Mishpat"}],") CHẢY TRÀN NHƯ NƯỚC,",["$","br","br-3",{}],"\n","VÀ SỰ CÔNG CHÍNH (",["$","em","em-1",{"children":"Tzedakah"}],") TUÔN CHẢY NHƯ DÒNG SUỐI KHÔNG BAO GIỜ CẠN!'"]}]," — A-mốt 5:21–24",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-6","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+25:["$","h3","h3-4",{"id":"b-n-n-cho-s-an-nh-n-v-c-m-ch-ng-6","children":"Bản án cho sự an nhàn vô cảm (Chương 6)"}]
+26:["$","p","p-17",{"children":["Khốn thay cho những kẻ sống xa hoa trên đỉnh Sa-ma-ri: nằm trên giường ngà voi, ăn thịt cừu non béo ngậy, tự sáng chế nhạc cụ, uống rượu bằng những bát lớn và xức dầu thơm hảo hạng — nhưng ",["$","strong","strong-0",{"children":"\"chẳng hề đau xót trước sự sụp đổ của nhà Giô-sép!\""}]," (6:4–6). Họ sống vô cảm trước nỗi đau của đồng bào, vì vậy họ sẽ là những người đầu tiên bị dẫn giải đi đày!"]}]
+27:["$","hr","hr-4",{}]
+28:["$","h2","h2-4",{"id":"5-n-m-kh-i-t-ng-ph-n-x-t-v-cu-c-xung-t-t-i-b-t-n-ch-ng-7-1-9-10","children":"5. Năm Khải Tượng Phán Xét và Cuộc Xung Đột Tại Bê-tên (Chương 7:1 – 9:10)"}]
+29:["$","p","p-18",{"children":"Từ chương 7, A-mốt nhìn thấy năm khải tượng tiên tri liên tiếp về sự hủy diệt:"}]
+2a:["$","h3","h3-5",{"id":"cu-c-ng-l-ch-s-gi-a-a-m-t-v-th-y-t-l-a-ma-xia-7-10-17","children":"Cuộc đụng độ lịch sử giữa A-mốt và Thầy tế lễ A-ma-xia (7:10–17)"}]
+2b:["$","p","p-19",{"children":["Khi nghe A-mốt tiên tri rằng vua Giê-rô-bô-am sẽ chết bởi gươm và Y-sơ-ra-ên sẽ bị lưu đày, ",["$","strong","strong-0",{"children":"A-ma-xia — thầy tế lễ tối cao phục vụ hoàng gia tại Bê-tên"}]," — đã gửi thư mật tố cáo A-mốt phản quốc lên vua, rồi đích thân đến xua đuổi A-mốt:"]}]
+2c:["$","blockquote","blockquote-6",{"children":["\n",["$","p","p-0",{"children":["'A-ma-xia bảo A-mốt: “Hỡi kẻ thấy khải tượng, hãy cút đi! Hãy trốn về đất Giu-đa mà ăn bánh và nói tiên tri tại đó! Nhưng đừng bao giờ nói tiên tri tại Bê-tên nữa, vì đây là đền thánh của vua và là đền thờ của hoàng gia!”' — A-mốt 7:12–13",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-7","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+2d:["$","p","p-20",{"children":"A-ma-xia coi Đền Thờ là tài sản của vương triều và tôn giáo chỉ là công cụ phục vụ chính trị. A-mốt hiên ngang đáp trả rằng ông nói tiên tri không phải vì tiền hay nghề nghiệp, mà vì mệnh lệnh tối cao của CHÚA Vạn Quân."}]
+2e:["$","h3","h3-6",{"id":"n-n-i-l-i-ch-a-ch-ng-8","children":"Nạn Đói Lời Chúa (Chương 8)"}]
+2f:["$","p","p-21",{"children":["Khải tượng về giỏ quả mùa hè (",["$","em","em-0",{"children":"Qayits"}],") báo hiệu ngày tàn (",["$","em","em-1",{"children":"Qets"}],") của Y-sơ-ra-ên. Khi dân chúng nôn nóng chờ ngày Sa-bát qua mau để tiếp tục lừa dối cân đo, bán lúa mì cặn cho người nghèo, Chúa tuyên bố hình phạt kinh khiếp nhất:"]}]
+30:["$","blockquote","blockquote-7",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Kìa, những ngày đang đến, Chúa là CHÚA phán, Ta sẽ giáng một cơn đói kém trên xứ;",["$","br","br-0",{}],"\n","Không phải đói bánh, cũng không phải khát nước,",["$","br","br-1",{}],"\n","NHƯNG LÀ ĐÓI KHÁT ĐƯỢC NGHE LỜI CỦA CHÚA!'"]}]," — A-mốt 8:11",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-8","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+31:["$","p","p-22",{"children":"Con người sẽ lang thang từ biển này sang biển khác, chạy từ bắc sang đông để tìm kiếm Lời Chúa nhưng sẽ không thể tìm thấy!"}]
+32:["$","hr","hr-5",{}]
+33:["$","h2","h2-5",{"id":"6-l-i-h-a-ph-c-h-i-l-u-a-v-t-s-p-c-d-ng-l-i-ch-ng-9-11-15","children":"6. Lời Hứa Phục Hồi: \"Lều Đa-vít Sụp Đổ Được Dựng Lại\" (Chương 9:11–15)"}]
+34:["$","p","p-23",{"children":"Sách A-mốt khép lại bằng một bản hòa ca hy vọng rực rỡ vượt qua bóng tối của sự phán xét:"}]
+35:["$","blockquote","blockquote-8",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Trong ngày đó, Ta sẽ dựng lại Lều Của Đa-vít đã bị sụp đổ!",["$","br","br-0",{}],"\n","Ta sẽ hàn gắn các chỗ rạn nứt của nó, xây dựng lại những nơi đổ nát của nó, và tái thiết nó như những ngày xưa;",["$","br","br-1",{}],"\n","Để chúng chiếm lấy phần còn lại của Ê-đôm và tất cả các dân tộc được gọi bằng Danh Ta! — CHÚA, Đấng làm trọn mọi điều này, phán vậy!'"]}]," — A-mốt 9:11–12",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-9","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+36:["$","p","p-24",{"children":"Mùa màng dư dật đến mức công việc gặt hái và gieo trồng nối tiếp nhau không dứt (9:13). Chúa hứa đem dân Ngài trở về xây lại các thành hoang tàn, trồng lại họ vững chãi trên đất hứa và không bao giờ bị nhổ đi nữa (9:14–15)."}]
+37:["$","hr","hr-6",{}]
+38:["$","h2","h2-6",{"id":"7-s-ch-a-m-t-trong-b-c-tranh-c-u-chu-c-v-s-ng-nghi-m-t-n-c","children":"7. Sách A-mốt trong bức tranh cứu chuộc và sự ứng nghiệm Tân Ước"}]
+39:["$","ol","ol-1",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Công Đồng Giê-ru-sa-lem và Cánh Cửa Cứu Rỗi Cho Dân Ngoại (Công Vụ 15)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Khi Hội Thánh đầu tiên tranh luận về việc người ngoại bang tin Chúa Giê-xu có phải chịu cắt bì theo luật Do Thái không, ",["$","strong","strong-0",{"children":"sứ đồ Gia-cơ đã đứng lên trích dẫn nguyên văn A-mốt 9:11–12"}],":"]}],"\n"]}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Sau những việc ấy, Ta sẽ trở lại và dựng lại Lều Đa-vít đã sụp đổ... để những người còn lại của nhân loại cùng tất cả các dân tộc được gọi bằng Danh Ta đều tìm kiếm Chúa!' — Công Vụ 15:16–17",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-10","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["\"Lều Đa-vít sụp đổ\" được làm trọn nơi ",["$","strong","strong-0",{"children":"sự phục sinh và thăng thiên của Đức Chúa Jêsus Christ"}]," — Vua Đời Đời thuộc dòng Đa-vít, Đấng mở toang cửa Vương Quốc Thiên Đàng cho muôn dân muôn nước."]}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — Đấng Bênh Vực Kẻ Nghèo Khó và Thiết Lập Công Lý Thật"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Khi Chúa Giê-xu khởi đầu chức vụ tại Na-xa-rét, Ngài tuyên bố: ",["$","em","em-0",{"children":"\"Thần của Chúa ngự trên Ta, vì Ngài đã xức dầu cho Ta để truyền giảng Tin Lành cho kẻ nghèo... giải phóng kẻ bị áp bức\""}]," (Lu-ca 4:18–19)."]}],"\n",["$","li","li-1",{"children":["Ngài đanh thép quở trách những người Pha-ri-si hình thức (Ma-thi-ơ 23:23) y như A-mốt năm xưa: nộp một phần mười tỉ mỉ mà bỏ quên những điều trọng yếu trong Luật Pháp là ",["$","strong","strong-0",{"children":"công lý, lòng thương xót và đức tin"}],"."]}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — Bánh Hằng Sống Chấm Dứt Nạn Đói Thuộc Linh"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Nạn đói Lời Chúa trong A-mốt 8:11 được thỏa đáp trọn vẹn nơi Đấng Christ: ",["$","em","em-0",{"children":"\"Ta là Bánh Hằng Sống; ai đến cùng Ta sẽ không hề đói, và ai tin Ta sẽ không hề khát bao giờ!\""}]," (Giăng 6:35)."]}],"\n"]}],"\n"]}],"\n"]}]
+3a:["$","hr","hr-7",{}]
+3b:["$","h2","h2-7",{"id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","children":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay"}]
+3c:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Sự Thờ Phượng thật phải tuôn tràn thành Đời Sống Công Chính Xã Hội"}],": Chúa không chấp nhận những lời ca tụng du dương hay những buổi lễ hoành tráng nếu đời sống hằng ngày của chúng ta vô cảm trước người nghèo khổ, dung dưỡng sự bất công hay gian lận trong công việc kinh doanh. Thờ phượng đẹp lòng Chúa phải đi đôi với việc bênh vực kẻ yếu thế và thực thi công lý."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Ý thức trách nhiệm trước Đặc Ân Thuộc Linh"}],": Được biết Chúa và nghe Lời Ngài là một ân huệ vô giá, nhưng ",["$","em","em-0",{"children":"\"ai được ban cho nhiều thì sẽ bị đòi lại nhiều\""}]," (Lu-ca 12:48). Hãy sống xứng đáng với ơn kêu gọi, đừng lấy danh nghĩa Cơ Đốc nhân làm bình phong cho lối sống buông tuồng."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Can đảm làm chứng nhân cho Lẽ Thật như A-mốt"}],": Giống như người chăn chiên bình dị bước vào đền thánh của vua để công bố Lời Chúa, Cơ Đốc nhân được kêu gọi giữ vững lập trường Chân Lý, không thỏa hiệp trước áp lực đám đông hay những cấu trúc quyền lực trần thế."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Trân quý Lời Chúa mỗi ngày"}],": Hãy khao khát học hỏi và sống theo Lời Chúa trong hiện tại, đừng để tâm linh rơi vào tình trạng đói khát Lẽ Thật giữa một thế giới đầy dẫy những triết lý hư không và dối trá."]}],"\n"]}]
+3d:["$","hr","hr-8",{}]
+3e:["$","section","section-0",{"data-footnotes":true,"className":"footnotes","children":[["$","h2","h2-0",{"id":"footnotes","children":"Footnotes"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"id":"user-content-fn-4","children":["\n",["$","p","p-0",{"children":["Mọi trích dẫn Kinh Thánh trong bài viết được trích từ ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],", Vietnamese Bible, Inc. ",["$","a","a-0",{"href":"#user-content-fnref-4","data-footnote-backref":"","aria-label":"Back to reference 1","className":"data-footnote-backref","children":"↩"}]," ",["$","a","a-1",{"href":"#user-content-fnref-4-2","data-footnote-backref":"","aria-label":"Back to reference 1-2","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"2"}]]}]," ",["$","a","a-2",{"href":"#user-content-fnref-4-3","data-footnote-backref":"","aria-label":"Back to reference 1-3","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"3"}]]}]," ",["$","a","a-3",{"href":"#user-content-fnref-4-4","data-footnote-backref":"","aria-label":"Back to reference 1-4","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"4"}]]}]," ",["$","a","a-4",{"href":"#user-content-fnref-4-5","data-footnote-backref":"","aria-label":"Back to reference 1-5","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"5"}]]}]," ",["$","a","a-5",{"href":"#user-content-fnref-4-6","data-footnote-backref":"","aria-label":"Back to reference 1-6","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"6"}]]}]," ",["$","a","a-6",{"href":"#user-content-fnref-4-7","data-footnote-backref":"","aria-label":"Back to reference 1-7","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"7"}]]}]," ",["$","a","a-7",{"href":"#user-content-fnref-4-8","data-footnote-backref":"","aria-label":"Back to reference 1-8","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"8"}]]}]," ",["$","a","a-8",{"href":"#user-content-fnref-4-9","data-footnote-backref":"","aria-label":"Back to reference 1-9","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"9"}]]}]," ",["$","a","a-9",{"href":"#user-content-fnref-4-10","data-footnote-backref":"","aria-label":"Back to reference 1-10","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"10"}]]}]]}],"\n"]}],"\n"]}],"\n"]}]
+43:null

@@ -1,0 +1,567 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+60:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+61:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+62:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+63:"$Sreact.suspense"
+4:T2cac,
+> React is full of fancy terms — reconciliation, composition, error boundaries. Here's what they all actually mean, from first principles.
+
+## Components
+
+Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs, entire pages. Like Lego bricks, you can reuse them as many times as you want.
+
+Every React component is a **JavaScript function that returns markup**.
+
+---
+
+## JSX
+
+React components don't return HTML — they return **JSX**, which is JavaScript in disguise. JSX is optional (the alternative is `React.createElement()`), but everyone uses JSX because the alternative gets tedious fast.
+
+Since JSX is JavaScript, attributes follow **camelCase** naming instead of HTML conventions:
+
+```jsx
+// HTML
+<div class="container">
+
+// JSX
+<div className="container">
+```
+
+---
+
+## Curly Braces
+
+Unlike static HTML, JSX lets you embed dynamic JavaScript values using **curly braces**:
+
+```jsx
+const name = "Alice";
+
+// Display a value
+<h1>{name}</h1>
+
+// Dynamic attribute
+<img src={avatarUrl} />
+
+// Inline styles (note: double curly braces — outer for JSX, inner for the object)
+<div style={{ color: 'red', fontSize: 16 }}>Hello</div>
+```
+
+---
+
+## Fragments
+
+JavaScript functions can only return one value, so a React component can only return **one parent element**. To avoid adding unnecessary wrapper `<div>`s to the DOM, use a **React Fragment**:
+
+```jsx
+// This throws an error
+return (
+  <h1>Title</h1>
+  <p>Paragraph</p>
+);
+
+// This works — Fragment adds no real DOM element
+return (
+  <>
+    <h1>Title</h1>
+    <p>Paragraph</p>
+  </>
+);
+```
+
+---
+
+## Props
+
+Props (short for properties) are how you **pass data into a component**. Define a prop by adding a named attribute on a component, then access it from the function's parameter object:
+
+```jsx
+// Passing a prop
+<UserCard name="Alice" age={30} />
+
+// Receiving props
+function UserCard({ name, age }) {
+  return <p>{name} is {age} years old</p>;
+}
+```
+
+Think of props like custom attributes you can add to any component.
+
+---
+
+## Children
+
+You can pass **components as props** using the special `children` prop. Any content placed between a component's opening and closing tags becomes `children`:
+
+```jsx
+function Card({ children }) {
+  return <div className="card">{children}</div>;
+}
+
+// Usage
+<Card>
+  <h2>Title</h2>
+  <p>Some content inside the card</p>
+</Card>
+```
+
+This pattern is fundamental to **composition** — organizing components in the most optimal, reusable way. It's especially useful for layout components.
+
+---
+
+## Keys
+
+The `key` prop is a built-in React prop used when rendering lists. It helps React tell one list item apart from another:
+
+```jsx
+const items = ['Apple', 'Banana', 'Cherry'];
+
+items.map((item, index) => (
+  <li key={index}>{item}</li>
+));
+```
+
+A key should be a unique string or number. React will warn you in the console if you forget one. If no unique value exists, the map index works as a fallback.
+
+---
+
+## Rendering
+
+Rendering is how React turns your code into something visible in the browser. React manages this through the **Virtual DOM (vDOM)**:
+
+1. App state changes
+2. React updates the **virtual DOM** (a lightweight in-memory representation — faster to update than the real DOM)
+3. React runs **diffing** — comparing the new virtual DOM to the previous snapshot to find what changed
+4. React runs **reconciliation** — applying only those changes to the real DOM
+
+This process is what makes React efficient. The risk: triggering infinite re-renders by updating state inside a render cycle, which crashes your app.
+
+---
+
+## Event Handling
+
+React has built-in event props for common browser events. The most-used ones:
+
+| Prop | Fires when... |
+|---|---|
+| `onClick` | User clicks an element |
+| `onChange` | Input value changes |
+| `onSubmit` | Form is submitted |
+
+```jsx
+function AlertButton() {
+  function handleClick() {
+    alert('Button clicked!');
+  }
+
+  return <button onClick={handleClick}>Click me</button>;
+}
+```
+
+---
+
+## State
+
+State is a **snapshot of your app at any given moment**. Regular JavaScript variables don't work for state because changing them doesn't trigger a re-render. React provides special hooks for this:
+
+```jsx
+import { useState } from 'react';
+
+function LikeButton() {
+  const [likes, setLikes] = useState(0); // 0 is the initial value
+
+  return (
+    <button onClick={() => setLikes(likes + 1)}>
+      Likes: {likes}
+    </button>
+  );
+}
+```
+
+`useState` returns an array: the **state variable** and an **updater function**.
+
+---
+
+## Controlled Components
+
+A controlled component uses `useState` to manage an input's value, giving you full control over its behavior:
+
+```jsx
+function ControlledInput() {
+  const [value, setValue] = useState('');
+
+  return (
+    <input
+      value={value}
+      onChange={(e) => setValue(e.target.value)}
+    />
+  );
+}
+```
+
+**Flow:** user types → `setValue` updates state → state updates → input reflects new state.
+
+The benefit: to change the component's behavior, you only need to change the state that controls it.
+
+---
+
+## Hooks
+
+Hooks let you "hook into" React features like state from inside function components. There are five categories:
+
+| Category | Hooks | Purpose |
+|---|---|---|
+| **State** | `useState`, `useReducer` | Manage component state |
+| **Context** | `useContext` | Read data from React context |
+| **Ref** | `useRef` | Reference DOM elements directly |
+| **Effect** | `useEffect` | Connect to external systems and APIs |
+| **Performance** | `useMemo`, `useCallback` | Prevent unnecessary work |
+
+In practice, you'll use `useState`, `useEffect`, and `useRef` the vast majority of the time.
+
+---
+
+## Purity
+
+React components should be **pure functions** — given the same input (props), they should always return the same output (JSX). A pure component:
+
+- Only returns JSX
+- Does not modify variables or objects that exist outside the component during render
+
+```jsx
+// Impure — mutates an external variable during render
+let count = 0;
+function ImpureComponent() {
+  count += 1; // side effect during render
+  return <p>{count}</p>;
+}
+
+// Pure — no external mutation
+function PureComponent({ count }) {
+  return <p>{count}</p>;
+}
+```
+
+---
+
+## Strict Mode
+
+Strict Mode is a special wrapper component that surfaces mistakes during development. Wrap it around your app to get warnings when you're doing something you shouldn't:
+
+```jsx
+<StrictMode>
+  <App />
+</StrictMode>
+```
+
+It has no effect in production — it's a development tool only.
+
+---
+
+## Effects
+
+Effects are code that **reaches outside of React** — things like browser API calls or server requests. They're called "side effects" because they happen alongside rendering, not as part of it.
+
+If possible, run effects inside **event handlers** (e.g., an HTTP request on form submit). When that's not possible — like fetching data when a component first loads — use the `useEffect` hook:
+
+```jsx
+useEffect(() => {
+  fetch('/api/user')
+    .then(res => res.json())
+    .then(data => setUser(data));
+}, []); // empty array = run once on mount
+```
+
+---
+
+## Refs
+
+Refs let you **directly reference a real DOM element**, stepping outside of React's managed rendering. Created with `useRef` and attached via the `ref` prop:
+
+```jsx
+function FocusInput() {
+  const inputRef = useRef(null);
+
+  function handleClick() {
+    inputRef.current.focus(); // directly manipulates the DOM
+  }
+
+  return (
+    <>
+      <input ref={inputRef} />
+      <button onClick={handleClick}>Focus</button>
+    </>
+  );
+}
+```
+
+Useful for tasks like focusing inputs, measuring element dimensions, or integrating with third-party DOM libraries.
+
+---
+
+## Context
+
+Context solves **prop drilling** — the problem of passing the same data through many nested components that don't actually need it. Context lets you jump through the component tree and access data at any level:
+
+```jsx
+// 1. Create context
+const ThemeContext = createContext();
+
+// 2. Wrap with provider and supply data
+<ThemeContext.Provider value="dark">
+  <App />
+</ThemeContext.Provider>
+
+// 3. Consume anywhere in the tree
+function DeepChild() {
+  const theme = useContext(ThemeContext);
+  return <div className={theme}>Hello</div>;
+}
+```
+
+---
+
+## Portals
+
+Portals let you **render a React component into any DOM element you choose**, outside of its parent component's DOM node. This is useful when a parent's CSS (like `overflow: hidden`) would clip or break a child component:
+
+```jsx
+import { createPortal } from 'react-dom';
+
+function Modal({ children }) {
+  return createPortal(
+    <div className="modal">{children}</div>,
+    document.getElementById('modal-root') // render here instead
+  );
+}
+```
+
+Common use cases: modals, dropdown menus, tooltips.
+
+---
+
+## Suspense
+
+Suspense is a special component that handles the **loading state** of a component or its data. Instead of showing nothing while data fetches, it shows a fallback:
+
+```jsx
+<Suspense fallback={<LoadingSpinner />}>
+  <SlowDataComponent />
+</Suspense>
+```
+
+Also useful for **lazy loading** — deferring the loading of a component until it's actually needed:
+
+```jsx
+const HeavyChart = lazy(() => import('./HeavyChart'));
+
+<Suspense fallback={<p>Loading chart...</p>}>
+  <HeavyChart />
+</Suspense>
+```
+
+---
+
+## Error Boundaries
+
+Since React apps are JavaScript, errors during rendering can crash the entire app. **Error boundaries** are components that catch these errors and show a fallback UI instead:
+
+```jsx
+<ErrorBoundary fallback={<p>Something went wrong.</p>}>
+  <ComponentThatMightCrash />
+</ErrorBoundary>
+```
+
+Without an error boundary, a single rendering error takes down the whole app. With one, you can isolate failures and show the user a helpful message instead of a blank screen.
+
+---
+
+## How It All Connects
+
+```
+Components          →  the building blocks
+  └─ JSX            →  what they return
+  └─ Props          →  how data flows in
+  └─ Children       →  composition pattern
+  └─ Keys           →  list identity
+
+State               →  the snapshot of your app
+  └─ useState       →  simple state
+  └─ useReducer     →  complex state logic
+  └─ Controlled     →  state-driven inputs
+
+Rendering           →  how state becomes UI
+  └─ Virtual DOM    →  fast in-memory model
+  └─ Diffing        →  find what changed
+  └─ Reconciliation →  update the real DOM
+
+Escaping React      →  when you need the outside world
+  └─ Effects        →  external system side effects
+  └─ Refs           →  direct DOM access
+  └─ Portals        →  render outside the tree
+
+Data flow           →  moving data around the app
+  └─ Props          →  parent → child
+  └─ Context        →  any level, no drilling
+
+Safety              →  protecting your app
+  └─ Purity         →  predictable components
+  └─ Strict Mode    →  dev-time warnings
+  └─ Error Boundaries → graceful failure
+  └─ Suspense       →  graceful loading
+```
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#004 React Core Concepts","date":"$D2026-04-02T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"React is full of fancy terms — reconciliation, composition, error boundaries. Here's what they all actually mean, from first principles."}],"\n"]}],"\n",["$","h2","h2-0",{"id":"components","children":"Components"}],"\n",["$","p","p-0",{"children":"Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs, entire pages. Like Lego bricks, you can reuse them as many times as you want."}],"\n",["$","p","p-1",{"children":["Every React component is a ",["$","strong","strong-0",{"children":"JavaScript function that returns markup"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-1",{"id":"jsx","children":"JSX"}],"\n",["$","p","p-2",{"children":["React components don't return HTML — they return ",["$","strong","strong-0",{"children":"JSX"}],", which is JavaScript in disguise. JSX is optional (the alternative is ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"React.createElement()","position":{"start":{"line":14,"column":128,"offset":586},"end":{"line":14,"column":151,"offset":609}}}],"position":{"start":{"line":14,"column":128,"offset":586},"end":{"line":14,"column":151,"offset":609}}},"children":"React.createElement()"}],"), but everyone uses JSX because the alternative gets tedious fast."]}],"\n",["$","p","p-3",{"children":["Since JSX is JavaScript, attributes follow ",["$","strong","strong-0",{"children":"camelCase"}]," naming instead of HTML conventions:"]}],"\n",["$","$Lb","pre-0,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"// HTML\r\n<div class=\"container\">\r\n\r\n// JSX\r\n<div className=\"container\">\n"}],"position":{"start":{"line":18,"column":1,"offset":776},"end":{"line":24,"column":4,"offset":860}}},"children":"// HTML\r\n<div class=\"container\">\r\n\r\n// JSX\r\n<div className=\"container\">\n"}],"\n",["$","hr","hr-1",{}],"\n",["$","h2","h2-2",{"id":"curly-braces","children":"Curly Braces"}],"\n",["$","p","p-4",{"children":["Unlike static HTML, JSX lets you embed dynamic JavaScript values using ",["$","strong","strong-0",{"children":"curly braces"}],":"]}],"\n",["$","$Lb","pre-1,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"const name = \"Alice\";\r\n\r\n// Display a value\r\n<h1>{name}</h1>\r\n\r\n// Dynamic attribute\r\n<img src={avatarUrl} />\r\n\r\n// Inline styles (note: double curly braces — outer for JSX, inner for the object)\r\n<div style={{ color: 'red', fontSize: 16 }}>Hello</div>\n"}],"position":{"start":{"line":32,"column":1,"offset":982},"end":{"line":43,"column":4,"offset":1247}}},"children":"const name = \"Alice\";\r\n\r\n// Display a value\r\n<h1>{name}</h1>\r\n\r\n// Dynamic attribute\r\n<img src={avatarUrl} />\r\n\r\n// Inline styles (note: double curly braces — outer for JSX, inner for the object)\r\n<div style={{ color: 'red', fontSize: 16 }}>Hello</div>\n"}],"\n",["$","hr","hr-2",{}],"\n",["$","h2","h2-3",{"id":"fragments","children":"Fragments"}],"\n",["$","p","p-5",{"children":["JavaScript functions can only return one value, so a React component can only return ",["$","strong","strong-0",{"children":"one parent element"}],". To avoid adding unnecessary wrapper ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"<div>","position":{"start":{"line":49,"column":146,"offset":1419},"end":{"line":49,"column":153,"offset":1426}}}],"position":{"start":{"line":49,"column":146,"offset":1419},"end":{"line":49,"column":153,"offset":1426}}},"children":"<div>"}],"s to the DOM, use a ",["$","strong","strong-1",{"children":"React Fragment"}],":"]}],"\n",["$","$Lb","pre-2,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"// This throws an error\r\nreturn (\r\n  <h1>Title</h1>\r\n  <p>Paragraph</p>\r\n);\r\n\r\n// This works — Fragment adds no real DOM element\r\nreturn (\r\n  <>\r\n    <h1>Title</h1>\r\n    <p>Paragraph</p>\r\n  </>\r\n);\n"}],"position":{"start":{"line":51,"column":1,"offset":1469},"end":{"line":65,"column":4,"offset":1679}}},"children":"// This throws an error\r\nreturn (\r\n  <h1>Title</h1>\r\n  <p>Paragraph</p>\r\n);\r\n\r\n// This works — Fragment adds no real DOM element\r\nreturn (\r\n  <>\r\n    <h1>Title</h1>\r\n    <p>Paragraph</p>\r\n  </>\r\n);\n"}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f"]}]
+6:["$","$L60",null,{"previousPost":{"title":"DumbPhobia#005 14 Essential Frontend System Design Concepts","date":"Apr 3, 2026","category":"journal","categories":[],"tags":["frontend","system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-03-dumbphobia-5-frontend-system-design-concepts","excerpt":"Before anything else, decide how your application renders content. There are five main strategies:","image":"/assets/post-covers/dumbphobia-system-design.jpg","imageAlt":"DumbPhobia#005 14 Essential Frontend System Design Concepts cover image","primaryTag":"frontend","dateIso":"2026-04-02"},"nextPost":{"title":"DumbPhobia#003 15 Mental Models Every Senior Frontend Engineer Has Mastered","date":"Apr 1, 2026","category":"journal","categories":[],"tags":["frontend","engineering"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-01-dumbphobia-3-15-frontend-mental-models","excerpt":"The critical rendering path describes every step a browser takes to go from raw HTML, CSS, and JavaScript to actual...","image":"/assets/post-covers/dumbphobia-mental-models.jpg","imageAlt":"DumbPhobia#003 15 Mental Models Every Senior Frontend Engineer Has Mastered cover image","primaryTag":"frontend","dateIso":"2026-03-31"},"hrefBase":"/blog"}]
+7:["$","$L61",null,{"headings":[{"text":"Components","id":"components","level":2},{"text":"JSX","id":"jsx","level":2},{"text":"Curly Braces","id":"curly-braces","level":2},{"text":"Fragments","id":"fragments","level":2},{"text":"Props","id":"props","level":2},{"text":"Children","id":"children","level":2},{"text":"Keys","id":"keys","level":2},{"text":"Rendering","id":"rendering","level":2},{"text":"Event Handling","id":"event-handling","level":2},{"text":"State","id":"state","level":2},{"text":"Controlled Components","id":"controlled-components","level":2},{"text":"Hooks","id":"hooks","level":2},{"text":"Purity","id":"purity","level":2},{"text":"Strict Mode","id":"strict-mode","level":2},{"text":"Effects","id":"effects","level":2},{"text":"Refs","id":"refs","level":2},{"text":"Context","id":"context","level":2},{"text":"Portals","id":"portals","level":2},{"text":"Suspense","id":"suspense","level":2},{"text":"Error Boundaries","id":"error-boundaries","level":2},{"text":"How It All Connects","id":"how-it-all-connects","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L62",null,{"children":["$","$63",null,{"name":"Next.MetadataOutlet","children":"$@64"}]}]
+c:["$","hr","hr-3",{}]
+d:["$","h2","h2-4",{"id":"props","children":"Props"}]
+e:["$","p","p-6",{"children":["Props (short for properties) are how you ",["$","strong","strong-0",{"children":"pass data into a component"}],". Define a prop by adding a named attribute on a component, then access it from the function's parameter object:"]}]
+f:["$","$Lb","pre-3,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"// Passing a prop\r\n<UserCard name=\"Alice\" age={30} />\r\n\r\n// Receiving props\r\nfunction UserCard({ name, age }) {\r\n  return <p>{name} is {age} years old</p>;\r\n}\n"}],"position":{"start":{"line":73,"column":1,"offset":1889},"end":{"line":81,"column":4,"offset":2060}}},"children":"// Passing a prop\r\n<UserCard name=\"Alice\" age={30} />\r\n\r\n// Receiving props\r\nfunction UserCard({ name, age }) {\r\n  return <p>{name} is {age} years old</p>;\r\n}\n"}]
+10:["$","p","p-7",{"children":"Think of props like custom attributes you can add to any component."}]
+11:["$","hr","hr-4",{}]
+12:["$","h2","h2-5",{"id":"children","children":"Children"}]
+13:["$","p","p-8",{"children":["You can pass ",["$","strong","strong-0",{"children":"components as props"}]," using the special ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"children","position":{"start":{"line":89,"column":56,"offset":2212},"end":{"line":89,"column":66,"offset":2222}}}],"position":{"start":{"line":89,"column":56,"offset":2212},"end":{"line":89,"column":66,"offset":2222}}},"children":"children"}]," prop. Any content placed between a component's opening and closing tags becomes ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"children","position":{"start":{"line":89,"column":147,"offset":2303},"end":{"line":89,"column":157,"offset":2313}}}],"position":{"start":{"line":89,"column":147,"offset":2303},"end":{"line":89,"column":157,"offset":2313}}},"children":"children"}],":"]}]
+14:["$","$Lb","pre-4,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"function Card({ children }) {\r\n  return <div className=\"card\">{children}</div>;\r\n}\r\n\r\n// Usage\r\n<Card>\r\n  <h2>Title</h2>\r\n  <p>Some content inside the card</p>\r\n</Card>\n"}],"position":{"start":{"line":91,"column":1,"offset":2318},"end":{"line":101,"column":4,"offset":2499}}},"children":"function Card({ children }) {\r\n  return <div className=\"card\">{children}</div>;\r\n}\r\n\r\n// Usage\r\n<Card>\r\n  <h2>Title</h2>\r\n  <p>Some content inside the card</p>\r\n</Card>\n"}]
+15:["$","p","p-9",{"children":["This pattern is fundamental to ",["$","strong","strong-0",{"children":"composition"}]," — organizing components in the most optimal, reusable way. It's especially useful for layout components."]}]
+16:["$","hr","hr-5",{}]
+17:["$","h2","h2-6",{"id":"keys","children":"Keys"}]
+18:["$","p","p-10",{"children":["The ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"key","position":{"start":{"line":109,"column":5,"offset":2680},"end":{"line":109,"column":10,"offset":2685}}}],"position":{"start":{"line":109,"column":5,"offset":2680},"end":{"line":109,"column":10,"offset":2685}}},"children":"key"}]," prop is a built-in React prop used when rendering lists. It helps React tell one list item apart from another:"]}]
+19:["$","$Lb","pre-5,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"const items = ['Apple', 'Banana', 'Cherry'];\r\n\r\nitems.map((item, index) => (\r\n  <li key={index}>{item}</li>\r\n));\n"}],"position":{"start":{"line":111,"column":1,"offset":2800},"end":{"line":117,"column":4,"offset":2925}}},"children":"const items = ['Apple', 'Banana', 'Cherry'];\r\n\r\nitems.map((item, index) => (\r\n  <li key={index}>{item}</li>\r\n));\n"}]
+1a:["$","p","p-11",{"children":"A key should be a unique string or number. React will warn you in the console if you forget one. If no unique value exists, the map index works as a fallback."}]
+1b:["$","hr","hr-6",{}]
+1c:["$","h2","h2-7",{"id":"rendering","children":"Rendering"}]
+1d:["$","p","p-12",{"children":["Rendering is how React turns your code into something visible in the browser. React manages this through the ",["$","strong","strong-0",{"children":"Virtual DOM (vDOM)"}],":"]}]
+1e:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":"App state changes"}],"\n",["$","li","li-1",{"children":["React updates the ",["$","strong","strong-0",{"children":"virtual DOM"}]," (a lightweight in-memory representation — faster to update than the real DOM)"]}],"\n",["$","li","li-2",{"children":["React runs ",["$","strong","strong-0",{"children":"diffing"}]," — comparing the new virtual DOM to the previous snapshot to find what changed"]}],"\n",["$","li","li-3",{"children":["React runs ",["$","strong","strong-0",{"children":"reconciliation"}]," — applying only those changes to the real DOM"]}],"\n"]}]
+1f:["$","p","p-13",{"children":"This process is what makes React efficient. The risk: triggering infinite re-renders by updating state inside a render cycle, which crashes your app."}]
+20:["$","hr","hr-7",{}]
+21:["$","h2","h2-8",{"id":"event-handling","children":"Event Handling"}]
+22:["$","p","p-14",{"children":"React has built-in event props for common browser events. The most-used ones:"}]
+23:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Fires when..."}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"onClick","position":{"start":{"line":142,"column":3,"offset":3876},"end":{"line":142,"column":12,"offset":3885}}}],"position":{"start":{"line":142,"column":3,"offset":3876},"end":{"line":142,"column":12,"offset":3885}}},"children":"onClick"}]}],["$","td","td-1",{"children":"User clicks an element"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"onChange","position":{"start":{"line":143,"column":3,"offset":3916},"end":{"line":143,"column":13,"offset":3926}}}],"position":{"start":{"line":143,"column":3,"offset":3916},"end":{"line":143,"column":13,"offset":3926}}},"children":"onChange"}]}],["$","td","td-1",{"children":"Input value changes"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"onSubmit","position":{"start":{"line":144,"column":3,"offset":3954},"end":{"line":144,"column":13,"offset":3964}}}],"position":{"start":{"line":144,"column":3,"offset":3954},"end":{"line":144,"column":13,"offset":3964}}},"children":"onSubmit"}]}],["$","td","td-1",{"children":"Form is submitted"}]]}]]}]]}]
+24:["$","$Lb","pre-6,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"function AlertButton() {\r\n  function handleClick() {\r\n    alert('Button clicked!');\r\n  }\r\n\r\n  return <button onClick={handleClick}>Click me</button>;\r\n}\n"}],"position":{"start":{"line":146,"column":1,"offset":3990},"end":{"line":154,"column":4,"offset":4155}}},"children":"function AlertButton() {\r\n  function handleClick() {\r\n    alert('Button clicked!');\r\n  }\r\n\r\n  return <button onClick={handleClick}>Click me</button>;\r\n}\n"}]
+25:["$","hr","hr-8",{}]
+26:["$","h2","h2-9",{"id":"state","children":"State"}]
+27:["$","p","p-15",{"children":["State is a ",["$","strong","strong-0",{"children":"snapshot of your app at any given moment"}],". Regular JavaScript variables don't work for state because changing them doesn't trigger a re-render. React provides special hooks for this:"]}]
+28:["$","$Lb","pre-7,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"import { useState } from 'react';\r\n\r\nfunction LikeButton() {\r\n  const [likes, setLikes] = useState(0); // 0 is the initial value\r\n\r\n  return (\r\n    <button onClick={() => setLikes(likes + 1)}>\r\n      Likes: {likes}\r\n    </button>\r\n  );\r\n}\n"}],"position":{"start":{"line":162,"column":1,"offset":4378},"end":{"line":174,"column":4,"offset":4629}}},"children":"import { useState } from 'react';\r\n\r\nfunction LikeButton() {\r\n  const [likes, setLikes] = useState(0); // 0 is the initial value\r\n\r\n  return (\r\n    <button onClick={() => setLikes(likes + 1)}>\r\n      Likes: {likes}\r\n    </button>\r\n  );\r\n}\n"}]
+29:["$","p","p-16",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useState","position":{"start":{"line":176,"column":1,"offset":4633},"end":{"line":176,"column":11,"offset":4643}}}],"position":{"start":{"line":176,"column":1,"offset":4633},"end":{"line":176,"column":11,"offset":4643}}},"children":"useState"}]," returns an array: the ",["$","strong","strong-0",{"children":"state variable"}]," and an ",["$","strong","strong-1",{"children":"updater function"}],"."]}]
+2a:["$","hr","hr-9",{}]
+2b:["$","h2","h2-10",{"id":"controlled-components","children":"Controlled Components"}]
+2c:["$","p","p-17",{"children":["A controlled component uses ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useState","position":{"start":{"line":182,"column":29,"offset":4780},"end":{"line":182,"column":39,"offset":4790}}}],"position":{"start":{"line":182,"column":29,"offset":4780},"end":{"line":182,"column":39,"offset":4790}}},"children":"useState"}]," to manage an input's value, giving you full control over its behavior:"]}]
+2d:["$","$Lb","pre-8,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"function ControlledInput() {\r\n  const [value, setValue] = useState('');\r\n\r\n  return (\r\n    <input\r\n      value={value}\r\n      onChange={(e) => setValue(e.target.value)}\r\n    />\r\n  );\r\n}\n"}],"position":{"start":{"line":184,"column":1,"offset":4865},"end":{"line":195,"column":4,"offset":5063}}},"children":"function ControlledInput() {\r\n  const [value, setValue] = useState('');\r\n\r\n  return (\r\n    <input\r\n      value={value}\r\n      onChange={(e) => setValue(e.target.value)}\r\n    />\r\n  );\r\n}\n"}]
+2e:["$","p","p-18",{"children":[["$","strong","strong-0",{"children":"Flow:"}]," user types → ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"setValue","position":{"start":{"line":197,"column":24,"offset":5090},"end":{"line":197,"column":34,"offset":5100}}}],"position":{"start":{"line":197,"column":24,"offset":5090},"end":{"line":197,"column":34,"offset":5100}}},"children":"setValue"}]," updates state → state updates → input reflects new state."]}]
+2f:["$","p","p-19",{"children":"The benefit: to change the component's behavior, you only need to change the state that controls it."}]
+30:["$","hr","hr-10",{}]
+31:["$","h2","h2-11",{"id":"hooks","children":"Hooks"}]
+32:["$","p","p-20",{"children":"Hooks let you \"hook into\" React features like state from inside function components. There are five categories:"}]
+33:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Category"}],["$","th","th-1",{"children":"Hooks"}],["$","th","th-2",{"children":"Purpose"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"State"}]}],["$","td","td-1",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useState","position":{"start":{"line":209,"column":15,"offset":5461},"end":{"line":209,"column":25,"offset":5471}}}],"position":{"start":{"line":209,"column":15,"offset":5461},"end":{"line":209,"column":25,"offset":5471}}},"children":"useState"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useReducer","position":{"start":{"line":209,"column":27,"offset":5473},"end":{"line":209,"column":39,"offset":5485}}}],"position":{"start":{"line":209,"column":27,"offset":5473},"end":{"line":209,"column":39,"offset":5485}}},"children":"useReducer"}]]}],["$","td","td-2",{"children":"Manage component state"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Context"}]}],["$","td","td-1",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useContext","position":{"start":{"line":210,"column":17,"offset":5530},"end":{"line":210,"column":29,"offset":5542}}}],"position":{"start":{"line":210,"column":17,"offset":5530},"end":{"line":210,"column":29,"offset":5542}}},"children":"useContext"}]}],["$","td","td-2",{"children":"Read data from React context"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Ref"}]}],["$","td","td-1",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useRef","position":{"start":{"line":211,"column":13,"offset":5589},"end":{"line":211,"column":21,"offset":5597}}}],"position":{"start":{"line":211,"column":13,"offset":5589},"end":{"line":211,"column":21,"offset":5597}}},"children":"useRef"}]}],["$","td","td-2",{"children":"Reference DOM elements directly"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Effect"}]}],["$","td","td-1",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useEffect","position":{"start":{"line":212,"column":16,"offset":5650},"end":{"line":212,"column":27,"offset":5661}}}],"position":{"start":{"line":212,"column":16,"offset":5650},"end":{"line":212,"column":27,"offset":5661}}},"children":"useEffect"}]}],["$","td","td-2",{"children":"Connect to external systems and APIs"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Performance"}]}],["$","td","td-1",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useMemo","position":{"start":{"line":213,"column":21,"offset":5724},"end":{"line":213,"column":30,"offset":5733}}}],"position":{"start":{"line":213,"column":21,"offset":5724},"end":{"line":213,"column":30,"offset":5733}}},"children":"useMemo"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useCallback","position":{"start":{"line":213,"column":32,"offset":5735},"end":{"line":213,"column":45,"offset":5748}}}],"position":{"start":{"line":213,"column":32,"offset":5735},"end":{"line":213,"column":45,"offset":5748}}},"children":"useCallback"}]]}],["$","td","td-2",{"children":"Prevent unnecessary work"}]]}]]}]]}]
+34:["$","p","p-21",{"children":["In practice, you'll use ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useState","position":{"start":{"line":215,"column":25,"offset":5805},"end":{"line":215,"column":35,"offset":5815}}}],"position":{"start":{"line":215,"column":25,"offset":5805},"end":{"line":215,"column":35,"offset":5815}}},"children":"useState"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useEffect","position":{"start":{"line":215,"column":37,"offset":5817},"end":{"line":215,"column":48,"offset":5828}}}],"position":{"start":{"line":215,"column":37,"offset":5817},"end":{"line":215,"column":48,"offset":5828}}},"children":"useEffect"}],", and ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useRef","position":{"start":{"line":215,"column":54,"offset":5834},"end":{"line":215,"column":62,"offset":5842}}}],"position":{"start":{"line":215,"column":54,"offset":5834},"end":{"line":215,"column":62,"offset":5842}}},"children":"useRef"}]," the vast majority of the time."]}]
+35:["$","hr","hr-11",{}]
+36:["$","h2","h2-12",{"id":"purity","children":"Purity"}]
+37:["$","p","p-22",{"children":["React components should be ",["$","strong","strong-0",{"children":"pure functions"}]," — given the same input (props), they should always return the same output (JSX). A pure component:"]}]
+38:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Only returns JSX"}],"\n",["$","li","li-1",{"children":"Does not modify variables or objects that exist outside the component during render"}],"\n"]}]
+39:["$","$Lb","pre-9,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"// Impure — mutates an external variable during render\r\nlet count = 0;\r\nfunction ImpureComponent() {\r\n  count += 1; // side effect during render\r\n  return <p>{count}</p>;\r\n}\r\n\r\n// Pure — no external mutation\r\nfunction PureComponent({ count }) {\r\n  return <p>{count}</p>;\r\n}\n"}],"position":{"start":{"line":226,"column":1,"offset":6154},"end":{"line":238,"column":4,"offset":6440}}},"children":"// Impure — mutates an external variable during render\r\nlet count = 0;\r\nfunction ImpureComponent() {\r\n  count += 1; // side effect during render\r\n  return <p>{count}</p>;\r\n}\r\n\r\n// Pure — no external mutation\r\nfunction PureComponent({ count }) {\r\n  return <p>{count}</p>;\r\n}\n"}]
+3a:["$","hr","hr-12",{}]
+3b:["$","h2","h2-13",{"id":"strict-mode","children":"Strict Mode"}]
+3c:["$","p","p-23",{"children":"Strict Mode is a special wrapper component that surfaces mistakes during development. Wrap it around your app to get warnings when you're doing something you shouldn't:"}]
+3d:["$","$Lb","pre-10,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"<StrictMode>\r\n  <App />\r\n</StrictMode>\n"}],"position":{"start":{"line":246,"column":1,"offset":6641},"end":{"line":250,"column":4,"offset":6692}}},"children":"<StrictMode>\r\n  <App />\r\n</StrictMode>\n"}]
+3e:["$","p","p-24",{"children":"It has no effect in production — it's a development tool only."}]
+3f:["$","hr","hr-13",{}]
+40:["$","h2","h2-14",{"id":"effects","children":"Effects"}]
+41:["$","p","p-25",{"children":["Effects are code that ",["$","strong","strong-0",{"children":"reaches outside of React"}]," — things like browser API calls or server requests. They're called \"side effects\" because they happen alongside rendering, not as part of it."]}]
+42:["$","p","p-26",{"children":["If possible, run effects inside ",["$","strong","strong-0",{"children":"event handlers"}]," (e.g., an HTTP request on form submit). When that's not possible — like fetching data when a component first loads — use the ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useEffect","position":{"start":{"line":260,"column":177,"offset":7155},"end":{"line":260,"column":188,"offset":7166}}}],"position":{"start":{"line":260,"column":177,"offset":7155},"end":{"line":260,"column":188,"offset":7166}}},"children":"useEffect"}]," hook:"]}]
+43:["$","$Lb","pre-11,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"useEffect(() => {\r\n  fetch('/api/user')\r\n    .then(res => res.json())\r\n    .then(data => setUser(data));\r\n}, []); // empty array = run once on mount\n"}],"position":{"start":{"line":262,"column":1,"offset":7176},"end":{"line":268,"column":4,"offset":7337}}},"children":"useEffect(() => {\r\n  fetch('/api/user')\r\n    .then(res => res.json())\r\n    .then(data => setUser(data));\r\n}, []); // empty array = run once on mount\n"}]
+44:["$","hr","hr-14",{}]
+45:["$","h2","h2-15",{"id":"refs","children":"Refs"}]
+46:["$","p","p-27",{"children":["Refs let you ",["$","strong","strong-0",{"children":"directly reference a real DOM element"}],", stepping outside of React's managed rendering. Created with ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"useRef","position":{"start":{"line":274,"column":117,"offset":7475},"end":{"line":274,"column":125,"offset":7483}}}],"position":{"start":{"line":274,"column":117,"offset":7475},"end":{"line":274,"column":125,"offset":7483}}},"children":"useRef"}]," and attached via the ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"ref","position":{"start":{"line":274,"column":147,"offset":7505},"end":{"line":274,"column":152,"offset":7510}}}],"position":{"start":{"line":274,"column":147,"offset":7505},"end":{"line":274,"column":152,"offset":7510}}},"children":"ref"}]," prop:"]}]
+47:["$","$Lb","pre-12,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"function FocusInput() {\r\n  const inputRef = useRef(null);\r\n\r\n  function handleClick() {\r\n    inputRef.current.focus(); // directly manipulates the DOM\r\n  }\r\n\r\n  return (\r\n    <>\r\n      <input ref={inputRef} />\r\n      <button onClick={handleClick}>Focus</button>\r\n    </>\r\n  );\r\n}\n"}],"position":{"start":{"line":276,"column":1,"offset":7520},"end":{"line":291,"column":4,"offset":7812}}},"children":"function FocusInput() {\r\n  const inputRef = useRef(null);\r\n\r\n  function handleClick() {\r\n    inputRef.current.focus(); // directly manipulates the DOM\r\n  }\r\n\r\n  return (\r\n    <>\r\n      <input ref={inputRef} />\r\n      <button onClick={handleClick}>Focus</button>\r\n    </>\r\n  );\r\n}\n"}]
+48:["$","p","p-28",{"children":"Useful for tasks like focusing inputs, measuring element dimensions, or integrating with third-party DOM libraries."}]
+49:["$","hr","hr-15",{}]
+4a:["$","h2","h2-16",{"id":"context","children":"Context"}]
+4b:["$","p","p-29",{"children":["Context solves ",["$","strong","strong-0",{"children":"prop drilling"}]," — the problem of passing the same data through many nested components that don't actually need it. Context lets you jump through the component tree and access data at any level:"]}]
+4c:["$","$Lb","pre-13,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"// 1. Create context\r\nconst ThemeContext = createContext();\r\n\r\n// 2. Wrap with provider and supply data\r\n<ThemeContext.Provider value=\"dark\">\r\n  <App />\r\n</ThemeContext.Provider>\r\n\r\n// 3. Consume anywhere in the tree\r\nfunction DeepChild() {\r\n  const theme = useContext(ThemeContext);\r\n  return <div className={theme}>Hello</div>;\r\n}\n"}],"position":{"start":{"line":301,"column":1,"offset":8170},"end":{"line":315,"column":4,"offset":8515}}},"children":"// 1. Create context\r\nconst ThemeContext = createContext();\r\n\r\n// 2. Wrap with provider and supply data\r\n<ThemeContext.Provider value=\"dark\">\r\n  <App />\r\n</ThemeContext.Provider>\r\n\r\n// 3. Consume anywhere in the tree\r\nfunction DeepChild() {\r\n  const theme = useContext(ThemeContext);\r\n  return <div className={theme}>Hello</div>;\r\n}\n"}]
+4d:["$","hr","hr-16",{}]
+4e:["$","h2","h2-17",{"id":"portals","children":"Portals"}]
+4f:["$","p","p-30",{"children":["Portals let you ",["$","strong","strong-0",{"children":"render a React component into any DOM element you choose"}],", outside of its parent component's DOM node. This is useful when a parent's CSS (like ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"overflow: hidden","position":{"start":{"line":321,"column":164,"offset":8703},"end":{"line":321,"column":182,"offset":8721}}}],"position":{"start":{"line":321,"column":164,"offset":8703},"end":{"line":321,"column":182,"offset":8721}}},"children":"overflow: hidden"}],") would clip or break a child component:"]}]
+50:["$","$Lb","pre-14,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"import { createPortal } from 'react-dom';\r\n\r\nfunction Modal({ children }) {\r\n  return createPortal(\r\n    <div className=\"modal\">{children}</div>,\r\n    document.getElementById('modal-root') // render here instead\r\n  );\r\n}\n"}],"position":{"start":{"line":323,"column":1,"offset":8765},"end":{"line":332,"column":4,"offset":8998}}},"children":"import { createPortal } from 'react-dom';\r\n\r\nfunction Modal({ children }) {\r\n  return createPortal(\r\n    <div className=\"modal\">{children}</div>,\r\n    document.getElementById('modal-root') // render here instead\r\n  );\r\n}\n"}]
+51:["$","p","p-31",{"children":"Common use cases: modals, dropdown menus, tooltips."}]
+52:["$","hr","hr-17",{}]
+53:["$","h2","h2-18",{"id":"suspense","children":"Suspense"}]
+54:["$","p","p-32",{"children":["Suspense is a special component that handles the ",["$","strong","strong-0",{"children":"loading state"}]," of a component or its data. Instead of showing nothing while data fetches, it shows a fallback:"]}]
+55:["$","$Lb","pre-15,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"<Suspense fallback={<LoadingSpinner />}>\r\n  <SlowDataComponent />\r\n</Suspense>\n"}],"position":{"start":{"line":342,"column":1,"offset":9245},"end":{"line":346,"column":4,"offset":9336}}},"children":"<Suspense fallback={<LoadingSpinner />}>\r\n  <SlowDataComponent />\r\n</Suspense>\n"}]
+56:["$","p","p-33",{"children":["Also useful for ",["$","strong","strong-0",{"children":"lazy loading"}]," — deferring the loading of a component until it's actually needed:"]}]
+57:["$","$Lb","pre-16,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"const HeavyChart = lazy(() => import('./HeavyChart'));\r\n\r\n<Suspense fallback={<p>Loading chart...</p>}>\r\n  <HeavyChart />\r\n</Suspense>\n"}],"position":{"start":{"line":350,"column":1,"offset":9443},"end":{"line":356,"column":4,"offset":9590}}},"children":"const HeavyChart = lazy(() => import('./HeavyChart'));\r\n\r\n<Suspense fallback={<p>Loading chart...</p>}>\r\n  <HeavyChart />\r\n</Suspense>\n"}]
+58:["$","hr","hr-18",{}]
+59:["$","h2","h2-19",{"id":"error-boundaries","children":"Error Boundaries"}]
+5a:["$","p","p-34",{"children":["Since React apps are JavaScript, errors during rendering can crash the entire app. ",["$","strong","strong-0",{"children":"Error boundaries"}]," are components that catch these errors and show a fallback UI instead:"]}]
+5b:["$","$Lb","pre-17,code-0",{"className":"language-jsx","node":{"type":"element","tagName":"code","properties":{"className":["language-jsx"]},"children":[{"type":"text","value":"<ErrorBoundary fallback={<p>Something went wrong.</p>}>\r\n  <ComponentThatMightCrash />\r\n</ErrorBoundary>\n"}],"position":{"start":{"line":364,"column":1,"offset":9802},"end":{"line":368,"column":4,"offset":9919}}},"children":"<ErrorBoundary fallback={<p>Something went wrong.</p>}>\r\n  <ComponentThatMightCrash />\r\n</ErrorBoundary>\n"}]
+5c:["$","p","p-35",{"children":"Without an error boundary, a single rendering error takes down the whole app. With one, you can isolate failures and show the user a helpful message instead of a blank screen."}]
+5d:["$","hr","hr-19",{}]
+5e:["$","h2","h2-20",{"id":"how-it-all-connects","children":"How It All Connects"}]
+65:T4e0,Components          →  the building blocks
+  └─ JSX            →  what they return
+  └─ Props          →  how data flows in
+  └─ Children       →  composition pattern
+  └─ Keys           →  list identity
+
+State               →  the snapshot of your app
+  └─ useState       →  simple state
+  └─ useReducer     →  complex state logic
+  └─ Controlled     →  state-driven inputs
+
+Rendering           →  how state becomes UI
+  └─ Virtual DOM    →  fast in-memory model
+  └─ Diffing        →  find what changed
+  └─ Reconciliation →  update the real DOM
+
+Escaping React      →  when you need the outside world
+  └─ Effects        →  external system side effects
+  └─ Refs           →  direct DOM access
+  └─ Portals        →  render outside the tree
+
+Data flow           →  moving data around the app
+  └─ Props          →  parent → child
+  └─ Context        →  any level, no drilling
+
+Safety              →  protecting your app
+  └─ Purity         →  predictable components
+  └─ Strict Mode    →  dev-time warnings
+  └─ Error Boundaries → graceful failure
+  └─ Suspense       →  graceful loading
+66:T4e0,Components          →  the building blocks
+  └─ JSX            →  what they return
+  └─ Props          →  how data flows in
+  └─ Children       →  composition pattern
+  └─ Keys           →  list identity
+
+State               →  the snapshot of your app
+  └─ useState       →  simple state
+  └─ useReducer     →  complex state logic
+  └─ Controlled     →  state-driven inputs
+
+Rendering           →  how state becomes UI
+  └─ Virtual DOM    →  fast in-memory model
+  └─ Diffing        →  find what changed
+  └─ Reconciliation →  update the real DOM
+
+Escaping React      →  when you need the outside world
+  └─ Effects        →  external system side effects
+  └─ Refs           →  direct DOM access
+  └─ Portals        →  render outside the tree
+
+Data flow           →  moving data around the app
+  └─ Props          →  parent → child
+  └─ Context        →  any level, no drilling
+
+Safety              →  protecting your app
+  └─ Purity         →  predictable components
+  └─ Strict Mode    →  dev-time warnings
+  └─ Error Boundaries → graceful failure
+  └─ Suspense       →  graceful loading
+5f:["$","$Lb","pre-18,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"$65"}],"position":{"start":{"line":376,"column":1,"offset":10135},"end":{"line":407,"column":4,"offset":11264}}},"children":"$66"}]
+64:null

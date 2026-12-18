@@ -1,0 +1,302 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4a:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4b:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4c:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+4d:"$Sreact.suspense"
+4:T39d5,
+## 1. Introduction
+
+CORS lets a server opt into sharing responses with browser scripts from another origin. A common use is a dashboard calling a separately hosted API. The server declares a policy in response headers, and the browser enforces the relevant read restrictions.
+
+CORS is one part of that interaction. Authentication establishes the caller, and authorization determines which data the caller may access, regardless of the requesting browser origin.
+
+## 2. Fundamentals
+
+An origin includes the scheme, hostname, and port. A server can allow a specific requesting origin:
+
+```http
+Access-Control-Allow-Origin: https://dashboard.example
+Vary: Origin
+```
+
+The allowed-origin value is a single origin or `*` where appropriate, not a comma-separated list. For a list of permitted origins, validate the incoming `Origin` against a configured set and return only the matching origin.
+
+Requests outside the CORS-safelisted conditions generally cause an OPTIONS preflight. The browser asks whether a proposed method and header set are permitted. Authorization headers and many JSON requests trigger this step. Preflight processing needs to work without requiring the session credentials of the later request.
+
+Cookie-bearing cross-origin fetches generally need `credentials: "include"` on the client and `Access-Control-Allow-Credentials: true` on the server. They also need an explicit allowed origin; `*` does not permit reading credentialed responses. Cookie SameSite rules and third-party cookie restrictions still apply independently.
+
+### Follow the complete preflight exchange
+
+Suppose a dashboard wants to send a GET with `X-Lab-Trace`. Before the application request, the browser can ask:
+
+```http
+OPTIONS /cors-data HTTP/1.1
+Host: 127.0.0.1:8081
+Origin: http://127.0.0.1:8080
+Access-Control-Request-Method: GET
+Access-Control-Request-Headers: x-lab-trace
+```
+
+The server's successful preflight response in this lab contains:
+
+```http
+HTTP/1.1 204 No Content
+Access-Control-Allow-Origin: http://127.0.0.1:8080
+Access-Control-Allow-Methods: GET
+Access-Control-Allow-Headers: X-Lab-Trace
+Vary: Origin
+```
+
+The browser checks the proposed method and headers against that policy, then sends the GET. The GET response must itself include a suitable `Access-Control-Allow-Origin`; permitting OPTIONS alone does not grant access to the actual response. A browser can cache a successful preflight decision, so not every later GET will have a new visible OPTIONS immediately before it.
+
+An API using `Content-Type: application/json` for a cross-origin POST normally falls outside the content-type safelist and therefore needs a preflight. Changing the body to text merely to avoid OPTIONS does not establish security and may create inconsistent input handling. Design the endpoint and sharing policy explicitly.
+
+### Credentials and readable response headers
+
+Fetch's default credential mode is `same-origin`. A cross-origin request can therefore be permitted by CORS yet arrive without a session cookie. `credentials: "include"` opts into eligible cross-origin credential delivery; it does not override cookie SameSite, Secure, expiry, or browser privacy restrictions.
+
+After a response is allowed, script does not automatically see every response header. CORS exposes a safelisted set and any additional headers explicitly named in `Access-Control-Expose-Headers`. For example, an application may expose a request identifier for support correlation. `Set-Cookie` remains unavailable to ordinary script response-header access; exposing that name is not a way to read an HttpOnly cookie.
+
+### Choose a sharing model per resource
+
+| Resource | Suitable starting policy | Reason |
+| --- | --- | --- |
+| Public, unauthenticated static data | `Access-Control-Allow-Origin: *` when intended | Any origin may read the same public representation |
+| Private dashboard API | Exact trusted origins and deliberate credential rules | Browser access is limited to the intended clients |
+| Same-origin-only endpoint | No cross-origin sharing policy | No browser integration needs it |
+| Partner server integration | Service authentication and authorization | Browser CORS does not constrain server-to-server clients |
+
+Avoid adding credentials support globally because one route needs it. Also ensure the frontend's origin is the origin being allowed, not the API's own origin copied into a configuration field by mistake.
+
+## 3. Vulnerability
+
+Blindly copying every incoming `Origin` into the response can permit an unrelated website to read data using a victim's eligible browser credentials. Loose suffix checks and permissive treatment of `null` origins can also expand access beyond the intended application.
+
+Missing `Vary: Origin` can produce incorrect cache reuse when the response policy changes by origin. Private response caching requires its own safeguards in addition to CORS cache variation.
+
+## 4. Attack scenario
+
+An account API reflects any origin and enables credentials. A user visits a malicious page while signed in. If cookie and browser policies permit the authenticated request, the page can read the account response because the API explicitly grants that page access.
+
+The important preconditions are credential delivery, sensitive response access, and a policy that trusts the attacker-controlled origin. Origin reflection alone on a fully public response does not establish the same impact.
+
+## 5. Technical demonstration
+
+Run the [local lab](/assets/websecurity/websecurity-lab.mjs) and open `http://127.0.0.1:8080`. Compare the two cross-origin buttons. `/data` is unreadable to the page; `/cors-data` explicitly allows origin 8080 and is readable.
+
+Inspect a preflight in a terminal:
+
+```sh
+curl.exe -i -X OPTIONS http://127.0.0.1:8081/cors-data -H "Origin: http://127.0.0.1:8080" -H "Access-Control-Request-Method: GET" -H "Access-Control-Request-Headers: X-Lab-Trace"
+```
+
+The response permits that exact origin, GET, and `X-Lab-Trace`. Repeat with `Origin: http://127.0.0.1:9999`; the response omits the allow-origin header.
+
+To exercise preflight in the browser Console on port 8080:
+
+```js
+await fetch("http://127.0.0.1:8081/cors-data", {
+  headers: { "X-Lab-Trace": "synthetic" },
+}).then((response) => response.json());
+```
+
+The lab does not enable credentialed CORS. Its intentionally public synthetic data lets you observe sharing without involving real sessions.
+
+### Compare credential modes with observable results
+
+The expanded lab provides `/credentialed-data`, which allows only the port 8080 origin and reports whether the fixed demo cookie was received. It contains no private account data and does not treat the cookie as authentication.
+
+On the port 8080 homepage, run:
+
+```js
+await fetch("/set-cookie");
+
+const withoutOptIn = await fetch(
+  "http://127.0.0.1:8081/credentialed-data"
+).then((response) => response.json());
+
+const withOptIn = await fetch(
+  "http://127.0.0.1:8081/credentialed-data",
+  { credentials: "include" }
+).then((response) => response.json());
+
+console.log(withoutOptIn.demoCookieReceived); // false
+console.log(withOptIn.demoCookieReceived);    // true
+```
+
+The ports differ, so default fetch credentials are omitted for the first request. Both destinations use the same loopback host and scheme, so the demo cookie is eligible when the second request opts in. This isolates credential-mode behavior without introducing a genuinely third-party site and its separate cookie restrictions.
+
+Inspect the second response: it includes the exact allow-origin value and `Access-Control-Allow-Credentials: true`. Try the same credential mode with `/cors-data`, which does not grant credentialed response sharing. The browser should withhold that response even though ordinary uncredentialed reads of the route work.
+
+To inspect exposed headers:
+
+```js
+const response = await fetch("http://127.0.0.1:8081/cors-data");
+console.log(response.headers.get("X-Lab-Response"));
+console.log(response.headers.get("Set-Cookie"));
+```
+
+Expect `synthetic-response` for the explicitly exposed lab header and `null` for Set-Cookie. The endpoint does not set a cookie, and browser JavaScript would not gain direct access to that response header even if it did.
+
+### Verify rejection cases, not just the happy path
+
+Repeat the terminal preflight with `Access-Control-Request-Method: DELETE` or `Access-Control-Request-Headers: X-Not-Allowed`. The expanded lab returns 403. A browser must not proceed with an actual request requiring that denied preflight. A raw HTTP client can still send an actual request directly, which is why method enforcement and authorization remain server responsibilities.
+
+## 6. Impact
+
+Overbroad policies can disclose authenticated responses when their other preconditions hold. Broken restrictive policies can also interrupt legitimate applications. Report the exact origin, credential conditions, readable fields, and affected user context rather than treating every wildcard as a sensitive-data vulnerability.
+
+### Diagnose the exact failure before changing the policy
+
+A fetch can fail for DNS, TLS, connection, preflight, redirect, or response-sharing reasons. Browser JavaScript often receives a generic error for security-related failures. Start with the Network and Console evidence rather than immediately broadening `Access-Control-Allow-Origin`.
+
+If OPTIONS fails, check whether a gateway requires login on the preflight, whether the requested method or header is absent, and whether the route handles OPTIONS at all. If OPTIONS succeeds but GET is unreadable, inspect the GET response's own CORS headers, credential rules, and redirect chain. If GET is readable but anonymous, inspect credential mode and cookie eligibility instead of adding more allowed origins.
+
+An application-generated 401 can also become invisible to frontend code if the error response lacks its normal CORS policy. The page then reports a network-style failure instead of a readable authentication result. Apply the intended sharing rules to error paths while keeping the error body minimal and appropriately protected.
+
+| Symptom | Likely evidence to inspect | Unsafe shortcut to avoid |
+| --- | --- | --- |
+| No actual request after OPTIONS | Requested method and headers versus preflight policy | Allow every method and header globally |
+| Actual request succeeded but fetch rejected | Actual response origin and credential headers | Reflect any origin to silence the error |
+| Readable response says no session | Credential mode, cookie scope, SameSite, expiry | Put a long-lived credential in a URL |
+| Custom support header is missing in script | Expose-Headers configuration | Expose unrelated sensitive response metadata |
+
+Caching can make a corrected policy appear unchanged. Inspect cache provenance and preflight caching before assuming the new server code is not running. Reproduce from a fresh approved test context when needed, while preserving the original evidence that showed the failure.
+
+## 7. Prevention
+
+Maintain an exact allowlist, minimize credentialed sharing, and apply policies consistently to success and error responses. Handle permitted preflights narrowly and vary caches by origin when required. Keep authorization independent of CORS; non-browser clients can supply headers or ignore browser sharing rules.
+
+### Implement exact origin selection
+
+This small function isolates a policy decision without pretending to implement the entire CORS protocol:
+
+```js
+const trustedOrigins = new Set([
+  "https://dashboard.example.com",
+  "https://support.example.com",
+]);
+
+function permittedOrigin(origin) {
+  if (typeof origin !== "string") return null;
+  return trustedOrigins.has(origin) ? origin : null;
+}
+
+console.log(permittedOrigin("https://dashboard.example.com"));
+console.log(permittedOrigin("https://dashboard.example.com.attacker.invalid"));
+console.log(permittedOrigin("null"));
+```
+
+The expected results are the exact trusted origin, `null`, and `null`. The selected value can inform framework CORS middleware, while methods, headers, credentials, and caching need their own configuration. Avoid substring tests, arbitrary suffix tests, and broad regular expressions that accept names resembling trusted hosts.
+
+If policy selection varies by Origin, emit the appropriate cache variation even for unpermitted origins so caches do not merge decisions unexpectedly. For authenticated content, also ensure shared caches cannot reuse one user's representation for another user; `Vary: Origin` partitions by requesting site, not by account.
+
+## 8. Detection and testing
+
+Test permitted and unpermitted origins, alternate ports, unexpected subdomains, and credentialed requests where supported. Confirm the browser can actually read the sensitive response. Review preflight and actual response headers separately, then inspect CDN caching behavior.
+
+| Test case | Expected observation |
+| --- | --- |
+| Exact trusted origin with permitted method and headers | Browser can read the intended response |
+| Similar-looking untrusted hostname | No granted response access |
+| Different port or scheme | Allowed only if explicitly configured |
+| Origin serialized as `null` | Denied unless a narrowly justified design requires it |
+| Unsupported preflight method or header | Actual browser request does not proceed |
+| Credentialed mode without credential permission | Response is withheld from script |
+| Private response through a shared cache | No cross-user representation reuse |
+
+For a confirmed vulnerability, demonstrate that a browser under the untrusted origin can read protected synthetic data using the victim context. A raw-client response with permissive-looking headers is a lead; it does not establish credential eligibility or script-readable private data by itself.
+
+## 9. Checklist
+
+- [ ] Match complete trusted origins exactly.
+- [ ] Avoid arbitrary reflection and automatic trust of `null`.
+- [ ] Use explicit origins for credentialed access.
+- [ ] Restrict methods and requested headers.
+- [ ] Set `Vary: Origin` when the response depends on origin.
+- [ ] Verify authorization and browser credential behavior independently.
+
+## 10. References
+
+- [MDN: CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) — request and credential behavior.
+- [Fetch Standard: CORS protocol](https://fetch.spec.whatwg.org/#http-cors-protocol) — normative sharing rules.
+- [MDN: CORS configuration](https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/CORS) — configuration guidance.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#004: Same-Origin Policy (SOP)](/blog/2026-11-10-websecurity-004-same-origin-policy) | [Next: WebSecurity#006: Cookies, Sessions, and Browser Storage](/blog/2026-11-10-websecurity-006-cookies-sessions-browser-storage)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#005: Cross-Origin Resource Sharing (CORS)","date":"$D2026-11-05T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"CORS lets a server opt into sharing responses with browser scripts from another origin. A common use is a dashboard calling a separately hosted API. The server declares a policy in response headers, and the browser enforces the relevant read restrictions."}],"\n",["$","p","p-1",{"children":"CORS is one part of that interaction. Authentication establishes the caller, and authorization determines which data the caller may access, regardless of the requesting browser origin."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","p","p-2",{"children":"An origin includes the scheme, hostname, and port. A server can allow a specific requesting origin:"}],"\n",["$","$Lb","pre-0,code-0",{"className":"language-http","node":{"type":"element","tagName":"code","properties":{"className":["language-http"]},"children":[{"type":"text","value":"Access-Control-Allow-Origin: https://dashboard.example\nVary: Origin\n"}],"position":{"start":{"line":12,"column":1,"offset":585},"end":{"line":15,"column":4,"offset":664}}},"children":"Access-Control-Allow-Origin: https://dashboard.example\nVary: Origin\n"}],"\n",["$","p","p-3",{"children":["The allowed-origin value is a single origin or ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"*","position":{"start":{"line":17,"column":48,"offset":713},"end":{"line":17,"column":51,"offset":716}}}],"position":{"start":{"line":17,"column":48,"offset":713},"end":{"line":17,"column":51,"offset":716}}},"children":"*"}]," where appropriate, not a comma-separated list. For a list of permitted origins, validate the incoming ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Origin","position":{"start":{"line":17,"column":154,"offset":819},"end":{"line":17,"column":162,"offset":827}}}],"position":{"start":{"line":17,"column":154,"offset":819},"end":{"line":17,"column":162,"offset":827}}},"children":"Origin"}]," against a configured set and return only the matching origin."]}],"\n",["$","p","p-4",{"children":"Requests outside the CORS-safelisted conditions generally cause an OPTIONS preflight. The browser asks whether a proposed method and header set are permitted. Authorization headers and many JSON requests trigger this step. Preflight processing needs to work without requiring the session credentials of the later request."}],"\n",["$","p","p-5",{"children":["Cookie-bearing cross-origin fetches generally need ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"credentials: \"include\"","position":{"start":{"line":21,"column":52,"offset":1265},"end":{"line":21,"column":76,"offset":1289}}}],"position":{"start":{"line":21,"column":52,"offset":1265},"end":{"line":21,"column":76,"offset":1289}}},"children":"credentials: \"include\""}]," on the client and ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access-Control-Allow-Credentials: true","position":{"start":{"line":21,"column":95,"offset":1308},"end":{"line":21,"column":135,"offset":1348}}}],"position":{"start":{"line":21,"column":95,"offset":1308},"end":{"line":21,"column":135,"offset":1348}}},"children":"Access-Control-Allow-Credentials: true"}]," on the server. They also need an explicit allowed origin; ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"*","position":{"start":{"line":21,"column":194,"offset":1407},"end":{"line":21,"column":197,"offset":1410}}}],"position":{"start":{"line":21,"column":194,"offset":1407},"end":{"line":21,"column":197,"offset":1410}}},"children":"*"}]," does not permit reading credentialed responses. Cookie SameSite rules and third-party cookie restrictions still apply independently."]}],"\n",["$","h3","h3-0",{"id":"follow-the-complete-preflight-exchange","children":"Follow the complete preflight exchange"}],"\n",["$","p","p-6",{"children":["Suppose a dashboard wants to send a GET with ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"X-Lab-Trace","position":{"start":{"line":25,"column":46,"offset":1634},"end":{"line":25,"column":59,"offset":1647}}}],"position":{"start":{"line":25,"column":46,"offset":1634},"end":{"line":25,"column":59,"offset":1647}}},"children":"X-Lab-Trace"}],". Before the application request, the browser can ask:"]}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49"]}]
+6:["$","$L4a",null,{"previousPost":{"title":"WebSecurity#006: Cookies, Sessions, and Browser Storage","date":"Nov 6, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-06-websecurity-006-cookies-sessions-browser-storage","excerpt":"Compare cookie and storage behavior, understand session lifecycles, and choose protections for browser-held state.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#006: Cookies, Sessions, and Browser Storage cover image","primaryTag":"programming","dateIso":"2026-11-05"},"nextPost":{"title":"WebSecurity#004: Same-Origin Policy (SOP)","date":"Nov 4, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-04-websecurity-004-same-origin-policy","excerpt":"Learn how origins restrict browser reads, why cross-origin requests can still happen, and where SOP needs supporting controls.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#004: Same-Origin Policy (SOP) cover image","primaryTag":"programming","dateIso":"2026-11-03"},"hrefBase":"/blog"}]
+7:["$","$L4b",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Follow the complete preflight exchange","id":"follow-the-complete-preflight-exchange","level":3},{"text":"Credentials and readable response headers","id":"credentials-and-readable-response-headers","level":3},{"text":"Choose a sharing model per resource","id":"choose-a-sharing-model-per-resource","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Compare credential modes with observable results","id":"compare-credential-modes-with-observable-results","level":3},{"text":"Verify rejection cases, not just the happy path","id":"verify-rejection-cases-not-just-the-happy-path","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"Diagnose the exact failure before changing the policy","id":"diagnose-the-exact-failure-before-changing-the-policy","level":3},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"Implement exact origin selection","id":"implement-exact-origin-selection","level":3},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L4c",null,{"children":["$","$4d",null,{"name":"Next.MetadataOutlet","children":"$@4e"}]}]
+c:["$","$Lb","pre-1,code-0",{"className":"language-http","node":{"type":"element","tagName":"code","properties":{"className":["language-http"]},"children":[{"type":"text","value":"OPTIONS /cors-data HTTP/1.1\nHost: 127.0.0.1:8081\nOrigin: http://127.0.0.1:8080\nAccess-Control-Request-Method: GET\nAccess-Control-Request-Headers: x-lab-trace\n"}],"position":{"start":{"line":27,"column":1,"offset":1703},"end":{"line":33,"column":4,"offset":1872}}},"children":"OPTIONS /cors-data HTTP/1.1\nHost: 127.0.0.1:8081\nOrigin: http://127.0.0.1:8080\nAccess-Control-Request-Method: GET\nAccess-Control-Request-Headers: x-lab-trace\n"}]
+d:["$","p","p-7",{"children":"The server's successful preflight response in this lab contains:"}]
+e:["$","$Lb","pre-2,code-0",{"className":"language-http","node":{"type":"element","tagName":"code","properties":{"className":["language-http"]},"children":[{"type":"text","value":"HTTP/1.1 204 No Content\nAccess-Control-Allow-Origin: http://127.0.0.1:8080\nAccess-Control-Allow-Methods: GET\nAccess-Control-Allow-Headers: X-Lab-Trace\nVary: Origin\n"}],"position":{"start":{"line":37,"column":1,"offset":1940},"end":{"line":43,"column":4,"offset":2115}}},"children":"HTTP/1.1 204 No Content\nAccess-Control-Allow-Origin: http://127.0.0.1:8080\nAccess-Control-Allow-Methods: GET\nAccess-Control-Allow-Headers: X-Lab-Trace\nVary: Origin\n"}]
+f:["$","p","p-8",{"children":["The browser checks the proposed method and headers against that policy, then sends the GET. The GET response must itself include a suitable ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access-Control-Allow-Origin","position":{"start":{"line":45,"column":141,"offset":2257},"end":{"line":45,"column":170,"offset":2286}}}],"position":{"start":{"line":45,"column":141,"offset":2257},"end":{"line":45,"column":170,"offset":2286}}},"children":"Access-Control-Allow-Origin"}],"; permitting OPTIONS alone does not grant access to the actual response. A browser can cache a successful preflight decision, so not every later GET will have a new visible OPTIONS immediately before it."]}]
+10:["$","p","p-9",{"children":["An API using ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Content-Type: application/json","position":{"start":{"line":47,"column":14,"offset":2504},"end":{"line":47,"column":46,"offset":2536}}}],"position":{"start":{"line":47,"column":14,"offset":2504},"end":{"line":47,"column":46,"offset":2536}}},"children":"Content-Type: application/json"}]," for a cross-origin POST normally falls outside the content-type safelist and therefore needs a preflight. Changing the body to text merely to avoid OPTIONS does not establish security and may create inconsistent input handling. Design the endpoint and sharing policy explicitly."]}]
+11:["$","h3","h3-1",{"id":"credentials-and-readable-response-headers","children":"Credentials and readable response headers"}]
+12:["$","p","p-10",{"children":["Fetch's default credential mode is ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"same-origin","position":{"start":{"line":51,"column":36,"offset":2899},"end":{"line":51,"column":49,"offset":2912}}}],"position":{"start":{"line":51,"column":36,"offset":2899},"end":{"line":51,"column":49,"offset":2912}}},"children":"same-origin"}],". A cross-origin request can therefore be permitted by CORS yet arrive without a session cookie. ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"credentials: \"include\"","position":{"start":{"line":51,"column":146,"offset":3009},"end":{"line":51,"column":170,"offset":3033}}}],"position":{"start":{"line":51,"column":146,"offset":3009},"end":{"line":51,"column":170,"offset":3033}}},"children":"credentials: \"include\""}]," opts into eligible cross-origin credential delivery; it does not override cookie SameSite, Secure, expiry, or browser privacy restrictions."]}]
+13:["$","p","p-11",{"children":["After a response is allowed, script does not automatically see every response header. CORS exposes a safelisted set and any additional headers explicitly named in ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access-Control-Expose-Headers","position":{"start":{"line":53,"column":164,"offset":3338},"end":{"line":53,"column":195,"offset":3369}}}],"position":{"start":{"line":53,"column":164,"offset":3338},"end":{"line":53,"column":195,"offset":3369}}},"children":"Access-Control-Expose-Headers"}],". For example, an application may expose a request identifier for support correlation. ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Set-Cookie","position":{"start":{"line":53,"column":282,"offset":3456},"end":{"line":53,"column":294,"offset":3468}}}],"position":{"start":{"line":53,"column":282,"offset":3456},"end":{"line":53,"column":294,"offset":3468}}},"children":"Set-Cookie"}]," remains unavailable to ordinary script response-header access; exposing that name is not a way to read an HttpOnly cookie."]}]
+14:["$","h3","h3-2",{"id":"choose-a-sharing-model-per-resource","children":"Choose a sharing model per resource"}]
+15:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Resource"}],["$","th","th-1",{"children":"Suitable starting policy"}],["$","th","th-2",{"children":"Reason"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Public, unauthenticated static data"}],["$","td","td-1",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access-Control-Allow-Origin: *","position":{"start":{"line":59,"column":41,"offset":3743},"end":{"line":59,"column":73,"offset":3775}}}],"position":{"start":{"line":59,"column":41,"offset":3743},"end":{"line":59,"column":73,"offset":3775}}},"children":"Access-Control-Allow-Origin: *"}]," when intended"]}],["$","td","td-2",{"children":"Any origin may read the same public representation"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Private dashboard API"}],["$","td","td-1",{"children":"Exact trusted origins and deliberate credential rules"}],["$","td","td-2",{"children":"Browser access is limited to the intended clients"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Same-origin-only endpoint"}],["$","td","td-1",{"children":"No cross-origin sharing policy"}],["$","td","td-2",{"children":"No browser integration needs it"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Partner server integration"}],["$","td","td-1",{"children":"Service authentication and authorization"}],["$","td","td-2",{"children":"Browser CORS does not constrain server-to-server clients"}]]}]]}]]}]
+16:["$","p","p-12",{"children":"Avoid adding credentials support globally because one route needs it. Also ensure the frontend's origin is the origin being allowed, not the API's own origin copied into a configuration field by mistake."}]
+17:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+18:["$","p","p-13",{"children":["Blindly copying every incoming ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Origin","position":{"start":{"line":68,"column":32,"offset":4467},"end":{"line":68,"column":40,"offset":4475}}}],"position":{"start":{"line":68,"column":32,"offset":4467},"end":{"line":68,"column":40,"offset":4475}}},"children":"Origin"}]," into the response can permit an unrelated website to read data using a victim's eligible browser credentials. Loose suffix checks and permissive treatment of ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"null","position":{"start":{"line":68,"column":199,"offset":4634},"end":{"line":68,"column":205,"offset":4640}}}],"position":{"start":{"line":68,"column":199,"offset":4634},"end":{"line":68,"column":205,"offset":4640}}},"children":"null"}]," origins can also expand access beyond the intended application."]}]
+19:["$","p","p-14",{"children":["Missing ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Vary: Origin","position":{"start":{"line":70,"column":9,"offset":4714},"end":{"line":70,"column":23,"offset":4728}}}],"position":{"start":{"line":70,"column":9,"offset":4714},"end":{"line":70,"column":23,"offset":4728}}},"children":"Vary: Origin"}]," can produce incorrect cache reuse when the response policy changes by origin. Private response caching requires its own safeguards in addition to CORS cache variation."]}]
+1a:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+1b:["$","p","p-15",{"children":"An account API reflects any origin and enables credentials. A user visits a malicious page while signed in. If cookie and browser policies permit the authenticated request, the page can read the account response because the API explicitly grants that page access."}]
+1c:["$","p","p-16",{"children":"The important preconditions are credential delivery, sensitive response access, and a policy that trusts the attacker-controlled origin. Origin reflection alone on a fully public response does not establish the same impact."}]
+1d:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+1e:["$","p","p-17",{"children":["Run the ",["$","a","a-0",{"href":"/assets/websecurity/websecurity-lab.mjs","children":"local lab"}]," and open ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"http://127.0.0.1:8080","position":{"start":{"line":80,"column":71,"offset":5512},"end":{"line":80,"column":94,"offset":5535}}}],"position":{"start":{"line":80,"column":71,"offset":5512},"end":{"line":80,"column":94,"offset":5535}}},"children":"http://127.0.0.1:8080"}],". Compare the two cross-origin buttons. ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/data","position":{"start":{"line":80,"column":134,"offset":5575},"end":{"line":80,"column":141,"offset":5582}}}],"position":{"start":{"line":80,"column":134,"offset":5575},"end":{"line":80,"column":141,"offset":5582}}},"children":"/data"}]," is unreadable to the page; ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/cors-data","position":{"start":{"line":80,"column":169,"offset":5610},"end":{"line":80,"column":181,"offset":5622}}}],"position":{"start":{"line":80,"column":169,"offset":5610},"end":{"line":80,"column":181,"offset":5622}}},"children":"/cors-data"}]," explicitly allows origin 8080 and is readable."]}]
+1f:["$","p","p-18",{"children":"Inspect a preflight in a terminal:"}]
+20:["$","$Lb","pre-3,code-0",{"className":"language-sh","node":{"type":"element","tagName":"code","properties":{"className":["language-sh"]},"children":[{"type":"text","value":"curl.exe -i -X OPTIONS http://127.0.0.1:8081/cors-data -H \"Origin: http://127.0.0.1:8080\" -H \"Access-Control-Request-Method: GET\" -H \"Access-Control-Request-Headers: X-Lab-Trace\"\n"}],"position":{"start":{"line":84,"column":1,"offset":5707},"end":{"line":86,"column":4,"offset":5895}}},"children":"curl.exe -i -X OPTIONS http://127.0.0.1:8081/cors-data -H \"Origin: http://127.0.0.1:8080\" -H \"Access-Control-Request-Method: GET\" -H \"Access-Control-Request-Headers: X-Lab-Trace\"\n"}]
+21:["$","p","p-19",{"children":["The response permits that exact origin, GET, and ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"X-Lab-Trace","position":{"start":{"line":88,"column":50,"offset":5946},"end":{"line":88,"column":63,"offset":5959}}}],"position":{"start":{"line":88,"column":50,"offset":5946},"end":{"line":88,"column":63,"offset":5959}}},"children":"X-Lab-Trace"}],". Repeat with ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Origin: http://127.0.0.1:9999","position":{"start":{"line":88,"column":77,"offset":5973},"end":{"line":88,"column":108,"offset":6004}}}],"position":{"start":{"line":88,"column":77,"offset":5973},"end":{"line":88,"column":108,"offset":6004}}},"children":"Origin: http://127.0.0.1:9999"}],"; the response omits the allow-origin header."]}]
+22:["$","p","p-20",{"children":"To exercise preflight in the browser Console on port 8080:"}]
+23:["$","$Lb","pre-4,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"await fetch(\"http://127.0.0.1:8081/cors-data\", {\n  headers: { \"X-Lab-Trace\": \"synthetic\" },\n}).then((response) => response.json());\n"}],"position":{"start":{"line":92,"column":1,"offset":6111},"end":{"line":96,"column":4,"offset":6252}}},"children":"await fetch(\"http://127.0.0.1:8081/cors-data\", {\n  headers: { \"X-Lab-Trace\": \"synthetic\" },\n}).then((response) => response.json());\n"}]
+24:["$","p","p-21",{"children":"The lab does not enable credentialed CORS. Its intentionally public synthetic data lets you observe sharing without involving real sessions."}]
+25:["$","h3","h3-3",{"id":"compare-credential-modes-with-observable-results","children":"Compare credential modes with observable results"}]
+26:["$","p","p-22",{"children":["The expanded lab provides ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/credentialed-data","position":{"start":{"line":102,"column":27,"offset":6476},"end":{"line":102,"column":47,"offset":6496}}}],"position":{"start":{"line":102,"column":27,"offset":6476},"end":{"line":102,"column":47,"offset":6496}}},"children":"/credentialed-data"}],", which allows only the port 8080 origin and reports whether the fixed demo cookie was received. It contains no private account data and does not treat the cookie as authentication."]}]
+27:["$","p","p-23",{"children":"On the port 8080 homepage, run:"}]
+28:["$","$Lb","pre-5,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"await fetch(\"/set-cookie\");\n\nconst withoutOptIn = await fetch(\n  \"http://127.0.0.1:8081/credentialed-data\"\n).then((response) => response.json());\n\nconst withOptIn = await fetch(\n  \"http://127.0.0.1:8081/credentialed-data\",\n  { credentials: \"include\" }\n).then((response) => response.json());\n\nconsole.log(withoutOptIn.demoCookieReceived); // false\nconsole.log(withOptIn.demoCookieReceived);    // true\n"}],"position":{"start":{"line":106,"column":1,"offset":6712},"end":{"line":120,"column":4,"offset":7122}}},"children":"await fetch(\"/set-cookie\");\n\nconst withoutOptIn = await fetch(\n  \"http://127.0.0.1:8081/credentialed-data\"\n).then((response) => response.json());\n\nconst withOptIn = await fetch(\n  \"http://127.0.0.1:8081/credentialed-data\",\n  { credentials: \"include\" }\n).then((response) => response.json());\n\nconsole.log(withoutOptIn.demoCookieReceived); // false\nconsole.log(withOptIn.demoCookieReceived);    // true\n"}]
+29:["$","p","p-24",{"children":"The ports differ, so default fetch credentials are omitted for the first request. Both destinations use the same loopback host and scheme, so the demo cookie is eligible when the second request opts in. This isolates credential-mode behavior without introducing a genuinely third-party site and its separate cookie restrictions."}]
+2a:["$","p","p-25",{"children":["Inspect the second response: it includes the exact allow-origin value and ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access-Control-Allow-Credentials: true","position":{"start":{"line":124,"column":75,"offset":7528},"end":{"line":124,"column":115,"offset":7568}}}],"position":{"start":{"line":124,"column":75,"offset":7528},"end":{"line":124,"column":115,"offset":7568}}},"children":"Access-Control-Allow-Credentials: true"}],". Try the same credential mode with ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/cors-data","position":{"start":{"line":124,"column":151,"offset":7604},"end":{"line":124,"column":163,"offset":7616}}}],"position":{"start":{"line":124,"column":151,"offset":7604},"end":{"line":124,"column":163,"offset":7616}}},"children":"/cors-data"}],", which does not grant credentialed response sharing. The browser should withhold that response even though ordinary uncredentialed reads of the route work."]}]
+2b:["$","p","p-26",{"children":"To inspect exposed headers:"}]
+2c:["$","$Lb","pre-6,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const response = await fetch(\"http://127.0.0.1:8081/cors-data\");\nconsole.log(response.headers.get(\"X-Lab-Response\"));\nconsole.log(response.headers.get(\"Set-Cookie\"));\n"}],"position":{"start":{"line":128,"column":1,"offset":7803},"end":{"line":132,"column":4,"offset":7979}}},"children":"const response = await fetch(\"http://127.0.0.1:8081/cors-data\");\nconsole.log(response.headers.get(\"X-Lab-Response\"));\nconsole.log(response.headers.get(\"Set-Cookie\"));\n"}]
+2d:["$","p","p-27",{"children":["Expect ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"synthetic-response","position":{"start":{"line":134,"column":8,"offset":7988},"end":{"line":134,"column":28,"offset":8008}}}],"position":{"start":{"line":134,"column":8,"offset":7988},"end":{"line":134,"column":28,"offset":8008}}},"children":"synthetic-response"}]," for the explicitly exposed lab header and ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"null","position":{"start":{"line":134,"column":71,"offset":8051},"end":{"line":134,"column":77,"offset":8057}}}],"position":{"start":{"line":134,"column":71,"offset":8051},"end":{"line":134,"column":77,"offset":8057}}},"children":"null"}]," for Set-Cookie. The endpoint does not set a cookie, and browser JavaScript would not gain direct access to that response header even if it did."]}]
+2e:["$","h3","h3-4",{"id":"verify-rejection-cases-not-just-the-happy-path","children":"Verify rejection cases, not just the happy path"}]
+2f:["$","p","p-28",{"children":["Repeat the terminal preflight with ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access-Control-Request-Method: DELETE","position":{"start":{"line":138,"column":36,"offset":8291},"end":{"line":138,"column":75,"offset":8330}}}],"position":{"start":{"line":138,"column":36,"offset":8291},"end":{"line":138,"column":75,"offset":8330}}},"children":"Access-Control-Request-Method: DELETE"}]," or ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access-Control-Request-Headers: X-Not-Allowed","position":{"start":{"line":138,"column":79,"offset":8334},"end":{"line":138,"column":126,"offset":8381}}}],"position":{"start":{"line":138,"column":79,"offset":8334},"end":{"line":138,"column":126,"offset":8381}}},"children":"Access-Control-Request-Headers: X-Not-Allowed"}],". The expanded lab returns 403. A browser must not proceed with an actual request requiring that denied preflight. A raw HTTP client can still send an actual request directly, which is why method enforcement and authorization remain server responsibilities."]}]
+30:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+31:["$","p","p-29",{"children":"Overbroad policies can disclose authenticated responses when their other preconditions hold. Broken restrictive policies can also interrupt legitimate applications. Report the exact origin, credential conditions, readable fields, and affected user context rather than treating every wildcard as a sensitive-data vulnerability."}]
+32:["$","h3","h3-5",{"id":"diagnose-the-exact-failure-before-changing-the-policy","children":"Diagnose the exact failure before changing the policy"}]
+33:["$","p","p-30",{"children":["A fetch can fail for DNS, TLS, connection, preflight, redirect, or response-sharing reasons. Browser JavaScript often receives a generic error for security-related failures. Start with the Network and Console evidence rather than immediately broadening ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Access-Control-Allow-Origin","position":{"start":{"line":146,"column":254,"offset":9294},"end":{"line":146,"column":283,"offset":9323}}}],"position":{"start":{"line":146,"column":254,"offset":9294},"end":{"line":146,"column":283,"offset":9323}}},"children":"Access-Control-Allow-Origin"}],"."]}]
+34:["$","p","p-31",{"children":"If OPTIONS fails, check whether a gateway requires login on the preflight, whether the requested method or header is absent, and whether the route handles OPTIONS at all. If OPTIONS succeeds but GET is unreadable, inspect the GET response's own CORS headers, credential rules, and redirect chain. If GET is readable but anonymous, inspect credential mode and cookie eligibility instead of adding more allowed origins."}]
+35:["$","p","p-32",{"children":"An application-generated 401 can also become invisible to frontend code if the error response lacks its normal CORS policy. The page then reports a network-style failure instead of a readable authentication result. Apply the intended sharing rules to error paths while keeping the error body minimal and appropriately protected."}]
+36:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Symptom"}],["$","th","th-1",{"children":"Likely evidence to inspect"}],["$","th","th-2",{"children":"Unsafe shortcut to avoid"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"No actual request after OPTIONS"}],["$","td","td-1",{"children":"Requested method and headers versus preflight policy"}],["$","td","td-2",{"children":"Allow every method and header globally"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Actual request succeeded but fetch rejected"}],["$","td","td-1",{"children":"Actual response origin and credential headers"}],["$","td","td-2",{"children":"Reflect any origin to silence the error"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Readable response says no session"}],["$","td","td-1",{"children":"Credential mode, cookie scope, SameSite, expiry"}],["$","td","td-2",{"children":"Put a long-lived credential in a URL"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Custom support header is missing in script"}],["$","td","td-1",{"children":"Expose-Headers configuration"}],["$","td","td-2",{"children":"Expose unrelated sensitive response metadata"}]]}]]}]]}]
+37:["$","p","p-33",{"children":"Caching can make a corrected policy appear unchanged. Inspect cache provenance and preflight caching before assuming the new server code is not running. Reproduce from a fresh approved test context when needed, while preserving the original evidence that showed the failure."}]
+38:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+39:["$","p","p-34",{"children":"Maintain an exact allowlist, minimize credentialed sharing, and apply policies consistently to success and error responses. Handle permitted preflights narrowly and vary caches by origin when required. Keep authorization independent of CORS; non-browser clients can supply headers or ignore browser sharing rules."}]
+3a:["$","h3","h3-6",{"id":"implement-exact-origin-selection","children":"Implement exact origin selection"}]
+3b:["$","p","p-35",{"children":"This small function isolates a policy decision without pretending to implement the entire CORS protocol:"}]
+3c:["$","$Lb","pre-7,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const trustedOrigins = new Set([\n  \"https://dashboard.example.com\",\n  \"https://support.example.com\",\n]);\n\nfunction permittedOrigin(origin) {\n  if (typeof origin !== \"string\") return null;\n  return trustedOrigins.has(origin) ? origin : null;\n}\n\nconsole.log(permittedOrigin(\"https://dashboard.example.com\"));\nconsole.log(permittedOrigin(\"https://dashboard.example.com.attacker.invalid\"));\nconsole.log(permittedOrigin(\"null\"));\n"}],"position":{"start":{"line":169,"column":1,"offset":11439},"end":{"line":183,"column":4,"offset":11873}}},"children":"const trustedOrigins = new Set([\n  \"https://dashboard.example.com\",\n  \"https://support.example.com\",\n]);\n\nfunction permittedOrigin(origin) {\n  if (typeof origin !== \"string\") return null;\n  return trustedOrigins.has(origin) ? origin : null;\n}\n\nconsole.log(permittedOrigin(\"https://dashboard.example.com\"));\nconsole.log(permittedOrigin(\"https://dashboard.example.com.attacker.invalid\"));\nconsole.log(permittedOrigin(\"null\"));\n"}]
+3d:["$","p","p-36",{"children":["The expected results are the exact trusted origin, ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"null","position":{"start":{"line":185,"column":52,"offset":11926},"end":{"line":185,"column":58,"offset":11932}}}],"position":{"start":{"line":185,"column":52,"offset":11926},"end":{"line":185,"column":58,"offset":11932}}},"children":"null"}],", and ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"null","position":{"start":{"line":185,"column":64,"offset":11938},"end":{"line":185,"column":70,"offset":11944}}}],"position":{"start":{"line":185,"column":64,"offset":11938},"end":{"line":185,"column":70,"offset":11944}}},"children":"null"}],". The selected value can inform framework CORS middleware, while methods, headers, credentials, and caching need their own configuration. Avoid substring tests, arbitrary suffix tests, and broad regular expressions that accept names resembling trusted hosts."]}]
+3e:["$","p","p-37",{"children":["If policy selection varies by Origin, emit the appropriate cache variation even for unpermitted origins so caches do not merge decisions unexpectedly. For authenticated content, also ensure shared caches cannot reuse one user's representation for another user; ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Vary: Origin","position":{"start":{"line":187,"column":262,"offset":12465},"end":{"line":187,"column":276,"offset":12479}}}],"position":{"start":{"line":187,"column":262,"offset":12465},"end":{"line":187,"column":276,"offset":12479}}},"children":"Vary: Origin"}]," partitions by requesting site, not by account."]}]
+3f:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+40:["$","p","p-38",{"children":"Test permitted and unpermitted origins, alternate ports, unexpected subdomains, and credentialed requests where supported. Confirm the browser can actually read the sensitive response. Review preflight and actual response headers separately, then inspect CDN caching behavior."}]
+41:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Test case"}],["$","th","th-1",{"children":"Expected observation"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Exact trusted origin with permitted method and headers"}],["$","td","td-1",{"children":"Browser can read the intended response"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Similar-looking untrusted hostname"}],["$","td","td-1",{"children":"No granted response access"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Different port or scheme"}],["$","td","td-1",{"children":"Allowed only if explicitly configured"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["Origin serialized as ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"null","position":{"start":{"line":198,"column":24,"offset":13146},"end":{"line":198,"column":30,"offset":13152}}}],"position":{"start":{"line":198,"column":24,"offset":13146},"end":{"line":198,"column":30,"offset":13152}}},"children":"null"}]]}],["$","td","td-1",{"children":"Denied unless a narrowly justified design requires it"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Unsupported preflight method or header"}],["$","td","td-1",{"children":"Actual browser request does not proceed"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Credentialed mode without credential permission"}],["$","td","td-1",{"children":"Response is withheld from script"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Private response through a shared cache"}],["$","td","td-1",{"children":"No cross-user representation reuse"}]]}]]}]]}]
+42:["$","p","p-39",{"children":"For a confirmed vulnerability, demonstrate that a browser under the untrusted origin can read protected synthetic data using the victim context. A raw-client response with permissive-looking headers is a lead; it does not establish credential eligibility or script-readable private data by itself."}]
+43:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+44:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Match complete trusted origins exactly."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Avoid arbitrary reflection and automatic trust of ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"null","position":{"start":{"line":208,"column":57,"offset":13883},"end":{"line":208,"column":63,"offset":13889}}}],"position":{"start":{"line":208,"column":57,"offset":13883},"end":{"line":208,"column":63,"offset":13889}}},"children":"null"}],"."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Use explicit origins for credentialed access."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Restrict methods and requested headers."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Set ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Vary: Origin","position":{"start":{"line":211,"column":11,"offset":13999},"end":{"line":211,"column":25,"offset":14013}}}],"position":{"start":{"line":211,"column":11,"offset":13999},"end":{"line":211,"column":25,"offset":14013}}},"children":"Vary: Origin"}]," when the response depends on origin."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Verify authorization and browser credential behavior independently."]}],"\n"]}]
+45:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+46:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS","children":"MDN: CORS"}]," — request and credential behavior."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://fetch.spec.whatwg.org/#http-cors-protocol","children":"Fetch Standard: CORS protocol"}]," — normative sharing rules."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/CORS","children":"MDN: CORS configuration"}]," — configuration guidance."]}],"\n"]}]
+47:["$","hr","hr-0",{}]
+48:["$","p","p-40",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+49:["$","p","p-41",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-004-same-origin-policy","children":"Previous: WebSecurity#004: Same-Origin Policy (SOP)"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-006-cookies-sessions-browser-storage","children":"Next: WebSecurity#006: Cookies, Sessions, and Browser Storage"}]]}]
+4e:null

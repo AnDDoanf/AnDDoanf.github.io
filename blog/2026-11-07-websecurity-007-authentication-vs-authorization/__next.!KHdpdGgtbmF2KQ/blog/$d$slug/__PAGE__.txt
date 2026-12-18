@@ -1,0 +1,256 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+40:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+41:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+42:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+43:"$Sreact.suspense"
+4:T37d2,
+## 1. Introduction
+
+Authentication answers who is making a request. Authorization decides whether that identity may perform an action on a particular resource. A valid login establishes an identity context; it does not establish permission to access every record.
+
+Keeping these decisions explicit helps teams find missing controls and write useful tests. It also prevents an application from relying on its interface as the only barrier around sensitive operations.
+
+## 2. Fundamentals
+
+Authentication may use a password, passkey, federated identity, or another supported method. The server validates the evidence and creates a trusted identity context, often carried by a session or verified token on later requests.
+
+Authorization combines that identity with the requested action, resource, and relevant context. A project rule might allow the owner to rename a project, a collaborator to read it, and an organization administrator to manage membership. The same user can have different permissions on different projects.
+
+| Decision | Example question | Typical enforcement |
+| --- | --- | --- |
+| Authentication | Is this session valid? | Session middleware or token validation |
+| Function permission | May this user manage memberships? | Route or service policy |
+| Object permission | May this user manage project 42? | Resource-scoped query or policy |
+| Property permission | May this user change the billing owner field? | Explicit field-level update rules |
+
+An authenticated identity should come from validated server-side state. A request body containing `userId` or `role` is a claim from the client until verified. Also distinguish access denial from disclosure policy: returning 404 instead of 403 can sometimes avoid revealing that a private object exists.
+
+### Build an authorization decision from explicit inputs
+
+A useful decision model is `subject + action + resource + context`. The subject is the validated identity, the action is the operation requested, the resource is the specific object or collection, and context can include tenant membership, relationship, transaction state, or a recent reauthentication requirement.
+
+For example, Bob may be allowed to read project 42 as a collaborator but forbidden to transfer its ownership. An organization administrator may manage projects inside one organization without authority in another. A support operator may see limited metadata without permission to download the underlying customer files.
+
+This means a single `isAdmin` boolean often loses important policy information. Express the actual permission and its resource scope. When the product allows delegated access, distinguish the actor performing the operation from the account on whose behalf it is performed so audit records remain understandable.
+
+### Trace identity through the backend
+
+At the entry boundary, validate the session or token and derive a trusted subject. For tokens, signature validation alone is insufficient: issuer, audience, expiry, token type, and application-specific requirements must match the intended use. A valid identity token for a client is not automatically a valid API access token.
+
+Pass the validated identity into service operations without allowing request fields to overwrite it. A common mistake is merging `req.body` into a context object after adding the authenticated user. A body containing `userId` or `tenantId` can then replace trusted values unless the construction is explicit.
+
+At the data boundary, retrieve only records within the permitted tenant and resource scope. At the mutation boundary, allow only writable fields and allowed state transitions. Finally, shape the response so a successful permission check does not expose properties the caller should never receive.
+
+### Identity federation changes the evidence, not the business policy
+
+An identity provider can authenticate a person and supply validated claims. The application still decides what that person can do in its own domain. An enterprise email address does not automatically confer administrator authority, and an upstream group name may need explicit mapping before it becomes an application role.
+
+Account linking also needs care: two accounts with a similar displayed email are not necessarily the same authenticated subject. Use stable, verified identifiers and a deliberate linking flow rather than merging accounts based on untrusted profile fields.
+
+## 3. Vulnerability
+
+Common failures include checking only whether the user is logged in, trusting a client-provided role, or enforcing permissions on the read path while forgetting updates and exports. A role name alone may also omit object ownership or tenant boundaries.
+
+Central middleware helps enforce consistent identity validation, but resource-specific policy often belongs deeper in the operation. A route guard cannot decide ownership without the relevant resource context.
+
+### Treat collections and background results as protected resources
+
+A detail endpoint can enforce ownership correctly while a list endpoint returns every tenant's records. Filtering only in the browser leaves those extra records in the network response. Apply the permitted resource scope before pagination, counts, and aggregation so metadata does not disclose a broader private dataset.
+
+For exports, authorization is needed when the export is requested and when its result is retrieved. If a job runs much later, decide whether revoked permissions should stop processing as well. Do not let a queued message containing an old role turn into indefinite authority after membership removal.
+
+Signed download links require another explicit decision. They often act as temporary bearer capabilities, so their lifetime and scope determine what happens after the original session ends. Minimize their duration and accessible object set, and document revocation limitations rather than assuming the link inherits current account policy automatically.
+
+Property-level access belongs in the same review. A caller allowed to edit a project's name should not be able to add `ownerId`, `tenantId`, or `billingStatus` to a generic update body and thereby modify protected fields. Bind allowed inputs explicitly and apply resource and transition rules before persisting them.
+
+## 4. Attack scenario
+
+Alice and Bob each own a project. Alice's interface lists only her projects, but the update API accepts any project ID after login. Alice sends Bob's ID to the same endpoint and changes his project's name.
+
+Authentication worked: the server knew Alice was calling. Authorization failed because it never connected Alice to the selected object and action. Hiding Bob's ID from the interface would not enforce that relationship.
+
+## 5. Technical demonstration
+
+Save the following as `authorization-demo.mjs` and run `node authorization-demo.mjs`. It is a standalone policy exercise with synthetic objects and no dependencies:
+
+```js
+const projects = [
+  { id: "p1", ownerId: "alice", name: "Alice project" },
+  { id: "p2", ownerId: "bob", name: "Bob project" },
+];
+
+function readProject(authenticatedUserId, projectId) {
+  if (!authenticatedUserId) return { status: 401 };
+  const project = projects.find((item) =>
+    item.id === projectId && item.ownerId === authenticatedUserId
+  );
+  if (!project) return { status: 404 };
+  return { status: 200, data: { id: project.id, name: project.name } };
+}
+
+console.log(readProject(null, "p1"));       // 401
+console.log(readProject("alice", "p1"));    // 200
+console.log(readProject("alice", "p2"));    // 404
+```
+
+In a real backend, `authenticatedUserId` must be supplied by validated authentication middleware, not copied from an untrusted request field. Database queries can apply the ownership condition directly. More complex policies should account for memberships and concurrent permission changes.
+
+### Expand the exercise into a permission matrix
+
+Create two projects with explicit tenants and memberships:
+
+```js
+const subjects = {
+  alice: { id: "alice", tenantId: "t1", permissions: ["project:read"] },
+  bob: { id: "bob", tenantId: "t2", permissions: ["project:read"] },
+  guest: { id: "guest", tenantId: "t1", permissions: [] },
+};
+
+const project = { id: "p1", tenantId: "t1", memberIds: ["alice"] };
+
+function canReadProject(subject, resource) {
+  return Boolean(subject && resource
+    && subject.tenantId === resource.tenantId
+    && subject.permissions.includes("project:read")
+    && resource.memberIds.includes(subject.id));
+}
+
+console.log(canReadProject(subjects.alice, project)); // true
+console.log(canReadProject(subjects.bob, project));   // false
+console.log(canReadProject(subjects.guest, project)); // false
+console.log(canReadProject(null, project));          // false
+```
+
+Save this separately as `authorization-matrix.mjs` and run it with Node. The four conditions answer different questions. Removing the tenant check should not be treated as safe merely because today's member lists happen not to overlap; tenant isolation is an explicit invariant. Likewise, a tenant match alone does not establish membership or action permission.
+
+The example is intentionally a pure policy function. A deployed implementation must retrieve memberships from trusted state, handle stale roles, and define how permission changes affect existing sessions. Database row-level policies can provide an additional enforcement layer, but require correct identity propagation and should be verified alongside application checks.
+
+### Make writes preserve the authorization condition
+
+Imagine checking that Alice owns a project, then updating it later with a query constrained only by its ID. If ownership changes between the read and write, the earlier decision may no longer describe the object being changed. Depending on the operation, use a transaction, a conditional update including ownership or version, or a concurrency mechanism that preserves the policy at mutation time.
+
+For a simple ownership-based update, the intended database operation resembles:
+
+```sql
+UPDATE projects
+SET name = :validated_name
+WHERE id = :project_id
+  AND tenant_id = :trusted_tenant_id
+  AND owner_id = :trusted_subject_id;
+```
+
+The named placeholders describe bound parameters rather than string concatenation. Obtain trusted IDs from validated server context. Check the affected-row result and return the application's chosen non-disclosing denial outcome when no authorized record matched.
+
+## 6. Impact
+
+Authentication flaws can let an attacker impersonate an account. Authorization flaws can let an otherwise legitimate account cross ownership, role, or tenant boundaries. Either may expose or modify records; the exact scope depends on which operations lack enforcement.
+
+## 7. Prevention
+
+Define an explicit permission matrix and enforce it at every protected server operation. Default to denial when context is missing. Scope database queries to the current tenant and authorized resource set, restrict writable fields, and reuse policy logic where it improves consistency.
+
+### Audit policy decisions without exposing credentials
+
+For high-impact actions, record the actor, action, resource reference, tenant, decision, and a request correlation ID. Avoid logging raw session identifiers, bearer tokens, or private document content. A policy-denial log should help investigate a mistaken permission or abuse pattern without becoming a second data leak.
+
+Return user-facing errors according to the endpoint's disclosure policy. A 401 usually signals missing or invalid authentication; a 403 indicates an understood request that is not permitted. Some private resources deliberately return 404 for both missing and unauthorized objects. Apply this consistently enough that response differences do not reveal private membership unnecessarily.
+
+## 8. Detection and testing
+
+Use at least two ordinary accounts and an administrator account in an approved test environment. For each action, compare anonymous access, owner access, another user's access, and access after role removal. Include background jobs, exports, and alternate API versions in the same review.
+
+| Caller and action | Expected behavior |
+| --- | --- |
+| Anonymous reads a private project | Authentication is required or a non-disclosing denial is returned |
+| Owner reads their project | Only the intended response fields are returned |
+| Other member in the same tenant | Follows explicit membership policy, not tenant match alone |
+| Ordinary member changes ownership | Denied unless a specific delegation permits it |
+| Administrator in another tenant | Cannot cross the tenant boundary through a global role assumption |
+| Previously permitted member after removal | New requests lose the removed authority according to policy |
+| Export worker processing a queued request | Revalidates the relevant authority rather than trusting a stale user field |
+
+Test the API directly as well as the interface. Include create, list, detail, update, delete, bulk operations, downloads, and asynchronous results. Fixing a single detail endpoint does not establish consistent access control for alternate representations of the same data.
+
+## 9. Checklist
+
+- [ ] Obtain identity only from validated server context.
+- [ ] Check the operation, object, tenant, and writable properties.
+- [ ] Deny when required policy context is absent.
+- [ ] Test permitted and forbidden account combinations.
+- [ ] Recheck access on every sensitive operation.
+- [ ] Avoid exposing private object existence unnecessarily.
+
+## 10. References
+
+- [OWASP: Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) — identity verification controls.
+- [OWASP: Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) — permission design and enforcement.
+- [OWASP: IDOR Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html) — object-specific access checks.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#006: Cookies, Sessions, and Browser Storage](/blog/2026-11-10-websecurity-006-cookies-sessions-browser-storage) | [Next: WebSecurity#008: Understanding the Web Application Attack Surface](/blog/2026-11-10-websecurity-008-web-application-attack-surface)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#007: Authentication vs. Authorization","date":"$D2026-11-07T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"Authentication answers who is making a request. Authorization decides whether that identity may perform an action on a particular resource. A valid login establishes an identity context; it does not establish permission to access every record."}],"\n",["$","p","p-1",{"children":"Keeping these decisions explicit helps teams find missing controls and write useful tests. It also prevents an application from relying on its interface as the only barrier around sensitive operations."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","p","p-2",{"children":"Authentication may use a password, passkey, federated identity, or another supported method. The server validates the evidence and creates a trusted identity context, often carried by a session or verified token on later requests."}],"\n",["$","p","p-3",{"children":"Authorization combines that identity with the requested action, resource, and relevant context. A project rule might allow the owner to rename a project, a collaborator to read it, and an organization administrator to manage membership. The same user can have different permissions on different projects."}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Decision"}],["$","th","th-1",{"children":"Example question"}],["$","th","th-2",{"children":"Typical enforcement"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Authentication"}],["$","td","td-1",{"children":"Is this session valid?"}],["$","td","td-2",{"children":"Session middleware or token validation"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Function permission"}],["$","td","td-1",{"children":"May this user manage memberships?"}],["$","td","td-2",{"children":"Route or service policy"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Object permission"}],["$","td","td-1",{"children":"May this user manage project 42?"}],["$","td","td-2",{"children":"Resource-scoped query or policy"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Property permission"}],["$","td","td-1",{"children":"May this user change the billing owner field?"}],["$","td","td-2",{"children":"Explicit field-level update rules"}]]}]]}]]}],"\n",["$","p","p-4",{"children":["An authenticated identity should come from validated server-side state. A request body containing ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"userId","position":{"start":{"line":21,"column":99,"offset":1570},"end":{"line":21,"column":107,"offset":1578}}}],"position":{"start":{"line":21,"column":99,"offset":1570},"end":{"line":21,"column":107,"offset":1578}}},"children":"userId"}]," or ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"role","position":{"start":{"line":21,"column":111,"offset":1582},"end":{"line":21,"column":117,"offset":1588}}}],"position":{"start":{"line":21,"column":111,"offset":1582},"end":{"line":21,"column":117,"offset":1588}}},"children":"role"}]," is a claim from the client until verified. Also distinguish access denial from disclosure policy: returning 404 instead of 403 can sometimes avoid revealing that a private object exists."]}],"\n",["$","h3","h3-0",{"id":"build-an-authorization-decision-from-explicit-inputs","children":"Build an authorization decision from explicit inputs"}],"\n",["$","p","p-5",{"children":["A useful decision model is ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"subject + action + resource + context","position":{"start":{"line":25,"column":28,"offset":1862},"end":{"line":25,"column":67,"offset":1901}}}],"position":{"start":{"line":25,"column":28,"offset":1862},"end":{"line":25,"column":67,"offset":1901}}},"children":"subject + action + resource + context"}],". The subject is the validated identity, the action is the operation requested, the resource is the specific object or collection, and context can include tenant membership, relationship, transaction state, or a recent reauthentication requirement."]}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f"]}]
+6:["$","$L40",null,{"previousPost":{"title":"WebSecurity#008: Understanding the Web Application Attack Surface","date":"Nov 8, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-08-websecurity-008-web-application-attack-surface","excerpt":"Inventory reachable interfaces, data flows, identities, and dependencies to focus security work on exposed trust boundaries.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#008: Understanding the Web Application Attack Surface cover image","primaryTag":"programming","dateIso":"2026-11-07"},"nextPost":{"title":"WebSecurity#006: Cookies, Sessions, and Browser Storage","date":"Nov 6, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-06-websecurity-006-cookies-sessions-browser-storage","excerpt":"Compare cookie and storage behavior, understand session lifecycles, and choose protections for browser-held state.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#006: Cookies, Sessions, and Browser Storage cover image","primaryTag":"programming","dateIso":"2026-11-05"},"hrefBase":"/blog"}]
+7:["$","$L41",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Build an authorization decision from explicit inputs","id":"build-an-authorization-decision-from-explicit-inputs","level":3},{"text":"Trace identity through the backend","id":"trace-identity-through-the-backend","level":3},{"text":"Identity federation changes the evidence, not the business policy","id":"identity-federation-changes-the-evidence-not-the-business-policy","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"Treat collections and background results as protected resources","id":"treat-collections-and-background-results-as-protected-resources","level":3},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Expand the exercise into a permission matrix","id":"expand-the-exercise-into-a-permission-matrix","level":3},{"text":"Make writes preserve the authorization condition","id":"make-writes-preserve-the-authorization-condition","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"Audit policy decisions without exposing credentials","id":"audit-policy-decisions-without-exposing-credentials","level":3},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L42",null,{"children":["$","$43",null,{"name":"Next.MetadataOutlet","children":"$@44"}]}]
+c:["$","p","p-6",{"children":"For example, Bob may be allowed to read project 42 as a collaborator but forbidden to transfer its ownership. An organization administrator may manage projects inside one organization without authority in another. A support operator may see limited metadata without permission to download the underlying customer files."}]
+d:["$","p","p-7",{"children":["This means a single ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"isAdmin","position":{"start":{"line":29,"column":21,"offset":2492},"end":{"line":29,"column":30,"offset":2501}}}],"position":{"start":{"line":29,"column":21,"offset":2492},"end":{"line":29,"column":30,"offset":2501}}},"children":"isAdmin"}]," boolean often loses important policy information. Express the actual permission and its resource scope. When the product allows delegated access, distinguish the actor performing the operation from the account on whose behalf it is performed so audit records remain understandable."]}]
+e:["$","h3","h3-1",{"id":"trace-identity-through-the-backend","children":"Trace identity through the backend"}]
+f:["$","p","p-8",{"children":"At the entry boundary, validate the session or token and derive a trusted subject. For tokens, signature validation alone is insufficient: issuer, audience, expiry, token type, and application-specific requirements must match the intended use. A valid identity token for a client is not automatically a valid API access token."}]
+10:["$","p","p-9",{"children":["Pass the validated identity into service operations without allowing request fields to overwrite it. A common mistake is merging ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"req.body","position":{"start":{"line":35,"column":130,"offset":3282},"end":{"line":35,"column":140,"offset":3292}}}],"position":{"start":{"line":35,"column":130,"offset":3282},"end":{"line":35,"column":140,"offset":3292}}},"children":"req.body"}]," into a context object after adding the authenticated user. A body containing ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"userId","position":{"start":{"line":35,"column":218,"offset":3370},"end":{"line":35,"column":226,"offset":3378}}}],"position":{"start":{"line":35,"column":218,"offset":3370},"end":{"line":35,"column":226,"offset":3378}}},"children":"userId"}]," or ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"tenantId","position":{"start":{"line":35,"column":230,"offset":3382},"end":{"line":35,"column":240,"offset":3392}}}],"position":{"start":{"line":35,"column":230,"offset":3382},"end":{"line":35,"column":240,"offset":3392}}},"children":"tenantId"}]," can then replace trusted values unless the construction is explicit."]}]
+11:["$","p","p-10",{"children":"At the data boundary, retrieve only records within the permitted tenant and resource scope. At the mutation boundary, allow only writable fields and allowed state transitions. Finally, shape the response so a successful permission check does not expose properties the caller should never receive."}]
+12:["$","h3","h3-2",{"id":"identity-federation-changes-the-evidence-not-the-business-policy","children":"Identity federation changes the evidence, not the business policy"}]
+13:["$","p","p-11",{"children":"An identity provider can authenticate a person and supply validated claims. The application still decides what that person can do in its own domain. An enterprise email address does not automatically confer administrator authority, and an upstream group name may need explicit mapping before it becomes an application role."}]
+14:["$","p","p-12",{"children":"Account linking also needs care: two accounts with a similar displayed email are not necessarily the same authenticated subject. Use stable, verified identifiers and a deliberate linking flow rather than merging accounts based on untrusted profile fields."}]
+15:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+16:["$","p","p-13",{"children":"Common failures include checking only whether the user is logged in, trusting a client-provided role, or enforcing permissions on the read path while forgetting updates and exports. A role name alone may also omit object ownership or tenant boundaries."}]
+17:["$","p","p-14",{"children":"Central middleware helps enforce consistent identity validation, but resource-specific policy often belongs deeper in the operation. A route guard cannot decide ownership without the relevant resource context."}]
+18:["$","h3","h3-3",{"id":"treat-collections-and-background-results-as-protected-resources","children":"Treat collections and background results as protected resources"}]
+19:["$","p","p-15",{"children":"A detail endpoint can enforce ownership correctly while a list endpoint returns every tenant's records. Filtering only in the browser leaves those extra records in the network response. Apply the permitted resource scope before pagination, counts, and aggregation so metadata does not disclose a broader private dataset."}]
+1a:["$","p","p-16",{"children":"For exports, authorization is needed when the export is requested and when its result is retrieved. If a job runs much later, decide whether revoked permissions should stop processing as well. Do not let a queued message containing an old role turn into indefinite authority after membership removal."}]
+1b:["$","p","p-17",{"children":"Signed download links require another explicit decision. They often act as temporary bearer capabilities, so their lifetime and scope determine what happens after the original session ends. Minimize their duration and accessible object set, and document revocation limitations rather than assuming the link inherits current account policy automatically."}]
+1c:["$","p","p-18",{"children":["Property-level access belongs in the same review. A caller allowed to edit a project's name should not be able to add ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"ownerId","position":{"start":{"line":59,"column":119,"offset":6066},"end":{"line":59,"column":128,"offset":6075}}}],"position":{"start":{"line":59,"column":119,"offset":6066},"end":{"line":59,"column":128,"offset":6075}}},"children":"ownerId"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"tenantId","position":{"start":{"line":59,"column":130,"offset":6077},"end":{"line":59,"column":140,"offset":6087}}}],"position":{"start":{"line":59,"column":130,"offset":6077},"end":{"line":59,"column":140,"offset":6087}}},"children":"tenantId"}],", or ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"billingStatus","position":{"start":{"line":59,"column":145,"offset":6092},"end":{"line":59,"column":160,"offset":6107}}}],"position":{"start":{"line":59,"column":145,"offset":6092},"end":{"line":59,"column":160,"offset":6107}}},"children":"billingStatus"}]," to a generic update body and thereby modify protected fields. Bind allowed inputs explicitly and apply resource and transition rules before persisting them."]}]
+1d:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+1e:["$","p","p-19",{"children":"Alice and Bob each own a project. Alice's interface lists only her projects, but the update API accepts any project ID after login. Alice sends Bob's ID to the same endpoint and changes his project's name."}]
+1f:["$","p","p-20",{"children":"Authentication worked: the server knew Alice was calling. Authorization failed because it never connected Alice to the selected object and action. Hiding Bob's ID from the interface would not enforce that relationship."}]
+20:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+21:["$","p","p-21",{"children":["Save the following as ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"authorization-demo.mjs","position":{"start":{"line":69,"column":23,"offset":6769},"end":{"line":69,"column":47,"offset":6793}}}],"position":{"start":{"line":69,"column":23,"offset":6769},"end":{"line":69,"column":47,"offset":6793}}},"children":"authorization-demo.mjs"}]," and run ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"node authorization-demo.mjs","position":{"start":{"line":69,"column":56,"offset":6802},"end":{"line":69,"column":85,"offset":6831}}}],"position":{"start":{"line":69,"column":56,"offset":6802},"end":{"line":69,"column":85,"offset":6831}}},"children":"node authorization-demo.mjs"}],". It is a standalone policy exercise with synthetic objects and no dependencies:"]}]
+22:["$","$Lb","pre-0,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const projects = [\n  { id: \"p1\", ownerId: \"alice\", name: \"Alice project\" },\n  { id: \"p2\", ownerId: \"bob\", name: \"Bob project\" },\n];\n\nfunction readProject(authenticatedUserId, projectId) {\n  if (!authenticatedUserId) return { status: 401 };\n  const project = projects.find((item) =>\n    item.id === projectId && item.ownerId === authenticatedUserId\n  );\n  if (!project) return { status: 404 };\n  return { status: 200, data: { id: project.id, name: project.name } };\n}\n\nconsole.log(readProject(null, \"p1\"));       // 401\nconsole.log(readProject(\"alice\", \"p1\"));    // 200\nconsole.log(readProject(\"alice\", \"p2\"));    // 404\n"}],"position":{"start":{"line":71,"column":1,"offset":6913},"end":{"line":89,"column":4,"offset":7543}}},"children":"const projects = [\n  { id: \"p1\", ownerId: \"alice\", name: \"Alice project\" },\n  { id: \"p2\", ownerId: \"bob\", name: \"Bob project\" },\n];\n\nfunction readProject(authenticatedUserId, projectId) {\n  if (!authenticatedUserId) return { status: 401 };\n  const project = projects.find((item) =>\n    item.id === projectId && item.ownerId === authenticatedUserId\n  );\n  if (!project) return { status: 404 };\n  return { status: 200, data: { id: project.id, name: project.name } };\n}\n\nconsole.log(readProject(null, \"p1\"));       // 401\nconsole.log(readProject(\"alice\", \"p1\"));    // 200\nconsole.log(readProject(\"alice\", \"p2\"));    // 404\n"}]
+23:["$","p","p-22",{"children":["In a real backend, ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"authenticatedUserId","position":{"start":{"line":91,"column":20,"offset":7564},"end":{"line":91,"column":41,"offset":7585}}}],"position":{"start":{"line":91,"column":20,"offset":7564},"end":{"line":91,"column":41,"offset":7585}}},"children":"authenticatedUserId"}]," must be supplied by validated authentication middleware, not copied from an untrusted request field. Database queries can apply the ownership condition directly. More complex policies should account for memberships and concurrent permission changes."]}]
+24:["$","h3","h3-4",{"id":"expand-the-exercise-into-a-permission-matrix","children":"Expand the exercise into a permission matrix"}]
+25:["$","p","p-23",{"children":"Create two projects with explicit tenants and memberships:"}]
+26:["$","$Lb","pre-1,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const subjects = {\n  alice: { id: \"alice\", tenantId: \"t1\", permissions: [\"project:read\"] },\n  bob: { id: \"bob\", tenantId: \"t2\", permissions: [\"project:read\"] },\n  guest: { id: \"guest\", tenantId: \"t1\", permissions: [] },\n};\n\nconst project = { id: \"p1\", tenantId: \"t1\", memberIds: [\"alice\"] };\n\nfunction canReadProject(subject, resource) {\n  return Boolean(subject && resource\n    && subject.tenantId === resource.tenantId\n    && subject.permissions.includes(\"project:read\")\n    && resource.memberIds.includes(subject.id));\n}\n\nconsole.log(canReadProject(subjects.alice, project)); // true\nconsole.log(canReadProject(subjects.bob, project));   // false\nconsole.log(canReadProject(subjects.guest, project)); // false\nconsole.log(canReadProject(null, project));          // false\n"}],"position":{"start":{"line":97,"column":1,"offset":7947},"end":{"line":117,"column":4,"offset":8731}}},"children":"const subjects = {\n  alice: { id: \"alice\", tenantId: \"t1\", permissions: [\"project:read\"] },\n  bob: { id: \"bob\", tenantId: \"t2\", permissions: [\"project:read\"] },\n  guest: { id: \"guest\", tenantId: \"t1\", permissions: [] },\n};\n\nconst project = { id: \"p1\", tenantId: \"t1\", memberIds: [\"alice\"] };\n\nfunction canReadProject(subject, resource) {\n  return Boolean(subject && resource\n    && subject.tenantId === resource.tenantId\n    && subject.permissions.includes(\"project:read\")\n    && resource.memberIds.includes(subject.id));\n}\n\nconsole.log(canReadProject(subjects.alice, project)); // true\nconsole.log(canReadProject(subjects.bob, project));   // false\nconsole.log(canReadProject(subjects.guest, project)); // false\nconsole.log(canReadProject(null, project));          // false\n"}]
+27:["$","p","p-24",{"children":["Save this separately as ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"authorization-matrix.mjs","position":{"start":{"line":119,"column":25,"offset":8757},"end":{"line":119,"column":51,"offset":8783}}}],"position":{"start":{"line":119,"column":25,"offset":8757},"end":{"line":119,"column":51,"offset":8783}}},"children":"authorization-matrix.mjs"}]," and run it with Node. The four conditions answer different questions. Removing the tenant check should not be treated as safe merely because today's member lists happen not to overlap; tenant isolation is an explicit invariant. Likewise, a tenant match alone does not establish membership or action permission."]}]
+28:["$","p","p-25",{"children":"The example is intentionally a pure policy function. A deployed implementation must retrieve memberships from trusted state, handle stale roles, and define how permission changes affect existing sessions. Database row-level policies can provide an additional enforcement layer, but require correct identity propagation and should be verified alongside application checks."}]
+29:["$","h3","h3-5",{"id":"make-writes-preserve-the-authorization-condition","children":"Make writes preserve the authorization condition"}]
+2a:["$","p","p-26",{"children":"Imagine checking that Alice owns a project, then updating it later with a query constrained only by its ID. If ownership changes between the read and write, the earlier decision may no longer describe the object being changed. Depending on the operation, use a transaction, a conditional update including ownership or version, or a concurrency mechanism that preserves the policy at mutation time."}]
+2b:["$","p","p-27",{"children":"For a simple ownership-based update, the intended database operation resembles:"}]
+2c:["$","$Lb","pre-2,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"UPDATE projects\nSET name = :validated_name\nWHERE id = :project_id\n  AND tenant_id = :trusted_tenant_id\n  AND owner_id = :trusted_subject_id;\n"}],"position":{"start":{"line":129,"column":1,"offset":10003},"end":{"line":135,"column":4,"offset":10154}}},"children":"UPDATE projects\nSET name = :validated_name\nWHERE id = :project_id\n  AND tenant_id = :trusted_tenant_id\n  AND owner_id = :trusted_subject_id;\n"}]
+2d:["$","p","p-28",{"children":"The named placeholders describe bound parameters rather than string concatenation. Obtain trusted IDs from validated server context. Check the affected-row result and return the application's chosen non-disclosing denial outcome when no authorized record matched."}]
+2e:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+2f:["$","p","p-29",{"children":"Authentication flaws can let an attacker impersonate an account. Authorization flaws can let an otherwise legitimate account cross ownership, role, or tenant boundaries. Either may expose or modify records; the exact scope depends on which operations lack enforcement."}]
+30:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+31:["$","p","p-30",{"children":"Define an explicit permission matrix and enforce it at every protected server operation. Default to denial when context is missing. Scope database queries to the current tenant and authorized resource set, restrict writable fields, and reuse policy logic where it improves consistency."}]
+32:["$","h3","h3-6",{"id":"audit-policy-decisions-without-exposing-credentials","children":"Audit policy decisions without exposing credentials"}]
+33:["$","p","p-31",{"children":"For high-impact actions, record the actor, action, resource reference, tenant, decision, and a request correlation ID. Avoid logging raw session identifiers, bearer tokens, or private document content. A policy-denial log should help investigate a mistaken permission or abuse pattern without becoming a second data leak."}]
+34:["$","p","p-32",{"children":"Return user-facing errors according to the endpoint's disclosure policy. A 401 usually signals missing or invalid authentication; a 403 indicates an understood request that is not permitted. Some private resources deliberately return 404 for both missing and unauthorized objects. Apply this consistently enough that response differences do not reveal private membership unnecessarily."}]
+35:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+36:["$","p","p-33",{"children":"Use at least two ordinary accounts and an administrator account in an approved test environment. For each action, compare anonymous access, owner access, another user's access, and access after role removal. Include background jobs, exports, and alternate API versions in the same review."}]
+37:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Caller and action"}],["$","th","th-1",{"children":"Expected behavior"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Anonymous reads a private project"}],["$","td","td-1",{"children":"Authentication is required or a non-disclosing denial is returned"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Owner reads their project"}],["$","td","td-1",{"children":"Only the intended response fields are returned"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Other member in the same tenant"}],["$","td","td-1",{"children":"Follows explicit membership policy, not tenant match alone"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Ordinary member changes ownership"}],["$","td","td-1",{"children":"Denied unless a specific delegation permits it"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Administrator in another tenant"}],["$","td","td-1",{"children":"Cannot cross the tenant boundary through a global role assumption"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Previously permitted member after removal"}],["$","td","td-1",{"children":"New requests lose the removed authority according to policy"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Export worker processing a queued request"}],["$","td","td-1",{"children":"Revalidates the relevant authority rather than trusting a stale user field"}]]}]]}]]}]
+38:["$","p","p-34",{"children":"Test the API directly as well as the interface. Include create, list, detail, update, delete, bulk operations, downloads, and asynchronous results. Fixing a single detail endpoint does not establish consistent access control for alternate representations of the same data."}]
+39:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+3a:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Obtain identity only from validated server context."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Check the operation, object, tenant, and writable properties."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Deny when required policy context is absent."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Test permitted and forbidden account combinations."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Recheck access on every sensitive operation."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Avoid exposing private object existence unnecessarily."]}],"\n"]}]
+3b:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+3c:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html","children":"OWASP: Authentication"}]," — identity verification controls."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html","children":"OWASP: Authorization"}]," — permission design and enforcement."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html","children":"OWASP: IDOR Prevention"}]," — object-specific access checks."]}],"\n"]}]
+3d:["$","hr","hr-0",{}]
+3e:["$","p","p-35",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+3f:["$","p","p-36",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-006-cookies-sessions-browser-storage","children":"Previous: WebSecurity#006: Cookies, Sessions, and Browser Storage"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-008-web-application-attack-surface","children":"Next: WebSecurity#008: Understanding the Web Application Attack Surface"}]]}]
+44:null

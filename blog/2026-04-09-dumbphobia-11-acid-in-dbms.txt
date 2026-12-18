@@ -1,0 +1,1306 @@
+1:"$Sreact.fragment"
+2:I[50429,["/_next/static/chunks/0214696fdd2cd127.js"],"I18nProvider"]
+3:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+4:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+5:I[36768,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/d0acd1574953bb72.js","/_next/static/chunks/c645d6d4f114b6a7.js"],"default"]
+6:I[39585,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+d:I[68027,[],"default"]
+:HL["/_next/static/chunks/b2583954c9b6a31a.css","style"]
+:HL["/_next/static/chunks/1bb37e236703f06c.css","style"]
+:HL["/_next/static/chunks/3dde50b618e3d11d.css","style"]
+:HL["/_next/static/chunks/54194a1ebfbedc9f.css","style"]
+:HC["/",""]
+0:{"P":null,"b":"fKW3gV4YsACHyvEIXOn84","c":["","blog","2026-04-09-dumbphobia-11-acid-in-dbms"],"q":"","i":false,"f":[[["",{"children":["(with-nav)",{"children":["blog",{"children":[["slug","2026-04-09-dumbphobia-11-acid-in-dbms","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/b2583954c9b6a31a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1bb37e236703f06c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/3dde50b618e3d11d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/54194a1ebfbedc9f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0214696fdd2cd127.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"\n  (() => {\n    let mode = \"light\";\n    let palette = \"solarized\";\n    try {\n      mode = localStorage.getItem(\"theme\") === \"dark\" ? \"dark\" : \"light\";\n      const saved = localStorage.getItem(\"theme-palette\");\n      if ([\"solarized\",\"ocean\",\"forest\",\"rose\",\"lavender\",\"slate\"].includes(saved)) palette = saved;\n    } catch {}\n    document.documentElement.dataset.theme = mode;\n    document.documentElement.dataset.palette = palette;\n  })();\n"}}]}],["$","body",null,{"className":"container","children":["$","$L2",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L6",null,{"items":[{"id":"blog-2026-12-18-co-nhung-cuoc-doi-mau-xam","title":"Có những cuộc đời màu xám","href":"/blog/2026-12-18-co-nhung-cuoc-doi-mau-xam","group":"Blog","icon":"bi-file-text","description":"\"Nếu một đứa trẻ ra đời là một điều kỳ diệu, thì một đứa trẻ tật nguyền ra đời lại...","tags":["life","reflection"]},{"id":"blog-2026-11-15-websecurity-015-webserver-metafiles","title":"WebSecurity#015: Webserver Metafiles: robots.txt, sitemap.xml, and Security Disclosures","href":"/blog/2026-11-15-websecurity-015-webserver-metafiles","group":"Blog","icon":"bi-file-text","description":"Review crawler directives, sitemaps, and security contact files without confusing discovery metadata with access control.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-14-websecurity-014-web-server-fingerprinting","title":"WebSecurity#014: Web Server Fingerprinting","href":"/blog/2026-11-14-websecurity-014-web-server-fingerprinting","group":"Blog","icon":"bi-file-text","description":"Collect server clues, distinguish edge infrastructure from origin software, and verify technology claims before assigning risk.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-13-websecurity-013-search-engine-reconnaissance","title":"WebSecurity#013: Search Engine Reconnaissance and Information Leakage","href":"/blog/2026-11-13-websecurity-013-search-engine-reconnaissance","group":"Blog","icon":"bi-file-text","description":"Review indexed content for unintended disclosure, validate current exposure, and fix publication controls at the source.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-12-websecurity-012-security-principles","title":"WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults","href":"/blog/2026-11-12-websecurity-012-security-principles","group":"Blog","icon":"bi-file-text","description":"Apply four security principles to permissions, layered controls, service identities, and failure behavior.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","title":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity","href":"/blog/2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","group":"Blog","icon":"bi-file-text","description":"Distinguish vulnerability identifiers, technical severity scores, and deployment-specific remediation priorities.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","title":"WebSecurity#010: OWASP Top 10, WSTG, ASVS, and CWE Explained","href":"/blog/2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","group":"Blog","icon":"bi-file-text","description":"Use awareness categories, security requirements, testing methods, and weakness identifiers for their distinct purposes.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-09-websecurity-009-threat-modeling-trust-boundaries","title":"WebSecurity#009: Threat Modeling and Trust Boundaries","href":"/blog/2026-11-09-websecurity-009-threat-modeling-trust-boundaries","group":"Blog","icon":"bi-file-text","description":"Model data flows, identify changes in trust, and turn plausible threats into specific controls and verification tasks.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-08-websecurity-008-web-application-attack-surface","title":"WebSecurity#008: Understanding the Web Application Attack Surface","href":"/blog/2026-11-08-websecurity-008-web-application-attack-surface","group":"Blog","icon":"bi-file-text","description":"Inventory reachable interfaces, data flows, identities, and dependencies to focus security work on exposed trust boundaries.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-07-websecurity-007-authentication-vs-authorization","title":"WebSecurity#007: Authentication vs. Authorization","href":"/blog/2026-11-07-websecurity-007-authentication-vs-authorization","group":"Blog","icon":"bi-file-text","description":"Separate identity verification from permission checks and enforce both at the server's protected operations.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-06-websecurity-006-cookies-sessions-browser-storage","title":"WebSecurity#006: Cookies, Sessions, and Browser Storage","href":"/blog/2026-11-06-websecurity-006-cookies-sessions-browser-storage","group":"Blog","icon":"bi-file-text","description":"Compare cookie and storage behavior, understand session lifecycles, and choose protections for browser-held state.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-05-websecurity-005-cors","title":"WebSecurity#005: Cross-Origin Resource Sharing (CORS)","href":"/blog/2026-11-05-websecurity-005-cors","group":"Blog","icon":"bi-file-text","description":"Configure deliberate cross-origin access with exact origin rules, preflight handling, credentials, and cache awareness.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-04-websecurity-004-same-origin-policy","title":"WebSecurity#004: Same-Origin Policy (SOP)","href":"/blog/2026-11-04-websecurity-004-same-origin-policy","group":"Blog","icon":"bi-file-text","description":"Learn how origins restrict browser reads, why cross-origin requests can still happen, and where SOP needs supporting controls.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-03-websecurity-003-browser-security-model","title":"WebSecurity#003: Understanding the Browser Security Model","href":"/blog/2026-11-03-websecurity-003-browser-security-model","group":"Blog","icon":"bi-file-text","description":"Understand origins, execution contexts, browser permissions, and the limits of client-side protection.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-02-websecurity-002-how-the-web-works","title":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP","href":"/blog/2026-11-02-websecurity-002-how-the-web-works","group":"Blog","icon":"bi-file-text","description":"Follow a browser request through DNS, transport, TLS, and HTTP to understand where security controls belong.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-01-websecurity-001-introduction-to-web-application-security","title":"WebSecurity#001: Introduction to Web Application Security","href":"/blog/2026-11-01-websecurity-001-introduction-to-web-application-security","group":"Blog","icon":"bi-file-text","description":"Learn what web application security protects, how failures happen, and how to begin testing responsibly.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-10-30-dumbphobia-21-oidc-with-keycloak","title":"DumbPhobia#021: OpenID Connect (OIDC) with Keycloak","href":"/blog/2026-10-30-dumbphobia-21-oidc-with-keycloak","group":"Blog","icon":"bi-file-text","description":"Technical article · Authentication and security · Intermediate · 12–15 min read","tags":["system-design"]},{"id":"blog-2026-10-19-tom-luoc-khai-huyen","title":"Tóm lược Kinh Thánh sách thứ 66: Khải Huyền","href":"/blog/2026-10-19-tom-luoc-khai-huyen","group":"Blog","icon":"bi-file-text","description":"Khải Huyền là sách thứ 66 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-18-tom-luoc-giu-de","title":"Tóm lược Kinh Thánh sách thứ 65: Giu-đe","href":"/blog/2026-10-18-tom-luoc-giu-de","group":"Blog","icon":"bi-file-text","description":"Giu-đe là sách thứ 65 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-17-tom-luoc-3-giang","title":"Tóm lược Kinh Thánh sách thứ 64: 3 Giăng","href":"/blog/2026-10-17-tom-luoc-3-giang","group":"Blog","icon":"bi-file-text","description":"3 Giăng là sách thứ 64 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-16-tom-luoc-2-giang","title":"Tóm lược Kinh Thánh sách thứ 63: 2 Giăng","href":"/blog/2026-10-16-tom-luoc-2-giang","group":"Blog","icon":"bi-file-text","description":"2 Giăng là sách thứ 63 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-15-tom-luoc-1-giang","title":"Tóm lược Kinh Thánh sách thứ 62: 1 Giăng","href":"/blog/2026-10-15-tom-luoc-1-giang","group":"Blog","icon":"bi-file-text","description":"1 Giăng là sách thứ 62 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-14-tom-luoc-2-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 61: 2 Phi-e-rơ","href":"/blog/2026-10-14-tom-luoc-2-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"2 Phi-e-rơ là sách thứ 61 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-13-tom-luoc-1-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 60: 1 Phi-e-rơ","href":"/blog/2026-10-13-tom-luoc-1-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"1 Phi-e-rơ là sách thứ 60 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-12-tom-luoc-gia-co","title":"Tóm lược Kinh Thánh sách thứ 59: Gia-cơ","href":"/blog/2026-10-12-tom-luoc-gia-co","group":"Blog","icon":"bi-file-text","description":"Gia-cơ là sách thứ 59 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-11-tom-luoc-he-bo-ro","title":"Tóm lược Kinh Thánh sách thứ 58: Hê-bơ-rơ","href":"/blog/2026-10-11-tom-luoc-he-bo-ro","group":"Blog","icon":"bi-file-text","description":"Hê-bơ-rơ là sách thứ 58 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-10-tom-luoc-phi-le-mon","title":"Tóm lược Kinh Thánh sách thứ 57: Phi-lê-môn","href":"/blog/2026-10-10-tom-luoc-phi-le-mon","group":"Blog","icon":"bi-file-text","description":"Phi-lê-môn là sách thứ 57 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-09-tom-luoc-tit","title":"Tóm lược Kinh Thánh sách thứ 56: Tít","href":"/blog/2026-10-09-tom-luoc-tit","group":"Blog","icon":"bi-file-text","description":"Tít là sách thứ 56 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-08-tom-luoc-2-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 55: 2 Ti-mô-thê","href":"/blog/2026-10-08-tom-luoc-2-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"2 Ti-mô-thê là sách thứ 55 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-07-tom-luoc-1-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 54: 1 Ti-mô-thê","href":"/blog/2026-10-07-tom-luoc-1-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"1 Ti-mô-thê là sách thứ 54 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 53: 2 Tê-sa-lô-ni-ca","href":"/blog/2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"2 Tê-sa-lô-ni-ca là sách thứ 53 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 52: 1 Tê-sa-lô-ni-ca","href":"/blog/2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"1 Tê-sa-lô-ni-ca là sách thứ 52 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-04-tom-luoc-co-lo-se","title":"Tóm lược Kinh Thánh sách thứ 51: Cô-lô-se","href":"/blog/2026-10-04-tom-luoc-co-lo-se","group":"Blog","icon":"bi-file-text","description":"Cô-lô-se là sách thứ 51 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-03-tom-luoc-phi-lip","title":"Tóm lược Kinh Thánh sách thứ 50: Phi-líp","href":"/blog/2026-10-03-tom-luoc-phi-lip","group":"Blog","icon":"bi-file-text","description":"Phi-líp là sách thứ 50 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-02-tom-luoc-e-phe-so","title":"Tóm lược Kinh Thánh sách thứ 49: Ê-phê-sô","href":"/blog/2026-10-02-tom-luoc-e-phe-so","group":"Blog","icon":"bi-file-text","description":"Ê-phê-sô là sách thứ 49 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-01-tom-luoc-ga-la-ti","title":"Tóm lược Kinh Thánh sách thứ 48: Ga-la-ti","href":"/blog/2026-10-01-tom-luoc-ga-la-ti","group":"Blog","icon":"bi-file-text","description":"Ga-la-ti là sách thứ 48 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-30-tom-luoc-2-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 47: 2 Cô-rinh-tô","href":"/blog/2026-09-30-tom-luoc-2-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"2 Cô-rinh-tô là sách thứ 47 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-29-tom-luoc-1-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 46: 1 Cô-rinh-tô","href":"/blog/2026-09-29-tom-luoc-1-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"1 Cô-rinh-tô là sách thứ 46 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-28-tom-luoc-ro-ma","title":"Tóm lược Kinh Thánh sách thứ 45: Rô-ma","href":"/blog/2026-09-28-tom-luoc-ro-ma","group":"Blog","icon":"bi-file-text","description":"Rô-ma là sách thứ 45 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-27-tom-luoc-cong-vu","title":"Tóm lược Kinh Thánh sách thứ 44: Công Vụ","href":"/blog/2026-09-27-tom-luoc-cong-vu","group":"Blog","icon":"bi-file-text","description":"Công Vụ là sách thứ 44 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-26-tom-luoc-giang","title":"Tóm lược Kinh Thánh sách thứ 43: Giăng","href":"/blog/2026-09-26-tom-luoc-giang","group":"Blog","icon":"bi-file-text","description":"Giăng là sách thứ 43 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-25-tom-luoc-lu-ca","title":"Tóm lược Kinh Thánh sách thứ 42: Lu-ca","href":"/blog/2026-09-25-tom-luoc-lu-ca","group":"Blog","icon":"bi-file-text","description":"Lu-ca là sách thứ 42 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-24-tom-luoc-mac","title":"Tóm lược Kinh Thánh sách thứ 41: Mác","href":"/blog/2026-09-24-tom-luoc-mac","group":"Blog","icon":"bi-file-text","description":"Mác là sách thứ 41 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-23-tom-luoc-ma-thi-o","title":"Tóm lược Kinh Thánh sách thứ 40: Ma-thi-ơ","href":"/blog/2026-09-23-tom-luoc-ma-thi-o","group":"Blog","icon":"bi-file-text","description":"Ma-thi-ơ là sách thứ 40 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-22-mo-uoc-biet-on","title":"Mơ, ước, biết ơn","href":"/blog/2026-09-22-mo-uoc-biet-on","group":"Blog","icon":"bi-file-text","description":"Có người nói người ta thường mơ về những điều sâu kín nhất trong cuộc đời họ. Họ mơ về...","tags":["reflection","journey"]},{"id":"blog-2026-09-22-tom-luoc-ma-la-chi","title":"Tóm lược Kinh Thánh sách thứ 39: Ma-la-chi","href":"/blog/2026-09-22-tom-luoc-ma-la-chi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ma-la-chi (tiếng Hê-bơ-rơ là Mal'akhi - מַלְאָכִי, nghĩa là \"Sứ Giả Của Ta\" hay \"My Messenger\") là...","tags":["christianity"]},{"id":"blog-2026-09-21-tom-luoc-xa-cha-ri","title":"Tóm lược Kinh Thánh sách thứ 38: Xa-cha-ri","href":"/blog/2026-09-21-tom-luoc-xa-cha-ri","group":"Blog","icon":"bi-file-text","description":"Xa-cha-ri là sách thứ 38 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-20-tom-luoc-a-ghe","title":"Tóm lược Kinh Thánh sách thứ 37: A-ghê","href":"/blog/2026-09-20-tom-luoc-a-ghe","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-ghê (tiếng Hê-bơ-rơ là Chaggai - חַגַּי, nghĩa là \"Lễ Hội\" hoặc \"Đầy Niềm Vui Lễ Hội\",...","tags":["christianity"]},{"id":"blog-2026-09-19-tom-luoc-so-pho-ni","title":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni","href":"/blog/2026-09-19-tom-luoc-so-pho-ni","group":"Blog","icon":"bi-file-text","description":"Sô-phô-ni là sách thứ 36 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-18-tom-luoc-ha-ba-cuc","title":"Tóm lược Kinh Thánh sách thứ 35: Ha-ba-cúc","href":"/blog/2026-09-18-tom-luoc-ha-ba-cuc","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ha-ba-cúc (tiếng Hê-bơ-rơ là Chavaqquq - חֲבַקּוּק, có gốc từ động từ chabaq nghĩa là \"Ôm Ấp\",...","tags":["christianity"]},{"id":"blog-2026-09-17-tom-luoc-na-hum","title":"Tóm lược Kinh Thánh sách thứ 34: Na-hum","href":"/blog/2026-09-17-tom-luoc-na-hum","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Na-hum (tiếng Hê-bơ-rơ là Nachum - נַחוּם, nghĩa là \"Sự An Ủi\" hay \"Đấng An Ủi\") là...","tags":["christianity"]},{"id":"blog-2026-09-16-tom-luoc-mi-che","title":"Tóm lược Kinh Thánh sách thứ 33: Mi-chê","href":"/blog/2026-09-16-tom-luoc-mi-che","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Mi-chê (tiếng Hê-bơ-rơ là Mikhayahu - מִיכָיָהוּ, nghĩa là \"Ai Giống Như CHÚA?\" hay \"Ai So Sánh...","tags":["christianity"]},{"id":"blog-2026-09-15-dumbphobia-20-rl-techniques","title":"DumbPhobia#020: The Evolution of Reinforcement Learning","href":"/blog/2026-09-15-dumbphobia-20-rl-techniques","group":"Blog","icon":"bi-file-text","description":"Reinforcement Learning has evolved from relatively simple tabular algorithms into systems that combine deep neural networks, generative models, large offline...","tags":["system-design"]},{"id":"blog-2026-09-15-tom-luoc-gio-na","title":"Tóm lược Kinh Thánh sách thứ 32: Giô-na","href":"/blog/2026-09-15-tom-luoc-gio-na","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-na (tiếng Hê-bơ-rơ là Yonah - יוֹנָה, nghĩa là \"Chim Bồ Câu\") là cuốn sách thứ ba...","tags":["christianity"]},{"id":"blog-2026-09-14-tom-luoc-ap-dia","title":"Tóm lược Kinh Thánh sách thứ 31: Áp-đia","href":"/blog/2026-09-14-tom-luoc-ap-dia","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là Ovadyah - עֹבַדְיָה, nghĩa là \"Người Phục Vụ CHÚA\" hay \"Tôi Tớ của...","tags":["christianity"]},{"id":"blog-2026-09-13-tom-luoc-a-mot","title":"Tóm lược Kinh Thánh sách thứ 30: A-mốt","href":"/blog/2026-09-13-tom-luoc-a-mot","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là Amos - עָמוֹס, nghĩa là \"Người Gánh Vác\" hay \"Gánh Nặng\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-12-tom-luoc-gio-en","title":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên","href":"/blog/2026-09-12-tom-luoc-gio-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là Yoel - יוֹאֵל, nghĩa là \"CHÚA là Đức Chúa Trời\" hay \"Yahweh là...","tags":["christianity"]},{"id":"blog-2026-09-11-tom-luoc-o-se","title":"Tóm lược Kinh Thánh sách thứ 28: Ô-sê","href":"/blog/2026-09-11-tom-luoc-o-se","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là Hoshea - הוֹשֵׁעַ, nghĩa là \"Sự Cứu Rỗi\" hay \"Đấng Cứu Giúp\" —...","tags":["christianity"]},{"id":"blog-2026-09-10-tom-luoc-da-ni-en","title":"Tóm lược Kinh Thánh sách thứ 27: Đa-ni-ên","href":"/blog/2026-09-10-tom-luoc-da-ni-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Đa-ni-ên (tiếng Hê-bơ-rơ là Daniyyel - דָּנִיֵּאל, nghĩa là \"Đức Chúa Trời là Đấng Phán Xét tôi\"...","tags":["christianity"]},{"id":"blog-2026-09-09-tom-luoc-e-xe-chien","title":"Tóm lược Kinh Thánh sách thứ 26: Ê-xê-chi-ên","href":"/blog/2026-09-09-tom-luoc-e-xe-chien","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-xê-chi-ên (tiếng Hê-bơ-rơ là Yechezqel - יְחֶזְקֵאל, nghĩa là \"Đức Chúa Trời Thêm Sức\" hay \"Đức Chúa...","tags":["christianity"]},{"id":"blog-2026-09-08-dumbphobia-19-cqrs","title":"DumbPhobia#019: Command Query Responsibility Segregation","href":"/blog/2026-09-08-dumbphobia-19-cqrs","group":"Blog","icon":"bi-file-text","description":"CQRS stands for Command Query Responsibility Segregation. It is an architectural pattern that separates operations that change system state from...","tags":["system-design"]},{"id":"blog-2026-09-08-tom-luoc-ca-thuong","title":"Tóm lược Kinh Thánh sách thứ 25: Ca Thương","href":"/blog/2026-09-08-tom-luoc-ca-thuong","group":"Blog","icon":"bi-file-text","description":"Sách Ca Thương (tiếng Hê-bơ-rơ là Eikhah - אֵיכָה, nghĩa là \"Than ôi! Sao đành đoạn...!\" hay Kinot - Điếu...","tags":["christianity"]},{"id":"blog-2026-09-07-dumbphobia-18-wcag-2-dot-2","title":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2","href":"/blog/2026-09-07-dumbphobia-18-wcag-2-dot-2","group":"Blog","icon":"bi-file-text","description":"WCAG — Web Content Accessibility Guidelines is the W3C standard for making websites and web applications accessible to users with...","tags":["system-design"]},{"id":"blog-2026-09-07-tom-luoc-gie-re-mi","title":"Tóm lược Kinh Thánh sách thứ 24: Giê-rê-mi","href":"/blog/2026-09-07-tom-luoc-gie-re-mi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giê-rê-mi (tiếng Hê-bơ-rơ là Yirmeyahu - יִרְמְיָהוּ, nghĩa là \"CHÚA Nâng Cao\" hay \"CHÚA Thành Lập\") là...","tags":["christianity"]},{"id":"blog-2026-09-06-tom-luoc-e-sai","title":"Tóm lược Kinh Thánh sách thứ 23: Ê-sai","href":"/blog/2026-09-06-tom-luoc-e-sai","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-sai (tiếng Hê-bơ-rơ là Yeshayahu - יְשַׁעְיָהוּ, nghĩa là \"Sự Cứu Rỗi Thuộc Về CHÚA\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-05-tom-luoc-nha-ca","title":"Tóm lược Kinh Thánh sách thứ 22: Nhã Ca","href":"/blog/2026-09-05-tom-luoc-nha-ca","group":"Blog","icon":"bi-file-text","description":"Sách Nhã Ca (tiếng Hê-bơ-rơ là Shir Hashirim - שִׁיר הַשִּׁירִים, nghĩa là \"Bài Ca của các Bài Ca\" hay...","tags":["christianity"]},{"id":"blog-2026-09-04-tom-luoc-truyen-dao","title":"Tóm lược Kinh Thánh sách thứ 21: Truyền Đạo","href":"/blog/2026-09-04-tom-luoc-truyen-dao","group":"Blog","icon":"bi-file-text","description":"Sách Truyền Đạo (tiếng Hê-bơ-rơ là Qoheleth - קֹהֶלֶת, nghĩa là \"Người Giảng Thuyết\", \"Người Triệu Tập Hội Chúng\"; tiếng...","tags":["christianity"]},{"id":"blog-2026-09-03-tom-luoc-cham-ngon","title":"Tóm lược Kinh Thánh sách thứ 20: Châm Ngôn","href":"/blog/2026-09-03-tom-luoc-cham-ngon","group":"Blog","icon":"bi-file-text","description":"Sách Châm Ngôn (tiếng Hê-bơ-rơ là Mishlei - מִשְלֵי) là cuốn sách thứ hai mươi trong Kinh Thánh, đại diện...","tags":["christianity"]},{"id":"blog-2026-09-02-tom-luoc-thi-thien","title":"Tóm lược Kinh Thánh sách thứ 19: Thi Thiên","href":"/blog/2026-09-02-tom-luoc-thi-thien","group":"Blog","icon":"bi-file-text","description":"Sách Thi Thiên (tiếng Hê-bơ-rơ là Tehillim - תְּהִלִּים, nghĩa là \"Những Lời Ca Ngợi\"; tiếng Hy Lạp trong bản...","tags":["christianity"]},{"id":"blog-2026-09-01-tom-luoc-giop","title":"Tóm lược Kinh Thánh sách thứ 18: Gióp","href":"/blog/2026-09-01-tom-luoc-giop","group":"Blog","icon":"bi-file-text","description":"Sách Gióp là cuốn sách thứ mười tám trong Kinh Thánh, mở đầu cho khối Văn Thơ và Văn Chương...","tags":["christianity"]},{"id":"blog-2026-08-31-tom-luoc-e-xo-te","title":"Tóm lược Kinh Thánh sách thứ 17: Ê-xơ-tê","href":"/blog/2026-08-31-tom-luoc-e-xo-te","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-tê là cuốn sách thứ mười bảy trong Kinh Thánh và là sách cuối cùng khép lại khối Sách...","tags":["christianity"]},{"id":"blog-2026-08-30-tom-luoc-ne-he-mi","title":"Tóm lược Kinh Thánh sách thứ 16: Nê-hê-mi","href":"/blog/2026-08-30-tom-luoc-ne-he-mi","group":"Blog","icon":"bi-file-text","description":"Sách Nê-hê-mi tiếp nối dòng lịch sử từ sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ, cả hai hợp...","tags":["christianity"]},{"id":"blog-2026-08-29-tom-luoc-e-xo-ra","title":"Tóm lược Kinh Thánh sách thứ 15: Ê-xơ-ra","href":"/blog/2026-08-29-tom-luoc-e-xo-ra","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ nằm chung một cuộn sách duy nhất với sách Nê-hê-mi) mở...","tags":["christianity"]},{"id":"blog-2026-08-28-tom-luoc-2-su-ky","title":"Tóm lược Kinh Thánh sách thứ 14: 2 Sử Ký","href":"/blog/2026-08-28-tom-luoc-2-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sử Ký tiếp nối mạch lịch sử từ 1 Sử Ký, trong nguyên bản tiếng Hê-bơ-rơ là cuốn...","tags":["christianity"]},{"id":"blog-2026-08-27-tom-luoc-1-su-ky","title":"Tóm lược Kinh Thánh sách thứ 13: 1 Sử Ký","href":"/blog/2026-08-27-tom-luoc-1-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sử Ký (trong nguyên bản tiếng Hê-bơ-rơ nằm chung một cuộn sách với 2 Sử Ký mang tên...","tags":["christianity"]},{"id":"blog-2026-08-26-tom-luoc-2-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 12: 2 Các Vua","href":"/blog/2026-08-26-tom-luoc-2-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 2 Các Vua tiếp nối mạch lịch sử bi tráng của dân tộc Do Thái, bao quát một giai...","tags":["christianity"]},{"id":"blog-2026-08-25-tom-luoc-1-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 11: 1 Các Vua","href":"/blog/2026-08-25-tom-luoc-1-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 1 Các Vua (nguyên thủy trong Kinh Thánh Hê-bơ-rơ nằm chung một cuộn sách với 2 Các Vua mang...","tags":["christianity"]},{"id":"blog-2026-08-24-tom-luoc-2-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 10: 2 Sa-mu-ên","href":"/blog/2026-08-24-tom-luoc-2-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sa-mu-ên tiếp nối trọn vẹn mạch lịch sử từ 1 Sa-mu-ên, tập trung toàn bộ vào triều đại...","tags":["christianity"]},{"id":"blog-2026-08-23-tom-luoc-1-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 9: 1 Sa-mu-ên","href":"/blog/2026-08-23-tom-luoc-1-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sa-mu-ên (cùng với 2 Sa-mu-ên, nguyên thủy trong Kinh Thánh Hê-bơ-rơ là một cuốn sách duy nhất mang...","tags":["christianity"]},{"id":"blog-2026-08-22-tom-luoc-ru-to","title":"Tóm lược Kinh Thánh sách thứ 8: Ru-tơ","href":"/blog/2026-08-22-tom-luoc-ru-to","group":"Blog","icon":"bi-file-text","description":"Sách Ru-tơ là cuốn sách thứ tám trong Kinh Thánh Cựu Ước. Mở đầu bằng cụm từ định vị lịch...","tags":["christianity"]},{"id":"blog-2026-08-21-tom-luoc-cac-quan-xet","title":"Tóm lược Kinh Thánh sách thứ 7: Các Quan Xét","href":"/blog/2026-08-21-tom-luoc-cac-quan-xet","group":"Blog","icon":"bi-file-text","description":"Sách Các Quan Xét (tiếng Hê-bơ-rơ: Shoftim - שֹׁפְטִים, nghĩa là \"Các Đấng Phán Xét\", \"Các Lãnh Tụ\" hay \"Những...","tags":["christianity"]},{"id":"blog-2026-08-20-tom-luoc-gio-sue","title":"Tóm lược Kinh Thánh sách thứ 6: Giô-suê","href":"/blog/2026-08-20-tom-luoc-gio-sue","group":"Blog","icon":"bi-file-text","description":"Sách Giô-suê mở đầu cho phần Sách Lịch Sử trong quy điển Cựu Ước (thuộc nhóm Tiền Tiên Tri trong...","tags":["christianity"]},{"id":"blog-2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","title":"Tóm lược Kinh Thánh sách thứ 5: Phục Truyền Luật Lệ Ký","href":"/blog/2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","group":"Blog","icon":"bi-file-text","description":"Phục Truyền Luật Lệ Ký là sách thứ năm và cũng là cuốn sách khép lại bộ Ngũ Kinh Môi-se...","tags":["christianity"]},{"id":"blog-2026-08-18-tom-luoc-dan-so-ky","title":"Tóm lược Kinh Thánh sách thứ 4: Dân Số Ký","href":"/blog/2026-08-18-tom-luoc-dan-so-ky","group":"Blog","icon":"bi-file-text","description":"Dân Số Ký là sách thứ tư trong Ngũ Kinh Môi-se, tiếp nối ngay sau biến cố lập giao ước...","tags":["christianity"]},{"id":"blog-2026-08-17-tom-luoc-le-vi-ky","title":"Tóm lược Kinh Thánh sách thứ 3: Lê-vi Ký","href":"/blog/2026-08-17-tom-luoc-le-vi-ky","group":"Blog","icon":"bi-file-text","description":"Lê-vi Ký thường bị xem là một trong những sách khó đọc nhất Kinh Thánh vì phần lớn nội dung...","tags":["christianity"]},{"id":"blog-2026-08-16-tom-luoc-xuat-hanh","title":"Tóm lược Kinh Thánh sách thứ 2: Xuất Hành","href":"/blog/2026-08-16-tom-luoc-xuat-hanh","group":"Blog","icon":"bi-file-text","description":"Sách Xuất Hành tiếp nối câu chuyện Sáng Thế Ký: gia đình bảy mươi người của Gia-cốp đến Ai Cập...","tags":["christianity"]},{"id":"blog-2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","title":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi","href":"/blog/2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","group":"Blog","icon":"bi-file-text","description":"Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng...","tags":["automotive","learning"]},{"id":"blog-2026-08-15-tom-luoc-sang-the-ky","title":"Tóm lược Kinh Thánh sách thứ 1: Sáng Thế Ký","href":"/blog/2026-08-15-tom-luoc-sang-the-ky","group":"Blog","icon":"bi-file-text","description":"Sáng Thế ký là một trong 5 sách Ngũ Kinh, nguồn gốc của mọi tôn giáo Abrahamic, là Lời của...","tags":["christianity"]},{"id":"blog-2026-08-14-dumbphobia-16-adas","title":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving","href":"/blog/2026-08-14-dumbphobia-16-adas","group":"Blog","icon":"bi-file-text","description":"Modern vehicles are rapidly evolving from machines controlled entirely by humans into intelligent systems capable of perceiving their surroundings, predicting...","tags":["system"]},{"id":"blog-2026-08-04-dumbphobia-15-disaster-recovery-plan","title":"DumbPhobia#015 Disaster Recovery Plan","href":"/blog/2026-08-04-dumbphobia-15-disaster-recovery-plan","group":"Blog","icon":"bi-file-text","description":"A Disaster Recovery Plan, commonly called a DRP, is a documented technical process for restoring IT systems, applications, infrastructure, and...","tags":["system"]},{"id":"blog-2026-07-09-dumbphobia-14-image-formats","title":"DumbPhobia#014 Image Formats","href":"/blog/2026-07-09-dumbphobia-14-image-formats","group":"Blog","icon":"bi-file-text","description":"Digital images look simple on the screen, but each image format is built from a different scientific idea. Some formats...","tags":["frontend","system"]},{"id":"blog-2026-06-21-bay","title":"Bẫy","href":"/blog/2026-06-21-bay","group":"Blog","icon":"bi-file-text","description":"Có sự khác biệt rõ ràng về nhu cầu, mong muốn, khát vọng và sở thích, mỗi khái niệm trả...","tags":["christianity"]},{"id":"blog-2026-05-24-nguoi-cha-theo-kinh-thanh","title":"Người Cha Theo Kinh Thánh","href":"/blog/2026-05-24-nguoi-cha-theo-kinh-thanh","group":"Blog","icon":"bi-file-text","description":"Ghi chép từ bài giảng Be A Man - Biblical Manhood Explained trong lúc tìm kiếm về Biblical Manhood.","tags":["christianity"]},{"id":"blog-2026-04-13-dumbphobia-13-the-radio-framework","title":"DumbPhobia#013 The RADIO Framework","href":"/blog/2026-04-13-dumbphobia-13-the-radio-framework","group":"Blog","icon":"bi-file-text","description":"---","tags":["frontend","system"]},{"id":"blog-2026-04-10-dumbphobia-12-rbac-and-abac","title":"DumbPhobia#012 RBAC and ABAC","href":"/blog/2026-04-10-dumbphobia-12-rbac-and-abac","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-04-09-dumbphobia-11-acid-in-dbms","title":"DumbPhobia#011 ACID Principles in DBMS","href":"/blog/2026-04-09-dumbphobia-11-acid-in-dbms","group":"Blog","icon":"bi-file-text","description":"Before ACID makes sense, you need to understand what a transaction is.","tags":["system-design"]},{"id":"blog-2026-04-08-dumbphobia-10-cap-theorem","title":"DumbPhobia#010 CAP Theorem","href":"/blog/2026-04-08-dumbphobia-10-cap-theorem","group":"Blog","icon":"bi-file-text","description":"Formally proposed by Eric Brewer in 2000 and later proved by Gilbert and Lynch in 2002, CAP theorem states:","tags":["system-design"]},{"id":"blog-2026-04-07-dumbphobia-9-es6","title":"DumbPhobia#009 ECMAScript 6","href":"/blog/2026-04-07-dumbphobia-9-es6","group":"Blog","icon":"bi-file-text","description":"ES6, officially called ECMAScript 2015, was the largest single update to JavaScript in its history. Released in June 2015, it...","tags":["frontend"]},{"id":"blog-2026-04-06-dumbphobia-8-solid-principles","title":"DumbPhobia#008 SOLID Principles","href":"/blog/2026-04-06-dumbphobia-8-solid-principles","group":"Blog","icon":"bi-file-text","description":"SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert...","tags":["frontend"]},{"id":"blog-2026-04-05-dumbphobia-7-web-rendering-strategies","title":"DumbPhobia#007 Web Rendering Strategies","href":"/blog/2026-04-05-dumbphobia-7-web-rendering-strategies","group":"Blog","icon":"bi-file-text","description":"A rendering strategy defines where and when your HTML is generated. Every web application has to answer:","tags":["frontend","rendering"]},{"id":"blog-2026-04-04-dumbphobia-6-react-hooks","title":"DumbPhobia#006 30 React Hooks","href":"/blog/2026-04-04-dumbphobia-6-react-hooks","group":"Blog","icon":"bi-file-text","description":"|  | Hook | Category |","tags":["react","frontend"]},{"id":"blog-2026-04-03-dumbphobia-5-frontend-system-design-concepts","title":"DumbPhobia#005 14 Essential Frontend System Design Concepts","href":"/blog/2026-04-03-dumbphobia-5-frontend-system-design-concepts","group":"Blog","icon":"bi-file-text","description":"Before anything else, decide how your application renders content. There are five main strategies:","tags":["frontend","system"]},{"id":"blog-2026-04-02-dumbphobia-4-react-core-concepts","title":"DumbPhobia#004 React Core Concepts","href":"/blog/2026-04-02-dumbphobia-4-react-core-concepts","group":"Blog","icon":"bi-file-text","description":"Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs,...","tags":["react","frontend"]},{"id":"blog-2026-04-01-dumbphobia-3-15-frontend-mental-models","title":"DumbPhobia#003 15 Mental Models Every Senior Frontend Engineer Has Mastered","href":"/blog/2026-04-01-dumbphobia-3-15-frontend-mental-models","group":"Blog","icon":"bi-file-text","description":"The critical rendering path describes every step a browser takes to go from raw HTML, CSS, and JavaScript to actual...","tags":["frontend","engineering"]},{"id":"blog-2026-03-23-dumbphobia-2-rbac-and-abac-methods","title":"DumbPhobia#002 RBAC and ABAC methods","href":"/blog/2026-03-23-dumbphobia-2-rbac-and-abac-methods","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-03-09-dumbphobia-1-rest-apis","title":"DumbPhobia#001 REST APIs","href":"/blog/2026-03-09-dumbphobia-1-rest-apis","group":"Blog","icon":"bi-file-text","description":"REST (Representational State Transfer) APIs are widely used for communication between systems such as web applications, mobile apps, and backend...","tags":["programming","fullstack"]},{"id":"blog-2026-02-24-chao-bac-ninh","title":"Chào Bắc Ninh","href":"/blog/2026-02-24-chao-bac-ninh","group":"Blog","icon":"bi-file-text","description":"24-02-2026 ngồi trên chuyến xe cuối cùng, nhìn những món đồ cuối cùng chuyển đi khỏi ngôi nhà thân thương...","tags":["reflection","journey"]},{"id":"blog-2026-02-21-dieu-ran-thu-nam","title":"Điều răn thứ NĂM","href":"/blog/2026-02-21-dieu-ran-thu-nam","group":"Blog","icon":"bi-file-text","description":"1. Vai trò của hiếu kinh trong đời sống xã hội Trung Quốc, THS. NGUYỄN THỊ KIỀU MINH | Nghiên...","tags":["growth","disipleship"]},{"id":"blog-2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","title":"Quan điểm Cơ Đốc về ĐẠO ĐỨC NGHỀ","href":"/blog/2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","group":"Blog","icon":"bi-file-text","description":"Dựa theo Goodheart-Willcox Workplace Expectations, các nhà tuyển dụng hiện đại mong muốn nhân viên đi làm đúng giờ mỗi...","tags":["growth","disipleship"]},{"id":"blog-2026-02-10-toi-loi","title":"Tội lỗi","href":"/blog/2026-02-10-toi-loi","group":"Blog","icon":"bi-file-text","description":"Đã bao giờ bạn nói dối? Đã bao giờ bạn vượt đèn đỏ trong lúc vội vã đến chỗ làm?...","tags":["chritianity","disipleship"]},{"id":"blog-2025-08-31-nha-la-noi-con-tim-huong-ve","title":"Nhà Là Nơi Con Tim Hướng Về","href":"/blog/2025-08-31-nha-la-noi-con-tim-huong-ve","group":"Blog","icon":"bi-file-text","description":"Đây là những dòng thơ xuất hiện trong series Ginny & Georgia giữa lúc Ginny, nữ chính, đang đối diện...","tags":["life","reflection"]},{"id":"blog-2025-05-01-xung-dang-ben-em","title":"Xứng đáng bên em","href":"/blog/2025-05-01-xung-dang-ben-em","group":"Blog","icon":"bi-file-text","description":"\"Nếu số phận đã định tình yêu chúng ta không sẽ có kết quả, vậy tất cả những điều đang...","tags":["life","reflection"]},{"id":"blog-2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","title":"Cầu nguyện từ các sách thư tín của Phao-lô","href":"/blog/2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","group":"Blog","icon":"bi-file-text","description":"Con người đầy tội lỗi và bị chia cắt khỏi sự sống, sự thật - Đức Chúa TrờiVì tình yêu...","tags":["christianity","discipleship"]},{"id":"blog-2025-02-04-Tet-tuoi-23","title":"Tết tuổi 23","href":"/blog/2025-02-04-Tet-tuoi-23","group":"Blog","icon":"bi-file-text","description":"Xuân 2025 thật là xuân đáng nhớ, nó bắt đầu với cảm giác chẳng màng đến về nhà vì nỗi...","tags":["reflection","growth"]},{"id":"blog-2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","title":"Hun đúc, nuôi dưỡng chí khí độc lập ra sao?","href":"/blog/2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","group":"Blog","icon":"bi-file-text","description":"Phần Ba trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","title":"Câu Chuyện Người Cha Và Hai Con Trai - Người Em","href":"/blog/2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ dụ ngôn \"Đứa con hoang đàng\" mà Chúa Giê-xu đã dạy cho các môn đệ,...","tags":["christianity","devotional"]},{"id":"blog-2024-11-07-ki-luat-thuoc-linh-phan-hai","title":"Kỷ Luật Thuộc Linh (phần 2)","href":"/blog/2024-11-07-ki-luat-thuoc-linh-phan-hai","group":"Blog","icon":"bi-file-text","description":"Như Kinh Thánh cho chúng ta biết, Chúa Giê-xu không tổ chức bất kỳ hội thảo cầu nguyện nào, không...","tags":["christianity","discipleship"]},{"id":"blog-2024-11-02-ki-luat-thuoc-linh-phan-mot","title":"Kỷ Luật Thuộc Linh (phần 1)","href":"/blog/2024-11-02-ki-luat-thuoc-linh-phan-mot","group":"Blog","icon":"bi-file-text","description":"Khi nhắc đến từ \"học\" với một số người, sẽ dễ thấy họ rùng mình khi nhớ lại những ngày...","tags":["christianity","discipleship"]},{"id":"blog-2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","title":"Người chịu thiệt thòi nhất là những kẻ vô học","href":"/blog/2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","group":"Blog","icon":"bi-file-text","description":"Phần Hai trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","title":"Trời không tạo ra người đứng trên người","href":"/blog/2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","group":"Blog","icon":"bi-file-text","description":"Phần Một trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-08-28-phuoc","title":"Phước","href":"/blog/2024-08-28-phuoc","group":"Blog","icon":"bi-file-text","description":"Khái niệm \"Phước\" vượt qua ranh giới văn hóa, mang nhiều ý nghĩa khác nhau trong các xã hội đa...","tags":["devotional","discipleship"]},{"id":"blog-2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","title":"Con người và thẩm mỹ","href":"/blog/2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","group":"Blog","icon":"bi-file-text","description":"- Zangwill, Nick, \"Aesthetic Judgment\", The Stanford Encyclopedia of Philosophy (Summer 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.),...","tags":["learning"]},{"id":"blog-2024-08-15-tinh-yeu-la-gi","title":"Tình yêu là gì?","href":"/blog/2024-08-15-tinh-yeu-la-gi","group":"Blog","icon":"bi-file-text","description":"Tình yêu, từ ngàn đời nay, đã trở thành nguồn cảm hứng vô tận cho văn chương, nghệ thuật và...","tags":["learning","devotional"]},{"id":"blog-2024-08-10-su-song-cai-chet-va-khon-ngoan","title":"Sự sống, Cái chết và Khôn ngoan","href":"/blog/2024-08-10-su-song-cai-chet-va-khon-ngoan","group":"Blog","icon":"bi-file-text","description":"Danh thơm tiếng tốt gắn liền với ngày chết, vì biết rằng con người là không toàn hảo, cuộc đời...","tags":["christianity","devotional"]},{"id":"blog-2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","title":"Làm thế nào để làm chủ THÓI QUEN?","href":"/blog/2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ sách \"Sức mạnh của thói quen\" của tác giả Charles Duhigg.","tags":["learning","growth"]},{"id":"blog-2023-11-27-dich-95-luan-de-cua-martin-luther","title":"Dịch 95 luận đề của Martin Luther (1517)","href":"/blog/2023-11-27-dich-95-luan-de-cua-martin-luther","group":"Blog","icon":"bi-file-text","description":"1. Đức Chúa và Thầy Giê-xu Christ của chúng ta, khi Ngài nói Poenitentiam agite [\"Ăn năn\"], ý muốn rằng...","tags":["chritianity"]},{"id":"blog-2023-11-14-xep-bac-cap-bac","title":"Xếp bậc cấp bậc","href":"/blog/2023-11-14-xep-bac-cap-bac","group":"Blog","icon":"bi-file-text","description":"Hệ thống cấp bậc là một khái niệm bắt nguồn từ văn hóa trò chơi điện tử trong đó các...","tags":["forfun"]},{"id":"blog-2023-10-30-vi-sao-tin-chua","title":"Vì sao tin Chúa?","href":"/blog/2023-10-30-vi-sao-tin-chua","group":"Blog","icon":"bi-file-text","description":"Làm thế nào tôi biết được Chúa tồn tại? Tôi không thể nhìn, nghe, đụng, ngửi và nếm Chúa; tôi...","tags":["testimony","faith"]},{"id":"proj-anchi","title":"Anchi Tracker","href":"/portfolio/anchi","group":"Projects","icon":"bi-briefcase","description":"A private personal finance web application featuring RBAC, audit timelines, budget templates, and dynamic financial health dashboards.","tags":["Next.js","NestJS","PostgreSQL","TypeORM","Tailwind CSS","Zod"]},{"id":"proj-anhoc","title":"Anhoc Gamify","href":"/portfolio/anhoc","group":"Projects","icon":"bi-briefcase","description":"An AI-augmented math learning application for students, featuring timed auto-graded tests, gamified XP shop, and Gemini AI Chatbot.","tags":["Next.js","Express","FastAPI","Google Gemini","Redis","BullMQ","PostgreSQL"]},{"id":"proj-bit-heroes","title":"Familiar Fusion Atlas","href":"/portfolio/bit-heroes","group":"Projects","icon":"bi-briefcase","description":"A static fusion tracking and loadout database for the game Bit Heroes, synced with Fandom snapshots.","tags":["Next.js","React","Static Site Export","Node.js parser","GitHub Pages"]},{"id":"proj-blueoc-timesheet","title":"BlueOC Timesheet","href":"/portfolio/blueoc-timesheet","group":"Projects","icon":"bi-briefcase","description":"An internal full-stack employee timesheet and HR portal solving automated check-ins and multi-level leave approval flows.","tags":["React 18","Express 4","PostgreSQL","Azure AD SSO","AWS S3","Vite"]},{"id":"proj-blueoc-website","title":"BlueOC Website","href":"/portfolio/blueoc-website","group":"Projects","icon":"bi-briefcase","description":"The primary multilingual landing website for BlueOC Technology, featuring localized routing, solution grids, case studies, and Strapi CMS.","tags":["Next.js","React","Tailwind CSS","Strapi CMS","TypeScript","EmailJS"]},{"id":"proj-httlnc","title":"HTNC Platform","href":"/portfolio/httlnc","group":"Projects","icon":"bi-briefcase","description":"A monorepo platform designed for learning, event management, and fellowship within Christian church networks.","tags":["Next.js","NestJS","PostgreSQL","Redis","monorepo (pnpm)"]},{"id":"proj-pss","title":"Aurora PSS Analytics","href":"/portfolio/pss","group":"Projects","icon":"bi-briefcase","description":"A React analytics and ship-building exploration platform for the MMO game Pixel Starships.","tags":["React","Vite","Tailwind CSS","Local Storage","API integration"]},{"id":"proj-song-collections","title":"Song Collections","href":"/portfolio/song-collections","group":"Projects","icon":"bi-briefcase","description":"A real-time search and projection web application for Christian hymns, optimized for desktop and mobile devices.","tags":["React","Create React App","LocalStorage","Excel integration"]},{"id":"proj-yahsaka","title":"Yahsaka Ecosystem","href":"/portfolio/yahsaka","group":"Projects","icon":"bi-briefcase","description":"A multi-platform employee time tracking and workplace management ecosystem supporting multi-organization configurations and GPS spatial-data check-ins.","tags":["Laravel 8","Flutter","React 19","Stripe","PostgreSQL","Riverpod"]}]}],"$L7"]}]}]]}]]}],{"children":["$L8",{"children":["$L9",{"children":["$La",{"children":["$Lb",{},null,false,false]},null,false,false]},null,false,false]},null,false,false]},null,false,false],"$Lc",false]],"m":"$undefined","G":["$d",[]],"S":true}
+e:I[3569,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+f:I[92206,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+10:I[73183,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+11:I[21666,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+13:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"MetadataBoundary"]
+7:["$","$Le",null,{}]
+8:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2c371ea474e7e952.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"className":"app-layout","children":[["$","$Lf",null,{}],["$","$L10",null,{}],["$","main",null,{"className":"main-content","children":[["$","$L11",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]]}]
+9:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+b:["$","$1","c",{"children":["$L12",[["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}]
+c:["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":"$L19"}]}]}],null]}]
+1a:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1b:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1c:T7c1e,
+> ACID is the set of properties that guarantee database transactions are processed reliably — even in the face of errors, power failures, and concurrent access. Every time you transfer money, place an order, or save a record, ACID is what keeps the data from becoming corrupted or inconsistent.
+
+## What is a Transaction?
+
+Before ACID makes sense, you need to understand what a **transaction** is.
+
+A transaction is a **sequence of one or more database operations treated as a single logical unit of work**. The classic example is a bank transfer:
+
+```sql
+BEGIN TRANSACTION;
+  UPDATE accounts SET balance = balance - 500 WHERE id = 'alice';
+  UPDATE accounts SET balance = balance + 500 WHERE id = 'bob';
+COMMIT;
+```
+
+Both operations must succeed together or fail together. If the system crashes after debiting Alice but before crediting Bob, the money disappears. A transaction with ACID guarantees prevents exactly this kind of data corruption.
+
+---
+
+## What is ACID?
+
+ACID is an acronym for four properties that every reliable database transaction must satisfy:
+
+| Letter | Property | Core guarantee |
+|---|---|---|
+| **A** | Atomicity | All operations in a transaction succeed, or none of them do |
+| **C** | Consistency | A transaction brings the database from one valid state to another valid state |
+| **I** | Isolation | Concurrent transactions behave as if they ran sequentially |
+| **D** | Durability | Once committed, a transaction's effects survive permanently — even crashes |
+
+Together, these four properties ensure that transactions are **reliable, predictable, and safe** — even when things go wrong.
+
+---
+
+## A — Atomicity
+
+### The property
+
+> A transaction is an **all-or-nothing** operation. Either every operation within it succeeds and is committed, or the entire transaction is rolled back as if it never happened.
+
+There is no such thing as a "half-completed" transaction in an atomic system.
+
+### The problem it solves
+
+Without atomicity, a crash between two related operations leaves the database in a **partial state** — some changes applied, others not.
+
+```sql
+-- Without atomicity: system crashes here ↓
+UPDATE accounts SET balance = balance - 500 WHERE id = 'alice';
+-- ← CRASH — power failure, server restart, network error
+UPDATE accounts SET balance = balance + 500 WHERE id = 'bob';
+-- Bob never gets credited. $500 disappears.
+```
+
+### How it works
+
+Databases implement atomicity using a **Write-Ahead Log (WAL)** — also called a transaction log or redo log. Every change is first written to the log before being applied to the actual data. On recovery after a crash, the database inspects the log:
+
+```
+Transaction log on disk:
+  [BEGIN   txn-1]
+  [UPDATE  txn-1  accounts alice balance=1500→1000]
+  [UPDATE  txn-1  accounts bob   balance=500→1000]
+  [COMMIT  txn-1]  ← if this line exists, apply all changes
+                   ← if missing, roll back all changes
+```
+
+If the COMMIT record is missing, the database rolls back all changes from that transaction on startup.
+
+### Rollback
+
+```sql
+BEGIN TRANSACTION;
+
+UPDATE accounts SET balance = balance - 500 WHERE id = 'alice';
+
+-- Something goes wrong in application logic
+IF balance_after < 0 THEN
+  ROLLBACK; -- undo the debit — alice's balance is restored
+  RETURN 'Insufficient funds';
+END IF;
+
+UPDATE accounts SET balance = balance + 500 WHERE id = 'bob';
+
+COMMIT;
+```
+
+### Application-level example
+
+```javascript
+// Node.js with PostgreSQL — atomic transaction
+async function transferFunds(fromId, toId, amount) {
+  const client = await pool.connect();
+
+  try {
+    await client.query('BEGIN');
+
+    const { rows: [from] } = await client.query(
+      'SELECT balance FROM accounts WHERE id = $1 FOR UPDATE',
+      [fromId]
+    );
+
+    if (from.balance < amount) {
+      throw new Error('Insufficient funds');
+    }
+
+    await client.query(
+      'UPDATE accounts SET balance = balance - $1 WHERE id = $2',
+      [amount, fromId]
+    );
+
+    await client.query(
+      'UPDATE accounts SET balance = balance + $1 WHERE id = $2',
+      [amount, toId]
+    );
+
+    await client.query('COMMIT');
+    return { success: true };
+
+  } catch (err) {
+    await client.query('ROLLBACK'); // undo all changes if anything fails
+    throw err;
+  } finally {
+    client.release();
+  }
+}
+```
+
+### Use cases
+
+- Bank transfers and payment processing
+- Order placement (deduct inventory AND create order record together)
+- Multi-table updates that must stay in sync
+- Any operation that spans multiple related rows or tables
+
+### Pros
+
+- Prevents partial updates from corrupting data
+- Application code can throw exceptions without worrying about cleanup — rollback handles it
+- System crashes leave the database in a clean state
+
+### Cons
+
+- Long-running transactions hold locks and reduce concurrency
+- Rollback has a cost — especially for large transactions with many changes
+- Savepoints add complexity for partial rollback scenarios
+
+---
+
+## C — Consistency
+
+### The property
+
+> A transaction brings the database from **one valid state to another valid state**. All data integrity rules, constraints, and invariants must be satisfied before and after every transaction.
+
+Consistency in ACID is different from consistency in CAP theorem. Here it means **correctness** — the database never violates its own rules.
+
+### The problem it solves
+
+Without consistency guarantees, a transaction could leave the database in an impossible state — violating foreign keys, breaking unique constraints, or leaving computed totals that don't add up.
+
+```sql
+-- Without consistency: this could succeed and leave invalid data
+INSERT INTO order_items (order_id, product_id, quantity)
+VALUES (9999, 1, 5);
+-- order_id 9999 doesn't exist — foreign key violation
+-- Should fail but without enforcement, orphan data appears
+```
+
+### What enforces consistency
+
+Consistency is enforced by a combination of database-level constraints and application-level rules:
+
+**Database-level constraints:**
+
+```sql
+-- Primary key — every row is unique and identifiable
+ALTER TABLE users ADD CONSTRAINT pk_users PRIMARY KEY (id);
+
+-- Foreign key — referential integrity enforced
+ALTER TABLE orders ADD CONSTRAINT fk_user
+  FOREIGN KEY (user_id) REFERENCES users(id)
+  ON DELETE CASCADE;
+
+-- Unique constraint — no duplicate values
+ALTER TABLE users ADD CONSTRAINT uq_email UNIQUE (email);
+
+-- Check constraint — value must satisfy a condition
+ALTER TABLE accounts ADD CONSTRAINT chk_balance
+  CHECK (balance >= 0);
+
+-- Not null — required fields cannot be omitted
+ALTER TABLE products ALTER COLUMN name SET NOT NULL;
+```
+
+**Application-level invariants:**
+
+```javascript
+// Business rules that the database layer enforces through transactions
+async function placeOrder(userId, cartItems) {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+
+    // Invariant: total must equal sum of line items
+    const total = cartItems.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+    const { rows: [order] } = await client.query(
+      'INSERT INTO orders (user_id, total) VALUES ($1, $2) RETURNING id',
+      [userId, total]
+    );
+
+    for (const item of cartItems) {
+      // Invariant: cannot order more than available stock
+      const { rows: [product] } = await client.query(
+        'SELECT stock FROM products WHERE id = $1 FOR UPDATE',
+        [item.productId]
+      );
+
+      if (product.stock < item.qty) {
+        throw new Error(`Insufficient stock for product ${item.productId}`);
+      }
+
+      await client.query(
+        'UPDATE products SET stock = stock - $1 WHERE id = $2',
+        [item.qty, item.productId]
+      );
+
+      await client.query(
+        'INSERT INTO order_items (order_id, product_id, qty, price) VALUES ($1,$2,$3,$4)',
+        [order.id, item.productId, item.qty, item.price]
+      );
+    }
+
+    await client.query('COMMIT');
+    return order;
+  } catch (err) {
+    await client.query('ROLLBACK');
+    throw err;
+  } finally {
+    client.release();
+  }
+}
+```
+
+### Consistency is partially your responsibility
+
+Unlike atomicity, isolation, and durability — which the database engine handles — consistency is a **shared responsibility**:
+
+```
+Database enforces:
+  ✓ Primary keys
+  ✓ Foreign keys
+  ✓ Unique constraints
+  ✓ Check constraints
+  ✓ Not null constraints
+
+Application must enforce:
+  ✓ Business rules (a user can't order more than their credit limit)
+  ✓ Cross-table invariants not expressible as simple constraints
+  ✓ Computed totals matching their components
+  ✓ Workflow state transitions (order can only go from PENDING to PAID, not DELIVERED)
+```
+
+### Use cases
+
+- E-commerce — orders must reference valid users and products
+- Accounting — debits must equal credits across the ledger
+- Inventory — stock levels cannot go negative
+- User management — emails must be unique, roles must be valid
+
+### Pros
+
+- Impossible states are prevented at the database level, not just the application level
+- Data integrity is maintained even if the application has bugs
+- Constraints serve as machine-readable documentation of business rules
+
+### Cons
+
+- Over-constraining can make schema changes painful
+- Some consistency rules are too complex for database constraints and must live in application code
+- Cross-database consistency (in microservices) is not guaranteed — requires patterns like Saga or 2PC
+
+---
+
+## I — Isolation
+
+### The property
+
+> Concurrent transactions execute **as if they ran sequentially**, one after the other. Intermediate states of a transaction are invisible to other transactions.
+
+Isolation is the most complex of the four ACID properties because it directly impacts performance — the stricter the isolation, the more transactions must wait for each other.
+
+### The problem it solves
+
+Without isolation, concurrent transactions interfere with each other, causing several categories of anomalies:
+
+### Isolation anomalies
+
+**Dirty Read** — reading uncommitted data from another transaction:
+
+```
+Transaction 1                    Transaction 2
+─────────────────────────────    ─────────────────────────
+BEGIN                            BEGIN
+UPDATE balance = 1000            
+                                 READ balance → sees 1000  ← DIRTY READ
+ROLLBACK                         (T1 rolled back, 1000 never existed)
+                                 (T2 made decisions based on phantom data)
+```
+
+**Non-Repeatable Read** — reading the same row twice and getting different values:
+
+```
+Transaction 1                    Transaction 2
+─────────────────────────────    ─────────────────────────
+BEGIN                            BEGIN
+READ price → 100                 
+                                 UPDATE price = 200
+                                 COMMIT
+READ price → 200                 ← NON-REPEATABLE READ
+(same query, different result within same transaction)
+```
+
+**Phantom Read** — a query returns different rows when run twice:
+
+```
+Transaction 1                    Transaction 2
+─────────────────────────────    ─────────────────────────
+BEGIN                            BEGIN
+SELECT * WHERE age > 18          
+→ returns 5 rows                 INSERT new user age=25
+                                 COMMIT
+SELECT * WHERE age > 18          
+→ returns 6 rows ← PHANTOM READ
+(new row appeared mid-transaction)
+```
+
+**Lost Update** — two transactions overwrite each other's changes:
+
+```
+Transaction 1                    Transaction 2
+─────────────────────────────    ─────────────────────────
+BEGIN                            BEGIN
+READ stock = 10                  READ stock = 10
+                                 UPDATE stock = 10 - 3 = 7
+                                 COMMIT
+UPDATE stock = 10 - 2 = 8       
+COMMIT
+FINAL stock = 8  ← T2's update is lost (should be 5)
+```
+
+### Isolation levels
+
+SQL standard defines four isolation levels, each preventing a different set of anomalies:
+
+```
+ISOLATION LEVEL        │ Dirty Read │ Non-Repeatable │ Phantom Read
+───────────────────────┼────────────┼────────────────┼─────────────
+READ UNCOMMITTED       │ Possible   │ Possible       │ Possible
+READ COMMITTED         │ Prevented  │ Possible       │ Possible
+REPEATABLE READ        │ Prevented  │ Prevented      │ Possible
+SERIALIZABLE           │ Prevented  │ Prevented      │ Prevented
+```
+
+**READ UNCOMMITTED** — sees uncommitted changes from other transactions. Almost never used.
+
+**READ COMMITTED** — default in PostgreSQL and Oracle. Only sees committed data. Dirty reads prevented.
+
+**REPEATABLE READ** — default in MySQL/InnoDB. Once you read a row, you see the same value for the rest of the transaction. Non-repeatable reads prevented.
+
+**SERIALIZABLE** — strongest level. Transactions behave as if they ran one at a time. All anomalies prevented, but highest performance cost.
+
+### Implementation: Locking vs. MVCC
+
+Databases use two main mechanisms to implement isolation:
+
+**Locking (pessimistic concurrency):**
+
+```sql
+-- Acquire a lock before reading — block other writers
+SELECT balance FROM accounts WHERE id = 'alice' FOR UPDATE;
+-- Other transactions must wait until this transaction commits or rolls back
+
+-- Shared lock — allows other readers, blocks writers
+SELECT * FROM products WHERE id = 1 FOR SHARE;
+```
+
+**MVCC — Multi-Version Concurrency Control (optimistic concurrency):**
+
+```
+MVCC stores multiple versions of each row, stamped with transaction IDs.
+Each transaction reads the version that was committed before it started.
+Writers create new versions; readers see an older consistent snapshot.
+No blocking between readers and writers.
+
+Row versions in PostgreSQL:
+  accounts (alice):
+    version 1: balance=1500  [committed by txn-10]
+    version 2: balance=1000  [committed by txn-15]  ← current
+    version 3: balance=900   [in progress by txn-20] ← invisible to others
+
+Transaction 18 reads alice's balance → sees version 2 (1000)
+(version 3 not yet committed when txn-18 started)
+```
+
+Most modern databases (PostgreSQL, MySQL InnoDB, Oracle, SQL Server) use MVCC for better read concurrency.
+
+### Setting isolation level in code
+
+```javascript
+// PostgreSQL — set isolation level per transaction
+async function processPayment(userId, amount) {
+  const client = await pool.connect();
+  try {
+    // SERIALIZABLE — strongest isolation for financial operations
+    await client.query('BEGIN ISOLATION LEVEL SERIALIZABLE');
+
+    const { rows: [account] } = await client.query(
+      'SELECT balance FROM accounts WHERE user_id = $1 FOR UPDATE',
+      [userId]
+    );
+
+    if (account.balance < amount) throw new Error('Insufficient funds');
+
+    await client.query(
+      'UPDATE accounts SET balance = balance - $1 WHERE user_id = $2',
+      [amount, userId]
+    );
+
+    await client.query('COMMIT');
+  } catch (err) {
+    await client.query('ROLLBACK');
+    // SERIALIZABLE may throw serialization errors — retry
+    if (err.code === '40001') return processPayment(userId, amount); // retry
+    throw err;
+  } finally {
+    client.release();
+  }
+}
+```
+
+### Use cases
+
+- Financial transactions — prevent lost updates and dirty reads
+- Inventory management — prevent overselling under concurrent orders
+- Ticket booking — prevent double-booking of the same seat
+- Reporting queries — prevent phantom rows from skewing aggregations
+
+### Pros
+
+- Concurrent transactions are safe — no anomalies at higher isolation levels
+- MVCC allows high read concurrency without blocking
+- Isolation level can be tuned per transaction — use stricter levels only where needed
+
+### Cons
+
+- Higher isolation levels mean more locking or conflict detection — reduced throughput
+- SERIALIZABLE can cause serialization failures that require application-level retry logic
+- Deadlocks are possible when multiple transactions lock the same rows in different orders
+- Long-running transactions at high isolation levels hold resources longer
+
+---
+
+## D — Durability
+
+### The property
+
+> Once a transaction is committed, its changes are **permanent**. They survive system crashes, power failures, and restarts.
+
+A committed transaction will not be lost. The database guarantees that committed data has been written to non-volatile storage.
+
+### The problem it solves
+
+Without durability, a "successful" commit might only be in memory — a crash before the data reaches disk means the data is lost forever.
+
+```
+Without durability:
+  Application: COMMIT → database returns "OK"
+  Data is in memory buffer → CRASH
+  System restarts → data is gone
+  Application thinks it succeeded — user thinks order was placed
+  Database has no record of it
+```
+
+### How it works
+
+Durability is implemented using the **Write-Ahead Log (WAL)**:
+
+```
+Write path with WAL:
+  1. Transaction writes changes to WAL (sequential disk write — fast)
+  2. Database returns COMMIT confirmation to application
+  3. Data pages are written to actual table files (asynchronously — slower)
+
+Recovery path after crash:
+  1. Database starts up, reads WAL from last checkpoint
+  2. Re-applies all committed transactions from the log (redo)
+  3. Rolls back any uncommitted transactions found in the log (undo)
+  4. Database is restored to exact state at time of crash
+```
+
+**Why WAL is fast:** Sequential writes to a log file are much faster than random writes to data pages. The database acknowledges the commit as soon as the WAL is flushed to disk, before the actual data pages are updated.
+
+### fsync — the critical guarantee
+
+```
+PostgreSQL fsync behavior:
+  fsync = on  (default)
+    → WAL is flushed to physical disk before COMMIT returns
+    → Durability guaranteed even if OS crashes
+    → Slower — disk I/O on every commit
+
+  fsync = off
+    → WAL stays in OS page cache (may not reach disk before crash)
+    → Faster — but COMMIT success is no longer a durability guarantee
+    → NEVER use in production for data you care about
+```
+
+### Durability in replicated systems
+
+In distributed databases, durability extends to replication — a commit may only be acknowledged after being written to a quorum of nodes:
+
+```
+Synchronous replication (strong durability):
+  Primary commits → waits for at least one replica to confirm write
+  → Primary COMMIT returns only after replica confirms
+  → Data survives even if primary crashes immediately after COMMIT
+  → Higher latency
+
+Asynchronous replication (weaker durability):
+  Primary commits → sends to replica in background
+  → Primary COMMIT returns immediately
+  → If primary crashes before replica gets the write → data loss
+  → Lower latency
+```
+
+```javascript
+// Application-side durability considerations
+// Acknowledge the user only after durable commit is confirmed
+
+async function placeOrder(orderData) {
+  try {
+    const order = await db.transaction(async (trx) => {
+      const [newOrder] = await trx('orders').insert(orderData).returning('*');
+      await trx('inventory').decrement('stock', orderData.quantity)
+        .where({ product_id: orderData.productId });
+      return newOrder;
+    });
+
+    // Only send confirmation email AFTER transaction committed
+    // The order is now durable — will survive any crash
+    await emailService.sendOrderConfirmation(order);
+
+    return { success: true, orderId: order.id };
+
+  } catch (err) {
+    // Transaction rolled back — order was not placed
+    // Do NOT send confirmation email
+    throw new Error('Order failed — please try again');
+  }
+}
+```
+
+### Durability trade-offs
+
+Some systems intentionally relax durability for performance:
+
+```sql
+-- PostgreSQL: unlogged tables — faster writes, no durability
+-- Useful for temporary/staging data, not production records
+CREATE UNLOGGED TABLE session_cache (
+  session_id TEXT PRIMARY KEY,
+  data       JSONB,
+  expires_at TIMESTAMPTZ
+);
+-- Data lost on crash — acceptable for cache, not for orders
+```
+
+### Use cases
+
+- Payment confirmation — a committed charge must never be lost
+- Order records — customers expect orders to exist after confirmation
+- Audit logs — compliance records must be immutable and permanent
+- Medical records — patient data loss is legally and ethically unacceptable
+
+### Pros
+
+- Applications can trust that COMMIT means the data is safe
+- System restarts and crashes are transparent to users
+- WAL enables point-in-time recovery (restore the database to any moment in time)
+
+### Cons
+
+- fsync adds latency on every commit — the price of durability
+- WAL storage adds disk space requirements
+- Synchronous replication adds network round-trip latency to every commit
+- Extremely high write throughput may require batching commits (group commit)
+
+---
+
+## ACID Properties Working Together
+
+The four properties are deeply interdependent — they work as a system, not in isolation:
+
+```
+ATOMICITY ensures → no partial states exist
+  └─ which means CONSISTENCY can be maintained
+       └─ because incomplete operations never reach committed state
+
+ISOLATION ensures → no interference between concurrent transactions
+  └─ which means CONSISTENCY is maintained even with many concurrent users
+       └─ because each transaction sees a valid state
+
+DURABILITY ensures → committed changes survive failures
+  └─ which means ATOMICITY is preserved across crashes
+       └─ because the WAL knows which transactions committed
+```
+
+### A full example — all four properties in action
+
+```sql
+-- E-commerce order placement
+BEGIN TRANSACTION;                           -- ATOMICITY: all or nothing
+
+  -- CONSISTENCY check: user exists (foreign key)
+  -- CONSISTENCY check: product exists (foreign key)
+  -- ISOLATION: FOR UPDATE locks rows so concurrent orders don't oversell
+
+  SELECT stock FROM products
+    WHERE id = 42 FOR UPDATE;               -- acquires row lock (ISOLATION)
+
+  -- CONSISTENCY: check business rule
+  -- (application code checks stock >= quantity)
+
+  UPDATE products
+    SET stock = stock - 2
+    WHERE id = 42;
+
+  INSERT INTO orders (user_id, product_id, quantity, total)
+    VALUES (7, 42, 2, 199.98);
+
+  INSERT INTO payments (order_id, amount, status)
+    VALUES (LASTVAL(), 199.98, 'pending');
+
+COMMIT;
+-- DURABILITY: WAL flushed to disk — changes survive any subsequent crash
+-- ATOMICITY:  all three statements committed or none
+-- CONSISTENCY: stock decremented, order and payment records created together
+-- ISOLATION:  no other transaction saw intermediate state
+```
+
+---
+
+## When ACID is Challenging — Distributed Transactions
+
+ACID is straightforward in a single-node database. Distributed systems — microservices, sharded databases, multi-region deployments — make ACID significantly harder.
+
+### The distributed transaction problem
+
+```
+Single database — easy:
+  BEGIN;
+    UPDATE orders...
+    UPDATE inventory...
+    UPDATE billing...
+  COMMIT;
+  → One engine manages all four ACID properties
+
+Microservices — hard:
+  Order Service (PostgreSQL) ──────────────────┐
+  Inventory Service (MySQL)  ──── how do you   ├─ ACID across three
+  Billing Service (MongoDB)  ──── coordinate?  ┘   separate databases?
+```
+
+### Solutions for distributed ACID
+
+**Two-Phase Commit (2PC):**
+
+```
+Phase 1 — Prepare:
+  Coordinator → "Can you commit?" → Order DB, Inventory DB, Billing DB
+  Each DB:
+    - Executes the operations
+    - Writes to its own WAL
+    - Replies "ready" or "abort"
+
+Phase 2 — Commit or Abort:
+  If all say "ready" → Coordinator sends COMMIT to all
+  If any says "abort" → Coordinator sends ROLLBACK to all
+
+Problem: if coordinator crashes between phases → nodes are blocked
+```
+
+**Saga Pattern (eventual consistency alternative):**
+
+```javascript
+// Saga: sequence of local transactions with compensating actions on failure
+
+async function orderSaga(orderData) {
+  const steps = [
+    {
+      execute:    () => orderService.createOrder(orderData),
+      compensate: (result) => orderService.cancelOrder(result.orderId),
+    },
+    {
+      execute:    (ctx) => inventoryService.reserveStock(ctx.orderId, orderData.productId),
+      compensate: (ctx) => inventoryService.releaseStock(ctx.orderId),
+    },
+    {
+      execute:    (ctx) => billingService.chargeCustomer(ctx.orderId, orderData.total),
+      compensate: (ctx) => billingService.refundCustomer(ctx.orderId),
+    },
+  ];
+
+  const results = [];
+  for (const [index, step] of steps.entries()) {
+    try {
+      const result = await step.execute(results[index - 1]);
+      results.push(result);
+    } catch (err) {
+      // Compensate all completed steps in reverse order
+      for (let i = index - 1; i >= 0; i--) {
+        await steps[i].compensate(results[i]);
+      }
+      throw new Error('Order saga failed and rolled back');
+    }
+  }
+}
+```
+
+---
+
+## ACID vs. BASE
+
+ACID is often contrasted with BASE — the consistency model used by many distributed NoSQL databases:
+
+| Property | ACID | BASE |
+|---|---|---|
+| **Full name** | Atomicity, Consistency, Isolation, Durability | Basically Available, Soft state, Eventually consistent |
+| **Consistency** | Strong — valid state guaranteed after every transaction | Eventual — converges to consistency over time |
+| **Availability** | May sacrifice availability for consistency | Always available, even if data is stale |
+| **Concurrency** | Serialized or carefully isolated | Optimistic, conflict resolution after the fact |
+| **Suitable for** | Financial systems, inventory, healthcare | Social feeds, caches, user activity, IoT |
+| **Examples** | PostgreSQL, MySQL, Oracle, SQL Server | Cassandra, DynamoDB, CouchDB, MongoDB (default) |
+
+```javascript
+// ACID — bank transfer must be atomic and consistent
+await db.transaction(async (trx) => {
+  await trx('accounts').where({ id: fromId }).decrement('balance', amount);
+  await trx('accounts').where({ id: toId }).increment('balance', amount);
+});
+// Either both happen or neither — no middle ground
+
+// BASE — social media like count
+await cassandra.execute(
+  'UPDATE posts SET like_count = like_count + 1 WHERE id = ?', [postId]
+);
+// May be slightly inaccurate across replicas for a moment
+// Eventually all nodes will agree — acceptable for a like count
+```
+
+---
+
+## ACID in Popular Databases
+
+| Database | ACID Support | Notes |
+|---|---|---|
+| **PostgreSQL** | Full ACID | Industry gold standard for ACID compliance |
+| **MySQL (InnoDB)** | Full ACID | InnoDB engine required — MyISAM is not ACID |
+| **Oracle** | Full ACID | Enterprise-grade ACID with advanced isolation |
+| **SQL Server** | Full ACID | Full compliance with snapshot isolation option |
+| **SQLite** | Full ACID | Serialized writes — ACID on single file |
+| **MongoDB** | Multi-document ACID (v4.0+) | Single-document atomic by default; multi-doc needs explicit transaction |
+| **Cassandra** | Lightweight transactions (LWT) only | Mostly BASE; LWT for conditional writes only |
+| **DynamoDB** | Transactions (v2018+) | Supports ACID transactions across items/tables |
+| **Redis** | Partial (MULTI/EXEC) | Atomic command batches; no rollback on error |
+| **CockroachDB** | Full ACID (distributed) | ACID across distributed nodes using consensus |
+| **Google Spanner** | Full ACID (global) | Globally distributed ACID using TrueTime |
+
+---
+
+## Common Misconceptions
+
+**"Consistency in ACID is the same as in CAP."**
+They are completely different concepts. ACID consistency means the database respects its own invariants and constraints. CAP consistency means every node in a distributed system returns the same data (linearizability).
+
+**"ACID means the database is slow."**
+Modern databases implement ACID efficiently using MVCC, group commit, and WAL optimizations. Many high-throughput systems run on fully ACID databases.
+
+**"NoSQL databases can't do ACID."**
+Many NoSQL databases now support ACID transactions — MongoDB (v4.0+), DynamoDB, CockroachDB. The label "NoSQL" no longer implies BASE-only.
+
+**"Isolation means transactions are completely invisible to each other."**
+Only at the SERIALIZABLE level. Lower isolation levels allow controlled visibility of other transactions' data to improve performance.
+
+**"Durability means the data is backed up."**
+Durability guarantees committed data survives a crash — not that it's backed up or replicated. A single-node database with durability can still lose data if the disk dies. Backups and replication are separate concerns.
+
+---
+
+## Quick Reference Card
+
+```
+ACID Properties
+  ├─ A  Atomicity
+  │     All operations succeed or all are rolled back
+  │     Implemented via: Write-Ahead Log (WAL), ROLLBACK
+  │     Prevents: Partial updates, orphaned data
+  │
+  ├─ C  Consistency
+  │     Transaction moves DB from one valid state to another
+  │     Implemented via: Constraints, triggers, application rules
+  │     Prevents: Constraint violations, invalid data states
+  │
+  ├─ I  Isolation
+  │     Concurrent transactions don't interfere
+  │     Implemented via: MVCC, locking, isolation levels
+  │     Prevents: Dirty reads, non-repeatable reads, phantom reads, lost updates
+  │     Levels: READ UNCOMMITTED → READ COMMITTED → REPEATABLE READ → SERIALIZABLE
+  │
+  └─ D  Durability
+        Committed data survives crashes
+        Implemented via: WAL + fsync, synchronous replication
+        Prevents: Data loss after confirmed commit
+
+Isolation anomalies prevented per level:
+  READ UNCOMMITTED  → none
+  READ COMMITTED    → dirty reads
+  REPEATABLE READ   → dirty reads + non-repeatable reads
+  SERIALIZABLE      → all anomalies
+
+ACID vs BASE:
+  ACID = correctness first (finance, inventory, healthcare)
+  BASE = availability first (social feeds, caches, analytics)
+
+Distributed ACID solutions:
+  2PC   → strong consistency, coordinator is single point of failure
+  Saga  → eventual consistency, compensating transactions on failure
+```
+
+---
+
+> ACID is not just a database feature — it is a contract between the database and the application. When you call COMMIT, you are trusting that the database honors all four properties. Understanding what each property guarantees — and what it costs — lets you make intentional decisions about where to use strict ACID compliance, where to relax it for performance, and how to architect systems that stay correct even when things go wrong.
+12:["$","main",null,{"className":"post-layout","children":[["$","$L1a",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L1b",null,{"title":"DumbPhobia#011 ACID Principles in DBMS","date":"$D2026-04-09T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$1c"}],"$L1d","$L1e"]}],"$L1f"]}]
+20:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+ae:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+af:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1d:["$","div",null,{"className":"blog-content","children":[["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"ACID is the set of properties that guarantee database transactions are processed reliably — even in the face of errors, power failures, and concurrent access. Every time you transfer money, place an order, or save a record, ACID is what keeps the data from becoming corrupted or inconsistent."}],"\n"]}],"\n",["$","h2","h2-0",{"id":"what-is-a-transaction","children":"What is a Transaction?"}],"\n",["$","p","p-0",{"children":["Before ACID makes sense, you need to understand what a ",["$","strong","strong-0",{"children":"transaction"}]," is."]}],"\n",["$","p","p-1",{"children":["A transaction is a ",["$","strong","strong-0",{"children":"sequence of one or more database operations treated as a single logical unit of work"}],". The classic example is a bank transfer:"]}],"\n",["$","$L20","pre-0,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"BEGIN TRANSACTION;\r\n  UPDATE accounts SET balance = balance - 500 WHERE id = 'alice';\r\n  UPDATE accounts SET balance = balance + 500 WHERE id = 'bob';\r\nCOMMIT;\n"}],"position":{"start":{"line":10,"column":1,"offset":559},"end":{"line":15,"column":4,"offset":731}}},"children":"BEGIN TRANSACTION;\r\n  UPDATE accounts SET balance = balance - 500 WHERE id = 'alice';\r\n  UPDATE accounts SET balance = balance + 500 WHERE id = 'bob';\r\nCOMMIT;\n"}],"\n",["$","p","p-2",{"children":"Both operations must succeed together or fail together. If the system crashes after debiting Alice but before crediting Bob, the money disappears. A transaction with ACID guarantees prevents exactly this kind of data corruption."}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-1",{"id":"what-is-acid","children":"What is ACID?"}],"\n",["$","p","p-3",{"children":"ACID is an acronym for four properties that every reliable database transaction must satisfy:"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Letter"}],["$","th","th-1",{"children":"Property"}],["$","th","th-2",{"children":"Core guarantee"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"A"}]}],["$","td","td-1",{"children":"Atomicity"}],["$","td","td-2",{"children":"All operations in a transaction succeed, or none of them do"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"C"}]}],["$","td","td-1",{"children":"Consistency"}],["$","td","td-2",{"children":"A transaction brings the database from one valid state to another valid state"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"I"}]}],["$","td","td-1",{"children":"Isolation"}],["$","td","td-2",{"children":"Concurrent transactions behave as if they ran sequentially"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"D"}]}],["$","td","td-1",{"children":"Durability"}],["$","td","td-2",{"children":"Once committed, a transaction's effects survive permanently — even crashes"}]]}]]}]]}],"\n",["$","p","p-4",{"children":["Together, these four properties ensure that transactions are ",["$","strong","strong-0",{"children":"reliable, predictable, and safe"}]," — even when things go wrong."]}],"\n",["$","hr","hr-1",{}],"\n",["$","h2","h2-2",{"id":"a-atomicity","children":"A — Atomicity"}],"\n",["$","h3","h3-0",{"id":"the-property","children":"The property"}],"\n",["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":["A transaction is an ",["$","strong","strong-0",{"children":"all-or-nothing"}]," operation. Either every operation within it succeeds and is committed, or the entire transaction is rolled back as if it never happened."]}],"\n"]}],"\n",["$","p","p-5",{"children":"There is no such thing as a \"half-completed\" transaction in an atomic system."}],"\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89","\n","$L8a","\n","$L8b","\n","$L8c","\n","$L8d","\n","$L8e","\n","$L8f","\n","$L90","\n","$L91","\n","$L92","\n","$L93","\n","$L94","\n","$L95","\n","$L96","\n","$L97","\n","$L98","\n","$L99","\n","$L9a","\n","$L9b","\n","$L9c","\n","$L9d","\n","$L9e","\n","$L9f","\n","$La0","\n","$La1","\n","$La2","\n","$La3","\n","$La4","\n","$La5","\n","$La6","\n","$La7","\n","$La8","\n","$La9","\n","$Laa","\n","$Lab","\n","$Lac","\n","$Lad"]}]
+1e:["$","$Lae",null,{"previousPost":{"title":"DumbPhobia#012 RBAC and ABAC","date":"Apr 10, 2026","category":"journal","categories":[],"tags":["frontend","system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-10-dumbphobia-12-rbac-and-abac","excerpt":"Access control answers one question: can this user do this thing?","image":"/assets/post-covers/dumbphobia-rbac.jpg","imageAlt":"DumbPhobia#012 RBAC and ABAC cover image","primaryTag":"frontend","dateIso":"2026-04-09"},"nextPost":{"title":"DumbPhobia#010 CAP Theorem","date":"Apr 8, 2026","category":"journal","categories":[],"tags":["system-design"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-08-dumbphobia-10-cap-theorem","excerpt":"Formally proposed by Eric Brewer in 2000 and later proved by Gilbert and Lynch in 2002, CAP theorem states:","image":"/assets/post-covers/dumbphobia-cap.jpg","imageAlt":"DumbPhobia#010 CAP Theorem cover image","primaryTag":"system-design","dateIso":"2026-04-07"},"hrefBase":"/blog"}]
+1f:["$","$Laf",null,{"headings":[{"text":"What is a Transaction?","id":"what-is-a-transaction","level":2},{"text":"What is ACID?","id":"what-is-acid","level":2},{"text":"A — Atomicity","id":"a-atomicity","level":2},{"text":"The property","id":"the-property","level":3},{"text":"The problem it solves","id":"the-problem-it-solves","level":3},{"text":"How it works","id":"how-it-works","level":3},{"text":"Rollback","id":"rollback","level":3},{"text":"Application-level example","id":"application-level-example","level":3},{"text":"Use cases","id":"use-cases","level":3},{"text":"Pros","id":"pros","level":3},{"text":"Cons","id":"cons","level":3},{"text":"C — Consistency","id":"c-consistency","level":2},{"text":"The property","id":"the-property-2","level":3},{"text":"The problem it solves","id":"the-problem-it-solves-2","level":3},{"text":"What enforces consistency","id":"what-enforces-consistency","level":3},{"text":"Consistency is partially your responsibility","id":"consistency-is-partially-your-responsibility","level":3},{"text":"Use cases","id":"use-cases-2","level":3},{"text":"Pros","id":"pros-2","level":3},{"text":"Cons","id":"cons-2","level":3},{"text":"I — Isolation","id":"i-isolation","level":2},{"text":"The property","id":"the-property-3","level":3},{"text":"The problem it solves","id":"the-problem-it-solves-3","level":3},{"text":"Isolation anomalies","id":"isolation-anomalies","level":3},{"text":"Isolation levels","id":"isolation-levels","level":3},{"text":"Implementation: Locking vs. MVCC","id":"implementation-locking-vs-mvcc","level":3},{"text":"Setting isolation level in code","id":"setting-isolation-level-in-code","level":3},{"text":"Use cases","id":"use-cases-3","level":3},{"text":"Pros","id":"pros-3","level":3},{"text":"Cons","id":"cons-3","level":3},{"text":"D — Durability","id":"d-durability","level":2},{"text":"The property","id":"the-property-4","level":3},{"text":"The problem it solves","id":"the-problem-it-solves-4","level":3},{"text":"How it works","id":"how-it-works-2","level":3},{"text":"fsync — the critical guarantee","id":"fsync-the-critical-guarantee","level":3},{"text":"Durability in replicated systems","id":"durability-in-replicated-systems","level":3},{"text":"Durability trade-offs","id":"durability-trade-offs","level":3},{"text":"Use cases","id":"use-cases-4","level":3},{"text":"Pros","id":"pros-4","level":3},{"text":"Cons","id":"cons-4","level":3},{"text":"ACID Properties Working Together","id":"acid-properties-working-together","level":2},{"text":"A full example — all four properties in action","id":"a-full-example-all-four-properties-in-action","level":3},{"text":"When ACID is Challenging — Distributed Transactions","id":"when-acid-is-challenging-distributed-transactions","level":2},{"text":"The distributed transaction problem","id":"the-distributed-transaction-problem","level":3},{"text":"Solutions for distributed ACID","id":"solutions-for-distributed-acid","level":3},{"text":"ACID vs. BASE","id":"acid-vs-base","level":2},{"text":"ACID in Popular Databases","id":"acid-in-popular-databases","level":2},{"text":"Common Misconceptions","id":"common-misconceptions","level":2},{"text":"Quick Reference Card","id":"quick-reference-card","level":2}]}]
+21:["$","h3","h3-1",{"id":"the-problem-it-solves","children":"The problem it solves"}]
+22:["$","p","p-6",{"children":["Without atomicity, a crash between two related operations leaves the database in a ",["$","strong","strong-0",{"children":"partial state"}]," — some changes applied, others not."]}]
+23:["$","$L20","pre-1,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"-- Without atomicity: system crashes here ↓\r\nUPDATE accounts SET balance = balance - 500 WHERE id = 'alice';\r\n-- ← CRASH — power failure, server restart, network error\r\nUPDATE accounts SET balance = balance + 500 WHERE id = 'bob';\r\n-- Bob never gets credited. $500 disappears.\n"}],"position":{"start":{"line":48,"column":1,"offset":2130},"end":{"line":54,"column":4,"offset":2419}}},"children":"-- Without atomicity: system crashes here ↓\r\nUPDATE accounts SET balance = balance - 500 WHERE id = 'alice';\r\n-- ← CRASH — power failure, server restart, network error\r\nUPDATE accounts SET balance = balance + 500 WHERE id = 'bob';\r\n-- Bob never gets credited. $500 disappears.\n"}]
+24:["$","h3","h3-2",{"id":"how-it-works","children":"How it works"}]
+25:["$","p","p-7",{"children":["Databases implement atomicity using a ",["$","strong","strong-0",{"children":"Write-Ahead Log (WAL)"}]," — also called a transaction log or redo log. Every change is first written to the log before being applied to the actual data. On recovery after a crash, the database inspects the log:"]}]
+26:["$","$L20","pre-2,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Transaction log on disk:\r\n  [BEGIN   txn-1]\r\n  [UPDATE  txn-1  accounts alice balance=1500→1000]\r\n  [UPDATE  txn-1  accounts bob   balance=500→1000]\r\n  [COMMIT  txn-1]  ← if this line exists, apply all changes\r\n                   ← if missing, roll back all changes\n"}],"position":{"start":{"line":60,"column":1,"offset":2695},"end":{"line":67,"column":4,"offset":2970}}},"children":"Transaction log on disk:\r\n  [BEGIN   txn-1]\r\n  [UPDATE  txn-1  accounts alice balance=1500→1000]\r\n  [UPDATE  txn-1  accounts bob   balance=500→1000]\r\n  [COMMIT  txn-1]  ← if this line exists, apply all changes\r\n                   ← if missing, roll back all changes\n"}]
+27:["$","p","p-8",{"children":"If the COMMIT record is missing, the database rolls back all changes from that transaction on startup."}]
+28:["$","h3","h3-3",{"id":"rollback","children":"Rollback"}]
+29:["$","$L20","pre-3,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"BEGIN TRANSACTION;\r\n\r\nUPDATE accounts SET balance = balance - 500 WHERE id = 'alice';\r\n\r\n-- Something goes wrong in application logic\r\nIF balance_after < 0 THEN\r\n  ROLLBACK; -- undo the debit — alice's balance is restored\r\n  RETURN 'Insufficient funds';\r\nEND IF;\r\n\r\nUPDATE accounts SET balance = balance + 500 WHERE id = 'bob';\r\n\r\nCOMMIT;\n"}],"position":{"start":{"line":73,"column":1,"offset":3096},"end":{"line":87,"column":4,"offset":3447}}},"children":"BEGIN TRANSACTION;\r\n\r\nUPDATE accounts SET balance = balance - 500 WHERE id = 'alice';\r\n\r\n-- Something goes wrong in application logic\r\nIF balance_after < 0 THEN\r\n  ROLLBACK; -- undo the debit — alice's balance is restored\r\n  RETURN 'Insufficient funds';\r\nEND IF;\r\n\r\nUPDATE accounts SET balance = balance + 500 WHERE id = 'bob';\r\n\r\nCOMMIT;\n"}]
+2a:["$","h3","h3-4",{"id":"application-level-example","children":"Application-level example"}]
+2b:["$","$L20","pre-4,code-0",{"className":"language-javascript","node":{"type":"element","tagName":"code","properties":{"className":["language-javascript"]},"children":[{"type":"text","value":"// Node.js with PostgreSQL — atomic transaction\r\nasync function transferFunds(fromId, toId, amount) {\r\n  const client = await pool.connect();\r\n\r\n  try {\r\n    await client.query('BEGIN');\r\n\r\n    const { rows: [from] } = await client.query(\r\n      'SELECT balance FROM accounts WHERE id = $1 FOR UPDATE',\r\n      [fromId]\r\n    );\r\n\r\n    if (from.balance < amount) {\r\n      throw new Error('Insufficient funds');\r\n    }\r\n\r\n    await client.query(\r\n      'UPDATE accounts SET balance = balance - $1 WHERE id = $2',\r\n      [amount, fromId]\r\n    );\r\n\r\n    await client.query(\r\n      'UPDATE accounts SET balance = balance + $1 WHERE id = $2',\r\n      [amount, toId]\r\n    );\r\n\r\n    await client.query('COMMIT');\r\n    return { success: true };\r\n\r\n  } catch (err) {\r\n    await client.query('ROLLBACK'); // undo all changes if anything fails\r\n    throw err;\r\n  } finally {\r\n    client.release();\r\n  }\r\n}\n"}],"position":{"start":{"line":91,"column":1,"offset":3484},"end":{"line":128,"column":4,"offset":4395}}},"children":"// Node.js with PostgreSQL — atomic transaction\r\nasync function transferFunds(fromId, toId, amount) {\r\n  const client = await pool.connect();\r\n\r\n  try {\r\n    await client.query('BEGIN');\r\n\r\n    const { rows: [from] } = await client.query(\r\n      'SELECT balance FROM accounts WHERE id = $1 FOR UPDATE',\r\n      [fromId]\r\n    );\r\n\r\n    if (from.balance < amount) {\r\n      throw new Error('Insufficient funds');\r\n    }\r\n\r\n    await client.query(\r\n      'UPDATE accounts SET balance = balance - $1 WHERE id = $2',\r\n      [amount, fromId]\r\n    );\r\n\r\n    await client.query(\r\n      'UPDATE accounts SET balance = balance + $1 WHERE id = $2',\r\n      [amount, toId]\r\n    );\r\n\r\n    await client.query('COMMIT');\r\n    return { success: true };\r\n\r\n  } catch (err) {\r\n    await client.query('ROLLBACK'); // undo all changes if anything fails\r\n    throw err;\r\n  } finally {\r\n    client.release();\r\n  }\r\n}\n"}]
+2c:["$","h3","h3-5",{"id":"use-cases","children":"Use cases"}]
+2d:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Bank transfers and payment processing"}],"\n",["$","li","li-1",{"children":"Order placement (deduct inventory AND create order record together)"}],"\n",["$","li","li-2",{"children":"Multi-table updates that must stay in sync"}],"\n",["$","li","li-3",{"children":"Any operation that spans multiple related rows or tables"}],"\n"]}]
+2e:["$","h3","h3-6",{"id":"pros","children":"Pros"}]
+2f:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Prevents partial updates from corrupting data"}],"\n",["$","li","li-1",{"children":"Application code can throw exceptions without worrying about cleanup — rollback handles it"}],"\n",["$","li","li-2",{"children":"System crashes leave the database in a clean state"}],"\n"]}]
+30:["$","h3","h3-7",{"id":"cons","children":"Cons"}]
+31:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Long-running transactions hold locks and reduce concurrency"}],"\n",["$","li","li-1",{"children":"Rollback has a cost — especially for large transactions with many changes"}],"\n",["$","li","li-2",{"children":"Savepoints add complexity for partial rollback scenarios"}],"\n"]}]
+32:["$","hr","hr-2",{}]
+33:["$","h2","h2-3",{"id":"c-consistency","children":"C — Consistency"}]
+34:["$","h3","h3-8",{"id":"the-property-2","children":"The property"}]
+35:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["A transaction brings the database from ",["$","strong","strong-0",{"children":"one valid state to another valid state"}],". All data integrity rules, constraints, and invariants must be satisfied before and after every transaction."]}],"\n"]}]
+36:["$","p","p-9",{"children":["Consistency in ACID is different from consistency in CAP theorem. Here it means ",["$","strong","strong-0",{"children":"correctness"}]," — the database never violates its own rules."]}]
+37:["$","h3","h3-9",{"id":"the-problem-it-solves-2","children":"The problem it solves"}]
+38:["$","p","p-10",{"children":"Without consistency guarantees, a transaction could leave the database in an impossible state — violating foreign keys, breaking unique constraints, or leaving computed totals that don't add up."}]
+39:["$","$L20","pre-5,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"-- Without consistency: this could succeed and leave invalid data\r\nINSERT INTO order_items (order_id, product_id, quantity)\r\nVALUES (9999, 1, 5);\r\n-- order_id 9999 doesn't exist — foreign key violation\r\n-- Should fail but without enforcement, orphan data appears\n"}],"position":{"start":{"line":163,"column":1,"offset":5677},"end":{"line":169,"column":4,"offset":5952}}},"children":"-- Without consistency: this could succeed and leave invalid data\r\nINSERT INTO order_items (order_id, product_id, quantity)\r\nVALUES (9999, 1, 5);\r\n-- order_id 9999 doesn't exist — foreign key violation\r\n-- Should fail but without enforcement, orphan data appears\n"}]
+3a:["$","h3","h3-10",{"id":"what-enforces-consistency","children":"What enforces consistency"}]
+3b:["$","p","p-11",{"children":"Consistency is enforced by a combination of database-level constraints and application-level rules:"}]
+3c:["$","p","p-12",{"children":["$","strong","strong-0",{"children":"Database-level constraints:"}]}]
+3d:["$","$L20","pre-6,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"-- Primary key — every row is unique and identifiable\r\nALTER TABLE users ADD CONSTRAINT pk_users PRIMARY KEY (id);\r\n\r\n-- Foreign key — referential integrity enforced\r\nALTER TABLE orders ADD CONSTRAINT fk_user\r\n  FOREIGN KEY (user_id) REFERENCES users(id)\r\n  ON DELETE CASCADE;\r\n\r\n-- Unique constraint — no duplicate values\r\nALTER TABLE users ADD CONSTRAINT uq_email UNIQUE (email);\r\n\r\n-- Check constraint — value must satisfy a condition\r\nALTER TABLE accounts ADD CONSTRAINT chk_balance\r\n  CHECK (balance >= 0);\r\n\r\n-- Not null — required fields cannot be omitted\r\nALTER TABLE products ALTER COLUMN name SET NOT NULL;\n"}],"position":{"start":{"line":177,"column":1,"offset":6127},"end":{"line":195,"column":4,"offset":6756}}},"children":"-- Primary key — every row is unique and identifiable\r\nALTER TABLE users ADD CONSTRAINT pk_users PRIMARY KEY (id);\r\n\r\n-- Foreign key — referential integrity enforced\r\nALTER TABLE orders ADD CONSTRAINT fk_user\r\n  FOREIGN KEY (user_id) REFERENCES users(id)\r\n  ON DELETE CASCADE;\r\n\r\n-- Unique constraint — no duplicate values\r\nALTER TABLE users ADD CONSTRAINT uq_email UNIQUE (email);\r\n\r\n-- Check constraint — value must satisfy a condition\r\nALTER TABLE accounts ADD CONSTRAINT chk_balance\r\n  CHECK (balance >= 0);\r\n\r\n-- Not null — required fields cannot be omitted\r\nALTER TABLE products ALTER COLUMN name SET NOT NULL;\n"}]
+3e:["$","p","p-13",{"children":["$","strong","strong-0",{"children":"Application-level invariants:"}]}]
+b0:T572,// Business rules that the database layer enforces through transactions
+async function placeOrder(userId, cartItems) {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+
+    // Invariant: total must equal sum of line items
+    const total = cartItems.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+    const { rows: [order] } = await client.query(
+      'INSERT INTO orders (user_id, total) VALUES ($1, $2) RETURNING id',
+      [userId, total]
+    );
+
+    for (const item of cartItems) {
+      // Invariant: cannot order more than available stock
+      const { rows: [product] } = await client.query(
+        'SELECT stock FROM products WHERE id = $1 FOR UPDATE',
+        [item.productId]
+      );
+
+      if (product.stock < item.qty) {
+        throw new Error(`Insufficient stock for product ${item.productId}`);
+      }
+
+      await client.query(
+        'UPDATE products SET stock = stock - $1 WHERE id = $2',
+        [item.qty, item.productId]
+      );
+
+      await client.query(
+        'INSERT INTO order_items (order_id, product_id, qty, price) VALUES ($1,$2,$3,$4)',
+        [order.id, item.productId, item.qty, item.price]
+      );
+    }
+
+    await client.query('COMMIT');
+    return order;
+  } catch (err) {
+    await client.query('ROLLBACK');
+    throw err;
+  } finally {
+    client.release();
+  }
+}
+b1:T572,// Business rules that the database layer enforces through transactions
+async function placeOrder(userId, cartItems) {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+
+    // Invariant: total must equal sum of line items
+    const total = cartItems.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+    const { rows: [order] } = await client.query(
+      'INSERT INTO orders (user_id, total) VALUES ($1, $2) RETURNING id',
+      [userId, total]
+    );
+
+    for (const item of cartItems) {
+      // Invariant: cannot order more than available stock
+      const { rows: [product] } = await client.query(
+        'SELECT stock FROM products WHERE id = $1 FOR UPDATE',
+        [item.productId]
+      );
+
+      if (product.stock < item.qty) {
+        throw new Error(`Insufficient stock for product ${item.productId}`);
+      }
+
+      await client.query(
+        'UPDATE products SET stock = stock - $1 WHERE id = $2',
+        [item.qty, item.productId]
+      );
+
+      await client.query(
+        'INSERT INTO order_items (order_id, product_id, qty, price) VALUES ($1,$2,$3,$4)',
+        [order.id, item.productId, item.qty, item.price]
+      );
+    }
+
+    await client.query('COMMIT');
+    return order;
+  } catch (err) {
+    await client.query('ROLLBACK');
+    throw err;
+  } finally {
+    client.release();
+  }
+}
+3f:["$","$L20","pre-7,code-0",{"className":"language-javascript","node":{"type":"element","tagName":"code","properties":{"className":["language-javascript"]},"children":[{"type":"text","value":"$b0"}],"position":{"start":{"line":199,"column":1,"offset":6797},"end":{"line":245,"column":4,"offset":8210}}},"children":"$b1"}]
+40:["$","h3","h3-11",{"id":"consistency-is-partially-your-responsibility","children":"Consistency is partially your responsibility"}]
+41:["$","p","p-14",{"children":["Unlike atomicity, isolation, and durability — which the database engine handles — consistency is a ",["$","strong","strong-0",{"children":"shared responsibility"}],":"]}]
+42:["$","$L20","pre-8,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Database enforces:\r\n  ✓ Primary keys\r\n  ✓ Foreign keys\r\n  ✓ Unique constraints\r\n  ✓ Check constraints\r\n  ✓ Not null constraints\r\n\r\nApplication must enforce:\r\n  ✓ Business rules (a user can't order more than their credit limit)\r\n  ✓ Cross-table invariants not expressible as simple constraints\r\n  ✓ Computed totals matching their components\r\n  ✓ Workflow state transitions (order can only go from PENDING to PAID, not DELIVERED)\n"}],"position":{"start":{"line":251,"column":1,"offset":8395},"end":{"line":264,"column":4,"offset":8832}}},"children":"Database enforces:\r\n  ✓ Primary keys\r\n  ✓ Foreign keys\r\n  ✓ Unique constraints\r\n  ✓ Check constraints\r\n  ✓ Not null constraints\r\n\r\nApplication must enforce:\r\n  ✓ Business rules (a user can't order more than their credit limit)\r\n  ✓ Cross-table invariants not expressible as simple constraints\r\n  ✓ Computed totals matching their components\r\n  ✓ Workflow state transitions (order can only go from PENDING to PAID, not DELIVERED)\n"}]
+43:["$","h3","h3-12",{"id":"use-cases-2","children":"Use cases"}]
+44:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"E-commerce — orders must reference valid users and products"}],"\n",["$","li","li-1",{"children":"Accounting — debits must equal credits across the ledger"}],"\n",["$","li","li-2",{"children":"Inventory — stock levels cannot go negative"}],"\n",["$","li","li-3",{"children":"User management — emails must be unique, roles must be valid"}],"\n"]}]
+45:["$","h3","h3-13",{"id":"pros-2","children":"Pros"}]
+46:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Impossible states are prevented at the database level, not just the application level"}],"\n",["$","li","li-1",{"children":"Data integrity is maintained even if the application has bugs"}],"\n",["$","li","li-2",{"children":"Constraints serve as machine-readable documentation of business rules"}],"\n"]}]
+47:["$","h3","h3-14",{"id":"cons-2","children":"Cons"}]
+48:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":"Over-constraining can make schema changes painful"}],"\n",["$","li","li-1",{"children":"Some consistency rules are too complex for database constraints and must live in application code"}],"\n",["$","li","li-2",{"children":"Cross-database consistency (in microservices) is not guaranteed — requires patterns like Saga or 2PC"}],"\n"]}]
+49:["$","hr","hr-3",{}]
+4a:["$","h2","h2-4",{"id":"i-isolation","children":"I — Isolation"}]
+4b:["$","h3","h3-15",{"id":"the-property-3","children":"The property"}]
+4c:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["Concurrent transactions execute ",["$","strong","strong-0",{"children":"as if they ran sequentially"}],", one after the other. Intermediate states of a transaction are invisible to other transactions."]}],"\n"]}]
+4d:["$","p","p-15",{"children":"Isolation is the most complex of the four ACID properties because it directly impacts performance — the stricter the isolation, the more transactions must wait for each other."}]
+4e:["$","h3","h3-16",{"id":"the-problem-it-solves-3","children":"The problem it solves"}]
+4f:["$","p","p-16",{"children":"Without isolation, concurrent transactions interfere with each other, causing several categories of anomalies:"}]
+50:["$","h3","h3-17",{"id":"isolation-anomalies","children":"Isolation anomalies"}]
+51:["$","p","p-17",{"children":[["$","strong","strong-0",{"children":"Dirty Read"}]," — reading uncommitted data from another transaction:"]}]
+52:["$","$L20","pre-9,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Transaction 1                    Transaction 2\r\n─────────────────────────────    ─────────────────────────\r\nBEGIN                            BEGIN\r\nUPDATE balance = 1000            \r\n                                 READ balance → sees 1000  ← DIRTY READ\r\nROLLBACK                         (T1 rolled back, 1000 never existed)\r\n                                 (T2 made decisions based on phantom data)\n"}],"position":{"start":{"line":303,"column":1,"offset":10234},"end":{"line":311,"column":4,"offset":10645}}},"children":"Transaction 1                    Transaction 2\r\n─────────────────────────────    ─────────────────────────\r\nBEGIN                            BEGIN\r\nUPDATE balance = 1000            \r\n                                 READ balance → sees 1000  ← DIRTY READ\r\nROLLBACK                         (T1 rolled back, 1000 never existed)\r\n                                 (T2 made decisions based on phantom data)\n"}]
+53:["$","p","p-18",{"children":[["$","strong","strong-0",{"children":"Non-Repeatable Read"}]," — reading the same row twice and getting different values:"]}]
+54:["$","$L20","pre-10,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Transaction 1                    Transaction 2\r\n─────────────────────────────    ─────────────────────────\r\nBEGIN                            BEGIN\r\nREAD price → 100                 \r\n                                 UPDATE price = 200\r\n                                 COMMIT\r\nREAD price → 200                 ← NON-REPEATABLE READ\r\n(same query, different result within same transaction)\n"}],"position":{"start":{"line":315,"column":1,"offset":10735},"end":{"line":324,"column":4,"offset":11132}}},"children":"Transaction 1                    Transaction 2\r\n─────────────────────────────    ─────────────────────────\r\nBEGIN                            BEGIN\r\nREAD price → 100                 \r\n                                 UPDATE price = 200\r\n                                 COMMIT\r\nREAD price → 200                 ← NON-REPEATABLE READ\r\n(same query, different result within same transaction)\n"}]
+55:["$","p","p-19",{"children":[["$","strong","strong-0",{"children":"Phantom Read"}]," — a query returns different rows when run twice:"]}]
+56:["$","$L20","pre-11,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Transaction 1                    Transaction 2\r\n─────────────────────────────    ─────────────────────────\r\nBEGIN                            BEGIN\r\nSELECT * WHERE age > 18          \r\n→ returns 5 rows                 INSERT new user age=25\r\n                                 COMMIT\r\nSELECT * WHERE age > 18          \r\n→ returns 6 rows ← PHANTOM READ\r\n(new row appeared mid-transaction)\n"}],"position":{"start":{"line":328,"column":1,"offset":11205},"end":{"line":338,"column":4,"offset":11598}}},"children":"Transaction 1                    Transaction 2\r\n─────────────────────────────    ─────────────────────────\r\nBEGIN                            BEGIN\r\nSELECT * WHERE age > 18          \r\n→ returns 5 rows                 INSERT new user age=25\r\n                                 COMMIT\r\nSELECT * WHERE age > 18          \r\n→ returns 6 rows ← PHANTOM READ\r\n(new row appeared mid-transaction)\n"}]
+57:["$","p","p-20",{"children":[["$","strong","strong-0",{"children":"Lost Update"}]," — two transactions overwrite each other's changes:"]}]
+58:["$","$L20","pre-12,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Transaction 1                    Transaction 2\r\n─────────────────────────────    ─────────────────────────\r\nBEGIN                            BEGIN\r\nREAD stock = 10                  READ stock = 10\r\n                                 UPDATE stock = 10 - 3 = 7\r\n                                 COMMIT\r\nUPDATE stock = 10 - 2 = 8       \r\nCOMMIT\r\nFINAL stock = 8  ← T2's update is lost (should be 5)\n"}],"position":{"start":{"line":342,"column":1,"offset":11672},"end":{"line":352,"column":4,"offset":12075}}},"children":"Transaction 1                    Transaction 2\r\n─────────────────────────────    ─────────────────────────\r\nBEGIN                            BEGIN\r\nREAD stock = 10                  READ stock = 10\r\n                                 UPDATE stock = 10 - 3 = 7\r\n                                 COMMIT\r\nUPDATE stock = 10 - 2 = 8       \r\nCOMMIT\r\nFINAL stock = 8  ← T2's update is lost (should be 5)\n"}]
+59:["$","h3","h3-18",{"id":"isolation-levels","children":"Isolation levels"}]
+5a:["$","p","p-21",{"children":"SQL standard defines four isolation levels, each preventing a different set of anomalies:"}]
+5b:["$","$L20","pre-13,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"ISOLATION LEVEL        │ Dirty Read │ Non-Repeatable │ Phantom Read\r\n───────────────────────┼────────────┼────────────────┼─────────────\r\nREAD UNCOMMITTED       │ Possible   │ Possible       │ Possible\r\nREAD COMMITTED         │ Prevented  │ Possible       │ Possible\r\nREPEATABLE READ        │ Prevented  │ Prevented      │ Possible\r\nSERIALIZABLE           │ Prevented  │ Prevented      │ Prevented\n"}],"position":{"start":{"line":358,"column":1,"offset":12196},"end":{"line":365,"column":4,"offset":12603}}},"children":"ISOLATION LEVEL        │ Dirty Read │ Non-Repeatable │ Phantom Read\r\n───────────────────────┼────────────┼────────────────┼─────────────\r\nREAD UNCOMMITTED       │ Possible   │ Possible       │ Possible\r\nREAD COMMITTED         │ Prevented  │ Possible       │ Possible\r\nREPEATABLE READ        │ Prevented  │ Prevented      │ Possible\r\nSERIALIZABLE           │ Prevented  │ Prevented      │ Prevented\n"}]
+5c:["$","p","p-22",{"children":[["$","strong","strong-0",{"children":"READ UNCOMMITTED"}]," — sees uncommitted changes from other transactions. Almost never used."]}]
+5d:["$","p","p-23",{"children":[["$","strong","strong-0",{"children":"READ COMMITTED"}]," — default in PostgreSQL and Oracle. Only sees committed data. Dirty reads prevented."]}]
+5e:["$","p","p-24",{"children":[["$","strong","strong-0",{"children":"REPEATABLE READ"}]," — default in MySQL/InnoDB. Once you read a row, you see the same value for the rest of the transaction. Non-repeatable reads prevented."]}]
+5f:["$","p","p-25",{"children":[["$","strong","strong-0",{"children":"SERIALIZABLE"}]," — strongest level. Transactions behave as if they ran one at a time. All anomalies prevented, but highest performance cost."]}]
+60:["$","h3","h3-19",{"id":"implementation-locking-vs-mvcc","children":"Implementation: Locking vs. MVCC"}]
+61:["$","p","p-26",{"children":"Databases use two main mechanisms to implement isolation:"}]
+62:["$","p","p-27",{"children":["$","strong","strong-0",{"children":"Locking (pessimistic concurrency):"}]}]
+63:["$","$L20","pre-14,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"-- Acquire a lock before reading — block other writers\r\nSELECT balance FROM accounts WHERE id = 'alice' FOR UPDATE;\r\n-- Other transactions must wait until this transaction commits or rolls back\r\n\r\n-- Shared lock — allows other readers, blocks writers\r\nSELECT * FROM products WHERE id = 1 FOR SHARE;\n"}],"position":{"start":{"line":381,"column":1,"offset":13255},"end":{"line":388,"column":4,"offset":13566}}},"children":"-- Acquire a lock before reading — block other writers\r\nSELECT balance FROM accounts WHERE id = 'alice' FOR UPDATE;\r\n-- Other transactions must wait until this transaction commits or rolls back\r\n\r\n-- Shared lock — allows other readers, blocks writers\r\nSELECT * FROM products WHERE id = 1 FOR SHARE;\n"}]
+64:["$","p","p-28",{"children":["$","strong","strong-0",{"children":"MVCC — Multi-Version Concurrency Control (optimistic concurrency):"}]}]
+65:["$","$L20","pre-15,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"MVCC stores multiple versions of each row, stamped with transaction IDs.\r\nEach transaction reads the version that was committed before it started.\r\nWriters create new versions; readers see an older consistent snapshot.\r\nNo blocking between readers and writers.\r\n\r\nRow versions in PostgreSQL:\r\n  accounts (alice):\r\n    version 1: balance=1500  [committed by txn-10]\r\n    version 2: balance=1000  [committed by txn-15]  ← current\r\n    version 3: balance=900   [in progress by txn-20] ← invisible to others\r\n\r\nTransaction 18 reads alice's balance → sees version 2 (1000)\r\n(version 3 not yet committed when txn-18 started)\n"}],"position":{"start":{"line":392,"column":1,"offset":13644},"end":{"line":406,"column":4,"offset":14272}}},"children":"MVCC stores multiple versions of each row, stamped with transaction IDs.\r\nEach transaction reads the version that was committed before it started.\r\nWriters create new versions; readers see an older consistent snapshot.\r\nNo blocking between readers and writers.\r\n\r\nRow versions in PostgreSQL:\r\n  accounts (alice):\r\n    version 1: balance=1500  [committed by txn-10]\r\n    version 2: balance=1000  [committed by txn-15]  ← current\r\n    version 3: balance=900   [in progress by txn-20] ← invisible to others\r\n\r\nTransaction 18 reads alice's balance → sees version 2 (1000)\r\n(version 3 not yet committed when txn-18 started)\n"}]
+66:["$","p","p-29",{"children":"Most modern databases (PostgreSQL, MySQL InnoDB, Oracle, SQL Server) use MVCC for better read concurrency."}]
+67:["$","h3","h3-20",{"id":"setting-isolation-level-in-code","children":"Setting isolation level in code"}]
+68:["$","$L20","pre-16,code-0",{"className":"language-javascript","node":{"type":"element","tagName":"code","properties":{"className":["language-javascript"]},"children":[{"type":"text","value":"// PostgreSQL — set isolation level per transaction\r\nasync function processPayment(userId, amount) {\r\n  const client = await pool.connect();\r\n  try {\r\n    // SERIALIZABLE — strongest isolation for financial operations\r\n    await client.query('BEGIN ISOLATION LEVEL SERIALIZABLE');\r\n\r\n    const { rows: [account] } = await client.query(\r\n      'SELECT balance FROM accounts WHERE user_id = $1 FOR UPDATE',\r\n      [userId]\r\n    );\r\n\r\n    if (account.balance < amount) throw new Error('Insufficient funds');\r\n\r\n    await client.query(\r\n      'UPDATE accounts SET balance = balance - $1 WHERE user_id = $2',\r\n      [amount, userId]\r\n    );\r\n\r\n    await client.query('COMMIT');\r\n  } catch (err) {\r\n    await client.query('ROLLBACK');\r\n    // SERIALIZABLE may throw serialization errors — retry\r\n    if (err.code === '40001') return processPayment(userId, amount); // retry\r\n    throw err;\r\n  } finally {\r\n    client.release();\r\n  }\r\n}\n"}],"position":{"start":{"line":412,"column":1,"offset":14425},"end":{"line":442,"column":4,"offset":15374}}},"children":"// PostgreSQL — set isolation level per transaction\r\nasync function processPayment(userId, amount) {\r\n  const client = await pool.connect();\r\n  try {\r\n    // SERIALIZABLE — strongest isolation for financial operations\r\n    await client.query('BEGIN ISOLATION LEVEL SERIALIZABLE');\r\n\r\n    const { rows: [account] } = await client.query(\r\n      'SELECT balance FROM accounts WHERE user_id = $1 FOR UPDATE',\r\n      [userId]\r\n    );\r\n\r\n    if (account.balance < amount) throw new Error('Insufficient funds');\r\n\r\n    await client.query(\r\n      'UPDATE accounts SET balance = balance - $1 WHERE user_id = $2',\r\n      [amount, userId]\r\n    );\r\n\r\n    await client.query('COMMIT');\r\n  } catch (err) {\r\n    await client.query('ROLLBACK');\r\n    // SERIALIZABLE may throw serialization errors — retry\r\n    if (err.code === '40001') return processPayment(userId, amount); // retry\r\n    throw err;\r\n  } finally {\r\n    client.release();\r\n  }\r\n}\n"}]
+69:["$","h3","h3-21",{"id":"use-cases-3","children":"Use cases"}]
+6a:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"Financial transactions — prevent lost updates and dirty reads"}],"\n",["$","li","li-1",{"children":"Inventory management — prevent overselling under concurrent orders"}],"\n",["$","li","li-2",{"children":"Ticket booking — prevent double-booking of the same seat"}],"\n",["$","li","li-3",{"children":"Reporting queries — prevent phantom rows from skewing aggregations"}],"\n"]}]
+6b:["$","h3","h3-22",{"id":"pros-3","children":"Pros"}]
+6c:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Concurrent transactions are safe — no anomalies at higher isolation levels"}],"\n",["$","li","li-1",{"children":"MVCC allows high read concurrency without blocking"}],"\n",["$","li","li-2",{"children":"Isolation level can be tuned per transaction — use stricter levels only where needed"}],"\n"]}]
+6d:["$","h3","h3-23",{"id":"cons-3","children":"Cons"}]
+6e:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":"Higher isolation levels mean more locking or conflict detection — reduced throughput"}],"\n",["$","li","li-1",{"children":"SERIALIZABLE can cause serialization failures that require application-level retry logic"}],"\n",["$","li","li-2",{"children":"Deadlocks are possible when multiple transactions lock the same rows in different orders"}],"\n",["$","li","li-3",{"children":"Long-running transactions at high isolation levels hold resources longer"}],"\n"]}]
+6f:["$","hr","hr-4",{}]
+70:["$","h2","h2-5",{"id":"d-durability","children":"D — Durability"}]
+71:["$","h3","h3-24",{"id":"the-property-4","children":"The property"}]
+72:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":["Once a transaction is committed, its changes are ",["$","strong","strong-0",{"children":"permanent"}],". They survive system crashes, power failures, and restarts."]}],"\n"]}]
+73:["$","p","p-30",{"children":"A committed transaction will not be lost. The database guarantees that committed data has been written to non-volatile storage."}]
+74:["$","h3","h3-25",{"id":"the-problem-it-solves-4","children":"The problem it solves"}]
+75:["$","p","p-31",{"children":"Without durability, a \"successful\" commit might only be in memory — a crash before the data reaches disk means the data is lost forever."}]
+76:["$","$L20","pre-17,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Without durability:\r\n  Application: COMMIT → database returns \"OK\"\r\n  Data is in memory buffer → CRASH\r\n  System restarts → data is gone\r\n  Application thinks it succeeded — user thinks order was placed\r\n  Database has no record of it\n"}],"position":{"start":{"line":478,"column":1,"offset":16734},"end":{"line":485,"column":4,"offset":16978}}},"children":"Without durability:\r\n  Application: COMMIT → database returns \"OK\"\r\n  Data is in memory buffer → CRASH\r\n  System restarts → data is gone\r\n  Application thinks it succeeded — user thinks order was placed\r\n  Database has no record of it\n"}]
+77:["$","h3","h3-26",{"id":"how-it-works-2","children":"How it works"}]
+78:["$","p","p-32",{"children":["Durability is implemented using the ",["$","strong","strong-0",{"children":"Write-Ahead Log (WAL)"}],":"]}]
+79:["$","$L20","pre-18,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Write path with WAL:\r\n  1. Transaction writes changes to WAL (sequential disk write — fast)\r\n  2. Database returns COMMIT confirmation to application\r\n  3. Data pages are written to actual table files (asynchronously — slower)\r\n\r\nRecovery path after crash:\r\n  1. Database starts up, reads WAL from last checkpoint\r\n  2. Re-applies all committed transactions from the log (redo)\r\n  3. Rolls back any uncommitted transactions found in the log (undo)\r\n  4. Database is restored to exact state at time of crash\n"}],"position":{"start":{"line":491,"column":1,"offset":17068},"end":{"line":502,"column":4,"offset":17584}}},"children":"Write path with WAL:\r\n  1. Transaction writes changes to WAL (sequential disk write — fast)\r\n  2. Database returns COMMIT confirmation to application\r\n  3. Data pages are written to actual table files (asynchronously — slower)\r\n\r\nRecovery path after crash:\r\n  1. Database starts up, reads WAL from last checkpoint\r\n  2. Re-applies all committed transactions from the log (redo)\r\n  3. Rolls back any uncommitted transactions found in the log (undo)\r\n  4. Database is restored to exact state at time of crash\n"}]
+7a:["$","p","p-33",{"children":[["$","strong","strong-0",{"children":"Why WAL is fast:"}]," Sequential writes to a log file are much faster than random writes to data pages. The database acknowledges the commit as soon as the WAL is flushed to disk, before the actual data pages are updated."]}]
+7b:["$","h3","h3-27",{"id":"fsync-the-critical-guarantee","children":"fsync — the critical guarantee"}]
+7c:["$","$L20","pre-19,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"PostgreSQL fsync behavior:\r\n  fsync = on  (default)\r\n    → WAL is flushed to physical disk before COMMIT returns\r\n    → Durability guaranteed even if OS crashes\r\n    → Slower — disk I/O on every commit\r\n\r\n  fsync = off\r\n    → WAL stays in OS page cache (may not reach disk before crash)\r\n    → Faster — but COMMIT success is no longer a durability guarantee\r\n    → NEVER use in production for data you care about\n"}],"position":{"start":{"line":508,"column":1,"offset":17850},"end":{"line":519,"column":4,"offset":18272}}},"children":"PostgreSQL fsync behavior:\r\n  fsync = on  (default)\r\n    → WAL is flushed to physical disk before COMMIT returns\r\n    → Durability guaranteed even if OS crashes\r\n    → Slower — disk I/O on every commit\r\n\r\n  fsync = off\r\n    → WAL stays in OS page cache (may not reach disk before crash)\r\n    → Faster — but COMMIT success is no longer a durability guarantee\r\n    → NEVER use in production for data you care about\n"}]
+7d:["$","h3","h3-28",{"id":"durability-in-replicated-systems","children":"Durability in replicated systems"}]
+7e:["$","p","p-34",{"children":"In distributed databases, durability extends to replication — a commit may only be acknowledged after being written to a quorum of nodes:"}]
+7f:["$","$L20","pre-20,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Synchronous replication (strong durability):\r\n  Primary commits → waits for at least one replica to confirm write\r\n  → Primary COMMIT returns only after replica confirms\r\n  → Data survives even if primary crashes immediately after COMMIT\r\n  → Higher latency\r\n\r\nAsynchronous replication (weaker durability):\r\n  Primary commits → sends to replica in background\r\n  → Primary COMMIT returns immediately\r\n  → If primary crashes before replica gets the write → data loss\r\n  → Lower latency\n"}],"position":{"start":{"line":525,"column":1,"offset":18457},"end":{"line":537,"column":4,"offset":18950}}},"children":"Synchronous replication (strong durability):\r\n  Primary commits → waits for at least one replica to confirm write\r\n  → Primary COMMIT returns only after replica confirms\r\n  → Data survives even if primary crashes immediately after COMMIT\r\n  → Higher latency\r\n\r\nAsynchronous replication (weaker durability):\r\n  Primary commits → sends to replica in background\r\n  → Primary COMMIT returns immediately\r\n  → If primary crashes before replica gets the write → data loss\r\n  → Lower latency\n"}]
+80:["$","$L20","pre-21,code-0",{"className":"language-javascript","node":{"type":"element","tagName":"code","properties":{"className":["language-javascript"]},"children":[{"type":"text","value":"// Application-side durability considerations\r\n// Acknowledge the user only after durable commit is confirmed\r\n\r\nasync function placeOrder(orderData) {\r\n  try {\r\n    const order = await db.transaction(async (trx) => {\r\n      const [newOrder] = await trx('orders').insert(orderData).returning('*');\r\n      await trx('inventory').decrement('stock', orderData.quantity)\r\n        .where({ product_id: orderData.productId });\r\n      return newOrder;\r\n    });\r\n\r\n    // Only send confirmation email AFTER transaction committed\r\n    // The order is now durable — will survive any crash\r\n    await emailService.sendOrderConfirmation(order);\r\n\r\n    return { success: true, orderId: order.id };\r\n\r\n  } catch (err) {\r\n    // Transaction rolled back — order was not placed\r\n    // Do NOT send confirmation email\r\n    throw new Error('Order failed — please try again');\r\n  }\r\n}\n"}],"position":{"start":{"line":539,"column":1,"offset":18954},"end":{"line":564,"column":4,"offset":19838}}},"children":"// Application-side durability considerations\r\n// Acknowledge the user only after durable commit is confirmed\r\n\r\nasync function placeOrder(orderData) {\r\n  try {\r\n    const order = await db.transaction(async (trx) => {\r\n      const [newOrder] = await trx('orders').insert(orderData).returning('*');\r\n      await trx('inventory').decrement('stock', orderData.quantity)\r\n        .where({ product_id: orderData.productId });\r\n      return newOrder;\r\n    });\r\n\r\n    // Only send confirmation email AFTER transaction committed\r\n    // The order is now durable — will survive any crash\r\n    await emailService.sendOrderConfirmation(order);\r\n\r\n    return { success: true, orderId: order.id };\r\n\r\n  } catch (err) {\r\n    // Transaction rolled back — order was not placed\r\n    // Do NOT send confirmation email\r\n    throw new Error('Order failed — please try again');\r\n  }\r\n}\n"}]
+81:["$","h3","h3-29",{"id":"durability-trade-offs","children":"Durability trade-offs"}]
+82:["$","p","p-35",{"children":"Some systems intentionally relax durability for performance:"}]
+83:["$","$L20","pre-22,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"-- PostgreSQL: unlogged tables — faster writes, no durability\r\n-- Useful for temporary/staging data, not production records\r\nCREATE UNLOGGED TABLE session_cache (\r\n  session_id TEXT PRIMARY KEY,\r\n  data       JSONB,\r\n  expires_at TIMESTAMPTZ\r\n);\r\n-- Data lost on crash — acceptable for cache, not for orders\n"}],"position":{"start":{"line":570,"column":1,"offset":19935},"end":{"line":579,"column":4,"offset":20255}}},"children":"-- PostgreSQL: unlogged tables — faster writes, no durability\r\n-- Useful for temporary/staging data, not production records\r\nCREATE UNLOGGED TABLE session_cache (\r\n  session_id TEXT PRIMARY KEY,\r\n  data       JSONB,\r\n  expires_at TIMESTAMPTZ\r\n);\r\n-- Data lost on crash — acceptable for cache, not for orders\n"}]
+84:["$","h3","h3-30",{"id":"use-cases-4","children":"Use cases"}]
+85:["$","ul","ul-9",{"children":["\n",["$","li","li-0",{"children":"Payment confirmation — a committed charge must never be lost"}],"\n",["$","li","li-1",{"children":"Order records — customers expect orders to exist after confirmation"}],"\n",["$","li","li-2",{"children":"Audit logs — compliance records must be immutable and permanent"}],"\n",["$","li","li-3",{"children":"Medical records — patient data loss is legally and ethically unacceptable"}],"\n"]}]
+86:["$","h3","h3-31",{"id":"pros-4","children":"Pros"}]
+87:["$","ul","ul-10",{"children":["\n",["$","li","li-0",{"children":"Applications can trust that COMMIT means the data is safe"}],"\n",["$","li","li-1",{"children":"System restarts and crashes are transparent to users"}],"\n",["$","li","li-2",{"children":"WAL enables point-in-time recovery (restore the database to any moment in time)"}],"\n"]}]
+88:["$","h3","h3-32",{"id":"cons-4","children":"Cons"}]
+89:["$","ul","ul-11",{"children":["\n",["$","li","li-0",{"children":"fsync adds latency on every commit — the price of durability"}],"\n",["$","li","li-1",{"children":"WAL storage adds disk space requirements"}],"\n",["$","li","li-2",{"children":"Synchronous replication adds network round-trip latency to every commit"}],"\n",["$","li","li-3",{"children":"Extremely high write throughput may require batching commits (group commit)"}],"\n"]}]
+8a:["$","hr","hr-5",{}]
+8b:["$","h2","h2-6",{"id":"acid-properties-working-together","children":"ACID Properties Working Together"}]
+8c:["$","p","p-36",{"children":"The four properties are deeply interdependent — they work as a system, not in isolation:"}]
+8d:["$","$L20","pre-23,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"ATOMICITY ensures → no partial states exist\r\n  └─ which means CONSISTENCY can be maintained\r\n       └─ because incomplete operations never reach committed state\r\n\r\nISOLATION ensures → no interference between concurrent transactions\r\n  └─ which means CONSISTENCY is maintained even with many concurrent users\r\n       └─ because each transaction sees a valid state\r\n\r\nDURABILITY ensures → committed changes survive failures\r\n  └─ which means ATOMICITY is preserved across crashes\r\n       └─ because the WAL knows which transactions committed\n"}],"position":{"start":{"line":607,"column":1,"offset":21185},"end":{"line":619,"column":4,"offset":21734}}},"children":"ATOMICITY ensures → no partial states exist\r\n  └─ which means CONSISTENCY can be maintained\r\n       └─ because incomplete operations never reach committed state\r\n\r\nISOLATION ensures → no interference between concurrent transactions\r\n  └─ which means CONSISTENCY is maintained even with many concurrent users\r\n       └─ because each transaction sees a valid state\r\n\r\nDURABILITY ensures → committed changes survive failures\r\n  └─ which means ATOMICITY is preserved across crashes\r\n       └─ because the WAL knows which transactions committed\n"}]
+8e:["$","h3","h3-33",{"id":"a-full-example-all-four-properties-in-action","children":"A full example — all four properties in action"}]
+b2:T406,-- E-commerce order placement
+BEGIN TRANSACTION;                           -- ATOMICITY: all or nothing
+
+  -- CONSISTENCY check: user exists (foreign key)
+  -- CONSISTENCY check: product exists (foreign key)
+  -- ISOLATION: FOR UPDATE locks rows so concurrent orders don't oversell
+
+  SELECT stock FROM products
+    WHERE id = 42 FOR UPDATE;               -- acquires row lock (ISOLATION)
+
+  -- CONSISTENCY: check business rule
+  -- (application code checks stock >= quantity)
+
+  UPDATE products
+    SET stock = stock - 2
+    WHERE id = 42;
+
+  INSERT INTO orders (user_id, product_id, quantity, total)
+    VALUES (7, 42, 2, 199.98);
+
+  INSERT INTO payments (order_id, amount, status)
+    VALUES (LASTVAL(), 199.98, 'pending');
+
+COMMIT;
+-- DURABILITY: WAL flushed to disk — changes survive any subsequent crash
+-- ATOMICITY:  all three statements committed or none
+-- CONSISTENCY: stock decremented, order and payment records created together
+-- ISOLATION:  no other transaction saw intermediate state
+b3:T406,-- E-commerce order placement
+BEGIN TRANSACTION;                           -- ATOMICITY: all or nothing
+
+  -- CONSISTENCY check: user exists (foreign key)
+  -- CONSISTENCY check: product exists (foreign key)
+  -- ISOLATION: FOR UPDATE locks rows so concurrent orders don't oversell
+
+  SELECT stock FROM products
+    WHERE id = 42 FOR UPDATE;               -- acquires row lock (ISOLATION)
+
+  -- CONSISTENCY: check business rule
+  -- (application code checks stock >= quantity)
+
+  UPDATE products
+    SET stock = stock - 2
+    WHERE id = 42;
+
+  INSERT INTO orders (user_id, product_id, quantity, total)
+    VALUES (7, 42, 2, 199.98);
+
+  INSERT INTO payments (order_id, amount, status)
+    VALUES (LASTVAL(), 199.98, 'pending');
+
+COMMIT;
+-- DURABILITY: WAL flushed to disk — changes survive any subsequent crash
+-- ATOMICITY:  all three statements committed or none
+-- CONSISTENCY: stock decremented, order and payment records created together
+-- ISOLATION:  no other transaction saw intermediate state
+8f:["$","$L20","pre-24,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"$b2"}],"position":{"start":{"line":623,"column":1,"offset":21792},"end":{"line":652,"column":4,"offset":22832}}},"children":"$b3"}]
+90:["$","hr","hr-6",{}]
+91:["$","h2","h2-7",{"id":"when-acid-is-challenging-distributed-transactions","children":"When ACID is Challenging — Distributed Transactions"}]
+92:["$","p","p-37",{"children":"ACID is straightforward in a single-node database. Distributed systems — microservices, sharded databases, multi-region deployments — make ACID significantly harder."}]
+93:["$","h3","h3-34",{"id":"the-distributed-transaction-problem","children":"The distributed transaction problem"}]
+94:["$","$L20","pre-25,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Single database — easy:\r\n  BEGIN;\r\n    UPDATE orders...\r\n    UPDATE inventory...\r\n    UPDATE billing...\r\n  COMMIT;\r\n  → One engine manages all four ACID properties\r\n\r\nMicroservices — hard:\r\n  Order Service (PostgreSQL) ──────────────────┐\r\n  Inventory Service (MySQL)  ──── how do you   ├─ ACID across three\r\n  Billing Service (MongoDB)  ──── coordinate?  ┘   separate databases?\n"}],"position":{"start":{"line":662,"column":1,"offset":23113},"end":{"line":675,"column":4,"offset":23502}}},"children":"Single database — easy:\r\n  BEGIN;\r\n    UPDATE orders...\r\n    UPDATE inventory...\r\n    UPDATE billing...\r\n  COMMIT;\r\n  → One engine manages all four ACID properties\r\n\r\nMicroservices — hard:\r\n  Order Service (PostgreSQL) ──────────────────┐\r\n  Inventory Service (MySQL)  ──── how do you   ├─ ACID across three\r\n  Billing Service (MongoDB)  ──── coordinate?  ┘   separate databases?\n"}]
+95:["$","h3","h3-35",{"id":"solutions-for-distributed-acid","children":"Solutions for distributed ACID"}]
+96:["$","p","p-38",{"children":["$","strong","strong-0",{"children":"Two-Phase Commit (2PC):"}]}]
+97:["$","$L20","pre-26,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Phase 1 — Prepare:\r\n  Coordinator → \"Can you commit?\" → Order DB, Inventory DB, Billing DB\r\n  Each DB:\r\n    - Executes the operations\r\n    - Writes to its own WAL\r\n    - Replies \"ready\" or \"abort\"\r\n\r\nPhase 2 — Commit or Abort:\r\n  If all say \"ready\" → Coordinator sends COMMIT to all\r\n  If any says \"abort\" → Coordinator sends ROLLBACK to all\r\n\r\nProblem: if coordinator crashes between phases → nodes are blocked\n"}],"position":{"start":{"line":681,"column":1,"offset":23575},"end":{"line":694,"column":4,"offset":23996}}},"children":"Phase 1 — Prepare:\r\n  Coordinator → \"Can you commit?\" → Order DB, Inventory DB, Billing DB\r\n  Each DB:\r\n    - Executes the operations\r\n    - Writes to its own WAL\r\n    - Replies \"ready\" or \"abort\"\r\n\r\nPhase 2 — Commit or Abort:\r\n  If all say \"ready\" → Coordinator sends COMMIT to all\r\n  If any says \"abort\" → Coordinator sends ROLLBACK to all\r\n\r\nProblem: if coordinator crashes between phases → nodes are blocked\n"}]
+98:["$","p","p-39",{"children":["$","strong","strong-0",{"children":"Saga Pattern (eventual consistency alternative):"}]}]
+b4:T43c,// Saga: sequence of local transactions with compensating actions on failure
+
+async function orderSaga(orderData) {
+  const steps = [
+    {
+      execute:    () => orderService.createOrder(orderData),
+      compensate: (result) => orderService.cancelOrder(result.orderId),
+    },
+    {
+      execute:    (ctx) => inventoryService.reserveStock(ctx.orderId, orderData.productId),
+      compensate: (ctx) => inventoryService.releaseStock(ctx.orderId),
+    },
+    {
+      execute:    (ctx) => billingService.chargeCustomer(ctx.orderId, orderData.total),
+      compensate: (ctx) => billingService.refundCustomer(ctx.orderId),
+    },
+  ];
+
+  const results = [];
+  for (const [index, step] of steps.entries()) {
+    try {
+      const result = await step.execute(results[index - 1]);
+      results.push(result);
+    } catch (err) {
+      // Compensate all completed steps in reverse order
+      for (let i = index - 1; i >= 0; i--) {
+        await steps[i].compensate(results[i]);
+      }
+      throw new Error('Order saga failed and rolled back');
+    }
+  }
+}
+b5:T43c,// Saga: sequence of local transactions with compensating actions on failure
+
+async function orderSaga(orderData) {
+  const steps = [
+    {
+      execute:    () => orderService.createOrder(orderData),
+      compensate: (result) => orderService.cancelOrder(result.orderId),
+    },
+    {
+      execute:    (ctx) => inventoryService.reserveStock(ctx.orderId, orderData.productId),
+      compensate: (ctx) => inventoryService.releaseStock(ctx.orderId),
+    },
+    {
+      execute:    (ctx) => billingService.chargeCustomer(ctx.orderId, orderData.total),
+      compensate: (ctx) => billingService.refundCustomer(ctx.orderId),
+    },
+  ];
+
+  const results = [];
+  for (const [index, step] of steps.entries()) {
+    try {
+      const result = await step.execute(results[index - 1]);
+      results.push(result);
+    } catch (err) {
+      // Compensate all completed steps in reverse order
+      for (let i = index - 1; i >= 0; i--) {
+        await steps[i].compensate(results[i]);
+      }
+      throw new Error('Order saga failed and rolled back');
+    }
+  }
+}
+99:["$","$L20","pre-27,code-0",{"className":"language-javascript","node":{"type":"element","tagName":"code","properties":{"className":["language-javascript"]},"children":[{"type":"text","value":"$b4"}],"position":{"start":{"line":698,"column":1,"offset":24056},"end":{"line":731,"column":4,"offset":25159}}},"children":"$b5"}]
+9a:["$","hr","hr-7",{}]
+9b:["$","h2","h2-8",{"id":"acid-vs-base","children":"ACID vs. BASE"}]
+9c:["$","p","p-40",{"children":"ACID is often contrasted with BASE — the consistency model used by many distributed NoSQL databases:"}]
+9d:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Property"}],["$","th","th-1",{"children":"ACID"}],["$","th","th-2",{"children":"BASE"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Full name"}]}],["$","td","td-1",{"children":"Atomicity, Consistency, Isolation, Durability"}],["$","td","td-2",{"children":"Basically Available, Soft state, Eventually consistent"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Consistency"}]}],["$","td","td-1",{"children":"Strong — valid state guaranteed after every transaction"}],["$","td","td-2",{"children":"Eventual — converges to consistency over time"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Availability"}]}],["$","td","td-1",{"children":"May sacrifice availability for consistency"}],["$","td","td-2",{"children":"Always available, even if data is stale"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Concurrency"}]}],["$","td","td-1",{"children":"Serialized or carefully isolated"}],["$","td","td-2",{"children":"Optimistic, conflict resolution after the fact"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Suitable for"}]}],["$","td","td-1",{"children":"Financial systems, inventory, healthcare"}],["$","td","td-2",{"children":"Social feeds, caches, user activity, IoT"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Examples"}]}],["$","td","td-1",{"children":"PostgreSQL, MySQL, Oracle, SQL Server"}],["$","td","td-2",{"children":"Cassandra, DynamoDB, CouchDB, MongoDB (default)"}]]}]]}]]}]
+9e:["$","$L20","pre-28,code-0",{"className":"language-javascript","node":{"type":"element","tagName":"code","properties":{"className":["language-javascript"]},"children":[{"type":"text","value":"// ACID — bank transfer must be atomic and consistent\r\nawait db.transaction(async (trx) => {\r\n  await trx('accounts').where({ id: fromId }).decrement('balance', amount);\r\n  await trx('accounts').where({ id: toId }).increment('balance', amount);\r\n});\r\n// Either both happen or neither — no middle ground\r\n\r\n// BASE — social media like count\r\nawait cassandra.execute(\r\n  'UPDATE posts SET like_count = like_count + 1 WHERE id = ?', [postId]\r\n);\r\n// May be slightly inaccurate across replicas for a moment\r\n// Eventually all nodes will agree — acceptable for a like count\n"}],"position":{"start":{"line":748,"column":1,"offset":26020},"end":{"line":762,"column":4,"offset":26608}}},"children":"// ACID — bank transfer must be atomic and consistent\r\nawait db.transaction(async (trx) => {\r\n  await trx('accounts').where({ id: fromId }).decrement('balance', amount);\r\n  await trx('accounts').where({ id: toId }).increment('balance', amount);\r\n});\r\n// Either both happen or neither — no middle ground\r\n\r\n// BASE — social media like count\r\nawait cassandra.execute(\r\n  'UPDATE posts SET like_count = like_count + 1 WHERE id = ?', [postId]\r\n);\r\n// May be slightly inaccurate across replicas for a moment\r\n// Eventually all nodes will agree — acceptable for a like count\n"}]
+9f:["$","hr","hr-8",{}]
+a0:["$","h2","h2-9",{"id":"acid-in-popular-databases","children":"ACID in Popular Databases"}]
+a1:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Database"}],["$","th","th-1",{"children":"ACID Support"}],["$","th","th-2",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"PostgreSQL"}]}],["$","td","td-1",{"children":"Full ACID"}],["$","td","td-2",{"children":"Industry gold standard for ACID compliance"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"MySQL (InnoDB)"}]}],["$","td","td-1",{"children":"Full ACID"}],["$","td","td-2",{"children":"InnoDB engine required — MyISAM is not ACID"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Oracle"}]}],["$","td","td-1",{"children":"Full ACID"}],["$","td","td-2",{"children":"Enterprise-grade ACID with advanced isolation"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"SQL Server"}]}],["$","td","td-1",{"children":"Full ACID"}],["$","td","td-2",{"children":"Full compliance with snapshot isolation option"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"SQLite"}]}],["$","td","td-1",{"children":"Full ACID"}],["$","td","td-2",{"children":"Serialized writes — ACID on single file"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"MongoDB"}]}],["$","td","td-1",{"children":"Multi-document ACID (v4.0+)"}],["$","td","td-2",{"children":"Single-document atomic by default; multi-doc needs explicit transaction"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Cassandra"}]}],["$","td","td-1",{"children":"Lightweight transactions (LWT) only"}],["$","td","td-2",{"children":"Mostly BASE; LWT for conditional writes only"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"DynamoDB"}]}],["$","td","td-1",{"children":"Transactions (v2018+)"}],["$","td","td-2",{"children":"Supports ACID transactions across items/tables"}]]}],["$","tr","tr-8",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Redis"}]}],["$","td","td-1",{"children":"Partial (MULTI/EXEC)"}],["$","td","td-2",{"children":"Atomic command batches; no rollback on error"}]]}],["$","tr","tr-9",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"CockroachDB"}]}],["$","td","td-1",{"children":"Full ACID (distributed)"}],["$","td","td-2",{"children":"ACID across distributed nodes using consensus"}]]}],["$","tr","tr-10",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Google Spanner"}]}],["$","td","td-1",{"children":"Full ACID (global)"}],["$","td","td-2",{"children":"Globally distributed ACID using TrueTime"}]]}]]}]]}]
+a2:["$","hr","hr-9",{}]
+a3:["$","h2","h2-10",{"id":"common-misconceptions","children":"Common Misconceptions"}]
+a4:["$","p","p-41",{"children":[["$","strong","strong-0",{"children":"\"Consistency in ACID is the same as in CAP.\""}],"\r\nThey are completely different concepts. ACID consistency means the database respects its own invariants and constraints. CAP consistency means every node in a distributed system returns the same data (linearizability)."]}]
+a5:["$","p","p-42",{"children":[["$","strong","strong-0",{"children":"\"ACID means the database is slow.\""}],"\r\nModern databases implement ACID efficiently using MVCC, group commit, and WAL optimizations. Many high-throughput systems run on fully ACID databases."]}]
+a6:["$","p","p-43",{"children":[["$","strong","strong-0",{"children":"\"NoSQL databases can't do ACID.\""}],"\r\nMany NoSQL databases now support ACID transactions — MongoDB (v4.0+), DynamoDB, CockroachDB. The label \"NoSQL\" no longer implies BASE-only."]}]
+a7:["$","p","p-44",{"children":[["$","strong","strong-0",{"children":"\"Isolation means transactions are completely invisible to each other.\""}],"\r\nOnly at the SERIALIZABLE level. Lower isolation levels allow controlled visibility of other transactions' data to improve performance."]}]
+a8:["$","p","p-45",{"children":[["$","strong","strong-0",{"children":"\"Durability means the data is backed up.\""}],"\r\nDurability guarantees committed data survives a crash — not that it's backed up or replicated. A single-node database with durability can still lose data if the disk dies. Backups and replication are separate concerns."]}]
+a9:["$","hr","hr-10",{}]
+aa:["$","h2","h2-11",{"id":"quick-reference-card","children":"Quick Reference Card"}]
+b6:T5bb,ACID Properties
+  ├─ A  Atomicity
+  │     All operations succeed or all are rolled back
+  │     Implemented via: Write-Ahead Log (WAL), ROLLBACK
+  │     Prevents: Partial updates, orphaned data
+  │
+  ├─ C  Consistency
+  │     Transaction moves DB from one valid state to another
+  │     Implemented via: Constraints, triggers, application rules
+  │     Prevents: Constraint violations, invalid data states
+  │
+  ├─ I  Isolation
+  │     Concurrent transactions don't interfere
+  │     Implemented via: MVCC, locking, isolation levels
+  │     Prevents: Dirty reads, non-repeatable reads, phantom reads, lost updates
+  │     Levels: READ UNCOMMITTED → READ COMMITTED → REPEATABLE READ → SERIALIZABLE
+  │
+  └─ D  Durability
+        Committed data survives crashes
+        Implemented via: WAL + fsync, synchronous replication
+        Prevents: Data loss after confirmed commit
+
+Isolation anomalies prevented per level:
+  READ UNCOMMITTED  → none
+  READ COMMITTED    → dirty reads
+  REPEATABLE READ   → dirty reads + non-repeatable reads
+  SERIALIZABLE      → all anomalies
+
+ACID vs BASE:
+  ACID = correctness first (finance, inventory, healthcare)
+  BASE = availability first (social feeds, caches, analytics)
+
+Distributed ACID solutions:
+  2PC   → strong consistency, coordinator is single point of failure
+  Saga  → eventual consistency, compensating transactions on failure
+b7:T5bb,ACID Properties
+  ├─ A  Atomicity
+  │     All operations succeed or all are rolled back
+  │     Implemented via: Write-Ahead Log (WAL), ROLLBACK
+  │     Prevents: Partial updates, orphaned data
+  │
+  ├─ C  Consistency
+  │     Transaction moves DB from one valid state to another
+  │     Implemented via: Constraints, triggers, application rules
+  │     Prevents: Constraint violations, invalid data states
+  │
+  ├─ I  Isolation
+  │     Concurrent transactions don't interfere
+  │     Implemented via: MVCC, locking, isolation levels
+  │     Prevents: Dirty reads, non-repeatable reads, phantom reads, lost updates
+  │     Levels: READ UNCOMMITTED → READ COMMITTED → REPEATABLE READ → SERIALIZABLE
+  │
+  └─ D  Durability
+        Committed data survives crashes
+        Implemented via: WAL + fsync, synchronous replication
+        Prevents: Data loss after confirmed commit
+
+Isolation anomalies prevented per level:
+  READ UNCOMMITTED  → none
+  READ COMMITTED    → dirty reads
+  REPEATABLE READ   → dirty reads + non-repeatable reads
+  SERIALIZABLE      → all anomalies
+
+ACID vs BASE:
+  ACID = correctness first (finance, inventory, healthcare)
+  BASE = availability first (social feeds, caches, analytics)
+
+Distributed ACID solutions:
+  2PC   → strong consistency, coordinator is single point of failure
+  Saga  → eventual consistency, compensating transactions on failure
+ab:["$","$L20","pre-29,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"$b6"}],"position":{"start":{"line":805,"column":1,"offset":28874},"end":{"line":841,"column":4,"offset":30290}}},"children":"$b7"}]
+ac:["$","hr","hr-11",{}]
+ad:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":"ACID is not just a database feature — it is a contract between the database and the application. When you call COMMIT, you are trusting that the database honors all four properties. Understanding what each property guarantees — and what it costs — lets you make intentional decisions about where to use strict ACID compliance, where to relax it for performance, and how to architect systems that stay correct even when things go wrong."}],"\n"]}]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+b8:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"IconMark"]
+15:null
+19:[["$","title","0",{"children":"DumbPhobia#011 ACID Principles in DBMS"}],["$","link","1",{"rel":"alternate","type":"application/rss+xml","href":"https://anddoanf.github.io/rss.xml"}],["$","meta","2",{"property":"og:title","content":"DumbPhobia#011 ACID Principles in DBMS"}],["$","meta","3",{"property":"og:image","content":"https://anddoanf.github.io/assets/post-covers/dumbphobia-acid.jpg"}],["$","meta","4",{"property":"og:type","content":"article"}],["$","meta","5",{"property":"article:published_time","content":"2026-04-09T00:00:00.000Z"}],["$","meta","6",{"property":"article:author","content":"An Doan"}],["$","meta","7",{"property":"article:tag","content":"system-design"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"DumbPhobia#011 ACID Principles in DBMS"}],["$","meta","10",{"name":"twitter:image","content":"https://anddoanf.github.io/assets/post-covers/dumbphobia-acid.jpg"}],["$","link","11",{"rel":"icon","href":"/favicon.ico?favicon.7735bbc3.ico","sizes":"26x32","type":"image/x-icon"}],["$","link","12",{"rel":"icon","href":"app/favicon.ico"}],["$","$Lb8","13",{}]]

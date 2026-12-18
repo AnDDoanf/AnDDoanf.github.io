@@ -1,0 +1,248 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+40:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+41:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+42:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+43:"$Sreact.suspense"
+4:T45af,
+Sách Tiên Tri Mi-chê (tiếng Hê-bơ-rơ là *Mikhayahu* - מִיכָיָהוּ, nghĩa là "Ai Giống Như CHÚA?" hay "Ai So Sánh Được Với Yahweh?") là cuốn sách thứ ba mươi ba trong Kinh Thánh, đứng thứ sáu trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / *Trei Asar*) của Cựu Ước. Tác giả là Tiên tri Mi-chê, xuất thân từ làng quê Mô-rê-sết (vùng đất nông nghiệp đồi núi phía tây nam Giê-ru-sa-lem, gần biên giới Phi-li-tin).
+
+Mi-chê thi hành chức vụ suốt hơn bốn mươi năm (khoảng 735–700 TCN), trải qua ba triều vua Giu-đa: Giô-tham, A-cha và Ê-xê-chia. Ông là người đồng thời với đại tiên tri Ê-sai tại cung đình Giê-ru-sa-lem và tiên tri Ô-sê tại vương quốc phía Bắc. Khác với Ê-sai là bậc học giả quý tộc chốn hoàng cung, Mi-chê là **tiếng nói đanh thép xuất phát từ tầng lớp bình dân nông thôn**, đại diện cho những người nông dân nghèo khổ bị giới quyền quý thành thị bóc lột và tước đoạt đất đai.
+
+Sứ điệp của Mi-chê nhắm thẳng vào cả hai kinh đô: **Sa-ma-ri** (Vương quốc phía Bắc) và **Giê-ru-sa-lem** (Vương quốc phía Nam), vạch trần sự câu kết thối nát giữa giới cầm quyền chính trị, các quan tòa tham nhũng, các thầy tế lễ hám lợi và các tiên tri giả buôn thần bán thánh.
+
+Mạch chính xuyên suốt toàn bộ sách là: **Đức Chúa Trời xét xử nghiêm minh sự bất công xã hội, lòng tham lam và sự suy đồi của giới lãnh đạo; thành thánh Giê-ru-sa-lem sẽ bị san phẳng như ruộng cày; nhưng qua đống tro tàn ấy, Chúa hứa ban một Đấng Thống Trị xuất thân từ thị trấn nhỏ Bết-lê-hem Ép-ra-ta; tóm tắt tinh hoa của đạo đức thật ("Làm công lý, yêu lòng nhân từ và bước đi khiêm nhường với Chúa"); và đỉnh cao là bài ca tôn vinh Lòng Thương Xót vô biên của Đấng ném mọi tội lỗi của chúng ta xuống đáy biển sâu.**
+
+Bài viết dưới đây tóm lược toàn diện 7 chương sách Mi-chê, phân tích cấu trúc ba vòng xoáy phán xét và hy vọng, lời tiên tri trứ danh về nơi giáng sinh của Đấng Mê-si-a, và đúc kết những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo **Kinh Thánh Bản Dịch Mới (NVB)**.
+
+---
+
+## 1. Tiếng Gọi Khởi Kiện và Cuộc Giáng Lâm Làm Rúng Động Trời Đất (Chương 1)
+
+Sách Mi-chê mở đầu bằng một lệnh triệu tập long trọng gửi đến toàn thể nhân loại:
+
+> 'Hãy lắng nghe, hỡi tất cả các dân tộc! Hãy chú ý, hỡi đất và muôn vật trên đất!  
+> Hãy để Chúa là CHÚA làm chứng nghịch lại các ngươi, tức là Chúa từ Đền Thánh của Ngài!' — Mi-chê 1:2[^4]
+
+### Cuộc giáng lâm thánh khiết của Đấng Tạo Hóa
+Đức Chúa Trời rời khỏi nơi ngự thánh trên trời, bước xuống giẫm trên các nơi cao của đất. Trước sự thánh khiết rực lửa của Ngài:
+- Các ngọn núi tan chảy dưới chân Ngài như sáp trước ngọn lửa.
+- Các thung lũng nứt toác ra như nước đổ xiết xuống sườn dốc (1:3–4).
+
+
+
+### Bản án trên Sa-ma-ri và Nghệ thuật chơi chữ địa danh (1:5–16)
+- **Sa-ma-ri** sẽ bị biến thành đống gạch vụn nơi đồng ruộng bỏ hoang để trồng nho, các tượng thần chạm bằng bạc vàng kiếm từ tiền đĩ điếm sẽ bị đập tan tành (1:6–7).
+- Nhưng bi kịch chưa dừng lại: **vết thương chí tử ấy đã lan sang Giu-đa, ập đến tận cổng thành Giê-ru-sa-lem** (1:9).
+- Mi-chê khóc than và sử dụng nghệ thuật chơi chữ Hê-bơ-rơ tài tình (*wordplays*) qua tên của 10 ngôi làng quê hương ông để báo trước thảm họa quân thù A-si-ri càn quét qua: *Bết-Lê-áp-ra* (Nhà tro bụi $\rightarrow$ lăn lộn trong tro bụi), *Sa-phia* (Xinh đẹp $\rightarrow$ trần truồng nhục nhã), *Xa-a-nan* (Đi ra $\rightarrow$ không dám bước ra), *A-xíp* (Lừa dối $\rightarrow$ trở thành nỗi thất vọng), v.v...
+
+---
+
+## 2. Kẻ Cướp Đất Đoạt Nhà và Giới Tăng Lữ Tham Nhũng (Chương 2–3)
+
+Mi-chê vạch trần gốc rễ của sự băng hoại xã hội nằm ở sự cấu kết gian ác giữa giới tài phiệt thống trị và giới lãnh đạo tôn giáo:
+
+### Tội ác cướp đoạt đất đai (Chương 2)
+
+> 'Khốn thay cho những kẻ toan tính sự gian ác, và mưu điều xấu xa trên giường mình!  
+> Vừa rạng sáng ngày, chúng liền thi hành, vì quyền lực nằm trong tay chúng!  
+> **Chúng tham muốn ruộng đất rồi cướp đoạt, muốn nhà cửa rồi chiếm đoạt;  
+> Chúng tước đoạt người ta cùng nhà cửa họ, một người cùng cơ nghiệp của người ấy!**' — Mi-chê 2:1–2[^4]
+
+Trong luật pháp giao ước Cựu Ước, đất đai là sản nghiệp thánh của Chúa ban cho từng gia tộc để mưu sinh. Giới nhà giàu đã thao túng luật pháp, siết nợ bất công, đuổi phụ nữ và con trẻ ra khỏi mái ấm để làm giàu cho bản thân.
+
+
+
+### Tội ác "ăn thịt lột da dân chúng" (Chương 3)
+Mi-chê dùng những ẩn dụ giải phẫu rùng rợn nhất để miêu tả các quan chức lãnh đạo:
+- Những kẻ *"ghét điều lành chuộng điều dữ; lột da dân Ta khỏi mình họ, và lóc thịt khỏi xương họ; ăn thịt dân Ta, lột da họ, bẻ gãy xương cốt họ và băm vụn như thịt trong nồi nấu!"* (3:2–3).
+- Các **tiên tri giả**: hễ ai nhét thức ăn vào mồm chúng thì chúng công bố: *"Bình an!"*; nhưng ai không cho chúng ăn thì chúng tuyên chiến và rủa sả (3:5).
+- Các **quan tòa** xử án vì hối lộ, các **thầy tế lễ** dạy dỗ vì tiền công, nhưng tất cả đều giả vờ nương cậy Chúa và tự đắc: *"CHÚA há chẳng ở giữa chúng ta sao? Chẳng có tai họa nào xảy đến cho chúng ta đâu!"* (3:11).
+
+### Bản sấm ngôn cứu mạng Giê-rê-mi:
+
+> **'Vì cớ các ngươi, SI-ÔN SẼ BỊ CÀY XỚI NHƯ MỘT THỬA RUỘNG,  
+> GIÊ-RU-SA-LEM SẼ TRỞ THÀNH MỘT ĐỐNG GẠCH VỤN,  
+> VÀ NÚI ĐỀN THỜ SẼ BIẾN THÀNH MỘT NGỌN ĐỒI HOANG RẬM!'** — Mi-chê 3:12[^4]
+
+*(Hơn một trăm năm sau, khi tiên tri Giê-rê-mi bị giới tăng lữ toan xử tử vì lời tiên tri Đền Thờ sụp đổ, các trưởng lão đã trích dẫn nguyên văn câu Mi-chê 3:12 này để cứu mạng Giê-rê-mi trong Giê-rê-mi 26:18).*
+
+---
+
+## 3. Khải Tượng Núi Nhà Chúa và Hòa Bình Toàn Cầu (Chương 4)
+
+Ngay sau bản án Giê-ru-sa-lem biến thành đống gạch vụn, bức màn tương lai mở ra một sự đảo ngược ngoạn mục:
+
+> 'Trong những ngày sau rốt, **Núi của Nhà CHÚA sẽ được lập vững vàng trên đỉnh các núi**, và được nâng cao hơn các đồi; muôn dân sẽ đổ về đó!  
+> Nhiều dân tộc sẽ đến và nói: “Hãy đến, chúng ta hãy lên Núi của CHÚA, đến Nhà của Đức Chúa Trời của Gia-cốp, để Ngài dạy dỗ chúng ta về các đường lối Ngài, và chúng ta sẽ bước đi trong các nẻo đường của Ngài!”' — Mi-chê 4:1–2[^4]
+
+
+
+Hòa bình Kinh Thánh (*Shalom*) không chỉ là sự vắng bóng chiến tranh tạm thời, mà là **kết quả trực tiếp của việc muôn dân thuận phục sự dạy dỗ công lý của Đức Chúa Trời**.
+
+---
+
+## 4. Lời Tiên Tri Kinh Điển: Vua Mê-si-a Đến Từ Bết-lê-hem (Chương 5)
+
+Chương 5 chiếu rọi luồng ánh sáng rực rỡ nhất về Đấng Cứu Thế qua một trong những lời tiên tri chính xác và nổi tiếng nhất toàn bộ Kinh Thánh Cựu Ước:
+
+> **'Nhưng ngươi, hỡi Bết-lê-hem Ép-ra-ta,  
+> Dù ngươi nhỏ bé giữa hàng ngàn gia tộc Giu-đa,  
+> TỪ NƠI NGƯƠI SẼ XUẤT HIỆN CHO TA MỘT ĐẤNG THỐNG TRỊ TRÊN Y-SƠ-RA-ÊN,  
+> ĐẤNG CÓ NGUỒN GỐC TỪ THỜI CỔ ĐẠI, TỪ NHỮNG NGÀY XA XƯA VÔ TẬN!'** — Mi-chê 5:2[^4]
+
+
+
+### Những đặc điểm siêu việt của Vua Mê-si-a:
+1. **Xuất thân từ nơi nhỏ bé**: Đức Chúa Trời không chọn kinh đô Giê-ru-sa-lem nguy nga tráng lệ, mà chọn làng quê nghèo **Bết-lê-hem Ép-ra-ta** (ngôi làng của người chăn chiên Đa-vít xưa) để loại bỏ mọi thói tự cao kiêu ngạo của con người.
+2. **Bản tính Thần thượng đời đời**: Ngài không bắt đầu hiện hữu từ lúc sinh ra, mà có nguồn gốc *"từ thời cổ đại, từ những ngày xa xưa vô tận" (từ cõi đời đời)*.
+3. **Người Chăn Chiên Nhân Lành**: Ngài sẽ đứng vững và chăn dắt bầy mình bằng quyền năng của CHÚA, trong uy danh uy nghiêm của CHÚA, Đức Chúa Trời Ngài (5:4).
+4. **Bản Thân Ngài là Sự Bình An**: *"Và chính Đấng ấy sẽ là sự bình an của chúng ta!"* (5:5).
+
+---
+
+## 5. Vụ Kiện Của Chúa và Tiêu Chuẩn Nếp Sống Đạo Thật (Chương 6)
+
+Chương 6 được viết dưới hình thức một **phiên tòa giao ước (*Rib*)**, nơi Đức Chúa Trời là Nguyên Đơn, dân Y-sơ-ra-ên là Bị Cáo, và các rặng núi non thiên nhiên vững cửu được mời làm Bồi Thẩm Đoàn:
+
+> 'Hãy lắng nghe lời CHÚA phán: “Hãy đứng dậy, biện hộ trước mặt các núi, và hãy để các đồi nghe tiếng ngươi!  
+> Hỡi các núi, hãy nghe vụ kiện của CHÚA!... Vì CHÚA có vụ kiện với dân Ngài, và Ngài sẽ tranh luận với Y-sơ-ra-ên!”' — Mi-chê 6:1–2[^4]
+
+Chúa nhắc lại mối ân tình sâu nặng: Ngài đã giải cứu họ khỏi ách nô lệ Ai Cập, ban cho Môi-se, A-rôn và Mi-ri-am lãnh đạo, biến lời rủa sả của Ba-la-am thành lời chúc phước tại Si-tim để họ nhận biết những việc công chính của Chúa (6:3–5).
+
+### Câu hỏi sai lầm của tôn giáo hình thức (6:6–7)
+Con người lầm tưởng có thể dùng của cải vật chất khổng lồ để "mua chuộc" sự tha thứ của Chúa:
+- Tôi phải mang của lễ thiêu gì đến trước mặt Đấng Tối Cao?
+- Chúa có hài lòng với **hàng ngàn con chiên đực**, hay **hàng vạn dòng sông dầu thơm** không?
+- Thậm chí, tôi có phải **dâng đứa con đầu lòng** (hoa quả của thân thể) để chuộc tội lỗi của linh hồn tôi chăng?
+
+
+
+### Bản Tuyên Ngôn Đạo Đức Bất Hủ qua Mọi Thời Đại:
+
+> **'HỠI NGƯỜI, NGÀI ĐÃ TỎ CHO NGƯƠI ĐIỀU GÌ LÀ TỐT LÀNH!  
+> VÀ ĐIỀU MÀ CHÚA ĐÒI HỎI NƠI NGƯƠI LÀ GÌ?  
+> HÁ CHẲNG PHẢI LÀ:  
+> 1. HÀNH ĐỘNG CÔNG LÝ (*Mishpat*),  
+> 2. YÊU THÍCH LÒNG NHÂN TỪ (*Chesed*),  
+> 3. VÀ BƯỚC ĐI CÁCH KHIÊM NHƯỜNG VỚI ĐỨC CHÚA TRỜI NGƯƠI SAO?'** — Mi-chê 6:8[^4]
+
+Đức Chúa Trời không cần ngàn con chiên hay vạn dòng sông dầu vô hồn; Ngài đòi hỏi một **tấm lòng biến đổi** được phản chiếu qua hành vi công bằng đối với tha nhân, lòng trắc ẩn yêu thương và sự khiêm nhường bước đi cùng Chúa mỗi ngày.
+
+---
+
+## 6. Khúc Ca Tôn Vinh: "Ai Giống Như Chúa, Đấng Ném Tội Lỗi Xuống Đáy Biển" (Chương 7)
+
+Chương 7 mở đầu bằng khúc ai ca của Mi-chê trước sự băng hoại đạo đức cùng cực của xã hội: người trung tín biến mất khỏi đất, bạn bè phản bội lẫn nhau, con trai khinh thường cha, con gái nghịch lại mẹ, người trong nhà trở thành kẻ thù (7:1–6). Nhưng giữa đêm đen tăm tối ấy, ngọn lửa đức tin của tiên tri bừng sáng:
+
+> 'Nhưng về phần tôi, **tôi sẽ ngước nhìn CHÚA; tôi sẽ chờ đợi Đức Chúa Trời của sự cứu rỗi tôi**; Đức Chúa Trời tôi sẽ lắng nghe tôi!' — Mi-chê 7:7[^4]
+
+### Khúc vĩ thanh tuyệt đỉnh giải mã danh xưng Mi-chê
+Cuốn sách khép lại bằng một bài thánh ca tuyệt mỹ ca ngợi ân điển cứu chuộc của Đức Chúa Trời, giải nghĩa trọn vẹn danh xưng của tiên tri (*"Ai giống như CHÚA?"*):
+
+> **'CÓ ĐỨC CHÚA TRỜI NÀO GIỐNG NHƯ NGÀI,  
+> ĐẤNG THA THỨ SỰ GIAN ÁC VÀ BỎ QUA SỰ VI PHẠM CỦA PHẦN DÂN SÓT THUỘC CƠ NGHIỆP NGÀI?**  
+> **Ngài không cầm giữ cơn giận đời đời, vì Ngài vui thích lòng nhân từ (*Chesed*)!**  
+> **Ngài sẽ lại thương xót chúng con; Ngài sẽ chà đạp sự gian ác chúng con dưới chân Ngài,  
+> VÀ NGÀI SẼ NÉM TẤT CẢ MỌI TỘI LỖI CHÚNG CON XUỐNG ĐÁY BIỂN SÂU!'** — Mi-chê 7:18–19[^4]
+
+
+
+Chúa giữ trọn sự thành tín với Gia-cốp và lòng nhân từ với Áp-ra-ham như Ngài đã thề hứa từ thuở xa xưa (7:20).
+
+---
+
+## 7. Sách Mi-chê trong bức tranh cứu chuộc và hình bóng Đấng Christ
+
+1. **Sự Ứng Nghiệm Nơi Giáng Sinh Của Đấng Mê-si-a (Ma-thi-ơ 2:1–6)**:
+   - Khi các nhà thông thái từ phương Đông đến Giê-ru-sa-lem hỏi nơi Vua Do Thái sinh ra, vua Hê-rốt triệu tập các thầy tế lễ thượng phẩm và học giả Kinh Thánh. Họ đã trích dẫn trực tiếp **Mi-chê 5:2**:
+   > 'Còn ngươi, hỡi Bết-lê-hem, đất Giu-đa... Từ nơi ngươi sẽ xuất hiện một Đấng Lãnh Đạo, là Đấng sẽ chăn dắt dân Y-sơ-ra-ên Ta!' — Ma-thi-ơ 2:6[^4]
+   - Đức Chúa Jêsus Christ đã giáng sinh tại chính máng cỏ nghèo nàn thành Bết-lê-hem, làm trọn từng nét chữ trong lời tiên tri của Mi-chê bảy trăm năm trước.
+
+2. **Chúa Giê-xu — Hiện Thân Trọn Hảo Của Mi-chê 6:8**:
+   - Chúa Giê-xu chính là Đấng đã thực thi trọn vẹn Công Lý (*Mishpat*), bày tỏ Tình Yêu Nhân Từ (*Chesed*) qua sự hy sinh Thập Tự Giá, và bước đi trong Sự Khiêm Nhường (*Hatsnea Lekhet*) vâng phục Đức Chúa Cha cho đến chết (Phi-líp 2:5–8).
+   - Ngài quở trách thói giả hình của người Pha-ri-si: *"Khốn cho các ngươi... vì nộp một phần mười rau bạc hà, hồi hương, thì là mà bỏ qua những điều trọng yếu hơn trong Luật Pháp là công lý, lòng thương xót và đức tin!"* (Ma-thi-ơ 23:23).
+
+3. **Chúa Giê-xu — Đấng Ném Tội Lỗi Xuống Đáy Biển**:
+   - Qua huyết báu của Chiên Con Đức Chúa Trời đổ ra trên đồi Gô-gô-tha, mọi tội ác của nhân loại tin nhận Ngài được bôi xóa triệt để: *"Ta sẽ tha thứ sự gian ác của chúng, và chẳng còn nhớ đến tội lỗi của chúng nữa!"* (Hê-bơ-rơ 8:12; 10:17).
+
+---
+
+## 8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay
+
+- **Sống Đạo theo Tiêu Chuẩn Mi-chê 6:8**:
+  - *Hành động công lý*: Đừng bao giờ gian lận trong kinh doanh hay nhắm mắt làm ngơ trước sự bất công. Hãy can đảm bảo vệ kẻ yếu thế và người bị chà đạp.
+  - *Yêu thích lòng nhân từ*: Sẵn sàng tha thứ, mở rộng vòng tay cứu giúp những mảnh đời khốn khó và chia sẻ tình yêu thương nhưng không của Chúa.
+  - *Bước đi khiêm nhường với Chúa*: Luôn nhận biết sự yếu đuối bất toàn của bản thân, không cậy vào công đức hay sự tự công chính cá nhân, nhưng luôn khiêm tốn nép mình dưới ân điển Chúa mỗi ngày.
+- **Cảnh giác trước sự giả hình tôn giáo**: Dâng hiến tiền bạc hay tham gia các hoạt động tôn giáo bề ngoài không bao giờ có thể thay thế cho một nếp sống đạo đức thánh sạch, công bình và chân thật trong sinh hoạt thường nhật.
+- **Vững tin nơi Đấng Chăn Chiên Bình An**: Giữa một thế giới đầy biến động, chiến tranh và lo âu, hãy đặt trọn niềm tin nơi Đấng Thống Trị xuất thân từ Bết-lê-hem. Chính Ngài là Nguồn Bình An đích thực gìn giữ tâm hồn chúng ta.
+- **Vui mừng trong sự tha thứ trọn vẹn**: Hãy giải phóng tâm linh khỏi mọi mặc cảm tội lỗi trong quá khứ. Đấng Tối Cao đã "chà đạp sự gian ác chúng ta dưới chân Ngài và ném mọi tội lỗi chúng ta xuống đáy biển sâu"!
+
+---
+
+[^1]: Leslie C. Allen (1976). *The Books of Joel, Obadiah, Jonah, and Micah* (New International Commentary on the Old Testament - NICOT). Eerdmans.
+[^2]: Kenneth L. Barker (1999). *Micah, Nahum, Habakkuk, Zephaniah* (The New American Commentary - NAC). Broadman & Holman.
+[^3]: David W. Baker (1988). *Micah, Nahum, Habakkuk, Zephaniah: An Introduction and Commentary* (Tyndale Old Testament Commentaries - TOTC). InterVarsity Press.
+[^4]: Mọi trích dẫn Kinh Thánh trong bài viết được trích từ **Kinh Thánh Bản Dịch Mới (NVB)**, Vietnamese Bible, Inc.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tóm lược Kinh Thánh sách thứ 33: Mi-chê","date":"$D2026-09-16T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["Sách Tiên Tri Mi-chê (tiếng Hê-bơ-rơ là ",["$","em","em-0",{"children":"Mikhayahu"}]," - מִיכָיָהוּ, nghĩa là \"Ai Giống Như CHÚA?\" hay \"Ai So Sánh Được Với Yahweh?\") là cuốn sách thứ ba mươi ba trong Kinh Thánh, đứng thứ sáu trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / ",["$","em","em-1",{"children":"Trei Asar"}],") của Cựu Ước. Tác giả là Tiên tri Mi-chê, xuất thân từ làng quê Mô-rê-sết (vùng đất nông nghiệp đồi núi phía tây nam Giê-ru-sa-lem, gần biên giới Phi-li-tin)."]}],"\n",["$","p","p-1",{"children":["Mi-chê thi hành chức vụ suốt hơn bốn mươi năm (khoảng 735–700 TCN), trải qua ba triều vua Giu-đa: Giô-tham, A-cha và Ê-xê-chia. Ông là người đồng thời với đại tiên tri Ê-sai tại cung đình Giê-ru-sa-lem và tiên tri Ô-sê tại vương quốc phía Bắc. Khác với Ê-sai là bậc học giả quý tộc chốn hoàng cung, Mi-chê là ",["$","strong","strong-0",{"children":"tiếng nói đanh thép xuất phát từ tầng lớp bình dân nông thôn"}],", đại diện cho những người nông dân nghèo khổ bị giới quyền quý thành thị bóc lột và tước đoạt đất đai."]}],"\n",["$","p","p-2",{"children":["Sứ điệp của Mi-chê nhắm thẳng vào cả hai kinh đô: ",["$","strong","strong-0",{"children":"Sa-ma-ri"}]," (Vương quốc phía Bắc) và ",["$","strong","strong-1",{"children":"Giê-ru-sa-lem"}]," (Vương quốc phía Nam), vạch trần sự câu kết thối nát giữa giới cầm quyền chính trị, các quan tòa tham nhũng, các thầy tế lễ hám lợi và các tiên tri giả buôn thần bán thánh."]}],"\n",["$","p","p-3",{"children":["Mạch chính xuyên suốt toàn bộ sách là: ",["$","strong","strong-0",{"children":"Đức Chúa Trời xét xử nghiêm minh sự bất công xã hội, lòng tham lam và sự suy đồi của giới lãnh đạo; thành thánh Giê-ru-sa-lem sẽ bị san phẳng như ruộng cày; nhưng qua đống tro tàn ấy, Chúa hứa ban một Đấng Thống Trị xuất thân từ thị trấn nhỏ Bết-lê-hem Ép-ra-ta; tóm tắt tinh hoa của đạo đức thật (\"Làm công lý, yêu lòng nhân từ và bước đi khiêm nhường với Chúa\"); và đỉnh cao là bài ca tôn vinh Lòng Thương Xót vô biên của Đấng ném mọi tội lỗi của chúng ta xuống đáy biển sâu."}]]}],"\n",["$","p","p-4",{"children":["Bài viết dưới đây tóm lược toàn diện 7 chương sách Mi-chê, phân tích cấu trúc ba vòng xoáy phán xét và hy vọng, lời tiên tri trứ danh về nơi giáng sinh của Đấng Mê-si-a, và đúc kết những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-ti-ng-g-i-kh-i-ki-n-v-cu-c-gi-ng-l-m-l-m-r-ng-ng-tr-i-t-ch-ng-1","children":"1. Tiếng Gọi Khởi Kiện và Cuộc Giáng Lâm Làm Rúng Động Trời Đất (Chương 1)"}],"\n",["$","p","p-5",{"children":"Sách Mi-chê mở đầu bằng một lệnh triệu tập long trọng gửi đến toàn thể nhân loại:"}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Hãy lắng nghe, hỡi tất cả các dân tộc! Hãy chú ý, hỡi đất và muôn vật trên đất!",["$","br","br-0",{}],"\n","Hãy để Chúa là CHÚA làm chứng nghịch lại các ngươi, tức là Chúa từ Đền Thánh của Ngài!' — Mi-chê 1:2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n",["$","h3","h3-0",{"id":"cu-c-gi-ng-l-m-th-nh-khi-t-c-a-ng-t-o-h-a","children":"Cuộc giáng lâm thánh khiết của Đấng Tạo Hóa"}],"\n",["$","p","p-6",{"children":"Đức Chúa Trời rời khỏi nơi ngự thánh trên trời, bước xuống giẫm trên các nơi cao của đất. Trước sự thánh khiết rực lửa của Ngài:"}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f"]}]
+6:["$","$L40",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 34: Na-hum","date":"Sep 17, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-17-tom-luoc-na-hum","excerpt":"Sách Tiên Tri Na-hum (tiếng Hê-bơ-rơ là Nachum - נַחוּם, nghĩa là \"Sự An Ủi\" hay \"Đấng An Ủi\") là...","image":"/assets/post-covers/nahum.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 34: Na-hum cover image","primaryTag":"christianity","dateIso":"2026-09-16"},"nextPost":{"title":"Tóm lược Kinh Thánh sách thứ 32: Giô-na","date":"Sep 15, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-15-tom-luoc-gio-na","excerpt":"Sách Tiên Tri Giô-na (tiếng Hê-bơ-rơ là Yonah - יוֹנָה, nghĩa là \"Chim Bồ Câu\") là cuốn sách thứ ba...","image":"/assets/post-covers/jonah.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 32: Giô-na cover image","primaryTag":"christianity","dateIso":"2026-09-14"},"hrefBase":"/blog"}]
+7:["$","$L41",null,{"headings":[{"text":"1. Tiếng Gọi Khởi Kiện và Cuộc Giáng Lâm Làm Rúng Động Trời Đất (Chương 1)","id":"1-ti-ng-g-i-kh-i-ki-n-v-cu-c-gi-ng-l-m-l-m-r-ng-ng-tr-i-t-ch-ng-1","level":2},{"text":"Cuộc giáng lâm thánh khiết của Đấng Tạo Hóa","id":"cu-c-gi-ng-l-m-th-nh-khi-t-c-a-ng-t-o-h-a","level":3},{"text":"Bản án trên Sa-ma-ri và Nghệ thuật chơi chữ địa danh (1:5–16)","id":"b-n-n-tr-n-sa-ma-ri-v-ngh-thu-t-ch-i-ch-a-danh-1-5-16","level":3},{"text":"2. Kẻ Cướp Đất Đoạt Nhà và Giới Tăng Lữ Tham Nhũng (Chương 2–3)","id":"2-k-c-p-t-o-t-nh-v-gi-i-t-ng-l-tham-nh-ng-ch-ng-2-3","level":2},{"text":"Tội ác cướp đoạt đất đai (Chương 2)","id":"t-i-c-c-p-o-t-t-ai-ch-ng-2","level":3},{"text":"Tội ác \"ăn thịt lột da dân chúng\" (Chương 3)","id":"t-i-c-n-th-t-l-t-da-d-n-ch-ng-ch-ng-3","level":3},{"text":"Bản sấm ngôn cứu mạng Giê-rê-mi:","id":"b-n-s-m-ng-n-c-u-m-ng-gi-r-mi","level":3},{"text":"3. Khải Tượng Núi Nhà Chúa và Hòa Bình Toàn Cầu (Chương 4)","id":"3-kh-i-t-ng-n-i-nh-ch-a-v-h-a-b-nh-to-n-c-u-ch-ng-4","level":2},{"text":"4. Lời Tiên Tri Kinh Điển: Vua Mê-si-a Đến Từ Bết-lê-hem (Chương 5)","id":"4-l-i-ti-n-tri-kinh-i-n-vua-m-si-a-n-t-b-t-l-hem-ch-ng-5","level":2},{"text":"Những đặc điểm siêu việt của Vua Mê-si-a:","id":"nh-ng-c-i-m-si-u-vi-t-c-a-vua-m-si-a","level":3},{"text":"5. Vụ Kiện Của Chúa và Tiêu Chuẩn Nếp Sống Đạo Thật (Chương 6)","id":"5-v-ki-n-c-a-ch-a-v-ti-u-chu-n-n-p-s-ng-o-th-t-ch-ng-6","level":2},{"text":"Câu hỏi sai lầm của tôn giáo hình thức (6:6–7)","id":"c-u-h-i-sai-l-m-c-a-t-n-gi-o-h-nh-th-c-6-6-7","level":3},{"text":"Bản Tuyên Ngôn Đạo Đức Bất Hủ qua Mọi Thời Đại:","id":"b-n-tuy-n-ng-n-o-c-b-t-h-qua-m-i-th-i-i","level":3},{"text":"6. Khúc Ca Tôn Vinh: \"Ai Giống Như Chúa, Đấng Ném Tội Lỗi Xuống Đáy Biển\" (Chương 7)","id":"6-kh-c-ca-t-n-vinh-ai-gi-ng-nh-ch-a-ng-n-m-t-i-l-i-xu-ng-y-bi-n-ch-ng-7","level":2},{"text":"Khúc vĩ thanh tuyệt đỉnh giải mã danh xưng Mi-chê","id":"kh-c-v-thanh-tuy-t-nh-gi-i-m-danh-x-ng-mi-ch","level":3},{"text":"7. Sách Mi-chê trong bức tranh cứu chuộc và hình bóng Đấng Christ","id":"7-s-ch-mi-ch-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","level":2},{"text":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay","id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L42",null,{"children":["$","$43",null,{"name":"Next.MetadataOutlet","children":"$@44"}]}]
+b:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Các ngọn núi tan chảy dưới chân Ngài như sáp trước ngọn lửa."}],"\n",["$","li","li-1",{"children":"Các thung lũng nứt toác ra như nước đổ xiết xuống sườn dốc (1:3–4)."}],"\n"]}]
+c:["$","h3","h3-1",{"id":"b-n-n-tr-n-sa-ma-ri-v-ngh-thu-t-ch-i-ch-a-danh-1-5-16","children":"Bản án trên Sa-ma-ri và Nghệ thuật chơi chữ địa danh (1:5–16)"}]
+d:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Sa-ma-ri"}]," sẽ bị biến thành đống gạch vụn nơi đồng ruộng bỏ hoang để trồng nho, các tượng thần chạm bằng bạc vàng kiếm từ tiền đĩ điếm sẽ bị đập tan tành (1:6–7)."]}],"\n",["$","li","li-1",{"children":["Nhưng bi kịch chưa dừng lại: ",["$","strong","strong-0",{"children":"vết thương chí tử ấy đã lan sang Giu-đa, ập đến tận cổng thành Giê-ru-sa-lem"}]," (1:9)."]}],"\n",["$","li","li-2",{"children":["Mi-chê khóc than và sử dụng nghệ thuật chơi chữ Hê-bơ-rơ tài tình (",["$","em","em-0",{"children":"wordplays"}],") qua tên của 10 ngôi làng quê hương ông để báo trước thảm họa quân thù A-si-ri càn quét qua: ",["$","em","em-1",{"children":"Bết-Lê-áp-ra"}]," (Nhà tro bụi ",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," lăn lộn trong tro bụi), ",["$","em","em-2",{"children":"Sa-phia"}]," (Xinh đẹp ",["$","span","span-1",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," trần truồng nhục nhã), ",["$","em","em-3",{"children":"Xa-a-nan"}]," (Đi ra ",["$","span","span-2",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," không dám bước ra), ",["$","em","em-4",{"children":"A-xíp"}]," (Lừa dối ",["$","span","span-3",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," trở thành nỗi thất vọng), v.v..."]}],"\n"]}]
+e:["$","hr","hr-1",{}]
+f:["$","h2","h2-1",{"id":"2-k-c-p-t-o-t-nh-v-gi-i-t-ng-l-tham-nh-ng-ch-ng-2-3","children":"2. Kẻ Cướp Đất Đoạt Nhà và Giới Tăng Lữ Tham Nhũng (Chương 2–3)"}]
+10:["$","p","p-7",{"children":"Mi-chê vạch trần gốc rễ của sự băng hoại xã hội nằm ở sự cấu kết gian ác giữa giới tài phiệt thống trị và giới lãnh đạo tôn giáo:"}]
+11:["$","h3","h3-2",{"id":"t-i-c-c-p-o-t-t-ai-ch-ng-2","children":"Tội ác cướp đoạt đất đai (Chương 2)"}]
+12:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":["'Khốn thay cho những kẻ toan tính sự gian ác, và mưu điều xấu xa trên giường mình!",["$","br","br-0",{}],"\n","Vừa rạng sáng ngày, chúng liền thi hành, vì quyền lực nằm trong tay chúng!",["$","br","br-1",{}],"\n",["$","strong","strong-0",{"children":["Chúng tham muốn ruộng đất rồi cướp đoạt, muốn nhà cửa rồi chiếm đoạt;",["$","br","br-0",{}],"\n","Chúng tước đoạt người ta cùng nhà cửa họ, một người cùng cơ nghiệp của người ấy!"]}],"' — Mi-chê 2:1–2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-2","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+13:["$","p","p-8",{"children":"Trong luật pháp giao ước Cựu Ước, đất đai là sản nghiệp thánh của Chúa ban cho từng gia tộc để mưu sinh. Giới nhà giàu đã thao túng luật pháp, siết nợ bất công, đuổi phụ nữ và con trẻ ra khỏi mái ấm để làm giàu cho bản thân."}]
+14:["$","h3","h3-3",{"id":"t-i-c-n-th-t-l-t-da-d-n-ch-ng-ch-ng-3","children":"Tội ác \"ăn thịt lột da dân chúng\" (Chương 3)"}]
+15:["$","p","p-9",{"children":"Mi-chê dùng những ẩn dụ giải phẫu rùng rợn nhất để miêu tả các quan chức lãnh đạo:"}]
+16:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":["Những kẻ ",["$","em","em-0",{"children":"\"ghét điều lành chuộng điều dữ; lột da dân Ta khỏi mình họ, và lóc thịt khỏi xương họ; ăn thịt dân Ta, lột da họ, bẻ gãy xương cốt họ và băm vụn như thịt trong nồi nấu!\""}]," (3:2–3)."]}],"\n",["$","li","li-1",{"children":["Các ",["$","strong","strong-0",{"children":"tiên tri giả"}],": hễ ai nhét thức ăn vào mồm chúng thì chúng công bố: ",["$","em","em-0",{"children":"\"Bình an!\""}],"; nhưng ai không cho chúng ăn thì chúng tuyên chiến và rủa sả (3:5)."]}],"\n",["$","li","li-2",{"children":["Các ",["$","strong","strong-0",{"children":"quan tòa"}]," xử án vì hối lộ, các ",["$","strong","strong-1",{"children":"thầy tế lễ"}]," dạy dỗ vì tiền công, nhưng tất cả đều giả vờ nương cậy Chúa và tự đắc: ",["$","em","em-0",{"children":"\"CHÚA há chẳng ở giữa chúng ta sao? Chẳng có tai họa nào xảy đến cho chúng ta đâu!\""}]," (3:11)."]}],"\n"]}]
+17:["$","h3","h3-4",{"id":"b-n-s-m-ng-n-c-u-m-ng-gi-r-mi","children":"Bản sấm ngôn cứu mạng Giê-rê-mi:"}]
+18:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Vì cớ các ngươi, SI-ÔN SẼ BỊ CÀY XỚI NHƯ MỘT THỬA RUỘNG,",["$","br","br-0",{}],"\n","GIÊ-RU-SA-LEM SẼ TRỞ THÀNH MỘT ĐỐNG GẠCH VỤN,",["$","br","br-1",{}],"\n","VÀ NÚI ĐỀN THỜ SẼ BIẾN THÀNH MỘT NGỌN ĐỒI HOANG RẬM!'"]}]," — Mi-chê 3:12",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-3","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+19:["$","p","p-10",{"children":["$","em","em-0",{"children":"(Hơn một trăm năm sau, khi tiên tri Giê-rê-mi bị giới tăng lữ toan xử tử vì lời tiên tri Đền Thờ sụp đổ, các trưởng lão đã trích dẫn nguyên văn câu Mi-chê 3:12 này để cứu mạng Giê-rê-mi trong Giê-rê-mi 26:18)."}]}]
+1a:["$","hr","hr-2",{}]
+1b:["$","h2","h2-2",{"id":"3-kh-i-t-ng-n-i-nh-ch-a-v-h-a-b-nh-to-n-c-u-ch-ng-4","children":"3. Khải Tượng Núi Nhà Chúa và Hòa Bình Toàn Cầu (Chương 4)"}]
+1c:["$","p","p-11",{"children":"Ngay sau bản án Giê-ru-sa-lem biến thành đống gạch vụn, bức màn tương lai mở ra một sự đảo ngược ngoạn mục:"}]
+1d:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["'Trong những ngày sau rốt, ",["$","strong","strong-0",{"children":"Núi của Nhà CHÚA sẽ được lập vững vàng trên đỉnh các núi"}],", và được nâng cao hơn các đồi; muôn dân sẽ đổ về đó!",["$","br","br-0",{}],"\n","Nhiều dân tộc sẽ đến và nói: “Hãy đến, chúng ta hãy lên Núi của CHÚA, đến Nhà của Đức Chúa Trời của Gia-cốp, để Ngài dạy dỗ chúng ta về các đường lối Ngài, và chúng ta sẽ bước đi trong các nẻo đường của Ngài!”' — Mi-chê 4:1–2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+1e:["$","p","p-12",{"children":["Hòa bình Kinh Thánh (",["$","em","em-0",{"children":"Shalom"}],") không chỉ là sự vắng bóng chiến tranh tạm thời, mà là ",["$","strong","strong-0",{"children":"kết quả trực tiếp của việc muôn dân thuận phục sự dạy dỗ công lý của Đức Chúa Trời"}],"."]}]
+1f:["$","hr","hr-3",{}]
+20:["$","h2","h2-3",{"id":"4-l-i-ti-n-tri-kinh-i-n-vua-m-si-a-n-t-b-t-l-hem-ch-ng-5","children":"4. Lời Tiên Tri Kinh Điển: Vua Mê-si-a Đến Từ Bết-lê-hem (Chương 5)"}]
+21:["$","p","p-13",{"children":"Chương 5 chiếu rọi luồng ánh sáng rực rỡ nhất về Đấng Cứu Thế qua một trong những lời tiên tri chính xác và nổi tiếng nhất toàn bộ Kinh Thánh Cựu Ước:"}]
+22:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Nhưng ngươi, hỡi Bết-lê-hem Ép-ra-ta,",["$","br","br-0",{}],"\n","Dù ngươi nhỏ bé giữa hàng ngàn gia tộc Giu-đa,",["$","br","br-1",{}],"\n","TỪ NƠI NGƯƠI SẼ XUẤT HIỆN CHO TA MỘT ĐẤNG THỐNG TRỊ TRÊN Y-SƠ-RA-ÊN,",["$","br","br-2",{}],"\n","ĐẤNG CÓ NGUỒN GỐC TỪ THỜI CỔ ĐẠI, TỪ NHỮNG NGÀY XA XƯA VÔ TẬN!'"]}]," — Mi-chê 5:2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-5","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+23:["$","h3","h3-5",{"id":"nh-ng-c-i-m-si-u-vi-t-c-a-vua-m-si-a","children":"Những đặc điểm siêu việt của Vua Mê-si-a:"}]
+24:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Xuất thân từ nơi nhỏ bé"}],": Đức Chúa Trời không chọn kinh đô Giê-ru-sa-lem nguy nga tráng lệ, mà chọn làng quê nghèo ",["$","strong","strong-1",{"children":"Bết-lê-hem Ép-ra-ta"}]," (ngôi làng của người chăn chiên Đa-vít xưa) để loại bỏ mọi thói tự cao kiêu ngạo của con người."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Bản tính Thần thượng đời đời"}],": Ngài không bắt đầu hiện hữu từ lúc sinh ra, mà có nguồn gốc ",["$","em","em-0",{"children":"\"từ thời cổ đại, từ những ngày xa xưa vô tận\" (từ cõi đời đời)"}],"."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Người Chăn Chiên Nhân Lành"}],": Ngài sẽ đứng vững và chăn dắt bầy mình bằng quyền năng của CHÚA, trong uy danh uy nghiêm của CHÚA, Đức Chúa Trời Ngài (5:4)."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Bản Thân Ngài là Sự Bình An"}],": ",["$","em","em-0",{"children":"\"Và chính Đấng ấy sẽ là sự bình an của chúng ta!\""}]," (5:5)."]}],"\n"]}]
+25:["$","hr","hr-4",{}]
+26:["$","h2","h2-4",{"id":"5-v-ki-n-c-a-ch-a-v-ti-u-chu-n-n-p-s-ng-o-th-t-ch-ng-6","children":"5. Vụ Kiện Của Chúa và Tiêu Chuẩn Nếp Sống Đạo Thật (Chương 6)"}]
+27:["$","p","p-14",{"children":["Chương 6 được viết dưới hình thức một ",["$","strong","strong-0",{"children":["phiên tòa giao ước (",["$","em","em-0",{"children":"Rib"}],")"]}],", nơi Đức Chúa Trời là Nguyên Đơn, dân Y-sơ-ra-ên là Bị Cáo, và các rặng núi non thiên nhiên vững cửu được mời làm Bồi Thẩm Đoàn:"]}]
+28:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":["'Hãy lắng nghe lời CHÚA phán: “Hãy đứng dậy, biện hộ trước mặt các núi, và hãy để các đồi nghe tiếng ngươi!",["$","br","br-0",{}],"\n","Hỡi các núi, hãy nghe vụ kiện của CHÚA!... Vì CHÚA có vụ kiện với dân Ngài, và Ngài sẽ tranh luận với Y-sơ-ra-ên!”' — Mi-chê 6:1–2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-6","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+29:["$","p","p-15",{"children":"Chúa nhắc lại mối ân tình sâu nặng: Ngài đã giải cứu họ khỏi ách nô lệ Ai Cập, ban cho Môi-se, A-rôn và Mi-ri-am lãnh đạo, biến lời rủa sả của Ba-la-am thành lời chúc phước tại Si-tim để họ nhận biết những việc công chính của Chúa (6:3–5)."}]
+2a:["$","h3","h3-6",{"id":"c-u-h-i-sai-l-m-c-a-t-n-gi-o-h-nh-th-c-6-6-7","children":"Câu hỏi sai lầm của tôn giáo hình thức (6:6–7)"}]
+2b:["$","p","p-16",{"children":"Con người lầm tưởng có thể dùng của cải vật chất khổng lồ để \"mua chuộc\" sự tha thứ của Chúa:"}]
+2c:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Tôi phải mang của lễ thiêu gì đến trước mặt Đấng Tối Cao?"}],"\n",["$","li","li-1",{"children":["Chúa có hài lòng với ",["$","strong","strong-0",{"children":"hàng ngàn con chiên đực"}],", hay ",["$","strong","strong-1",{"children":"hàng vạn dòng sông dầu thơm"}]," không?"]}],"\n",["$","li","li-2",{"children":["Thậm chí, tôi có phải ",["$","strong","strong-0",{"children":"dâng đứa con đầu lòng"}]," (hoa quả của thân thể) để chuộc tội lỗi của linh hồn tôi chăng?"]}],"\n"]}]
+2d:["$","h3","h3-7",{"id":"b-n-tuy-n-ng-n-o-c-b-t-h-qua-m-i-th-i-i","children":"Bản Tuyên Ngôn Đạo Đức Bất Hủ qua Mọi Thời Đại:"}]
+2e:["$","blockquote","blockquote-6",{"children":["\n",["$","p","p-0",{"children":["**'HỠI NGƯỜI, NGÀI ĐÃ TỎ CHO NGƯƠI ĐIỀU GÌ LÀ TỐT LÀNH!",["$","br","br-0",{}],"\n","VÀ ĐIỀU MÀ CHÚA ĐÒI HỎI NƠI NGƯƠI LÀ GÌ?",["$","br","br-1",{}],"\n","HÁ CHẲNG PHẢI LÀ:"]}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":["HÀNH ĐỘNG CÔNG LÝ (",["$","em","em-0",{"children":"Mishpat"}],"),"]}],"\n",["$","li","li-1",{"children":["YÊU THÍCH LÒNG NHÂN TỪ (",["$","em","em-0",{"children":"Chesed"}],"),"]}],"\n",["$","li","li-2",{"children":["VÀ BƯỚC ĐI CÁCH KHIÊM NHƯỜNG VỚI ĐỨC CHÚA TRỜI NGƯƠI SAO?'** — Mi-chê 6:8",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-7","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n"]}]
+2f:["$","p","p-17",{"children":["Đức Chúa Trời không cần ngàn con chiên hay vạn dòng sông dầu vô hồn; Ngài đòi hỏi một ",["$","strong","strong-0",{"children":"tấm lòng biến đổi"}]," được phản chiếu qua hành vi công bằng đối với tha nhân, lòng trắc ẩn yêu thương và sự khiêm nhường bước đi cùng Chúa mỗi ngày."]}]
+30:["$","hr","hr-5",{}]
+31:["$","h2","h2-5",{"id":"6-kh-c-ca-t-n-vinh-ai-gi-ng-nh-ch-a-ng-n-m-t-i-l-i-xu-ng-y-bi-n-ch-ng-7","children":"6. Khúc Ca Tôn Vinh: \"Ai Giống Như Chúa, Đấng Ném Tội Lỗi Xuống Đáy Biển\" (Chương 7)"}]
+32:["$","p","p-18",{"children":"Chương 7 mở đầu bằng khúc ai ca của Mi-chê trước sự băng hoại đạo đức cùng cực của xã hội: người trung tín biến mất khỏi đất, bạn bè phản bội lẫn nhau, con trai khinh thường cha, con gái nghịch lại mẹ, người trong nhà trở thành kẻ thù (7:1–6). Nhưng giữa đêm đen tăm tối ấy, ngọn lửa đức tin của tiên tri bừng sáng:"}]
+33:["$","blockquote","blockquote-7",{"children":["\n",["$","p","p-0",{"children":["'Nhưng về phần tôi, ",["$","strong","strong-0",{"children":"tôi sẽ ngước nhìn CHÚA; tôi sẽ chờ đợi Đức Chúa Trời của sự cứu rỗi tôi"}],"; Đức Chúa Trời tôi sẽ lắng nghe tôi!' — Mi-chê 7:7",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-8","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+34:["$","h3","h3-8",{"id":"kh-c-v-thanh-tuy-t-nh-gi-i-m-danh-x-ng-mi-ch","children":"Khúc vĩ thanh tuyệt đỉnh giải mã danh xưng Mi-chê"}]
+35:["$","p","p-19",{"children":["Cuốn sách khép lại bằng một bài thánh ca tuyệt mỹ ca ngợi ân điển cứu chuộc của Đức Chúa Trời, giải nghĩa trọn vẹn danh xưng của tiên tri (",["$","em","em-0",{"children":"\"Ai giống như CHÚA?\""}],"):"]}]
+36:["$","blockquote","blockquote-8",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'CÓ ĐỨC CHÚA TRỜI NÀO GIỐNG NHƯ NGÀI,",["$","br","br-0",{}],"\n","ĐẤNG THA THỨ SỰ GIAN ÁC VÀ BỎ QUA SỰ VI PHẠM CỦA PHẦN DÂN SÓT THUỘC CƠ NGHIỆP NGÀI?"]}],["$","br","br-0",{}],"\n",["$","strong","strong-1",{"children":["Ngài không cầm giữ cơn giận đời đời, vì Ngài vui thích lòng nhân từ (",["$","em","em-0",{"children":"Chesed"}],")!"]}],["$","br","br-1",{}],"\n",["$","strong","strong-2",{"children":["Ngài sẽ lại thương xót chúng con; Ngài sẽ chà đạp sự gian ác chúng con dưới chân Ngài,",["$","br","br-0",{}],"\n","VÀ NGÀI SẼ NÉM TẤT CẢ MỌI TỘI LỖI CHÚNG CON XUỐNG ĐÁY BIỂN SÂU!'"]}]," — Mi-chê 7:18–19",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-9","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+37:["$","p","p-20",{"children":"Chúa giữ trọn sự thành tín với Gia-cốp và lòng nhân từ với Áp-ra-ham như Ngài đã thề hứa từ thuở xa xưa (7:20)."}]
+38:["$","hr","hr-6",{}]
+39:["$","h2","h2-6",{"id":"7-s-ch-mi-ch-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","children":"7. Sách Mi-chê trong bức tranh cứu chuộc và hình bóng Đấng Christ"}]
+3a:["$","ol","ol-1",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Sự Ứng Nghiệm Nơi Giáng Sinh Của Đấng Mê-si-a (Ma-thi-ơ 2:1–6)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Khi các nhà thông thái từ phương Đông đến Giê-ru-sa-lem hỏi nơi Vua Do Thái sinh ra, vua Hê-rốt triệu tập các thầy tế lễ thượng phẩm và học giả Kinh Thánh. Họ đã trích dẫn trực tiếp ",["$","strong","strong-0",{"children":"Mi-chê 5:2"}],":"]}],"\n"]}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Còn ngươi, hỡi Bết-lê-hem, đất Giu-đa... Từ nơi ngươi sẽ xuất hiện một Đấng Lãnh Đạo, là Đấng sẽ chăn dắt dân Y-sơ-ra-ên Ta!' — Ma-thi-ơ 2:6",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-10","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Đức Chúa Jêsus Christ đã giáng sinh tại chính máng cỏ nghèo nàn thành Bết-lê-hem, làm trọn từng nét chữ trong lời tiên tri của Mi-chê bảy trăm năm trước."}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — Hiện Thân Trọn Hảo Của Mi-chê 6:8"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Chúa Giê-xu chính là Đấng đã thực thi trọn vẹn Công Lý (",["$","em","em-0",{"children":"Mishpat"}],"), bày tỏ Tình Yêu Nhân Từ (",["$","em","em-1",{"children":"Chesed"}],") qua sự hy sinh Thập Tự Giá, và bước đi trong Sự Khiêm Nhường (",["$","em","em-2",{"children":"Hatsnea Lekhet"}],") vâng phục Đức Chúa Cha cho đến chết (Phi-líp 2:5–8)."]}],"\n",["$","li","li-1",{"children":["Ngài quở trách thói giả hình của người Pha-ri-si: ",["$","em","em-0",{"children":"\"Khốn cho các ngươi... vì nộp một phần mười rau bạc hà, hồi hương, thì là mà bỏ qua những điều trọng yếu hơn trong Luật Pháp là công lý, lòng thương xót và đức tin!\""}]," (Ma-thi-ơ 23:23)."]}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — Đấng Ném Tội Lỗi Xuống Đáy Biển"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Qua huyết báu của Chiên Con Đức Chúa Trời đổ ra trên đồi Gô-gô-tha, mọi tội ác của nhân loại tin nhận Ngài được bôi xóa triệt để: ",["$","em","em-0",{"children":"\"Ta sẽ tha thứ sự gian ác của chúng, và chẳng còn nhớ đến tội lỗi của chúng nữa!\""}]," (Hê-bơ-rơ 8:12; 10:17)."]}],"\n"]}],"\n"]}],"\n"]}]
+3b:["$","hr","hr-7",{}]
+3c:["$","h2","h2-7",{"id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","children":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay"}]
+3d:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Sống Đạo theo Tiêu Chuẩn Mi-chê 6:8"}],":","\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","em","em-0",{"children":"Hành động công lý"}],": Đừng bao giờ gian lận trong kinh doanh hay nhắm mắt làm ngơ trước sự bất công. Hãy can đảm bảo vệ kẻ yếu thế và người bị chà đạp."]}],"\n",["$","li","li-1",{"children":[["$","em","em-0",{"children":"Yêu thích lòng nhân từ"}],": Sẵn sàng tha thứ, mở rộng vòng tay cứu giúp những mảnh đời khốn khó và chia sẻ tình yêu thương nhưng không của Chúa."]}],"\n",["$","li","li-2",{"children":[["$","em","em-0",{"children":"Bước đi khiêm nhường với Chúa"}],": Luôn nhận biết sự yếu đuối bất toàn của bản thân, không cậy vào công đức hay sự tự công chính cá nhân, nhưng luôn khiêm tốn nép mình dưới ân điển Chúa mỗi ngày."]}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Cảnh giác trước sự giả hình tôn giáo"}],": Dâng hiến tiền bạc hay tham gia các hoạt động tôn giáo bề ngoài không bao giờ có thể thay thế cho một nếp sống đạo đức thánh sạch, công bình và chân thật trong sinh hoạt thường nhật."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Vững tin nơi Đấng Chăn Chiên Bình An"}],": Giữa một thế giới đầy biến động, chiến tranh và lo âu, hãy đặt trọn niềm tin nơi Đấng Thống Trị xuất thân từ Bết-lê-hem. Chính Ngài là Nguồn Bình An đích thực gìn giữ tâm hồn chúng ta."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Vui mừng trong sự tha thứ trọn vẹn"}],": Hãy giải phóng tâm linh khỏi mọi mặc cảm tội lỗi trong quá khứ. Đấng Tối Cao đã \"chà đạp sự gian ác chúng ta dưới chân Ngài và ném mọi tội lỗi chúng ta xuống đáy biển sâu\"!"]}],"\n"]}]
+3e:["$","hr","hr-8",{}]
+3f:["$","section","section-0",{"data-footnotes":true,"className":"footnotes","children":[["$","h2","h2-0",{"id":"footnotes","children":"Footnotes"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"id":"user-content-fn-4","children":["\n",["$","p","p-0",{"children":["Mọi trích dẫn Kinh Thánh trong bài viết được trích từ ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],", Vietnamese Bible, Inc. ",["$","a","a-0",{"href":"#user-content-fnref-4","data-footnote-backref":"","aria-label":"Back to reference 1","className":"data-footnote-backref","children":"↩"}]," ",["$","a","a-1",{"href":"#user-content-fnref-4-2","data-footnote-backref":"","aria-label":"Back to reference 1-2","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"2"}]]}]," ",["$","a","a-2",{"href":"#user-content-fnref-4-3","data-footnote-backref":"","aria-label":"Back to reference 1-3","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"3"}]]}]," ",["$","a","a-3",{"href":"#user-content-fnref-4-4","data-footnote-backref":"","aria-label":"Back to reference 1-4","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"4"}]]}]," ",["$","a","a-4",{"href":"#user-content-fnref-4-5","data-footnote-backref":"","aria-label":"Back to reference 1-5","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"5"}]]}]," ",["$","a","a-5",{"href":"#user-content-fnref-4-6","data-footnote-backref":"","aria-label":"Back to reference 1-6","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"6"}]]}]," ",["$","a","a-6",{"href":"#user-content-fnref-4-7","data-footnote-backref":"","aria-label":"Back to reference 1-7","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"7"}]]}]," ",["$","a","a-7",{"href":"#user-content-fnref-4-8","data-footnote-backref":"","aria-label":"Back to reference 1-8","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"8"}]]}]," ",["$","a","a-8",{"href":"#user-content-fnref-4-9","data-footnote-backref":"","aria-label":"Back to reference 1-9","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"9"}]]}]," ",["$","a","a-9",{"href":"#user-content-fnref-4-10","data-footnote-backref":"","aria-label":"Back to reference 1-10","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"10"}]]}]]}],"\n"]}],"\n"]}],"\n"]}]
+44:null

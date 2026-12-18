@@ -1,0 +1,757 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+ae:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+af:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b0:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+b1:"$Sreact.suspense"
+4:T341e,
+**WCAG — Web Content Accessibility Guidelines** is the W3C standard for making websites and web applications accessible to users with disabilities.
+
+It is built around four principles, commonly remembered as **POUR**:
+
+* **Perceivable** — users can receive the information.
+* **Operable** — users can interact with the interface.
+* **Understandable** — users can understand content and behavior.
+* **Robust** — browsers and assistive technologies can interpret the application reliably.
+
+WCAG defines three conformance levels:
+
+| Level   | Meaning                            |
+| ------- | ---------------------------------- |
+| **A**   | Minimum accessibility requirements |
+| **AA**  | Common production target           |
+| **AAA** | Highest WCAG conformance level     |
+
+The levels are cumulative. To meet **WCAG 2.2 AAA**, a product must satisfy all applicable **A + AA + AAA** success criteria.
+
+AAA should not be seen as simply “AA with better contrast.” It includes stronger requirements for readability, multimedia, focus, authentication, navigation, timing, error prevention, and cognitive accessibility.
+
+---
+
+## 1. Perceivable
+
+Content must be available in forms users can perceive.
+
+### Text alternatives
+
+Meaningful images need useful alternative text:
+
+```html
+<img
+  src="chart.png"
+  alt="Revenue increased from $1.2M in Q1 to $1.8M in Q4."
+>
+```
+
+Decorative images should normally use:
+
+```html
+<img src="divider.svg" alt="">
+```
+
+The goal is to communicate the **meaning**, not merely say “image” or “graphic.”
+
+### Multimedia
+
+Depending on the content and conformance level, provide:
+
+* Captions
+* Transcripts
+* Audio descriptions
+* Extended audio descriptions
+* Sign-language interpretation
+* Equivalent text alternatives
+
+Important visual information in a video should not be available only visually.
+
+### Semantic structure
+
+Content should remain understandable when presented differently. Use semantic HTML rather than styling generic `<div>` elements to look like headings:
+
+```html
+<main>
+  <h1>Products</h1>
+
+  <section>
+    <h2>Laptops</h2>
+  </section>
+</main>
+```
+
+Use proper headings, lists, tables, landmarks, labels, and form controls to preserve that structure.
+
+### Contrast
+
+For text, WCAG AAA generally requires:
+
+| Text        |    AA |   AAA |
+| ----------- | ----: | ----: |
+| Normal text | 4.5:1 |   7:1 |
+| Large text  |   3:1 | 4.5:1 |
+
+Important UI components and graphics also need sufficient contrast. Never rely on color alone: explicit labels such as the following are better than only red and green states.
+
+```text
+✕ Invalid email
+✓ Valid email
+```
+
+### Zoom and reflow
+
+The application should remain usable when users zoom to 200%, 300%, or 400%. Avoid rigid layouts such as:
+
+```css
+.page {
+  width: 1440px;
+}
+```
+
+Prefer responsive sizing:
+
+```css
+.page {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+}
+```
+
+---
+
+## 2. Operable
+
+All functionality should work without requiring a mouse.
+
+### Keyboard accessibility
+
+Interactive controls should support keyboard operation. Prefer a native button:
+
+```html
+<button>Save</button>
+```
+
+instead of:
+
+```html
+<div onclick="save()">Save</div>
+```
+
+Keyboard users commonly rely on `Tab`, `Shift + Tab`, `Enter`, `Space`, `Escape`, and the arrow keys, depending on the component.
+
+### No keyboard traps
+
+Users must be able to enter and leave interactive components. Common problem areas include modals, dropdowns, date pickers, editors, carousels, and embedded content.
+
+### Focus order
+
+Focus should follow a logical sequence:
+
+```text
+Name
+↓
+Email
+↓
+Password
+↓
+Submit
+```
+
+Avoid manually rearranging focus with positive values such as:
+
+```html
+tabindex="5"
+```
+
+### Visible focus
+
+Users need to know where keyboard focus is.
+
+```css
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+```
+
+Avoid globally removing focus outlines without a clear replacement. WCAG 2.2 added stronger focus requirements, including **Focus Not Obscured** and **Focus Appearance**. Sticky headers, cookie banners, fixed footers, or floating widgets must not hide the focused element.
+
+### Navigation
+
+Provide predictable ways to move through the application:
+
+* Descriptive page titles
+* Logical headings
+* Clear link text
+* Consistent navigation
+* Skip links
+* Breadcrumbs where useful
+* Multiple ways to locate content on larger sites
+
+Example skip link:
+
+```html
+<a href="#main">Skip to main content</a>
+
+<main id="main">
+  ...
+</main>
+```
+
+Avoid vague links such as ?Click here,? ?Read more,? or ?More.? Prefer descriptive text such as ?Read the accessibility report? or ?View security settings.?
+
+### Target size
+
+Controls should be large and spaced enough to activate reliably. This helps users with limited dexterity or tremors, as well as those using touch devices, styluses, or alternative pointing devices.
+
+### Dragging alternatives
+
+If an interface supports:
+
+```text
+Drag task → Done
+```
+
+also provide another mechanism:
+
+```text
+Move to:
+[Done ▼]
+```
+
+Dragging should not be the only way to complete an action unless it is essential.
+
+### Motion
+
+If device motion triggers an action, provide another control:
+
+```html
+<button>Undo</button>
+```
+
+### Timing
+
+Users may need more time to read or complete tasks. Where time limits are not essential, remove them. Otherwise provide mechanisms such as:
+
+```text
+Session expires in 2 minutes.
+
+[Extend session]
+```
+
+### Flashing and animation
+
+Avoid harmful flashing and unnecessary motion. Support reduced-motion preferences where appropriate:
+
+```css
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+  }
+}
+```
+
+---
+
+## 3. Understandable
+
+Users should understand both the content and the way the interface behaves.
+
+### Language
+
+Declare the page language:
+
+```html
+<html lang="en">
+```
+
+Use language changes when needed:
+
+```html
+<span lang="ja">こんにちは</span>
+```
+
+This helps screen readers pronounce content correctly.
+
+### Readability
+
+AAA places stronger emphasis on understandable text. Good practices include:
+
+* Clear headings
+* Short paragraphs
+* Defined abbreviations
+* Familiar terminology
+* Reasonable line length
+* Sufficient line spacing
+* Avoiding unnecessary jargon
+
+For example, write ?Web Content Accessibility Guidelines (WCAG)? on first use instead of assuming every reader already knows the abbreviation.
+
+### Predictability
+
+Interfaces should behave consistently. Navigation should not unexpectedly change order between pages, and form controls should not trigger surprising actions.
+
+### Consistent help
+
+WCAG 2.2 introduced **Consistent Help**. Repeated support mechanisms such as contact support, FAQ, chat, and a help center should appear consistently across pages.
+
+---
+
+### Forms and Validation
+
+Forms are one of the most common accessibility failure points.
+
+#### Labels
+
+Use real labels:
+
+```html
+<label for="email">Email</label>
+<input id="email" type="email">
+```
+
+Do not rely on placeholders as the only label.
+
+#### Instructions
+
+Give users requirements before they fail.
+
+```text
+Password must contain:
+- 12 characters
+- one number
+- one special character
+```
+
+#### Error messages
+
+Bad:
+
+```text
+Invalid input.
+```
+
+Better:
+
+```text
+Email address is invalid.
+Enter an address such as name@example.com.
+```
+
+A good error explains what went wrong, where the problem occurred, and how the user can fix it. Associate errors programmatically with the relevant field:
+
+```html
+<input
+  id="email"
+  aria-invalid="true"
+  aria-describedby="email-error"
+>
+
+<p id="email-error">
+  Enter a valid email address.
+</p>
+```
+
+#### Error prevention
+
+Important actions should support review or correction, especially for payments, legal submissions, account deletion, and data deletion. Possible safeguards include reviewing or editing before final submission, confirmation, and undo.
+
+#### Redundant entry
+
+WCAG 2.2 discourages unnecessarily requesting the same information twice. Instead of asking users to retype an address, offer an option such as:
+
+```text
+☑ Billing address is the same as shipping address
+```
+
+#### Accessible authentication
+
+Authentication should work with password managers, copy and paste, and autofill. Avoid blocking paste:
+
+```javascript
+passwordInput.onpaste = e => e.preventDefault();
+```
+
+AAA places even stronger requirements on avoiding unnecessary cognitive-function tests during authentication.
+
+---
+
+## 4. Robust
+
+Accessible interfaces must expose correct information to assistive technologies.
+
+### Semantic HTML first
+
+Prefer native controls:
+
+```html
+<button>Delete</button>
+```
+
+over recreating them:
+
+```html
+<div role="button" tabindex="0">
+  Delete
+</div>
+```
+
+The native control already provides keyboard behavior, focus, semantics, activation, and accessibility API support.
+
+### Accessibility tree
+
+Conceptually:
+
+```text
+HTML
+ ↓
+DOM
+ ↓
+Accessibility Tree
+ ↓
+Screen Reader
+```
+
+For:
+
+```html
+<button aria-label="Close dialog">
+  <svg aria-hidden="true">...</svg>
+</button>
+```
+
+assistive technology should receive something similar to:
+
+```text
+Role: button
+Name: Close dialog
+```
+
+### Accessible names
+
+Every interactive control needs a meaningful accessible name. For icon-only buttons, provide a label:
+
+```html
+<button aria-label="Search">
+  <svg aria-hidden="true">...</svg>
+</button>
+```
+
+### ARIA
+
+ARIA can expose additional roles, states, properties, and relationships. For example:
+
+```html
+<button
+  aria-expanded="false"
+  aria-controls="menu"
+>
+  Menu
+</button>
+```
+
+> Use native HTML whenever possible. Use ARIA when HTML alone is insufficient.
+
+ARIA changes semantics, but it does not automatically implement keyboard behavior or component logic.
+
+### Hidden content
+
+`display: none;` normally removes content visually and from the accessibility tree. If content should be visually hidden but still announced, use an `sr-only` technique instead.
+
+### Dynamic content
+
+Modern applications often update without page reloads. Important updates may need live regions:
+
+```html
+<div aria-live="polite">
+  Profile saved successfully.
+</div>
+```
+
+Urgent errors may use:
+
+```html
+<div role="alert">
+  Payment failed.
+</div>
+```
+
+Do not overuse announcements or the interface becomes noisy.
+
+### Dialogs
+
+Accessible dialogs should generally:
+
+1. Receive focus when opened.
+2. Have an accessible name.
+3. Prevent accidental background interaction.
+4. Support keyboard closing.
+5. Restore focus when closed.
+
+Native `<dialog>` can simplify part of this behavior.
+
+### Custom widgets
+
+Components such as tabs, menus, comboboxes, listboxes, grids, trees, and sliders should follow established keyboard interaction patterns instead of inventing custom behavior.
+
+---
+
+## WCAG 2.2 AAA Checklist
+
+A practical AAA review should cover all applicable A, AA, and AAA criteria.
+
+**Content**
+
+* Meaningful images have useful alt text.
+* Decorative images are ignored by assistive technology.
+* Heading structure is logical.
+* Page titles are descriptive.
+* Page and inline languages are declared.
+* Abbreviations and difficult terminology are explained.
+* Long-form content remains readable.
+
+**Visual Design**
+
+* AAA text contrast targets are met where required.
+* UI components remain distinguishable.
+* Information does not depend on color alone.
+* Focus indicators are clearly visible.
+* Focus is not obscured by floating or sticky UI.
+* Content remains usable at high zoom.
+* Layout reflows correctly.
+
+**Keyboard**
+
+* All functionality works without a mouse.
+* Focus order is logical.
+* No keyboard traps exist.
+* Dialogs manage focus correctly.
+* Custom widgets follow established keyboard patterns.
+* Skip navigation is available where useful.
+
+**Forms**
+
+* Inputs have accessible labels.
+* Required fields are clearly identified.
+* Instructions appear before errors.
+* Errors explain how to recover.
+* Errors are programmatically connected to fields.
+* Important actions can be reviewed or corrected.
+* Previously entered data is reused where possible.
+
+**Authentication**
+
+* Password managers work.
+* Copy and paste are allowed.
+* Autofill works.
+* Authentication avoids unnecessary cognitive tests.
+* Accessible alternatives exist where required.
+
+**Media**
+
+* Captions are available.
+* Audio descriptions are provided when required.
+* Transcripts are available where appropriate.
+* AAA media requirements such as sign-language interpretation are reviewed where applicable.
+
+**Motion and Timing**
+
+* Flashing content stays within safety limits.
+* Reduced-motion preferences are respected.
+* Moving content can be paused where necessary.
+* Time limits are removable or extendable where required.
+* Motion-based actions have alternatives.
+
+**Navigation**
+
+* Navigation is consistent.
+* Help appears consistently.
+* Link purpose is clear.
+* Multiple navigation methods exist where applicable.
+* Users can determine their current location.
+
+**Pointer Interaction**
+
+* Targets are sufficiently large.
+* Controls are adequately spaced.
+* Dragging has an alternative.
+* Precision gestures are not unnecessarily required.
+
+**Semantics and ARIA**
+
+* Native HTML is used first.
+* Interactive controls have correct roles.
+* Controls have meaningful accessible names.
+* ARIA states stay synchronized with UI state.
+* Dynamic messages are announced appropriately.
+* Decorative content is hidden from assistive technology where necessary.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2","date":"$D2026-09-07T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"WCAG — Web Content Accessibility Guidelines"}]," is the W3C standard for making websites and web applications accessible to users with disabilities."]}],"\n",["$","p","p-1",{"children":["It is built around four principles, commonly remembered as ",["$","strong","strong-0",{"children":"POUR"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Perceivable"}]," — users can receive the information."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Operable"}]," — users can interact with the interface."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Understandable"}]," — users can understand content and behavior."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Robust"}]," — browsers and assistive technologies can interpret the application reliably."]}],"\n"]}],"\n",["$","p","p-2",{"children":"WCAG defines three conformance levels:"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Level"}],["$","th","th-1",{"children":"Meaning"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"A"}]}],["$","td","td-1",{"children":"Minimum accessibility requirements"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"AA"}]}],["$","td","td-1",{"children":"Common production target"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"AAA"}]}],["$","td","td-1",{"children":"Highest WCAG conformance level"}]]}]]}]]}],"\n",["$","p","p-3",{"children":["The levels are cumulative. To meet ",["$","strong","strong-0",{"children":"WCAG 2.2 AAA"}],", a product must satisfy all applicable ",["$","strong","strong-1",{"children":"A + AA + AAA"}]," success criteria."]}],"\n",["$","p","p-4",{"children":"AAA should not be seen as simply “AA with better contrast.” It includes stronger requirements for readability, multimedia, focus, authentication, navigation, timing, error prevention, and cognitive accessibility."}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-perceivable","children":"1. Perceivable"}],"\n",["$","p","p-5",{"children":"Content must be available in forms users can perceive."}],"\n",["$","h3","h3-0",{"id":"text-alternatives","children":"Text alternatives"}],"\n",["$","p","p-6",{"children":"Meaningful images need useful alternative text:"}],"\n",["$","$Lb","pre-0,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<img\n  src=\"chart.png\"\n  alt=\"Revenue increased from $1.2M in Q1 to $1.8M in Q4.\"\n>\n"}],"position":{"start":{"line":33,"column":1,"offset":1268},"end":{"line":38,"column":4,"offset":1363}}},"children":"<img\n  src=\"chart.png\"\n  alt=\"Revenue increased from $1.2M in Q1 to $1.8M in Q4.\"\n>\n"}],"\n",["$","p","p-7",{"children":"Decorative images should normally use:"}],"\n",["$","$Lb","pre-1,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<img src=\"divider.svg\" alt=\"\">\n"}],"position":{"start":{"line":42,"column":1,"offset":1405},"end":{"line":44,"column":4,"offset":1447}}},"children":"<img src=\"divider.svg\" alt=\"\">\n"}],"\n",["$","p","p-8",{"children":["The goal is to communicate the ",["$","strong","strong-0",{"children":"meaning"}],", not merely say “image” or “graphic.”"]}],"\n",["$","h3","h3-1",{"id":"multimedia","children":"Multimedia"}],"\n",["$","p","p-9",{"children":"Depending on the content and conformance level, provide:"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Captions"}],"\n",["$","li","li-1",{"children":"Transcripts"}],"\n",["$","li","li-2",{"children":"Audio descriptions"}],"\n",["$","li","li-3",{"children":"Extended audio descriptions"}],"\n",["$","li","li-4",{"children":"Sign-language interpretation"}],"\n",["$","li","li-5",{"children":"Equivalent text alternatives"}],"\n"]}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89","\n","$L8a","\n","$L8b","\n","$L8c","\n","$L8d","\n","$L8e","\n","$L8f","\n","$L90","\n","$L91","\n","$L92","\n","$L93","\n","$L94","\n","$L95","\n","$L96","\n","$L97","\n","$L98","\n","$L99","\n","$L9a","\n","$L9b","\n","$L9c","\n","$L9d","\n","$L9e","\n","$L9f","\n","$La0","\n","$La1","\n","$La2","\n","$La3","\n","$La4","\n","$La5","\n","$La6","\n","$La7","\n","$La8","\n","$La9","\n","$Laa","\n","$Lab","\n","$Lac","\n","$Lad"]}]
+6:["$","$Lae",null,{"previousPost":{"title":"DumbPhobia#019: Command Query Responsibility Segregation","date":"Sep 8, 2026","category":"journal","categories":[],"tags":["system-design"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-08-dumbphobia-19-cqrs","excerpt":"CQRS stands for Command Query Responsibility Segregation. It is an architectural pattern that separates operations that change system state from...","image":"/assets/post-covers/cqrs.png","imageAlt":"DumbPhobia#019: Command Query Responsibility Segregation cover image","primaryTag":"system-design","dateIso":"2026-09-07"},"nextPost":{"title":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi","date":"Aug 15, 2026","category":"journal","categories":[],"tags":["automotive","learning"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","excerpt":"Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng...","image":"/assets/post-covers/thong-so-xe.webp","imageAlt":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi cover image","primaryTag":"automotive","dateIso":"2026-08-14"},"hrefBase":"/blog"}]
+7:["$","$Laf",null,{"headings":[{"text":"1. Perceivable","id":"1-perceivable","level":2},{"text":"Text alternatives","id":"text-alternatives","level":3},{"text":"Multimedia","id":"multimedia","level":3},{"text":"Semantic structure","id":"semantic-structure","level":3},{"text":"Contrast","id":"contrast","level":3},{"text":"Zoom and reflow","id":"zoom-and-reflow","level":3},{"text":"2. Operable","id":"2-operable","level":2},{"text":"Keyboard accessibility","id":"keyboard-accessibility","level":3},{"text":"No keyboard traps","id":"no-keyboard-traps","level":3},{"text":"Focus order","id":"focus-order","level":3},{"text":"Visible focus","id":"visible-focus","level":3},{"text":"Navigation","id":"navigation","level":3},{"text":"Target size","id":"target-size","level":3},{"text":"Dragging alternatives","id":"dragging-alternatives","level":3},{"text":"Motion","id":"motion","level":3},{"text":"Timing","id":"timing","level":3},{"text":"Flashing and animation","id":"flashing-and-animation","level":3},{"text":"3. Understandable","id":"3-understandable","level":2},{"text":"Language","id":"language","level":3},{"text":"Readability","id":"readability","level":3},{"text":"Predictability","id":"predictability","level":3},{"text":"Consistent help","id":"consistent-help","level":3},{"text":"Forms and Validation","id":"forms-and-validation","level":3},{"text":"4. Robust","id":"4-robust","level":2},{"text":"Semantic HTML first","id":"semantic-html-first","level":3},{"text":"Accessibility tree","id":"accessibility-tree","level":3},{"text":"Accessible names","id":"accessible-names","level":3},{"text":"ARIA","id":"aria","level":3},{"text":"Hidden content","id":"hidden-content","level":3},{"text":"Dynamic content","id":"dynamic-content","level":3},{"text":"Dialogs","id":"dialogs","level":3},{"text":"Custom widgets","id":"custom-widgets","level":3},{"text":"WCAG 2.2 AAA Checklist","id":"wcag-2-2-aaa-checklist","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$Lb0",null,{"children":["$","$b1",null,{"name":"Next.MetadataOutlet","children":"$@b2"}]}]
+c:["$","p","p-10",{"children":"Important visual information in a video should not be available only visually."}]
+d:["$","h3","h3-2",{"id":"semantic-structure","children":"Semantic structure"}]
+e:["$","p","p-11",{"children":["Content should remain understandable when presented differently. Use semantic HTML rather than styling generic ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"<div>","position":{"start":{"line":63,"column":112,"offset":1959},"end":{"line":63,"column":119,"offset":1966}}}],"position":{"start":{"line":63,"column":112,"offset":1959},"end":{"line":63,"column":119,"offset":1966}}},"children":"<div>"}]," elements to look like headings:"]}]
+f:["$","$Lb","pre-2,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<main>\n  <h1>Products</h1>\n\n  <section>\n    <h2>Laptops</h2>\n  </section>\n</main>\n"}],"position":{"start":{"line":65,"column":1,"offset":2000},"end":{"line":73,"column":4,"offset":2093}}},"children":"<main>\n  <h1>Products</h1>\n\n  <section>\n    <h2>Laptops</h2>\n  </section>\n</main>\n"}]
+10:["$","p","p-12",{"children":"Use proper headings, lists, tables, landmarks, labels, and form controls to preserve that structure."}]
+11:["$","h3","h3-3",{"id":"contrast","children":"Contrast"}]
+12:["$","p","p-13",{"children":"For text, WCAG AAA generally requires:"}]
+13:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Text"}],["$","th","th-1",{"style":{"textAlign":"right"},"children":"AA"}],["$","th","th-2",{"style":{"textAlign":"right"},"children":"AAA"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Normal text"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"4.5:1"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"7:1"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Large text"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"3:1"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"4.5:1"}]]}]]}]]}]
+14:["$","p","p-14",{"children":"Important UI components and graphics also need sufficient contrast. Never rely on color alone: explicit labels such as the following are better than only red and green states."}]
+15:["$","$Lb","pre-3,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"✕ Invalid email\n✓ Valid email\n"}],"position":{"start":{"line":88,"column":1,"offset":2557},"end":{"line":91,"column":4,"offset":2598}}},"children":"✕ Invalid email\n✓ Valid email\n"}]
+16:["$","h3","h3-4",{"id":"zoom-and-reflow","children":"Zoom and reflow"}]
+17:["$","p","p-15",{"children":"The application should remain usable when users zoom to 200%, 300%, or 400%. Avoid rigid layouts such as:"}]
+18:["$","$Lb","pre-4,code-0",{"className":"language-css","node":{"type":"element","tagName":"code","properties":{"className":["language-css"]},"children":[{"type":"text","value":".page {\n  width: 1440px;\n}\n"}],"position":{"start":{"line":97,"column":1,"offset":2728},"end":{"line":101,"column":4,"offset":2765}}},"children":".page {\n  width: 1440px;\n}\n"}]
+19:["$","p","p-16",{"children":"Prefer responsive sizing:"}]
+1a:["$","$Lb","pre-5,code-0",{"className":"language-css","node":{"type":"element","tagName":"code","properties":{"className":["language-css"]},"children":[{"type":"text","value":".page {\n  width: min(100% - 2rem, 1200px);\n  margin-inline: auto;\n}\n"}],"position":{"start":{"line":105,"column":1,"offset":2794},"end":{"line":110,"column":4,"offset":2872}}},"children":".page {\n  width: min(100% - 2rem, 1200px);\n  margin-inline: auto;\n}\n"}]
+1b:["$","hr","hr-1",{}]
+1c:["$","h2","h2-1",{"id":"2-operable","children":"2. Operable"}]
+1d:["$","p","p-17",{"children":"All functionality should work without requiring a mouse."}]
+1e:["$","h3","h3-5",{"id":"keyboard-accessibility","children":"Keyboard accessibility"}]
+1f:["$","p","p-18",{"children":"Interactive controls should support keyboard operation. Prefer a native button:"}]
+20:["$","$Lb","pre-6,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<button>Save</button>\n"}],"position":{"start":{"line":122,"column":1,"offset":3062},"end":{"line":124,"column":4,"offset":3095}}},"children":"<button>Save</button>\n"}]
+21:["$","p","p-19",{"children":"instead of:"}]
+22:["$","$Lb","pre-7,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<div onclick=\"save()\">Save</div>\n"}],"position":{"start":{"line":128,"column":1,"offset":3110},"end":{"line":130,"column":4,"offset":3154}}},"children":"<div onclick=\"save()\">Save</div>\n"}]
+23:["$","p","p-20",{"children":["Keyboard users commonly rely on ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Tab","position":{"start":{"line":132,"column":33,"offset":3188},"end":{"line":132,"column":38,"offset":3193}}}],"position":{"start":{"line":132,"column":33,"offset":3188},"end":{"line":132,"column":38,"offset":3193}}},"children":"Tab"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Shift + Tab","position":{"start":{"line":132,"column":40,"offset":3195},"end":{"line":132,"column":53,"offset":3208}}}],"position":{"start":{"line":132,"column":40,"offset":3195},"end":{"line":132,"column":53,"offset":3208}}},"children":"Shift + Tab"}],", ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Enter","position":{"start":{"line":132,"column":55,"offset":3210},"end":{"line":132,"column":62,"offset":3217}}}],"position":{"start":{"line":132,"column":55,"offset":3210},"end":{"line":132,"column":62,"offset":3217}}},"children":"Enter"}],", ",["$","$Lb","code-3",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Space","position":{"start":{"line":132,"column":64,"offset":3219},"end":{"line":132,"column":71,"offset":3226}}}],"position":{"start":{"line":132,"column":64,"offset":3219},"end":{"line":132,"column":71,"offset":3226}}},"children":"Space"}],", ",["$","$Lb","code-4",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Escape","position":{"start":{"line":132,"column":73,"offset":3228},"end":{"line":132,"column":81,"offset":3236}}}],"position":{"start":{"line":132,"column":73,"offset":3228},"end":{"line":132,"column":81,"offset":3236}}},"children":"Escape"}],", and the arrow keys, depending on the component."]}]
+24:["$","h3","h3-6",{"id":"no-keyboard-traps","children":"No keyboard traps"}]
+25:["$","p","p-21",{"children":"Users must be able to enter and leave interactive components. Common problem areas include modals, dropdowns, date pickers, editors, carousels, and embedded content."}]
+26:["$","h3","h3-7",{"id":"focus-order","children":"Focus order"}]
+27:["$","p","p-22",{"children":"Focus should follow a logical sequence:"}]
+28:["$","$Lb","pre-8,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Name\n↓\nEmail\n↓\nPassword\n↓\nSubmit\n"}],"position":{"start":{"line":142,"column":1,"offset":3535},"end":{"line":150,"column":4,"offset":3579}}},"children":"Name\n↓\nEmail\n↓\nPassword\n↓\nSubmit\n"}]
+29:["$","p","p-23",{"children":"Avoid manually rearranging focus with positive values such as:"}]
+2a:["$","$Lb","pre-9,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"tabindex=\"5\"\n"}],"position":{"start":{"line":154,"column":1,"offset":3645},"end":{"line":156,"column":4,"offset":3669}}},"children":"tabindex=\"5\"\n"}]
+2b:["$","h3","h3-8",{"id":"visible-focus","children":"Visible focus"}]
+2c:["$","p","p-24",{"children":"Users need to know where keyboard focus is."}]
+2d:["$","$Lb","pre-10,code-0",{"className":"language-css","node":{"type":"element","tagName":"code","properties":{"className":["language-css"]},"children":[{"type":"text","value":":focus-visible {\n  outline: 3px solid currentColor;\n  outline-offset: 3px;\n}\n"}],"position":{"start":{"line":162,"column":1,"offset":3735},"end":{"line":167,"column":4,"offset":3822}}},"children":":focus-visible {\n  outline: 3px solid currentColor;\n  outline-offset: 3px;\n}\n"}]
+2e:["$","p","p-25",{"children":["Avoid globally removing focus outlines without a clear replacement. WCAG 2.2 added stronger focus requirements, including ",["$","strong","strong-0",{"children":"Focus Not Obscured"}]," and ",["$","strong","strong-1",{"children":"Focus Appearance"}],". Sticky headers, cookie banners, fixed footers, or floating widgets must not hide the focused element."]}]
+2f:["$","h3","h3-9",{"id":"navigation","children":"Navigation"}]
+30:["$","p","p-26",{"children":"Provide predictable ways to move through the application:"}]
+31:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Descriptive page titles"}],"\n",["$","li","li-1",{"children":"Logical headings"}],"\n",["$","li","li-2",{"children":"Clear link text"}],"\n",["$","li","li-3",{"children":"Consistent navigation"}],"\n",["$","li","li-4",{"children":"Skip links"}],"\n",["$","li","li-5",{"children":"Breadcrumbs where useful"}],"\n",["$","li","li-6",{"children":"Multiple ways to locate content on larger sites"}],"\n"]}]
+32:["$","p","p-27",{"children":"Example skip link:"}]
+33:["$","$Lb","pre-11,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<a href=\"#main\">Skip to main content</a>\n\n<main id=\"main\">\n  ...\n</main>\n"}],"position":{"start":{"line":185,"column":1,"offset":4371},"end":{"line":191,"column":4,"offset":4455}}},"children":"<a href=\"#main\">Skip to main content</a>\n\n<main id=\"main\">\n  ...\n</main>\n"}]
+34:["$","p","p-28",{"children":"Avoid vague links such as ?Click here,? ?Read more,? or ?More.? Prefer descriptive text such as ?Read the accessibility report? or ?View security settings.?"}]
+35:["$","h3","h3-10",{"id":"target-size","children":"Target size"}]
+36:["$","p","p-29",{"children":"Controls should be large and spaced enough to activate reliably. This helps users with limited dexterity or tremors, as well as those using touch devices, styluses, or alternative pointing devices."}]
+37:["$","h3","h3-11",{"id":"dragging-alternatives","children":"Dragging alternatives"}]
+38:["$","p","p-30",{"children":"If an interface supports:"}]
+39:["$","$Lb","pre-12,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Drag task → Done\n"}],"position":{"start":{"line":203,"column":1,"offset":4885},"end":{"line":205,"column":4,"offset":4913}}},"children":"Drag task → Done\n"}]
+3a:["$","p","p-31",{"children":"also provide another mechanism:"}]
+3b:["$","$Lb","pre-13,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Move to:\n[Done ▼]\n"}],"position":{"start":{"line":209,"column":1,"offset":4948},"end":{"line":212,"column":4,"offset":4977}}},"children":"Move to:\n[Done ▼]\n"}]
+3c:["$","p","p-32",{"children":"Dragging should not be the only way to complete an action unless it is essential."}]
+3d:["$","h3","h3-12",{"id":"motion","children":"Motion"}]
+3e:["$","p","p-33",{"children":"If device motion triggers an action, provide another control:"}]
+3f:["$","$Lb","pre-14,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<button>Undo</button>\n"}],"position":{"start":{"line":220,"column":1,"offset":5137},"end":{"line":222,"column":4,"offset":5170}}},"children":"<button>Undo</button>\n"}]
+40:["$","h3","h3-13",{"id":"timing","children":"Timing"}]
+41:["$","p","p-34",{"children":"Users may need more time to read or complete tasks. Where time limits are not essential, remove them. Otherwise provide mechanisms such as:"}]
+42:["$","$Lb","pre-15,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Session expires in 2 minutes.\n\n[Extend session]\n"}],"position":{"start":{"line":228,"column":1,"offset":5325},"end":{"line":232,"column":4,"offset":5384}}},"children":"Session expires in 2 minutes.\n\n[Extend session]\n"}]
+43:["$","h3","h3-14",{"id":"flashing-and-animation","children":"Flashing and animation"}]
+44:["$","p","p-35",{"children":"Avoid harmful flashing and unnecessary motion. Support reduced-motion preferences where appropriate:"}]
+45:["$","$Lb","pre-16,code-0",{"className":"language-css","node":{"type":"element","tagName":"code","properties":{"className":["language-css"]},"children":[{"type":"text","value":"@media (prefers-reduced-motion: reduce) {\n  * {\n    scroll-behavior: auto;\n  }\n}\n"}],"position":{"start":{"line":238,"column":1,"offset":5516},"end":{"line":244,"column":4,"offset":5607}}},"children":"@media (prefers-reduced-motion: reduce) {\n  * {\n    scroll-behavior: auto;\n  }\n}\n"}]
+46:["$","hr","hr-2",{}]
+47:["$","h2","h2-2",{"id":"3-understandable","children":"3. Understandable"}]
+48:["$","p","p-36",{"children":"Users should understand both the content and the way the interface behaves."}]
+49:["$","h3","h3-15",{"id":"language","children":"Language"}]
+4a:["$","p","p-37",{"children":"Declare the page language:"}]
+4b:["$","$Lb","pre-17,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<html lang=\"en\">\n"}],"position":{"start":{"line":256,"column":1,"offset":5755},"end":{"line":258,"column":4,"offset":5783}}},"children":"<html lang=\"en\">\n"}]
+4c:["$","p","p-38",{"children":"Use language changes when needed:"}]
+4d:["$","$Lb","pre-18,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<span lang=\"ja\">こんにちは</span>\n"}],"position":{"start":{"line":262,"column":1,"offset":5820},"end":{"line":264,"column":4,"offset":5860}}},"children":"<span lang=\"ja\">こんにちは</span>\n"}]
+4e:["$","p","p-39",{"children":"This helps screen readers pronounce content correctly."}]
+4f:["$","h3","h3-16",{"id":"readability","children":"Readability"}]
+50:["$","p","p-40",{"children":"AAA places stronger emphasis on understandable text. Good practices include:"}]
+51:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Clear headings"}],"\n",["$","li","li-1",{"children":"Short paragraphs"}],"\n",["$","li","li-2",{"children":"Defined abbreviations"}],"\n",["$","li","li-3",{"children":"Familiar terminology"}],"\n",["$","li","li-4",{"children":"Reasonable line length"}],"\n",["$","li","li-5",{"children":"Sufficient line spacing"}],"\n",["$","li","li-6",{"children":"Avoiding unnecessary jargon"}],"\n"]}]
+52:["$","p","p-41",{"children":"For example, write ?Web Content Accessibility Guidelines (WCAG)? on first use instead of assuming every reader already knows the abbreviation."}]
+53:["$","h3","h3-17",{"id":"predictability","children":"Predictability"}]
+54:["$","p","p-42",{"children":"Interfaces should behave consistently. Navigation should not unexpectedly change order between pages, and form controls should not trigger surprising actions."}]
+55:["$","h3","h3-18",{"id":"consistent-help","children":"Consistent help"}]
+56:["$","p","p-43",{"children":["WCAG 2.2 introduced ",["$","strong","strong-0",{"children":"Consistent Help"}],". Repeated support mechanisms such as contact support, FAQ, chat, and a help center should appear consistently across pages."]}]
+57:["$","hr","hr-3",{}]
+58:["$","h3","h3-19",{"id":"forms-and-validation","children":"Forms and Validation"}]
+59:["$","p","p-44",{"children":"Forms are one of the most common accessibility failure points."}]
+5a:["$","h4","h4-0",{"children":"Labels"}]
+5b:["$","p","p-45",{"children":"Use real labels:"}]
+5c:["$","$Lb","pre-19,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\">\n"}],"position":{"start":{"line":300,"column":1,"offset":6814},"end":{"line":303,"column":4,"offset":6890}}},"children":"<label for=\"email\">Email</label>\n<input id=\"email\" type=\"email\">\n"}]
+5d:["$","p","p-46",{"children":"Do not rely on placeholders as the only label."}]
+5e:["$","h4","h4-1",{"children":"Instructions"}]
+5f:["$","p","p-47",{"children":"Give users requirements before they fail."}]
+60:["$","$Lb","pre-20,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Password must contain:\n- 12 characters\n- one number\n- one special character\n"}],"position":{"start":{"line":311,"column":1,"offset":7002},"end":{"line":316,"column":4,"offset":7089}}},"children":"Password must contain:\n- 12 characters\n- one number\n- one special character\n"}]
+61:["$","h4","h4-2",{"children":"Error messages"}]
+62:["$","p","p-48",{"children":"Bad:"}]
+63:["$","$Lb","pre-21,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Invalid input.\n"}],"position":{"start":{"line":322,"column":1,"offset":7118},"end":{"line":324,"column":4,"offset":7144}}},"children":"Invalid input.\n"}]
+64:["$","p","p-49",{"children":"Better:"}]
+65:["$","$Lb","pre-22,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Email address is invalid.\nEnter an address such as name@example.com.\n"}],"position":{"start":{"line":328,"column":1,"offset":7155},"end":{"line":331,"column":4,"offset":7235}}},"children":"Email address is invalid.\nEnter an address such as name@example.com.\n"}]
+66:["$","p","p-50",{"children":"A good error explains what went wrong, where the problem occurred, and how the user can fix it. Associate errors programmatically with the relevant field:"}]
+67:["$","$Lb","pre-23,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<input\n  id=\"email\"\n  aria-invalid=\"true\"\n  aria-describedby=\"email-error\"\n>\n\n<p id=\"email-error\">\n  Enter a valid email address.\n</p>\n"}],"position":{"start":{"line":335,"column":1,"offset":7393},"end":{"line":345,"column":4,"offset":7539}}},"children":"<input\n  id=\"email\"\n  aria-invalid=\"true\"\n  aria-describedby=\"email-error\"\n>\n\n<p id=\"email-error\">\n  Enter a valid email address.\n</p>\n"}]
+68:["$","h4","h4-3",{"children":"Error prevention"}]
+69:["$","p","p-51",{"children":"Important actions should support review or correction, especially for payments, legal submissions, account deletion, and data deletion. Possible safeguards include reviewing or editing before final submission, confirmation, and undo."}]
+6a:["$","h4","h4-4",{"children":"Redundant entry"}]
+6b:["$","p","p-52",{"children":"WCAG 2.2 discourages unnecessarily requesting the same information twice. Instead of asking users to retype an address, offer an option such as:"}]
+6c:["$","$Lb","pre-24,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"☑ Billing address is the same as shipping address\n"}],"position":{"start":{"line":355,"column":1,"offset":7967},"end":{"line":357,"column":4,"offset":8028}}},"children":"☑ Billing address is the same as shipping address\n"}]
+6d:["$","h4","h4-5",{"children":"Accessible authentication"}]
+6e:["$","p","p-53",{"children":"Authentication should work with password managers, copy and paste, and autofill. Avoid blocking paste:"}]
+6f:["$","$Lb","pre-25,code-0",{"className":"language-javascript","node":{"type":"element","tagName":"code","properties":{"className":["language-javascript"]},"children":[{"type":"text","value":"passwordInput.onpaste = e => e.preventDefault();\n"}],"position":{"start":{"line":363,"column":1,"offset":8166},"end":{"line":365,"column":4,"offset":8232}}},"children":"passwordInput.onpaste = e => e.preventDefault();\n"}]
+70:["$","p","p-54",{"children":"AAA places even stronger requirements on avoiding unnecessary cognitive-function tests during authentication."}]
+71:["$","hr","hr-4",{}]
+72:["$","h2","h2-3",{"id":"4-robust","children":"4. Robust"}]
+73:["$","p","p-55",{"children":"Accessible interfaces must expose correct information to assistive technologies."}]
+74:["$","h3","h3-20",{"id":"semantic-html-first","children":"Semantic HTML first"}]
+75:["$","p","p-56",{"children":"Prefer native controls:"}]
+76:["$","$Lb","pre-26,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<button>Delete</button>\n"}],"position":{"start":{"line":379,"column":1,"offset":8496},"end":{"line":381,"column":4,"offset":8531}}},"children":"<button>Delete</button>\n"}]
+77:["$","p","p-57",{"children":"over recreating them:"}]
+78:["$","$Lb","pre-27,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<div role=\"button\" tabindex=\"0\">\n  Delete\n</div>\n"}],"position":{"start":{"line":385,"column":1,"offset":8556},"end":{"line":389,"column":4,"offset":8616}}},"children":"<div role=\"button\" tabindex=\"0\">\n  Delete\n</div>\n"}]
+79:["$","p","p-58",{"children":"The native control already provides keyboard behavior, focus, semantics, activation, and accessibility API support."}]
+7a:["$","h3","h3-21",{"id":"accessibility-tree","children":"Accessibility tree"}]
+7b:["$","p","p-59",{"children":"Conceptually:"}]
+7c:["$","$Lb","pre-28,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"HTML\n ↓\nDOM\n ↓\nAccessibility Tree\n ↓\nScreen Reader\n"}],"position":{"start":{"line":397,"column":1,"offset":8774},"end":{"line":405,"column":4,"offset":8836}}},"children":"HTML\n ↓\nDOM\n ↓\nAccessibility Tree\n ↓\nScreen Reader\n"}]
+7d:["$","p","p-60",{"children":"For:"}]
+7e:["$","$Lb","pre-29,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<button aria-label=\"Close dialog\">\n  <svg aria-hidden=\"true\">...</svg>\n</button>\n"}],"position":{"start":{"line":409,"column":1,"offset":8844},"end":{"line":413,"column":4,"offset":8936}}},"children":"<button aria-label=\"Close dialog\">\n  <svg aria-hidden=\"true\">...</svg>\n</button>\n"}]
+7f:["$","p","p-61",{"children":"assistive technology should receive something similar to:"}]
+80:["$","$Lb","pre-30,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Role: button\nName: Close dialog\n"}],"position":{"start":{"line":417,"column":1,"offset":8997},"end":{"line":420,"column":4,"offset":9040}}},"children":"Role: button\nName: Close dialog\n"}]
+81:["$","h3","h3-22",{"id":"accessible-names","children":"Accessible names"}]
+82:["$","p","p-62",{"children":"Every interactive control needs a meaningful accessible name. For icon-only buttons, provide a label:"}]
+83:["$","$Lb","pre-31,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<button aria-label=\"Search\">\n  <svg aria-hidden=\"true\">...</svg>\n</button>\n"}],"position":{"start":{"line":426,"column":1,"offset":9167},"end":{"line":430,"column":4,"offset":9253}}},"children":"<button aria-label=\"Search\">\n  <svg aria-hidden=\"true\">...</svg>\n</button>\n"}]
+84:["$","h3","h3-23",{"id":"aria","children":"ARIA"}]
+85:["$","p","p-63",{"children":"ARIA can expose additional roles, states, properties, and relationships. For example:"}]
+86:["$","$Lb","pre-32,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<button\n  aria-expanded=\"false\"\n  aria-controls=\"menu\"\n>\n  Menu\n</button>\n"}],"position":{"start":{"line":436,"column":1,"offset":9352},"end":{"line":443,"column":4,"offset":9437}}},"children":"<button\n  aria-expanded=\"false\"\n  aria-controls=\"menu\"\n>\n  Menu\n</button>\n"}]
+87:["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"Use native HTML whenever possible. Use ARIA when HTML alone is insufficient."}],"\n"]}]
+88:["$","p","p-64",{"children":"ARIA changes semantics, but it does not automatically implement keyboard behavior or component logic."}]
+89:["$","h3","h3-24",{"id":"hidden-content","children":"Hidden content"}]
+8a:["$","p","p-65",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"display: none;","position":{"start":{"line":451,"column":1,"offset":9642},"end":{"line":451,"column":17,"offset":9658}}}],"position":{"start":{"line":451,"column":1,"offset":9642},"end":{"line":451,"column":17,"offset":9658}}},"children":"display: none;"}]," normally removes content visually and from the accessibility tree. If content should be visually hidden but still announced, use an ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"sr-only","position":{"start":{"line":451,"column":150,"offset":9791},"end":{"line":451,"column":159,"offset":9800}}}],"position":{"start":{"line":451,"column":150,"offset":9791},"end":{"line":451,"column":159,"offset":9800}}},"children":"sr-only"}]," technique instead."]}]
+8b:["$","h3","h3-25",{"id":"dynamic-content","children":"Dynamic content"}]
+8c:["$","p","p-66",{"children":"Modern applications often update without page reloads. Important updates may need live regions:"}]
+8d:["$","$Lb","pre-33,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<div aria-live=\"polite\">\n  Profile saved successfully.\n</div>\n"}],"position":{"start":{"line":457,"column":1,"offset":9939},"end":{"line":461,"column":4,"offset":10012}}},"children":"<div aria-live=\"polite\">\n  Profile saved successfully.\n</div>\n"}]
+8e:["$","p","p-67",{"children":"Urgent errors may use:"}]
+8f:["$","$Lb","pre-34,code-0",{"className":"language-html","node":{"type":"element","tagName":"code","properties":{"className":["language-html"]},"children":[{"type":"text","value":"<div role=\"alert\">\n  Payment failed.\n</div>\n"}],"position":{"start":{"line":465,"column":1,"offset":10038},"end":{"line":469,"column":4,"offset":10093}}},"children":"<div role=\"alert\">\n  Payment failed.\n</div>\n"}]
+90:["$","p","p-68",{"children":"Do not overuse announcements or the interface becomes noisy."}]
+91:["$","h3","h3-26",{"id":"dialogs","children":"Dialogs"}]
+92:["$","p","p-69",{"children":"Accessible dialogs should generally:"}]
+93:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":"Receive focus when opened."}],"\n",["$","li","li-1",{"children":"Have an accessible name."}],"\n",["$","li","li-2",{"children":"Prevent accidental background interaction."}],"\n",["$","li","li-3",{"children":"Support keyboard closing."}],"\n",["$","li","li-4",{"children":"Restore focus when closed."}],"\n"]}]
+94:["$","p","p-70",{"children":["Native ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"<dialog>","position":{"start":{"line":483,"column":8,"offset":10379},"end":{"line":483,"column":18,"offset":10389}}}],"position":{"start":{"line":483,"column":8,"offset":10379},"end":{"line":483,"column":18,"offset":10389}}},"children":"<dialog>"}]," can simplify part of this behavior."]}]
+95:["$","h3","h3-27",{"id":"custom-widgets","children":"Custom widgets"}]
+96:["$","p","p-71",{"children":"Components such as tabs, menus, comboboxes, listboxes, grids, trees, and sliders should follow established keyboard interaction patterns instead of inventing custom behavior."}]
+97:["$","hr","hr-5",{}]
+98:["$","h2","h2-4",{"id":"wcag-2-2-aaa-checklist","children":"WCAG 2.2 AAA Checklist"}]
+99:["$","p","p-72",{"children":"A practical AAA review should cover all applicable A, AA, and AAA criteria."}]
+9a:["$","p","p-73",{"children":["$","strong","strong-0",{"children":"Content"}]}]
+9b:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Meaningful images have useful alt text."}],"\n",["$","li","li-1",{"children":"Decorative images are ignored by assistive technology."}],"\n",["$","li","li-2",{"children":"Heading structure is logical."}],"\n",["$","li","li-3",{"children":"Page titles are descriptive."}],"\n",["$","li","li-4",{"children":"Page and inline languages are declared."}],"\n",["$","li","li-5",{"children":"Abbreviations and difficult terminology are explained."}],"\n",["$","li","li-6",{"children":"Long-form content remains readable."}],"\n"]}]
+9c:["$","p","p-74",{"children":["$","strong","strong-0",{"children":"Visual Design"}]}]
+9d:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":"AAA text contrast targets are met where required."}],"\n",["$","li","li-1",{"children":"UI components remain distinguishable."}],"\n",["$","li","li-2",{"children":"Information does not depend on color alone."}],"\n",["$","li","li-3",{"children":"Focus indicators are clearly visible."}],"\n",["$","li","li-4",{"children":"Focus is not obscured by floating or sticky UI."}],"\n",["$","li","li-5",{"children":"Content remains usable at high zoom."}],"\n",["$","li","li-6",{"children":"Layout reflows correctly."}],"\n"]}]
+9e:["$","p","p-75",{"children":["$","strong","strong-0",{"children":"Keyboard"}]}]
+9f:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"All functionality works without a mouse."}],"\n",["$","li","li-1",{"children":"Focus order is logical."}],"\n",["$","li","li-2",{"children":"No keyboard traps exist."}],"\n",["$","li","li-3",{"children":"Dialogs manage focus correctly."}],"\n",["$","li","li-4",{"children":"Custom widgets follow established keyboard patterns."}],"\n",["$","li","li-5",{"children":"Skip navigation is available where useful."}],"\n"]}]
+a0:["$","p","p-76",{"children":["$","strong","strong-0",{"children":"Forms"}]}]
+a1:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Inputs have accessible labels."}],"\n",["$","li","li-1",{"children":"Required fields are clearly identified."}],"\n",["$","li","li-2",{"children":"Instructions appear before errors."}],"\n",["$","li","li-3",{"children":"Errors explain how to recover."}],"\n",["$","li","li-4",{"children":"Errors are programmatically connected to fields."}],"\n",["$","li","li-5",{"children":"Important actions can be reviewed or corrected."}],"\n",["$","li","li-6",{"children":"Previously entered data is reused where possible."}],"\n"]}]
+a2:["$","p","p-77",{"children":["$","strong","strong-0",{"children":"Authentication"}]}]
+a3:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":"Password managers work."}],"\n",["$","li","li-1",{"children":"Copy and paste are allowed."}],"\n",["$","li","li-2",{"children":"Autofill works."}],"\n",["$","li","li-3",{"children":"Authentication avoids unnecessary cognitive tests."}],"\n",["$","li","li-4",{"children":"Accessible alternatives exist where required."}],"\n"]}]
+a4:["$","p","p-78",{"children":["$","strong","strong-0",{"children":"Media"}]}]
+a5:["$","ul","ul-9",{"children":["\n",["$","li","li-0",{"children":"Captions are available."}],"\n",["$","li","li-1",{"children":"Audio descriptions are provided when required."}],"\n",["$","li","li-2",{"children":"Transcripts are available where appropriate."}],"\n",["$","li","li-3",{"children":"AAA media requirements such as sign-language interpretation are reviewed where applicable."}],"\n"]}]
+a6:["$","p","p-79",{"children":["$","strong","strong-0",{"children":"Motion and Timing"}]}]
+a7:["$","ul","ul-10",{"children":["\n",["$","li","li-0",{"children":"Flashing content stays within safety limits."}],"\n",["$","li","li-1",{"children":"Reduced-motion preferences are respected."}],"\n",["$","li","li-2",{"children":"Moving content can be paused where necessary."}],"\n",["$","li","li-3",{"children":"Time limits are removable or extendable where required."}],"\n",["$","li","li-4",{"children":"Motion-based actions have alternatives."}],"\n"]}]
+a8:["$","p","p-80",{"children":["$","strong","strong-0",{"children":"Navigation"}]}]
+a9:["$","ul","ul-11",{"children":["\n",["$","li","li-0",{"children":"Navigation is consistent."}],"\n",["$","li","li-1",{"children":"Help appears consistently."}],"\n",["$","li","li-2",{"children":"Link purpose is clear."}],"\n",["$","li","li-3",{"children":"Multiple navigation methods exist where applicable."}],"\n",["$","li","li-4",{"children":"Users can determine their current location."}],"\n"]}]
+aa:["$","p","p-81",{"children":["$","strong","strong-0",{"children":"Pointer Interaction"}]}]
+ab:["$","ul","ul-12",{"children":["\n",["$","li","li-0",{"children":"Targets are sufficiently large."}],"\n",["$","li","li-1",{"children":"Controls are adequately spaced."}],"\n",["$","li","li-2",{"children":"Dragging has an alternative."}],"\n",["$","li","li-3",{"children":"Precision gestures are not unnecessarily required."}],"\n"]}]
+ac:["$","p","p-82",{"children":["$","strong","strong-0",{"children":"Semantics and ARIA"}]}]
+ad:["$","ul","ul-13",{"children":["\n",["$","li","li-0",{"children":"Native HTML is used first."}],"\n",["$","li","li-1",{"children":"Interactive controls have correct roles."}],"\n",["$","li","li-2",{"children":"Controls have meaningful accessible names."}],"\n",["$","li","li-3",{"children":"ARIA states stay synchronized with UI state."}],"\n",["$","li","li-4",{"children":"Dynamic messages are announced appropriately."}],"\n",["$","li","li-5",{"children":"Decorative content is hidden from assistive technology where necessary."}],"\n"]}]
+b2:null

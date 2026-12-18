@@ -1,0 +1,178 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+2e:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+2f:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+30:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+31:"$Sreact.suspense"
+4:T33f5,
+Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là *Ovadyah* - עֹבַדְיָה, nghĩa là "Người Phục Vụ CHÚA" hay "Tôi Tớ của Yahweh") là cuốn sách thứ ba mươi mốt trong Kinh Thánh, đứng thứ tư trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / *Trei Asar*). Với dung lượng vỏn vẹn chỉ gồm **1 chương duy nhất (21 câu)**, Áp-đia là cuốn sách ngắn nhất trong toàn bộ quy điển Cựu Ước; tuy nhiên, sách lại chứa đựng một thông điệp thần học vô cùng đanh thép và sâu sắc về công lý tối thượng của Đức Chúa Trời.
+
+Nội dung cuốn sách tập trung vào lời sấm phán xét giáng trên **xứ Ê-đôm** (dòng dõi của Ê-sau, người anh song sinh của Gia-cốp / Y-sơ-ra-ên). Mối thâm thù huynh đệ cay đắng kéo dài từ thời các tổ phụ (Sáng Thế Ký 25, 27) đã bùng nổ đỉnh điểm khi thành thánh Giê-ru-sa-lem bị quân đội Ba-by-lôn xâm chiếm và tàn phá vào năm 586 TCN. Thay vì ra tay cứu giúp người anh em ruột thịt của mình, dân Ê-đôm đã đứng nhìn dửng dưng, hùa theo quân thù, cướp bóc của cải và phục kích giết hại những người Do Thái tị nạn đào thoát tại các ngã ba đường (Thi Thiên 137:7; Ca Thương 4:21–22; Ê-xê-chi-ên 35).
+
+Mạch chính xuyên suốt toàn bộ sách là: **Sự kiêu ngạo tự phụ của con người nơi các thành lũy núi đá hiểm trở sẽ bị Đức Chúa Trời hạ xuống tận đáy; sự tàn nhẫn và phản bội đối với anh em ruột thịt sẽ gặt lấy quả báo công chính ("Ngươi đối đãi thế nào, sẽ bị đối đãi thế ấy"); và đỉnh cao là "Ngày của CHÚA" phán xét muôn dân, phục hồi dân sót tại Núi Si-ôn và xác lập Vương Quốc tối thượng đời đời của Đức Chúa Trời.**
+
+Bài viết dưới đây tóm lược toàn diện 21 câu sách Áp-đia, giải mã bối cảnh địa lý thành đá Petra, vạch trần 8 tội ác của sự phản bội, liên hệ với sự thành toàn nơi Đấng Christ và đúc kết những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo **Kinh Thánh Bản Dịch Mới (NVB)**.
+
+---
+
+## 1. Mối Thâm Thù Huynh Đệ Lịch Sử và Bối Cảnh Sách Áp-đia (Câu 1)
+
+Để hiểu được sức nặng của sách Áp-đia, người đọc cần nhìn lại nguồn gốc lịch sử của hai dân tộc xuất phát từ một dòng máu:
+
+
+
+Suốt nhiều thế kỷ, người Ê-đôm luôn nuôi dưỡng lòng đố kỵ và căm thù con cháu Gia-cốp:
+- Khi dân Y-sơ-ra-ên trên đường rời Ai Cập tiến về Đất Hứa, vua Ê-đôm đã dứt khoát từ chối và đem quân chặn đường không cho họ đi qua xứ mình (Dân Số Ký 20:14–21).
+- Trong suốt thời kỳ các vua, hai nước liên tục xảy ra các cuộc xung đột biên giới đẫm máu.
+- **Năm 586 TCN — Giọt nước tràn ly**: Khi đạo quân Ba-by-lôn san phẳng Giê-ru-sa-lem, dân Ê-đôm đã hả hê đứng reo hò: *"Hãy san phẳng nó! Hãy san phẳng nó cho đến tận nền!"* (Thi Thiên 137:7).
+
+---
+
+## 2. Ảo Tưởng Nơi Hang Đá và Sự Sụp Đổ Của Kẻ Kiêu Ngạo (Câu 2–9)
+
+Dân Ê-đôm định cư tại vùng núi non Sê-i-rơ hiểm trở phía nam Biển Chết, với kinh đô nổi tiếng là **Sê-la** (về sau người La Mã gọi là thành phố đá **Petra**). Các công trình thành quách và nhà cửa của họ được đục khoét trực tiếp vào các vách núi đá sa thạch cao ngất ngưởng, chỉ có thể tiếp cận qua một khe núi hẹp độc đạo (*Siq*) dài gần 2km.
+
+Địa thế thiên nhiên phòng thủ bất khả xâm phạm kết hợp với sự khôn ngoan của các học giả xứ Thê-man đã khiến lòng người Ê-đôm tràn ngập sự tự phụ kiêu ngạo:
+
+> 'Sự kiêu ngạo của lòng ngươi đã lừa dối ngươi,  
+> Hỡi kẻ sống trong các khe núi đá, dựng nhà trên nơi cao,  
+> Kẻ tự nhủ trong lòng rằng: **“Ai có thể kéo ta xuống đất được?”**' — Áp-đia 1:3[^4]
+
+
+
+### Bản án không thể trốn thoát của Đức Chúa Trời:
+
+> **'Dù ngươi bay cao như chim đại bàng, và dù ngươi đặt tổ mình giữa các vì sao,  
+> TỪ ĐÓ TA CŨNG SẼ KÉO NGƯƠI XUỐNG! — CHÚA phán vậy.'** — Áp-đia 1:4[^4]
+
+Chúa chỉ ra sự sụp đổ trọn vẹn của Ê-đôm qua những hình ảnh tương phản:
+- Kẻ trộm vào ban đêm chỉ cướp những gì chúng cần rồi đi; người hái nho còn chừa lại những chùm nho mót; nhưng kẻ thù sẽ **lùng sục và vét sạch mọi kho tàng bí mật** của Ê-sau (câu 5–6).
+- Mọi **đồng minh ký kết giao ước hòa bình** với Ê-đôm sẽ lừa dối, phản bội và đánh đuổi họ ra khỏi biên giới; những kẻ cùng ăn bánh với họ sẽ giăng bẫy bắt họ (câu 7).
+- Sự khôn ngoan của xứ Thê-man sẽ biến mất, các dũng sĩ núi Ê-sau sẽ run rẩy khiếp sợ và bị tuyệt diệt không còn một bóng người (câu 8–9).
+
+---
+
+## 3. Bản Cáo Trạng Tám Tội Ác: Sự Phản Bội Người Anh Em Gia-cốp (Câu 10–14)
+
+Lý do tối thượng khiến Đức Chúa Trời giáng họa tiêu diệt Ê-đôm không phải chỉ vì họ là dân ngoại, mà vì **tội bạo lực bất nhân đối với chính người anh em ruột thịt của mình**:
+
+> 'Vì cớ bạo lực chống lại người anh em ngươi là Gia-cốp,  
+> Ngươi sẽ bị bao phủ bởi sự nhục nhã, và ngươi sẽ bị tuyệt diệt đời đời!' — Áp-đia 1:10[^4]
+
+Từ câu 12 đến câu 14, Áp-đia công bố một chuỗi **tám lời quở trách nghiêm khắc ("Ngươi không nên...")**, phơi bày từng cấp độ suy đồi đạo đức từ sự thờ ơ lạnh lùng cho đến hành động đồng lõa giết hại:
+
+
+
+Tội ác của Ê-đôm leo thang từ trong **thái độ tấm lòng** (dửng dưng, vui mừng), biến thành **lời nói** (khoác lác, mỉa mai), rồi chuyển hóa thành **hành động bạo lực đẫm máu** (cướp phá của cải, chặn đường ngã ba giết chóc và nộp người tị nạn cho giặc).
+
+---
+
+## 4. "Ngày Của CHÚA" và Luật Nhân Quả Thuộc Linh Tuyệt Đối (Câu 15–16)
+
+Từ sự phán xét trên một quốc gia cụ thể là Ê-đôm, tầm nhìn tiên tri của Áp-đia được mở rộng ra toàn thể vũ trụ — **"Ngày của CHÚA" (*Yom Yahweh*) giáng trên mọi dân tộc**:
+
+> 'Vì Ngày của CHÚA đã gần kề trên tất cả các dân tộc!  
+> **NGƯƠI ĐÃ ĐỐI ĐÃI THẾ NÀO, NGƯƠI SẼ BỊ ĐỐI ĐÃI THẾ ẤY;  
+> VIỆC LÀM CỦA NGƯƠI SẼ QUAY TRỞ LẠI TRÊN ĐẦU NGƯƠI!**' — Áp-đia 1:15[^4]
+
+
+
+Đây là luật công lý thánh (*Lex Talionis*) của Đấng Tạo Hóa: Không một hành vi bạo lực, gian ác hay phản bội nào của con người có thể thoát khỏi sự ghi nhận của Chúa. Ê-đôm đã chè chén say sưa ăn mừng trên núi thánh của Chúa khi Đền Thờ sụp đổ; vì thế, họ và muôn dân ngoại bang gian ác sẽ phải **uống cạn chén thạnh nộ phán xét của Đức Chúa Trời** cho đến khi biến mất như chưa từng hiện hữu (câu 16).
+
+---
+
+## 5. Sự Phục Hồi Tại Si-ôn và Tuyên Ngôn: "Vương Quốc Sẽ Thuộc Về CHÚA" (Câu 17–21)
+
+Sách Áp-đia khép lại bằng một bức tranh đối lập vĩ đại giữa hai ngọn núi: **Núi Ê-sau (sự diệt vong hoàn toàn)** và **Núi Si-ôn (sự cứu rỗi và vương quyền đời đời)**:
+
+> 'Nhưng trên **Núi Si-ôn sẽ có sự giải cứu, và nơi ấy sẽ trở nên thánh khiết**;  
+> Nhà Gia-cốp sẽ nhận lại cơ nghiệp của mình!' — Áp-đia 1:17[^4]
+
+
+
+### Bức tranh phục hồi toàn diện (câu 18–20):
+- Nhà Gia-cốp và nhà Giô-sép sẽ như ngọn lửa bốc cháy, còn nhà Ê-sau sẽ như rơm rạ khô rụi; không một ai thuộc dòng dõi Ê-sau còn sót lại.
+- Dân lưu đày của Chúa sẽ trở về, mở rộng ranh giới và chiếm lại toàn bộ vùng đất hứa: miền Nê-ghép, vùng đồi núi Ê-phơ-ra-im, Sa-ma-ri, Ga-la-át cho đến tận Xa-rê-phát bên bờ Địa Trung Hải.
+
+### Tuyên ngôn vĩ đại kết thúc cuốn sách:
+
+> **'Những người giải cứu sẽ lên Núi Si-ôn để cai quản Núi Ê-sau,  
+> VÀ VƯƠNG QUỐC SẼ THUỘC VỀ CHÚA!'** — Áp-đia 1:21[^4]
+
+Mọi xung đột lịch sử, bạo lực và kiêu ngạo của con người cuối cùng đều phải quy phục trước một sự thật tối hậu: **Đức Chúa Trời là Vua Tể Trị muôn đời trên toàn cõi vũ trụ!**
+
+---
+
+## 6. Sách Áp-đia trong bức tranh cứu chuộc và hình bóng Đấng Christ
+
+1. **Sự Thành Toàn Tối Hậu: "Vương Quốc Thuộc Về Chúa"**:
+   - Câu kết của Áp-đia (*"Vương quốc sẽ thuộc về CHÚA"*) tìm thấy sự thành toàn trọn vẹn nơi **sự đắc thắng của Đức Chúa Jêsus Christ**.
+   - Trong Tân Ước, khi tiếng loa thứ bảy vang rền, toàn thể thiên đàng cùng đồng thanh công bố:
+   > 'Vương quốc của thế gian này đã thuộc về Chúa chúng ta và Đấng Christ của Ngài; và Ngài sẽ ngự trị đời đời vô cùng!' — Khải Huyền 11:15[^4]
+
+2. **Chúa Giê-xu — "Người Anh Em Chân Chính" Đích Thực**:
+   - Ê-sau là người anh ruột thịt nhưng đã phản bội, khinh bỉ và giết hại anh em mình lúc hoạn nạn $\rightarrow$ Trái lại, **Đức Chúa Jêsus Christ là "Người Anh Cả" toàn hảo** (Rô-ma 8:29; Hê-bơ-rơ 2:11–12), Đấng không hề xấu hổ khi gọi chúng ta là anh em.
+   - Ngài không đứng nhìn chúng ta chết mất; trái lại, Ngài đã từ bỏ ngai vàng vinh hiển, bước vào thế gian và xả thân trên Thập Tự Giá để cứu chuộc những kẻ vốn phản nghịch cùng Ngài!
+
+3. **Nơi Ẩn Náu Duy Nhất và Vững Bền**:
+   - Hang đá hiểm trở của thành Petra không thể bảo vệ người Ê-đôm trước cơn thịnh nộ thánh. Chỉ có **"Hòn Đá Muôn Đời" (*Rock of Ages*) là Chúa Cứu Thế Giê-xu** mới là nơi ẩn náu duy nhất giúp con người được xưng công chính và thoát khỏi sự phán xét đời đời.
+
+---
+
+## 7. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay
+
+- **Cảnh giác trước nọc độc của lòng kiêu ngạo**: Sự kiêu ngạo về tài sản, học thức, địa vị xã hội hay các mối quan hệ bảo đảm trần thế là một ảo tưởng lừa dối. Kinh Thánh cảnh báo: *"Sự kiêu ngạo đi trước, sự bại hoại theo sau; và tính tự cao đi trước sự vấp ngã"* (Châm Ngôn 16:18). Hãy luôn giữ tấm lòng khiêm nhường trước mặt Chúa.
+- **Từ bỏ thái độ thờ ơ và hả hê trên tai họa của tha nhân**: Tội lỗi của Ê-đôm bắt đầu từ việc "đứng nhìn dửng dưng" và "vui mừng khi anh em gặp nạn". Là Cơ Đốc nhân, chúng ta được kêu gọi: *"Hãy vui với kẻ vui, hãy khóc với kẻ khóc"* (Rô-ma 12:15), và *"Đừng vui mừng khi kẻ thù ngươi ngã quỵ, đừng để lòng ngươi hớn hở khi nó vấp ngã"* (Châm Ngôn 24:17).
+- **Quy luật gieo gặt trong cách đối nhân xử thế**: Hãy luôn ghi nhớ nguyên tắc: *"Ngươi đã đối đãi thế nào, ngươi sẽ bị đối đãi thế ấy"*. Khi chúng ta gieo tình yêu thương, sự tha thứ và lòng trắc ẩn, chúng ta sẽ gặt hái ân điển và sự thương xót dồi dào từ nơi Chúa (Ma-thi-ơ 5:7).
+- **Neo giữ niềm trông cậy nơi Vương Quốc Đời Đời**: Dù các thế lực bạo quyền và gian ác trần gian có vẻ hưng thịnh và kiên cố đến đâu, ngày phán xét của Chúa chắc chắn sẽ đến. Hãy kiên trì sống trung tín vì biết rằng Vương Quốc của Đấng Christ là bất diệt.
+
+---
+
+[^1]: Leslie C. Allen (1976). *The Books of Joel, Obadiah, Jonah, and Micah* (New International Commentary on the Old Testament - NICOT). Eerdmans.
+[^2]: Jeffrey J. Niehaus (1993). *Obadiah* (The Minor Prophets: An Exegetical and Expository Commentary, Vol. 2). Baker Academic.
+[^3]: BibleProject. *Obadiah Overview: The Fall of Edom and the Kingdom of God*. https://bibleproject.com/explore/video/obadiah/
+[^4]: Mọi trích dẫn Kinh Thánh trong bài viết được trích từ **Kinh Thánh Bản Dịch Mới (NVB)**, Vietnamese Bible, Inc.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tóm lược Kinh Thánh sách thứ 31: Áp-đia","date":"$D2026-09-14T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là ",["$","em","em-0",{"children":"Ovadyah"}]," - עֹבַדְיָה, nghĩa là \"Người Phục Vụ CHÚA\" hay \"Tôi Tớ của Yahweh\") là cuốn sách thứ ba mươi mốt trong Kinh Thánh, đứng thứ tư trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / ",["$","em","em-1",{"children":"Trei Asar"}],"). Với dung lượng vỏn vẹn chỉ gồm ",["$","strong","strong-0",{"children":"1 chương duy nhất (21 câu)"}],", Áp-đia là cuốn sách ngắn nhất trong toàn bộ quy điển Cựu Ước; tuy nhiên, sách lại chứa đựng một thông điệp thần học vô cùng đanh thép và sâu sắc về công lý tối thượng của Đức Chúa Trời."]}],"\n",["$","p","p-1",{"children":["Nội dung cuốn sách tập trung vào lời sấm phán xét giáng trên ",["$","strong","strong-0",{"children":"xứ Ê-đôm"}]," (dòng dõi của Ê-sau, người anh song sinh của Gia-cốp / Y-sơ-ra-ên). Mối thâm thù huynh đệ cay đắng kéo dài từ thời các tổ phụ (Sáng Thế Ký 25, 27) đã bùng nổ đỉnh điểm khi thành thánh Giê-ru-sa-lem bị quân đội Ba-by-lôn xâm chiếm và tàn phá vào năm 586 TCN. Thay vì ra tay cứu giúp người anh em ruột thịt của mình, dân Ê-đôm đã đứng nhìn dửng dưng, hùa theo quân thù, cướp bóc của cải và phục kích giết hại những người Do Thái tị nạn đào thoát tại các ngã ba đường (Thi Thiên 137:7; Ca Thương 4:21–22; Ê-xê-chi-ên 35)."]}],"\n",["$","p","p-2",{"children":["Mạch chính xuyên suốt toàn bộ sách là: ",["$","strong","strong-0",{"children":"Sự kiêu ngạo tự phụ của con người nơi các thành lũy núi đá hiểm trở sẽ bị Đức Chúa Trời hạ xuống tận đáy; sự tàn nhẫn và phản bội đối với anh em ruột thịt sẽ gặt lấy quả báo công chính (\"Ngươi đối đãi thế nào, sẽ bị đối đãi thế ấy\"); và đỉnh cao là \"Ngày của CHÚA\" phán xét muôn dân, phục hồi dân sót tại Núi Si-ôn và xác lập Vương Quốc tối thượng đời đời của Đức Chúa Trời."}]]}],"\n",["$","p","p-3",{"children":["Bài viết dưới đây tóm lược toàn diện 21 câu sách Áp-đia, giải mã bối cảnh địa lý thành đá Petra, vạch trần 8 tội ác của sự phản bội, liên hệ với sự thành toàn nơi Đấng Christ và đúc kết những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-m-i-th-m-th-huynh-l-ch-s-v-b-i-c-nh-s-ch-p-ia-c-u-1","children":"1. Mối Thâm Thù Huynh Đệ Lịch Sử và Bối Cảnh Sách Áp-đia (Câu 1)"}],"\n",["$","p","p-4",{"children":"Để hiểu được sức nặng của sách Áp-đia, người đọc cần nhìn lại nguồn gốc lịch sử của hai dân tộc xuất phát từ một dòng máu:"}],"\n",["$","p","p-5",{"children":"Suốt nhiều thế kỷ, người Ê-đôm luôn nuôi dưỡng lòng đố kỵ và căm thù con cháu Gia-cốp:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Khi dân Y-sơ-ra-ên trên đường rời Ai Cập tiến về Đất Hứa, vua Ê-đôm đã dứt khoát từ chối và đem quân chặn đường không cho họ đi qua xứ mình (Dân Số Ký 20:14–21)."}],"\n",["$","li","li-1",{"children":"Trong suốt thời kỳ các vua, hai nước liên tục xảy ra các cuộc xung đột biên giới đẫm máu."}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Năm 586 TCN — Giọt nước tràn ly"}],": Khi đạo quân Ba-by-lôn san phẳng Giê-ru-sa-lem, dân Ê-đôm đã hả hê đứng reo hò: ",["$","em","em-0",{"children":"\"Hãy san phẳng nó! Hãy san phẳng nó cho đến tận nền!\""}]," (Thi Thiên 137:7)."]}],"\n"]}],"\n",["$","hr","hr-1",{}],"\n",["$","h2","h2-1",{"id":"2-o-t-ng-n-i-hang-v-s-s-p-c-a-k-ki-u-ng-o-c-u-2-9","children":"2. Ảo Tưởng Nơi Hang Đá và Sự Sụp Đổ Của Kẻ Kiêu Ngạo (Câu 2–9)"}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d"]}]
+6:["$","$L2e",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 32: Giô-na","date":"Sep 15, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-15-tom-luoc-gio-na","excerpt":"Sách Tiên Tri Giô-na (tiếng Hê-bơ-rơ là Yonah - יוֹנָה, nghĩa là \"Chim Bồ Câu\") là cuốn sách thứ ba...","image":"/assets/post-covers/jonah.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 32: Giô-na cover image","primaryTag":"christianity","dateIso":"2026-09-14"},"nextPost":{"title":"Tóm lược Kinh Thánh sách thứ 30: A-mốt","date":"Sep 13, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-13-tom-luoc-a-mot","excerpt":"Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là Amos - עָמוֹס, nghĩa là \"Người Gánh Vác\" hay \"Gánh Nặng\") là cuốn...","image":"/assets/post-covers/amos.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 30: A-mốt cover image","primaryTag":"christianity","dateIso":"2026-09-12"},"hrefBase":"/blog"}]
+7:["$","$L2f",null,{"headings":[{"text":"1. Mối Thâm Thù Huynh Đệ Lịch Sử và Bối Cảnh Sách Áp-đia (Câu 1)","id":"1-m-i-th-m-th-huynh-l-ch-s-v-b-i-c-nh-s-ch-p-ia-c-u-1","level":2},{"text":"2. Ảo Tưởng Nơi Hang Đá và Sự Sụp Đổ Của Kẻ Kiêu Ngạo (Câu 2–9)","id":"2-o-t-ng-n-i-hang-v-s-s-p-c-a-k-ki-u-ng-o-c-u-2-9","level":2},{"text":"Bản án không thể trốn thoát của Đức Chúa Trời:","id":"b-n-n-kh-ng-th-tr-n-tho-t-c-a-c-ch-a-tr-i","level":3},{"text":"3. Bản Cáo Trạng Tám Tội Ác: Sự Phản Bội Người Anh Em Gia-cốp (Câu 10–14)","id":"3-b-n-c-o-tr-ng-t-m-t-i-c-s-ph-n-b-i-ng-i-anh-em-gia-c-p-c-u-10-14","level":2},{"text":"4. \"Ngày Của CHÚA\" và Luật Nhân Quả Thuộc Linh Tuyệt Đối (Câu 15–16)","id":"4-ng-y-c-a-ch-a-v-lu-t-nh-n-qu-thu-c-linh-tuy-t-i-c-u-15-16","level":2},{"text":"5. Sự Phục Hồi Tại Si-ôn và Tuyên Ngôn: \"Vương Quốc Sẽ Thuộc Về CHÚA\" (Câu 17–21)","id":"5-s-ph-c-h-i-t-i-si-n-v-tuy-n-ng-n-v-ng-qu-c-s-thu-c-v-ch-a-c-u-17-21","level":2},{"text":"Bức tranh phục hồi toàn diện (câu 18–20):","id":"b-c-tranh-ph-c-h-i-to-n-di-n-c-u-18-20","level":3},{"text":"Tuyên ngôn vĩ đại kết thúc cuốn sách:","id":"tuy-n-ng-n-v-i-k-t-th-c-cu-n-s-ch","level":3},{"text":"6. Sách Áp-đia trong bức tranh cứu chuộc và hình bóng Đấng Christ","id":"6-s-ch-p-ia-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","level":2},{"text":"7. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay","id":"7-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L30",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
+b:["$","p","p-6",{"children":["Dân Ê-đôm định cư tại vùng núi non Sê-i-rơ hiểm trở phía nam Biển Chết, với kinh đô nổi tiếng là ",["$","strong","strong-0",{"children":"Sê-la"}]," (về sau người La Mã gọi là thành phố đá ",["$","strong","strong-1",{"children":"Petra"}],"). Các công trình thành quách và nhà cửa của họ được đục khoét trực tiếp vào các vách núi đá sa thạch cao ngất ngưởng, chỉ có thể tiếp cận qua một khe núi hẹp độc đạo (",["$","em","em-0",{"children":"Siq"}],") dài gần 2km."]}]
+c:["$","p","p-7",{"children":"Địa thế thiên nhiên phòng thủ bất khả xâm phạm kết hợp với sự khôn ngoan của các học giả xứ Thê-man đã khiến lòng người Ê-đôm tràn ngập sự tự phụ kiêu ngạo:"}]
+d:["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Sự kiêu ngạo của lòng ngươi đã lừa dối ngươi,",["$","br","br-0",{}],"\n","Hỡi kẻ sống trong các khe núi đá, dựng nhà trên nơi cao,",["$","br","br-1",{}],"\n","Kẻ tự nhủ trong lòng rằng: ",["$","strong","strong-0",{"children":"“Ai có thể kéo ta xuống đất được?”"}],"' — Áp-đia 1:3",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+e:["$","h3","h3-0",{"id":"b-n-n-kh-ng-th-tr-n-tho-t-c-a-c-ch-a-tr-i","children":"Bản án không thể trốn thoát của Đức Chúa Trời:"}]
+f:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Dù ngươi bay cao như chim đại bàng, và dù ngươi đặt tổ mình giữa các vì sao,",["$","br","br-0",{}],"\n","TỪ ĐÓ TA CŨNG SẼ KÉO NGƯƠI XUỐNG! — CHÚA phán vậy.'"]}]," — Áp-đia 1:4",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-2","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+10:["$","p","p-8",{"children":"Chúa chỉ ra sự sụp đổ trọn vẹn của Ê-đôm qua những hình ảnh tương phản:"}]
+11:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Kẻ trộm vào ban đêm chỉ cướp những gì chúng cần rồi đi; người hái nho còn chừa lại những chùm nho mót; nhưng kẻ thù sẽ ",["$","strong","strong-0",{"children":"lùng sục và vét sạch mọi kho tàng bí mật"}]," của Ê-sau (câu 5–6)."]}],"\n",["$","li","li-1",{"children":["Mọi ",["$","strong","strong-0",{"children":"đồng minh ký kết giao ước hòa bình"}]," với Ê-đôm sẽ lừa dối, phản bội và đánh đuổi họ ra khỏi biên giới; những kẻ cùng ăn bánh với họ sẽ giăng bẫy bắt họ (câu 7)."]}],"\n",["$","li","li-2",{"children":"Sự khôn ngoan của xứ Thê-man sẽ biến mất, các dũng sĩ núi Ê-sau sẽ run rẩy khiếp sợ và bị tuyệt diệt không còn một bóng người (câu 8–9)."}],"\n"]}]
+12:["$","hr","hr-2",{}]
+13:["$","h2","h2-2",{"id":"3-b-n-c-o-tr-ng-t-m-t-i-c-s-ph-n-b-i-ng-i-anh-em-gia-c-p-c-u-10-14","children":"3. Bản Cáo Trạng Tám Tội Ác: Sự Phản Bội Người Anh Em Gia-cốp (Câu 10–14)"}]
+14:["$","p","p-9",{"children":["Lý do tối thượng khiến Đức Chúa Trời giáng họa tiêu diệt Ê-đôm không phải chỉ vì họ là dân ngoại, mà vì ",["$","strong","strong-0",{"children":"tội bạo lực bất nhân đối với chính người anh em ruột thịt của mình"}],":"]}]
+15:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["'Vì cớ bạo lực chống lại người anh em ngươi là Gia-cốp,",["$","br","br-0",{}],"\n","Ngươi sẽ bị bao phủ bởi sự nhục nhã, và ngươi sẽ bị tuyệt diệt đời đời!' — Áp-đia 1:10",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-3","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+16:["$","p","p-10",{"children":["Từ câu 12 đến câu 14, Áp-đia công bố một chuỗi ",["$","strong","strong-0",{"children":"tám lời quở trách nghiêm khắc (\"Ngươi không nên...\")"}],", phơi bày từng cấp độ suy đồi đạo đức từ sự thờ ơ lạnh lùng cho đến hành động đồng lõa giết hại:"]}]
+17:["$","p","p-11",{"children":["Tội ác của Ê-đôm leo thang từ trong ",["$","strong","strong-0",{"children":"thái độ tấm lòng"}]," (dửng dưng, vui mừng), biến thành ",["$","strong","strong-1",{"children":"lời nói"}]," (khoác lác, mỉa mai), rồi chuyển hóa thành ",["$","strong","strong-2",{"children":"hành động bạo lực đẫm máu"}]," (cướp phá của cải, chặn đường ngã ba giết chóc và nộp người tị nạn cho giặc)."]}]
+18:["$","hr","hr-3",{}]
+19:["$","h2","h2-3",{"id":"4-ng-y-c-a-ch-a-v-lu-t-nh-n-qu-thu-c-linh-tuy-t-i-c-u-15-16","children":"4. \"Ngày Của CHÚA\" và Luật Nhân Quả Thuộc Linh Tuyệt Đối (Câu 15–16)"}]
+1a:["$","p","p-12",{"children":["Từ sự phán xét trên một quốc gia cụ thể là Ê-đôm, tầm nhìn tiên tri của Áp-đia được mở rộng ra toàn thể vũ trụ — ",["$","strong","strong-0",{"children":["\"Ngày của CHÚA\" (",["$","em","em-0",{"children":"Yom Yahweh"}],") giáng trên mọi dân tộc"]}],":"]}]
+1b:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["'Vì Ngày của CHÚA đã gần kề trên tất cả các dân tộc!",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":["NGƯƠI ĐÃ ĐỐI ĐÃI THẾ NÀO, NGƯƠI SẼ BỊ ĐỐI ĐÃI THẾ ẤY;",["$","br","br-0",{}],"\n","VIỆC LÀM CỦA NGƯƠI SẼ QUAY TRỞ LẠI TRÊN ĐẦU NGƯƠI!"]}],"' — Áp-đia 1:15",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+1c:["$","p","p-13",{"children":["Đây là luật công lý thánh (",["$","em","em-0",{"children":"Lex Talionis"}],") của Đấng Tạo Hóa: Không một hành vi bạo lực, gian ác hay phản bội nào của con người có thể thoát khỏi sự ghi nhận của Chúa. Ê-đôm đã chè chén say sưa ăn mừng trên núi thánh của Chúa khi Đền Thờ sụp đổ; vì thế, họ và muôn dân ngoại bang gian ác sẽ phải ",["$","strong","strong-0",{"children":"uống cạn chén thạnh nộ phán xét của Đức Chúa Trời"}]," cho đến khi biến mất như chưa từng hiện hữu (câu 16)."]}]
+1d:["$","hr","hr-4",{}]
+1e:["$","h2","h2-4",{"id":"5-s-ph-c-h-i-t-i-si-n-v-tuy-n-ng-n-v-ng-qu-c-s-thu-c-v-ch-a-c-u-17-21","children":"5. Sự Phục Hồi Tại Si-ôn và Tuyên Ngôn: \"Vương Quốc Sẽ Thuộc Về CHÚA\" (Câu 17–21)"}]
+1f:["$","p","p-14",{"children":["Sách Áp-đia khép lại bằng một bức tranh đối lập vĩ đại giữa hai ngọn núi: ",["$","strong","strong-0",{"children":"Núi Ê-sau (sự diệt vong hoàn toàn)"}]," và ",["$","strong","strong-1",{"children":"Núi Si-ôn (sự cứu rỗi và vương quyền đời đời)"}],":"]}]
+20:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":["'Nhưng trên ",["$","strong","strong-0",{"children":"Núi Si-ôn sẽ có sự giải cứu, và nơi ấy sẽ trở nên thánh khiết"}],";",["$","br","br-0",{}],"\n","Nhà Gia-cốp sẽ nhận lại cơ nghiệp của mình!' — Áp-đia 1:17",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-5","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+21:["$","h3","h3-1",{"id":"b-c-tranh-ph-c-h-i-to-n-di-n-c-u-18-20","children":"Bức tranh phục hồi toàn diện (câu 18–20):"}]
+22:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Nhà Gia-cốp và nhà Giô-sép sẽ như ngọn lửa bốc cháy, còn nhà Ê-sau sẽ như rơm rạ khô rụi; không một ai thuộc dòng dõi Ê-sau còn sót lại."}],"\n",["$","li","li-1",{"children":"Dân lưu đày của Chúa sẽ trở về, mở rộng ranh giới và chiếm lại toàn bộ vùng đất hứa: miền Nê-ghép, vùng đồi núi Ê-phơ-ra-im, Sa-ma-ri, Ga-la-át cho đến tận Xa-rê-phát bên bờ Địa Trung Hải."}],"\n"]}]
+23:["$","h3","h3-2",{"id":"tuy-n-ng-n-v-i-k-t-th-c-cu-n-s-ch","children":"Tuyên ngôn vĩ đại kết thúc cuốn sách:"}]
+24:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Những người giải cứu sẽ lên Núi Si-ôn để cai quản Núi Ê-sau,",["$","br","br-0",{}],"\n","VÀ VƯƠNG QUỐC SẼ THUỘC VỀ CHÚA!'"]}]," — Áp-đia 1:21",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-6","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+25:["$","p","p-15",{"children":["Mọi xung đột lịch sử, bạo lực và kiêu ngạo của con người cuối cùng đều phải quy phục trước một sự thật tối hậu: ",["$","strong","strong-0",{"children":"Đức Chúa Trời là Vua Tể Trị muôn đời trên toàn cõi vũ trụ!"}]]}]
+26:["$","hr","hr-5",{}]
+27:["$","h2","h2-5",{"id":"6-s-ch-p-ia-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","children":"6. Sách Áp-đia trong bức tranh cứu chuộc và hình bóng Đấng Christ"}]
+28:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Sự Thành Toàn Tối Hậu: \"Vương Quốc Thuộc Về Chúa\""}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Câu kết của Áp-đia (",["$","em","em-0",{"children":"\"Vương quốc sẽ thuộc về CHÚA\""}],") tìm thấy sự thành toàn trọn vẹn nơi ",["$","strong","strong-0",{"children":"sự đắc thắng của Đức Chúa Jêsus Christ"}],"."]}],"\n",["$","li","li-1",{"children":"Trong Tân Ước, khi tiếng loa thứ bảy vang rền, toàn thể thiên đàng cùng đồng thanh công bố:"}],"\n"]}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Vương quốc của thế gian này đã thuộc về Chúa chúng ta và Đấng Christ của Ngài; và Ngài sẽ ngự trị đời đời vô cùng!' — Khải Huyền 11:15",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-7","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — \"Người Anh Em Chân Chính\" Đích Thực"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Ê-sau là người anh ruột thịt nhưng đã phản bội, khinh bỉ và giết hại anh em mình lúc hoạn nạn ",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," Trái lại, ",["$","strong","strong-0",{"children":"Đức Chúa Jêsus Christ là \"Người Anh Cả\" toàn hảo"}]," (Rô-ma 8:29; Hê-bơ-rơ 2:11–12), Đấng không hề xấu hổ khi gọi chúng ta là anh em."]}],"\n",["$","li","li-1",{"children":"Ngài không đứng nhìn chúng ta chết mất; trái lại, Ngài đã từ bỏ ngai vàng vinh hiển, bước vào thế gian và xả thân trên Thập Tự Giá để cứu chuộc những kẻ vốn phản nghịch cùng Ngài!"}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Nơi Ẩn Náu Duy Nhất và Vững Bền"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Hang đá hiểm trở của thành Petra không thể bảo vệ người Ê-đôm trước cơn thịnh nộ thánh. Chỉ có ",["$","strong","strong-0",{"children":["\"Hòn Đá Muôn Đời\" (",["$","em","em-0",{"children":"Rock of Ages"}],") là Chúa Cứu Thế Giê-xu"]}]," mới là nơi ẩn náu duy nhất giúp con người được xưng công chính và thoát khỏi sự phán xét đời đời."]}],"\n"]}],"\n"]}],"\n"]}]
+29:["$","hr","hr-6",{}]
+2a:["$","h2","h2-6",{"id":"7-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","children":"7. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay"}]
+2b:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Cảnh giác trước nọc độc của lòng kiêu ngạo"}],": Sự kiêu ngạo về tài sản, học thức, địa vị xã hội hay các mối quan hệ bảo đảm trần thế là một ảo tưởng lừa dối. Kinh Thánh cảnh báo: ",["$","em","em-0",{"children":"\"Sự kiêu ngạo đi trước, sự bại hoại theo sau; và tính tự cao đi trước sự vấp ngã\""}]," (Châm Ngôn 16:18). Hãy luôn giữ tấm lòng khiêm nhường trước mặt Chúa."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Từ bỏ thái độ thờ ơ và hả hê trên tai họa của tha nhân"}],": Tội lỗi của Ê-đôm bắt đầu từ việc \"đứng nhìn dửng dưng\" và \"vui mừng khi anh em gặp nạn\". Là Cơ Đốc nhân, chúng ta được kêu gọi: ",["$","em","em-0",{"children":"\"Hãy vui với kẻ vui, hãy khóc với kẻ khóc\""}]," (Rô-ma 12:15), và ",["$","em","em-1",{"children":"\"Đừng vui mừng khi kẻ thù ngươi ngã quỵ, đừng để lòng ngươi hớn hở khi nó vấp ngã\""}]," (Châm Ngôn 24:17)."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Quy luật gieo gặt trong cách đối nhân xử thế"}],": Hãy luôn ghi nhớ nguyên tắc: ",["$","em","em-0",{"children":"\"Ngươi đã đối đãi thế nào, ngươi sẽ bị đối đãi thế ấy\""}],". Khi chúng ta gieo tình yêu thương, sự tha thứ và lòng trắc ẩn, chúng ta sẽ gặt hái ân điển và sự thương xót dồi dào từ nơi Chúa (Ma-thi-ơ 5:7)."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Neo giữ niềm trông cậy nơi Vương Quốc Đời Đời"}],": Dù các thế lực bạo quyền và gian ác trần gian có vẻ hưng thịnh và kiên cố đến đâu, ngày phán xét của Chúa chắc chắn sẽ đến. Hãy kiên trì sống trung tín vì biết rằng Vương Quốc của Đấng Christ là bất diệt."]}],"\n"]}]
+2c:["$","hr","hr-7",{}]
+2d:["$","section","section-0",{"data-footnotes":true,"className":"footnotes","children":[["$","h2","h2-0",{"id":"footnotes","children":"Footnotes"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"id":"user-content-fn-4","children":["\n",["$","p","p-0",{"children":["Mọi trích dẫn Kinh Thánh trong bài viết được trích từ ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],", Vietnamese Bible, Inc. ",["$","a","a-0",{"href":"#user-content-fnref-4","data-footnote-backref":"","aria-label":"Back to reference 1","className":"data-footnote-backref","children":"↩"}]," ",["$","a","a-1",{"href":"#user-content-fnref-4-2","data-footnote-backref":"","aria-label":"Back to reference 1-2","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"2"}]]}]," ",["$","a","a-2",{"href":"#user-content-fnref-4-3","data-footnote-backref":"","aria-label":"Back to reference 1-3","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"3"}]]}]," ",["$","a","a-3",{"href":"#user-content-fnref-4-4","data-footnote-backref":"","aria-label":"Back to reference 1-4","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"4"}]]}]," ",["$","a","a-4",{"href":"#user-content-fnref-4-5","data-footnote-backref":"","aria-label":"Back to reference 1-5","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"5"}]]}]," ",["$","a","a-5",{"href":"#user-content-fnref-4-6","data-footnote-backref":"","aria-label":"Back to reference 1-6","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"6"}]]}]," ",["$","a","a-6",{"href":"#user-content-fnref-4-7","data-footnote-backref":"","aria-label":"Back to reference 1-7","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"7"}]]}]]}],"\n"]}],"\n"]}],"\n"]}]
+32:null

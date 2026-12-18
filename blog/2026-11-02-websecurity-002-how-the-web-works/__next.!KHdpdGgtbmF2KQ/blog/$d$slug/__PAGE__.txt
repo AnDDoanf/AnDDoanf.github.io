@@ -1,0 +1,269 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+46:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+47:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+48:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+49:"$Sreact.suspense"
+4:T38aa,
+## 1. Introduction
+
+Opening a website starts several different conversations. A browser locates a server, establishes a connection, verifies a secure channel when using HTTPS, and exchanges HTTP messages. Understanding these layers makes it easier to diagnose a failure and choose a control that addresses its cause.
+
+This article follows a request to a fictional project application at `https://projects.example`. The domain is an example; hands-on steps use a local lab.
+
+## 2. Fundamentals
+
+### DNS locates a destination
+
+The browser and operating system consult caches and DNS resolvers to resolve a hostname to an address. DNS records can also point a name toward another name. The result identifies where to connect; an ordinary DNS answer alone does not prove the application server's identity.
+
+### Transport moves the bytes
+
+IP routes packets. TCP supplies an ordered, reliable byte stream used by HTTP/1.1 and HTTP/2. HTTP/3 uses QUIC over UDP, with integrated TLS security. Therefore, the familiar TCP connection sequence is not universal to every modern web request.
+
+### TLS protects a connection
+
+For HTTPS, certificate validation ties the connection to the intended hostname through a trusted certificate chain. Encryption protects confidentiality in transit, and integrity checks detect modification. A browser must reject invalid certificates rather than silently accepting a different identity.
+
+TLS may terminate at a CDN or reverse proxy. That makes the connection from the proxy to the application a separate security decision. Protection on the browser-to-CDN hop does not establish protection on later hops.
+
+### HTTP expresses the operation
+
+HTTP messages contain methods, targets, headers, status codes, and sometimes bodies. These HTTP/1.1-style examples show the semantics:
+
+```http
+GET /api/projects/42 HTTP/1.1
+Host: projects.example
+Accept: application/json
+```
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+Cache-Control: private, no-store
+
+{"id":"42","name":"Demo project"}
+```
+
+HTTP is stateless at the protocol level. Applications add continuity through cookies, tokens, and server-side session state. A successful transport connection does not imply a successful login or permission to read a project.
+
+### Follow one request across the trust boundaries
+
+Suppose the browser opens `https://projects.example/projects/42`. It first interprets the URL: the scheme selects HTTPS, the hostname identifies the intended service, the default port is 443, and the path identifies an application resource. The path is not sent as part of an ordinary DNS lookup. After resolving an address, the client connects to the selected network endpoint and establishes the appropriate secure transport.
+
+During a normal TLS handshake, the client checks whether the certificate is valid for `projects.example`, chains to a trusted issuer, and satisfies its validation rules. Connecting to the correct IP address alone is insufficient because an address can host many services. Likewise, encryption to the wrong authenticated hostname does not meet the user's original intention.
+
+The encrypted HTTP request then reaches a TLS terminator. If that is a reverse proxy, the proxy may choose a backend using the host and path, append forwarding metadata, and create a separate upstream connection. The application receives a request in the context of this deployment chain. It must know which proxy supplied trustworthy forwarding information and which client-controlled values remain untrusted.
+
+Next, session middleware validates any credential, business logic checks permission to view project 42, and the database query retrieves only an authorized record. The response travels back through the proxy and potentially a cache before reaching browser code. Every arrow has an identity, interpretation, and confidentiality decision; drawing those arrows is often the fastest way to locate a missing control.
+
+### Headers describe different things
+
+`Accept: application/json` states what representation the client would prefer to receive. `Content-Type: application/json` describes the representation actually carried in a message body. The server should not assume that either header proves the body is valid JSON or that its fields are authorized. Parsing and business validation still follow.
+
+`Host` in HTTP/1.1, and the corresponding authority information in newer HTTP versions, affects routing. Applications must not build password-reset links or security decisions from an arbitrary unvalidated host value. Configure the service's public origin explicitly when generating sensitive absolute links.
+
+`Forwarded` and common `X-Forwarded-*` headers describe an upstream view of the request. If the backend is directly reachable and trusts every such header, a client may claim a different original scheme or address. Configure both proxy header handling and network reachability so the application knows which connection is authoritative.
+
+### Methods, safety, and idempotency
+
+A safe HTTP method is intended to retrieve information without requesting a business-state change. GET and HEAD should therefore not implement "delete project" or "change email" actions. Incidental logging does not make ordinary retrieval unsafe; the issue is the requested business operation.
+
+An idempotent operation has the same intended effect when repeated as when performed once. PUT and DELETE have idempotent semantics, but that does not mean their responses must be identical. A second DELETE can return a different status after the first removed the object. POST is not inherently idempotent; payment creation often needs a separate idempotency-key design to survive retries safely.
+
+HTTP status codes describe the result at a protocol boundary. A 200 containing a JSON error string is still a 200 to caches, monitoring, and generic clients. A gateway's 502 differs from an application's 403, and either can be generated before a database query is attempted.
+
+## 3. Vulnerability
+
+Security failures often come from confusing the layers. HTTPS cannot fix an authorization flaw, while a strong password cannot protect credentials sent over plaintext HTTP. Incorrect caching can expose a private response even when the application originally authorized it correctly.
+
+Another risk appears when proxies and application servers disagree about request boundaries or trusted headers. Forwarded client information must come from a trusted proxy configuration, not arbitrary request headers.
+
+### Know what transport encryption leaves visible
+
+HTTPS protects HTTP message contents on the encrypted hop, but observers can still learn some connection metadata, such as destination addresses, timing, and approximate traffic sizes. DNS visibility and hostname privacy depend on the resolver and TLS features in use. Do not describe HTTPS as concealing all communication metadata.
+
+Also distinguish cache directives. `no-cache` allows storage but requires appropriate validation before reuse; `no-store` tells caches not to store the relevant response. Neither instruction replaces access control at the source, and a browser's ability to display already received content is separate from whether the server will authorize a new request. For private account responses, choose a cache policy deliberately and verify it through the actual CDN and browser path.
+
+## 4. Attack scenario
+
+A project service redirects its homepage to HTTPS but still accepts password submissions on an HTTP endpoint. A user follows an old link and submits the form before any secure redirect occurs. A network observer may see that original plaintext request. Redirecting the response does not retroactively encrypt the submitted credentials.
+
+The remedy includes making sensitive flows HTTPS-only, using secure cookie settings, and deploying HSTS deliberately after HTTPS support is reliable.
+
+## 5. Technical demonstration
+
+Download the [local lab script](/assets/websecurity/websecurity-lab.mjs), save it as `websecurity-lab.mjs`, and run it with Node.js 20 or newer:
+
+```sh
+node websecurity-lab.mjs
+```
+
+It listens on loopback ports 8080 and 8081 and uses synthetic data. In another terminal:
+
+```sh
+curl.exe -i http://127.0.0.1:8080/data
+curl.exe -I http://127.0.0.1:8080/data
+```
+
+On systems without `curl.exe`, use `curl`. The first command displays the headers and body; the second makes a HEAD request and displays headers. In the browser Network panel, compare the request method, response status, content type, and initiator.
+
+The lab intentionally uses local HTTP. It demonstrates HTTP behavior, not TLS certificate validation. For an HTTPS service you operate, inspect the browser's certificate and connection details separately; keep certificate verification enabled.
+
+### Read a real exchange rather than guessing from the page
+
+With the lab still running, inspect an HTTP/1.1 exchange:
+
+```sh
+curl.exe -v --http1.1 http://127.0.0.1:8080/data
+```
+
+The relevant request and response fields resemble:
+
+```http
+GET /data HTTP/1.1
+Host: 127.0.0.1:8080
+
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Content-Type: application/json; charset=utf-8
+
+{"message":"Synthetic data","port":8080}
+```
+
+Runtime headers such as Date and connection management can vary. There is no TLS handshake here because the URL explicitly uses HTTP. This matters when interpreting traces: an encrypted production request and an unencrypted loopback exercise have the same application semantics but different transport guarantees.
+
+Now request a nonexistent route and a disallowed method:
+
+```sh
+curl.exe -i http://127.0.0.1:8080/not-present
+curl.exe -i -X POST http://127.0.0.1:8080/data
+```
+
+Expect 404 for the first and 405 plus an Allow header for the second. Neither result is a network connection failure: the HTTP server received and interpreted both requests. Finally repeat the HEAD request. Its response advertises representation metadata but has no response body, even though GET returns JSON.
+
+### Inspect the browser's additional behavior
+
+Open DevTools before loading the lab and preserve the Network log. Select the document request and compare it with a later fetch request. Record the initiator, request URL, status, content type, remote address, and timing. A browser can satisfy some requests from caches or service workers, so the displayed page alone is insufficient evidence that a fresh network response was received.
+
+The numeric loopback URL deliberately avoids DNS ambiguity. If you replace it with `localhost`, the operating system may resolve that name to IPv6 `::1` while this lab listens on IPv4 `127.0.0.1`. A failed connection in that case concerns destination selection, not HTTP authorization or CORS.
+
+## 6. Impact
+
+A failure at any layer can affect the whole application: traffic interception, requests routed to the wrong destination, private responses cached for another user, or inconsistent request parsing. Record which hop and which data are affected so remediation reaches the correct component.
+
+## 7. Prevention
+
+Use HTTPS throughout sensitive paths, validate certificates, and document where TLS terminates. Configure trusted proxies explicitly, restrict backend exposure, and set cache policies according to data sensitivity. Apply authentication, authorization, and input handling after transport security is established.
+
+## 8. Detection and testing
+
+Trace one request from the browser through the deployed infrastructure. Inspect redirects, certificate errors, cache headers, and backend access paths. Distinguish DNS resolution failures, connection failures, TLS failures, and application status codes; each points toward a different owner and fix.
+
+### A troubleshooting matrix
+
+| Observation | First layer to investigate | Useful evidence |
+| --- | --- | --- |
+| Hostname cannot be resolved | DNS configuration and resolver path | Requested name and resolver error |
+| Connection is refused | Listener, address family, firewall | Destination IP and port |
+| Certificate hostname mismatch | TLS identity and routing | URL hostname and certificate names |
+| Redirect repeats indefinitely | Proxy scheme handling and application redirects | Complete Location chain |
+| 401 or 403 response | Authentication or authorization policy | Server identity context and policy result |
+| 502 from the gateway | Proxy-to-upstream connection | Gateway error and upstream health |
+| Browser blocks a readable API response | Browser sharing policy | Origin, preflight, and CORS response headers |
+| Wrong user's content appears | Authorization and cache partitioning | Session context, cache key, and response provenance |
+
+Treat the table as a starting point. A 403 might be produced by a WAF instead of application authorization, and a cached response might have no current application log entry. Correlate a request identifier across layers before assigning ownership.
+
+For a sensitive endpoint, verify the whole path with two synthetic identities. Confirm the application returns only the authorized representation, that shared caches do not reuse it for the other identity, and that direct backend access cannot bypass the intended gateway rules. Those checks establish more than a successful HTTPS padlock inspection.
+
+## 9. Checklist
+
+- [ ] Identify DNS, proxy, TLS termination, and application owners.
+- [ ] Require encrypted transport for credentials and private data.
+- [ ] Validate certificates on every relevant connection.
+- [ ] Check cache behavior for authenticated responses.
+- [ ] Confirm server-side authorization after the request arrives.
+- [ ] Document the transport actually used, including HTTP/3 where applicable.
+
+## 10. References
+
+- [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) — HTTP request and response concepts.
+- [RFC 9110: HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110) — methods, status codes, and representations.
+- [RFC 8446: TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446) — secure transport.
+- [RFC 9114: HTTP/3](https://www.rfc-editor.org/rfc/rfc9114) — HTTP over QUIC.
+- [RFC 9111: HTTP Caching](https://www.rfc-editor.org/rfc/rfc9111) — cache storage, validation, and reuse semantics.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#001: Introduction to Web Application Security](/blog/2026-11-10-websecurity-001-introduction-to-web-application-security) | [Next: WebSecurity#003: Understanding the Browser Security Model](/blog/2026-11-10-websecurity-003-browser-security-model)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP","date":"$D2026-11-02T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"Opening a website starts several different conversations. A browser locates a server, establishes a connection, verifies a secure channel when using HTTPS, and exchanges HTTP messages. Understanding these layers makes it easier to diagnose a failure and choose a control that addresses its cause."}],"\n",["$","p","p-1",{"children":["This article follows a request to a fictional project application at ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://projects.example","position":{"start":{"line":6,"column":70,"offset":388},"end":{"line":6,"column":96,"offset":414}}}],"position":{"start":{"line":6,"column":70,"offset":388},"end":{"line":6,"column":96,"offset":414}}},"children":"https://projects.example"}],". The domain is an example; hands-on steps use a local lab."]}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","h3","h3-0",{"id":"dns-locates-a-destination","children":"DNS locates a destination"}],"\n",["$","p","p-2",{"children":"The browser and operating system consult caches and DNS resolvers to resolve a hostname to an address. DNS records can also point a name toward another name. The result identifies where to connect; an ordinary DNS answer alone does not prove the application server's identity."}],"\n",["$","h3","h3-1",{"id":"transport-moves-the-bytes","children":"Transport moves the bytes"}],"\n",["$","p","p-3",{"children":"IP routes packets. TCP supplies an ordered, reliable byte stream used by HTTP/1.1 and HTTP/2. HTTP/3 uses QUIC over UDP, with integrated TLS security. Therefore, the familiar TCP connection sequence is not universal to every modern web request."}],"\n",["$","h3","h3-2",{"id":"tls-protects-a-connection","children":"TLS protects a connection"}],"\n",["$","p","p-4",{"children":"For HTTPS, certificate validation ties the connection to the intended hostname through a trusted certificate chain. Encryption protects confidentiality in transit, and integrity checks detect modification. A browser must reject invalid certificates rather than silently accepting a different identity."}],"\n",["$","p","p-5",{"children":"TLS may terminate at a CDN or reverse proxy. That makes the connection from the proxy to the application a separate security decision. Protection on the browser-to-CDN hop does not establish protection on later hops."}],"\n",["$","h3","h3-3",{"id":"http-expresses-the-operation","children":"HTTP expresses the operation"}],"\n",["$","p","p-6",{"children":"HTTP messages contain methods, targets, headers, status codes, and sometimes bodies. These HTTP/1.1-style examples show the semantics:"}],"\n",["$","$Lb","pre-0,code-0",{"className":"language-http","node":{"type":"element","tagName":"code","properties":{"className":["language-http"]},"children":[{"type":"text","value":"GET /api/projects/42 HTTP/1.1\nHost: projects.example\nAccept: application/json\n"}],"position":{"start":{"line":28,"column":1,"offset":1803},"end":{"line":32,"column":4,"offset":1892}}},"children":"GET /api/projects/42 HTTP/1.1\nHost: projects.example\nAccept: application/json\n"}],"\n",["$","$Lb","pre-1,code-0",{"className":"language-http","node":{"type":"element","tagName":"code","properties":{"className":["language-http"]},"children":[{"type":"text","value":"HTTP/1.1 200 OK\nContent-Type: application/json\nCache-Control: private, no-store\n\n{\"id\":\"42\",\"name\":\"Demo project\"}\n"}],"position":{"start":{"line":34,"column":1,"offset":1894},"end":{"line":40,"column":4,"offset":2020}}},"children":"HTTP/1.1 200 OK\nContent-Type: application/json\nCache-Control: private, no-store\n\n{\"id\":\"42\",\"name\":\"Demo project\"}\n"}],"\n",["$","p","p-7",{"children":"HTTP is stateless at the protocol level. Applications add continuity through cookies, tokens, and server-side session state. A successful transport connection does not imply a successful login or permission to read a project."}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45"]}]
+6:["$","$L46",null,{"previousPost":{"title":"WebSecurity#003: Understanding the Browser Security Model","date":"Nov 3, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-03-websecurity-003-browser-security-model","excerpt":"Understand origins, execution contexts, browser permissions, and the limits of client-side protection.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#003: Understanding the Browser Security Model cover image","primaryTag":"programming","dateIso":"2026-11-02"},"nextPost":{"title":"WebSecurity#001: Introduction to Web Application Security","date":"Nov 1, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-01-websecurity-001-introduction-to-web-application-security","excerpt":"Learn what web application security protects, how failures happen, and how to begin testing responsibly.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#001: Introduction to Web Application Security cover image","primaryTag":"programming","dateIso":"2026-10-31"},"hrefBase":"/blog"}]
+7:["$","$L47",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"DNS locates a destination","id":"dns-locates-a-destination","level":3},{"text":"Transport moves the bytes","id":"transport-moves-the-bytes","level":3},{"text":"TLS protects a connection","id":"tls-protects-a-connection","level":3},{"text":"HTTP expresses the operation","id":"http-expresses-the-operation","level":3},{"text":"Follow one request across the trust boundaries","id":"follow-one-request-across-the-trust-boundaries","level":3},{"text":"Headers describe different things","id":"headers-describe-different-things","level":3},{"text":"Methods, safety, and idempotency","id":"methods-safety-and-idempotency","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"Know what transport encryption leaves visible","id":"know-what-transport-encryption-leaves-visible","level":3},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Read a real exchange rather than guessing from the page","id":"read-a-real-exchange-rather-than-guessing-from-the-page","level":3},{"text":"Inspect the browser's additional behavior","id":"inspect-the-browser-s-additional-behavior","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"A troubleshooting matrix","id":"a-troubleshooting-matrix","level":3},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L48",null,{"children":["$","$49",null,{"name":"Next.MetadataOutlet","children":"$@4a"}]}]
+c:["$","h3","h3-4",{"id":"follow-one-request-across-the-trust-boundaries","children":"Follow one request across the trust boundaries"}]
+d:["$","p","p-8",{"children":["Suppose the browser opens ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://projects.example/projects/42","position":{"start":{"line":46,"column":27,"offset":2327},"end":{"line":46,"column":65,"offset":2365}}}],"position":{"start":{"line":46,"column":27,"offset":2327},"end":{"line":46,"column":65,"offset":2365}}},"children":"https://projects.example/projects/42"}],". It first interprets the URL: the scheme selects HTTPS, the hostname identifies the intended service, the default port is 443, and the path identifies an application resource. The path is not sent as part of an ordinary DNS lookup. After resolving an address, the client connects to the selected network endpoint and establishes the appropriate secure transport."]}]
+e:["$","p","p-9",{"children":["During a normal TLS handshake, the client checks whether the certificate is valid for ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"projects.example","position":{"start":{"line":48,"column":87,"offset":2816},"end":{"line":48,"column":105,"offset":2834}}}],"position":{"start":{"line":48,"column":87,"offset":2816},"end":{"line":48,"column":105,"offset":2834}}},"children":"projects.example"}],", chains to a trusted issuer, and satisfies its validation rules. Connecting to the correct IP address alone is insufficient because an address can host many services. Likewise, encryption to the wrong authenticated hostname does not meet the user's original intention."]}]
+f:["$","p","p-10",{"children":"The encrypted HTTP request then reaches a TLS terminator. If that is a reverse proxy, the proxy may choose a backend using the host and path, append forwarding metadata, and create a separate upstream connection. The application receives a request in the context of this deployment chain. It must know which proxy supplied trustworthy forwarding information and which client-controlled values remain untrusted."}]
+10:["$","p","p-11",{"children":"Next, session middleware validates any credential, business logic checks permission to view project 42, and the database query retrieves only an authorized record. The response travels back through the proxy and potentially a cache before reaching browser code. Every arrow has an identity, interpretation, and confidentiality decision; drawing those arrows is often the fastest way to locate a missing control."}]
+11:["$","h3","h3-5",{"id":"headers-describe-different-things","children":"Headers describe different things"}]
+12:["$","p","p-12",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Accept: application/json","position":{"start":{"line":56,"column":1,"offset":3969},"end":{"line":56,"column":27,"offset":3995}}}],"position":{"start":{"line":56,"column":1,"offset":3969},"end":{"line":56,"column":27,"offset":3995}}},"children":"Accept: application/json"}]," states what representation the client would prefer to receive. ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Content-Type: application/json","position":{"start":{"line":56,"column":91,"offset":4059},"end":{"line":56,"column":123,"offset":4091}}}],"position":{"start":{"line":56,"column":91,"offset":4059},"end":{"line":56,"column":123,"offset":4091}}},"children":"Content-Type: application/json"}]," describes the representation actually carried in a message body. The server should not assume that either header proves the body is valid JSON or that its fields are authorized. Parsing and business validation still follow."]}]
+13:["$","p","p-13",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Host","position":{"start":{"line":58,"column":1,"offset":4317},"end":{"line":58,"column":7,"offset":4323}}}],"position":{"start":{"line":58,"column":1,"offset":4317},"end":{"line":58,"column":7,"offset":4323}}},"children":"Host"}]," in HTTP/1.1, and the corresponding authority information in newer HTTP versions, affects routing. Applications must not build password-reset links or security decisions from an arbitrary unvalidated host value. Configure the service's public origin explicitly when generating sensitive absolute links."]}]
+14:["$","p","p-14",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Forwarded","position":{"start":{"line":60,"column":1,"offset":4627},"end":{"line":60,"column":12,"offset":4638}}}],"position":{"start":{"line":60,"column":1,"offset":4627},"end":{"line":60,"column":12,"offset":4638}}},"children":"Forwarded"}]," and common ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"X-Forwarded-*","position":{"start":{"line":60,"column":24,"offset":4650},"end":{"line":60,"column":39,"offset":4665}}}],"position":{"start":{"line":60,"column":24,"offset":4650},"end":{"line":60,"column":39,"offset":4665}}},"children":"X-Forwarded-*"}]," headers describe an upstream view of the request. If the backend is directly reachable and trusts every such header, a client may claim a different original scheme or address. Configure both proxy header handling and network reachability so the application knows which connection is authoritative."]}]
+15:["$","h3","h3-6",{"id":"methods-safety-and-idempotency","children":"Methods, safety, and idempotency"}]
+16:["$","p","p-15",{"children":"A safe HTTP method is intended to retrieve information without requesting a business-state change. GET and HEAD should therefore not implement \"delete project\" or \"change email\" actions. Incidental logging does not make ordinary retrieval unsafe; the issue is the requested business operation."}]
+17:["$","p","p-16",{"children":"An idempotent operation has the same intended effect when repeated as when performed once. PUT and DELETE have idempotent semantics, but that does not mean their responses must be identical. A second DELETE can return a different status after the first removed the object. POST is not inherently idempotent; payment creation often needs a separate idempotency-key design to survive retries safely."}]
+18:["$","p","p-17",{"children":"HTTP status codes describe the result at a protocol boundary. A 200 containing a JSON error string is still a 200 to caches, monitoring, and generic clients. A gateway's 502 differs from an application's 403, and either can be generated before a database query is attempted."}]
+19:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+1a:["$","p","p-18",{"children":"Security failures often come from confusing the layers. HTTPS cannot fix an authorization flaw, while a strong password cannot protect credentials sent over plaintext HTTP. Incorrect caching can expose a private response even when the application originally authorized it correctly."}]
+1b:["$","p","p-19",{"children":"Another risk appears when proxies and application servers disagree about request boundaries or trusted headers. Forwarded client information must come from a trusted proxy configuration, not arbitrary request headers."}]
+1c:["$","h3","h3-7",{"id":"know-what-transport-encryption-leaves-visible","children":"Know what transport encryption leaves visible"}]
+1d:["$","p","p-20",{"children":"HTTPS protects HTTP message contents on the encrypted hop, but observers can still learn some connection metadata, such as destination addresses, timing, and approximate traffic sizes. DNS visibility and hostname privacy depend on the resolver and TLS features in use. Do not describe HTTPS as concealing all communication metadata."}]
+1e:["$","p","p-21",{"children":["Also distinguish cache directives. ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"no-cache","position":{"start":{"line":80,"column":36,"offset":6917},"end":{"line":80,"column":46,"offset":6927}}}],"position":{"start":{"line":80,"column":36,"offset":6917},"end":{"line":80,"column":46,"offset":6927}}},"children":"no-cache"}]," allows storage but requires appropriate validation before reuse; ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"no-store","position":{"start":{"line":80,"column":112,"offset":6993},"end":{"line":80,"column":122,"offset":7003}}}],"position":{"start":{"line":80,"column":112,"offset":6993},"end":{"line":80,"column":122,"offset":7003}}},"children":"no-store"}]," tells caches not to store the relevant response. Neither instruction replaces access control at the source, and a browser's ability to display already received content is separate from whether the server will authorize a new request. For private account responses, choose a cache policy deliberately and verify it through the actual CDN and browser path."]}]
+1f:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+20:["$","p","p-22",{"children":"A project service redirects its homepage to HTTPS but still accepts password submissions on an HTTP endpoint. A user follows an old link and submits the form before any secure redirect occurs. A network observer may see that original plaintext request. Redirecting the response does not retroactively encrypt the submitted credentials."}]
+21:["$","p","p-23",{"children":"The remedy includes making sensitive flows HTTPS-only, using secure cookie settings, and deploying HSTS deliberately after HTTPS support is reliable."}]
+22:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+23:["$","p","p-24",{"children":["Download the ",["$","a","a-0",{"href":"/assets/websecurity/websecurity-lab.mjs","children":"local lab script"}],", save it as ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"websecurity-lab.mjs","position":{"start":{"line":90,"column":86,"offset":7987},"end":{"line":90,"column":107,"offset":8008}}}],"position":{"start":{"line":90,"column":86,"offset":7987},"end":{"line":90,"column":107,"offset":8008}}},"children":"websecurity-lab.mjs"}],", and run it with Node.js 20 or newer:"]}]
+24:["$","$Lb","pre-2,code-0",{"className":"language-sh","node":{"type":"element","tagName":"code","properties":{"className":["language-sh"]},"children":[{"type":"text","value":"node websecurity-lab.mjs\n"}],"position":{"start":{"line":92,"column":1,"offset":8048},"end":{"line":94,"column":4,"offset":8082}}},"children":"node websecurity-lab.mjs\n"}]
+25:["$","p","p-25",{"children":"It listens on loopback ports 8080 and 8081 and uses synthetic data. In another terminal:"}]
+26:["$","$Lb","pre-3,code-0",{"className":"language-sh","node":{"type":"element","tagName":"code","properties":{"className":["language-sh"]},"children":[{"type":"text","value":"curl.exe -i http://127.0.0.1:8080/data\ncurl.exe -I http://127.0.0.1:8080/data\n"}],"position":{"start":{"line":98,"column":1,"offset":8174},"end":{"line":101,"column":4,"offset":8261}}},"children":"curl.exe -i http://127.0.0.1:8080/data\ncurl.exe -I http://127.0.0.1:8080/data\n"}]
+27:["$","p","p-26",{"children":["On systems without ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"curl.exe","position":{"start":{"line":103,"column":20,"offset":8282},"end":{"line":103,"column":30,"offset":8292}}}],"position":{"start":{"line":103,"column":20,"offset":8282},"end":{"line":103,"column":30,"offset":8292}}},"children":"curl.exe"}],", use ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"curl","position":{"start":{"line":103,"column":36,"offset":8298},"end":{"line":103,"column":42,"offset":8304}}}],"position":{"start":{"line":103,"column":36,"offset":8298},"end":{"line":103,"column":42,"offset":8304}}},"children":"curl"}],". The first command displays the headers and body; the second makes a HEAD request and displays headers. In the browser Network panel, compare the request method, response status, content type, and initiator."]}]
+28:["$","p","p-27",{"children":"The lab intentionally uses local HTTP. It demonstrates HTTP behavior, not TLS certificate validation. For an HTTPS service you operate, inspect the browser's certificate and connection details separately; keep certificate verification enabled."}]
+29:["$","h3","h3-8",{"id":"read-a-real-exchange-rather-than-guessing-from-the-page","children":"Read a real exchange rather than guessing from the page"}]
+2a:["$","p","p-28",{"children":"With the lab still running, inspect an HTTP/1.1 exchange:"}]
+2b:["$","$Lb","pre-4,code-0",{"className":"language-sh","node":{"type":"element","tagName":"code","properties":{"className":["language-sh"]},"children":[{"type":"text","value":"curl.exe -v --http1.1 http://127.0.0.1:8080/data\n"}],"position":{"start":{"line":111,"column":1,"offset":8879},"end":{"line":113,"column":4,"offset":8937}}},"children":"curl.exe -v --http1.1 http://127.0.0.1:8080/data\n"}]
+2c:["$","p","p-29",{"children":"The relevant request and response fields resemble:"}]
+2d:["$","$Lb","pre-5,code-0",{"className":"language-http","node":{"type":"element","tagName":"code","properties":{"className":["language-http"]},"children":[{"type":"text","value":"GET /data HTTP/1.1\nHost: 127.0.0.1:8080\n\nHTTP/1.1 200 OK\nX-Content-Type-Options: nosniff\nContent-Type: application/json; charset=utf-8\n\n{\"message\":\"Synthetic data\",\"port\":8080}\n"}],"position":{"start":{"line":117,"column":1,"offset":8991},"end":{"line":126,"column":4,"offset":9179}}},"children":"GET /data HTTP/1.1\nHost: 127.0.0.1:8080\n\nHTTP/1.1 200 OK\nX-Content-Type-Options: nosniff\nContent-Type: application/json; charset=utf-8\n\n{\"message\":\"Synthetic data\",\"port\":8080}\n"}]
+2e:["$","p","p-30",{"children":"Runtime headers such as Date and connection management can vary. There is no TLS handshake here because the URL explicitly uses HTTP. This matters when interpreting traces: an encrypted production request and an unencrypted loopback exercise have the same application semantics but different transport guarantees."}]
+2f:["$","p","p-31",{"children":"Now request a nonexistent route and a disallowed method:"}]
+30:["$","$Lb","pre-6,code-0",{"className":"language-sh","node":{"type":"element","tagName":"code","properties":{"className":["language-sh"]},"children":[{"type":"text","value":"curl.exe -i http://127.0.0.1:8080/not-present\ncurl.exe -i -X POST http://127.0.0.1:8080/data\n"}],"position":{"start":{"line":132,"column":1,"offset":9554},"end":{"line":135,"column":4,"offset":9656}}},"children":"curl.exe -i http://127.0.0.1:8080/not-present\ncurl.exe -i -X POST http://127.0.0.1:8080/data\n"}]
+31:["$","p","p-32",{"children":"Expect 404 for the first and 405 plus an Allow header for the second. Neither result is a network connection failure: the HTTP server received and interpreted both requests. Finally repeat the HEAD request. Its response advertises representation metadata but has no response body, even though GET returns JSON."}]
+32:["$","h3","h3-9",{"id":"inspect-the-browser-s-additional-behavior","children":"Inspect the browser's additional behavior"}]
+33:["$","p","p-33",{"children":"Open DevTools before loading the lab and preserve the Network log. Select the document request and compare it with a later fetch request. Record the initiator, request URL, status, content type, remote address, and timing. A browser can satisfy some requests from caches or service workers, so the displayed page alone is insufficient evidence that a fresh network response was received."}]
+34:["$","p","p-34",{"children":["The numeric loopback URL deliberately avoids DNS ambiguity. If you replace it with ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"localhost","position":{"start":{"line":143,"column":84,"offset":10489},"end":{"line":143,"column":95,"offset":10500}}}],"position":{"start":{"line":143,"column":84,"offset":10489},"end":{"line":143,"column":95,"offset":10500}}},"children":"localhost"}],", the operating system may resolve that name to IPv6 ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"::1","position":{"start":{"line":143,"column":148,"offset":10553},"end":{"line":143,"column":153,"offset":10558}}}],"position":{"start":{"line":143,"column":148,"offset":10553},"end":{"line":143,"column":153,"offset":10558}}},"children":"::1"}]," while this lab listens on IPv4 ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"127.0.0.1","position":{"start":{"line":143,"column":185,"offset":10590},"end":{"line":143,"column":196,"offset":10601}}}],"position":{"start":{"line":143,"column":185,"offset":10590},"end":{"line":143,"column":196,"offset":10601}}},"children":"127.0.0.1"}],". A failed connection in that case concerns destination selection, not HTTP authorization or CORS."]}]
+35:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+36:["$","p","p-35",{"children":"A failure at any layer can affect the whole application: traffic interception, requests routed to the wrong destination, private responses cached for another user, or inconsistent request parsing. Record which hop and which data are affected so remediation reaches the correct component."}]
+37:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+38:["$","p","p-36",{"children":"Use HTTPS throughout sensitive paths, validate certificates, and document where TLS terminates. Configure trusted proxies explicitly, restrict backend exposure, and set cache policies according to data sensitivity. Apply authentication, authorization, and input handling after transport security is established."}]
+39:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+3a:["$","p","p-37",{"children":"Trace one request from the browser through the deployed infrastructure. Inspect redirects, certificate errors, cache headers, and backend access paths. Distinguish DNS resolution failures, connection failures, TLS failures, and application status codes; each points toward a different owner and fix."}]
+3b:["$","h3","h3-10",{"id":"a-troubleshooting-matrix","children":"A troubleshooting matrix"}]
+3c:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Observation"}],["$","th","th-1",{"children":"First layer to investigate"}],["$","th","th-2",{"children":"Useful evidence"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Hostname cannot be resolved"}],["$","td","td-1",{"children":"DNS configuration and resolver path"}],["$","td","td-2",{"children":"Requested name and resolver error"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Connection is refused"}],["$","td","td-1",{"children":"Listener, address family, firewall"}],["$","td","td-2",{"children":"Destination IP and port"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Certificate hostname mismatch"}],["$","td","td-1",{"children":"TLS identity and routing"}],["$","td","td-2",{"children":"URL hostname and certificate names"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Redirect repeats indefinitely"}],["$","td","td-1",{"children":"Proxy scheme handling and application redirects"}],["$","td","td-2",{"children":"Complete Location chain"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"401 or 403 response"}],["$","td","td-1",{"children":"Authentication or authorization policy"}],["$","td","td-2",{"children":"Server identity context and policy result"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"502 from the gateway"}],["$","td","td-1",{"children":"Proxy-to-upstream connection"}],["$","td","td-2",{"children":"Gateway error and upstream health"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Browser blocks a readable API response"}],["$","td","td-1",{"children":"Browser sharing policy"}],["$","td","td-2",{"children":"Origin, preflight, and CORS response headers"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Wrong user's content appears"}],["$","td","td-1",{"children":"Authorization and cache partitioning"}],["$","td","td-2",{"children":"Session context, cache key, and response provenance"}]]}]]}]]}]
+3d:["$","p","p-38",{"children":"Treat the table as a starting point. A 403 might be produced by a WAF instead of application authorization, and a cached response might have no current application log entry. Correlate a request identifier across layers before assigning ownership."}]
+3e:["$","p","p-39",{"children":"For a sensitive endpoint, verify the whole path with two synthetic identities. Confirm the application returns only the authorized representation, that shared caches do not reuse it for the other identity, and that direct backend access cannot bypass the intended gateway rules. Those checks establish more than a successful HTTPS padlock inspection."}]
+3f:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+40:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Identify DNS, proxy, TLS termination, and application owners."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Require encrypted transport for credentials and private data."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Validate certificates on every relevant connection."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Check cache behavior for authenticated responses."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Confirm server-side authorization after the request arrives."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Document the transport actually used, including HTTP/3 where applicable."]}],"\n"]}]
+41:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+42:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview","children":"MDN: Overview of HTTP"}]," — HTTP request and response concepts."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc9110","children":"RFC 9110: HTTP Semantics"}]," — methods, status codes, and representations."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc8446","children":"RFC 8446: TLS 1.3"}]," — secure transport."]}],"\n",["$","li","li-3",{"children":[["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc9114","children":"RFC 9114: HTTP/3"}]," — HTTP over QUIC."]}],"\n",["$","li","li-4",{"children":[["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc9111","children":"RFC 9111: HTTP Caching"}]," — cache storage, validation, and reuse semantics."]}],"\n"]}]
+43:["$","hr","hr-0",{}]
+44:["$","p","p-40",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+45:["$","p","p-41",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-001-introduction-to-web-application-security","children":"Previous: WebSecurity#001: Introduction to Web Application Security"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-003-browser-security-model","children":"Next: WebSecurity#003: Understanding the Browser Security Model"}]]}]
+4a:null

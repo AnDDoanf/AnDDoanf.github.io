@@ -1,0 +1,270 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+44:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+45:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+46:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+47:"$Sreact.suspense"
+4:T3961,
+## 1. Introduction
+
+A web application needs continuity between otherwise independent requests. Cookies can carry a session identifier, while browser storage can retain interface preferences and application data. The security of each choice depends on who can read it, when it travels, and how long it remains useful.
+
+Start by classifying the value. A theme preference, a cached project title, and a credential that authorizes account access need different treatment.
+
+## 2. Fundamentals
+
+### Cookies travel with matching requests
+
+A server uses `Set-Cookie` to ask a browser to retain a value. The browser subsequently attaches eligible cookies according to the destination and cookie rules. Cookies are scoped by host or domain and path, with additional controls for transport and cross-site behavior. Ports do not isolate cookies: the two loopback ports used in this series have different origins but share the same cookie host.
+
+```http
+Set-Cookie: __Host-session=opaque-random-value; Path=/; Secure; HttpOnly; SameSite=Lax
+```
+
+The `__Host-` prefix requires `Secure`, a root path, and no Domain attribute in supporting browsers. `HttpOnly` hides the value from script cookie APIs. `Secure` limits transmission to secure connections, subject to browser localhost treatment. `SameSite` influences cross-site delivery; it is different from the same-origin policy.
+
+### Sessions are a lifecycle
+
+A server-side session commonly maps an unpredictable identifier to account state. The server establishes it after authentication, rotates it when appropriate, enforces expiration, and invalidates it on logout or revocation. A cookie's expiry and the server session's validity are separate controls.
+
+JWT-based designs change where some claims live but still need expiry, verification, key management, and a revocation strategy. Calling a token stateless does not remove those lifecycle requirements.
+
+### Browser storage is script-accessible
+
+`localStorage` persists across ordinary browser restarts until removed, subject to browser behavior. `sessionStorage` is associated with an origin and a top-level browsing context and generally lasts for that tab's page session, including reloads. IndexedDB supports structured persistent data. These stores do not automatically attach their values to HTTP requests.
+
+Unlike HttpOnly cookies, these APIs are accessible to scripts running in the relevant origin. Do not confuse persistence with confidentiality.
+
+### Compare storage choices by attacker capability
+
+| Mechanism | Sent automatically with eligible requests? | Readable by ordinary same-origin script? | Typical lifetime |
+| --- | --- | --- | --- |
+| HttpOnly cookie | Yes, subject to request and cookie rules | Cookie value is hidden | Session or configured expiry |
+| Non-HttpOnly cookie | Yes | Yes, within applicable cookie visibility | Session or configured expiry |
+| localStorage | No | Yes | Persistent until removal or browser eviction |
+| sessionStorage | No | Yes | The relevant tab's page session |
+| IndexedDB | No | Yes | Persistent, subject to browser policy |
+| JavaScript memory | No | Accessible to code sharing the relevant execution context | Usually until page or process context ends |
+
+Moving a token between these locations changes exposure, not the authority of the token. A copied bearer token can generally be used by whoever possesses it until validation or revocation stops it. A browser store is therefore part of the credential-handling design, not an encryption boundary protecting data from all other code in the page.
+
+Memory storage can reduce accidental persistence but complicates refresh and multi-tab behavior. Server-managed HttpOnly sessions reduce direct credential extraction by scripts but still require protection against authenticated actions initiated through XSS. Choose the design from the actual attacker model rather than a universal claim that one storage API makes every application safe.
+
+### Define the session state machine
+
+A session can move through anonymous, authenticated, elevated, expired, and revoked states. Login should create or rotate the authenticated session so a preexisting identifier is not adopted blindly. A sensitive role change can require fresh authentication and a new session context. Logout and account disablement must invalidate the appropriate server-side authority.
+
+Idle timeout and absolute timeout solve different problems. Idle timeout ends a session after inactivity; absolute timeout caps total lifetime even if requests continue. If reading the page automatically generates background requests, decide whether those requests count as user activity. Otherwise, an apparently idle account may never expire.
+
+A "remember me" feature introduces a longer-lived credential, not an exception to the lifecycle. It needs explicit issuance, rotation, theft handling, device management, and revocation rules. Do not simply set an ordinary high-privilege access credential to expire in a year.
+
+## 3. Vulnerability
+
+Storing a long-lived bearer credential in `localStorage` makes it readable to successful same-origin script injection. Cookies reduce that specific exposure when HttpOnly is set, but eligible cookies still accompany requests initiated by injected code. Cookie-based sessions also need CSRF defenses for state changes.
+
+Overly broad cookie domains, session identifiers in URLs, missing invalidation, and private data left behind after logout create additional risks. Cookie paths organize delivery but should not be treated as a strong security boundary between applications sharing an origin.
+
+### Choose SameSite behavior with the actual flow in mind
+
+Strict, Lax, and None express different cross-site delivery rules; they are not a ranking that can be selected independently of the product. Strict can disrupt sessions reached through legitimate external navigations. Lax allows selected cross-site top-level navigation behavior but should not be treated as the only CSRF protection. None enables cross-site eligibility and requires Secure in current browsers, while privacy restrictions can still limit delivery.
+
+Trace sign-in callbacks, external payment returns, embedded applications, and ordinary navigation before choosing the setting. A federated login flow may also need a separate short-lived transaction cookie with carefully chosen attributes rather than weakening every application cookie globally.
+
+Keep the session's server authority separate from these delivery settings. SameSite can affect whether a browser sends a cookie from a particular context; it does not invalidate a copied session identifier or prove a requested operation is authorized.
+
+## 4. Attack scenario
+
+A dashboard stores its access token in `localStorage`. A compromised third-party script reads the token and sends it elsewhere. The attacker can reuse it until server policy makes it invalid. Clearing the token from the original browser does not automatically invalidate a copied token.
+
+A short token lifetime limits exposure, while preventing script injection and reducing third-party script authority address the underlying entry point.
+
+## 5. Technical demonstration
+
+Run the [local lab](/assets/websecurity/websecurity-lab.mjs), open port 8080, and click **Set an HttpOnly demo cookie**. Inspect the response's `Set-Cookie` header and the cookie in DevTools storage.
+
+In the Console:
+
+```js
+localStorage.setItem("lab-theme", "dark");
+sessionStorage.setItem("lab-draft", "synthetic note");
+document.cookie;
+```
+
+The demo cookie is absent from `document.cookie` because it is HttpOnly. In the Network panel, a later same-origin `/data` request still carries the eligible cookie. It is only a fixed demonstration value, not a login credential.
+
+The local HTTP fixture deliberately omits `Secure`; production session cookies require HTTPS and the Secure attribute. After the exercise, remove the two storage entries and demo cookie through DevTools.
+
+### Build and inspect a server-side session record
+
+Save this separate example as `session-lifecycle.mjs` and run `node session-lifecycle.mjs`. It uses random opaque tokens, stores only their SHA-256 digest, and accepts explicit timestamps to make the exercise deterministic:
+
+```js
+import { randomBytes, createHash } from "node:crypto";
+
+const sessions = new Map();
+const digest = (token) => createHash("sha256").update(token).digest("hex");
+
+function issueSession(userId, now) {
+  const token = randomBytes(32).toString("hex");
+  sessions.set(digest(token), {
+    userId,
+    expiresAt: now + 60_000,
+  });
+  return token;
+}
+
+function readSession(token, now) {
+  if (typeof token !== "string" || !/^[a-f0-9]{64}$/.test(token)) {
+    return null;
+  }
+  const key = digest(token);
+  const session = sessions.get(key);
+  if (!session || now >= session.expiresAt) {
+    sessions.delete(key);
+    return null;
+  }
+  return { userId: session.userId };
+}
+
+function revokeSession(token) {
+  sessions.delete(digest(token));
+}
+
+const first = issueSession("alice", 0);
+console.log(readSession(first, 0)?.userId); // alice
+revokeSession(first);
+console.log(readSession(first, 1));         // null
+
+const second = issueSession("alice", 0);
+console.log(readSession(second, 60_000));   // null
+```
+
+The caller of `issueSession` must already have authenticated Alice. In production, the server supplies its own clock; neither the user ID nor current time should come from an unvalidated client claim. SHA-256 is appropriate here for digesting a uniformly random high-entropy token. It is not a substitute for a password-hashing algorithm when protecting human-chosen passwords.
+
+This map is an educational single-process store. A deployed multi-instance application needs shared persistence or a deliberately designed distributed session strategy, atomic lifecycle operations where required, and cleanup of expired records. Treat a storage outage as an authentication failure for protected operations rather than accepting an unknown session.
+
+### Observe cookies without leaking them back into script
+
+After setting the lab cookie, use the credential-mode experiment in article 005 to inspect only `demoCookieReceived`. The endpoint returns a boolean rather than the cookie value. Echoing the raw cookie in a JSON response would make an HttpOnly value script-readable and defeat the purpose of the exercise.
+
+In DevTools, compare the cookie's stored attributes with the outgoing Cookie request header. The browser sends name-value pairs; the request does not repeat HttpOnly or SameSite. The server cannot infer that an incoming cookie was originally set with safe attributes merely by inspecting that header.
+
+## 6. Impact
+
+Compromised session state can permit account impersonation. Persisted application data can also expose private information on shared devices. Impact depends on credential scope, lifetime, server revocation, and the sensitivity of locally retained data.
+
+## 7. Prevention
+
+Prefer designs that minimize script-readable credentials. Use strong session identifiers, narrow cookie scope, appropriate SameSite behavior, and server-enforced expiry. Rotate sessions after authentication and privilege changes. Invalidate server state on logout, clear unnecessary client data, and protect state-changing requests from CSRF.
+
+### Logout must cross the server boundary
+
+Deleting a browser cookie removes the local copy, while revoking its associated session prevents an already copied identifier from continuing to work. A robust logout generally needs both. Deletion also has to target the original cookie's name, domain, and path; setting an expired cookie at a different path can leave the original credential intact.
+
+Account switching introduces another boundary. Clear or partition cached private data, cancel outstanding requests where possible, and ensure delayed responses for the prior account cannot populate the next account's interface. Server authorization protects future requests, but it cannot retroactively remove private data already stored in a client cache.
+
+For a backend-for-frontend design, browser code can use an HttpOnly session while the backend holds upstream tokens. This reduces token exposure to page script but introduces a server credential store that must be protected. The architecture still needs CSRF defenses, access checks, and safe session termination.
+
+## 8. Detection and testing
+
+Inspect actual cookie attributes and request delivery rather than just application code. Verify session rotation and that a previously valid session stops working after logout or expiry. Inventory browser stores, caches, and token locations using synthetic accounts and consider shared-device behavior.
+
+### Verify the lifecycle using controlled timestamps and identities
+
+| Transition | Evidence to collect |
+| --- | --- |
+| Anonymous to authenticated | Session identifier changes or is newly issued |
+| Ordinary to elevated privilege | Intended reauthentication and privilege-lifetime rule applies |
+| Active to expired | Server rejects the old identifier despite client persistence |
+| Active to revoked | A copied synthetic identifier no longer authorizes requests |
+| Account A to account B | Private cache and interface state do not cross accounts |
+| Session store unavailable | Protected actions do not proceed with an unverified identity |
+
+Use synthetic credentials and avoid putting live tokens in test reports or command history. Record a correlation identifier or digest when possible. Separate expiry in the browser from server expiry: a cookie can remain visible after its session is invalid, and clearing a cookie does not prove server revocation.
+
+## 9. Checklist
+
+- [ ] Classify every browser-retained value.
+- [ ] Minimize script-readable credentials and private data.
+- [ ] Apply Secure, HttpOnly, and appropriate SameSite rules.
+- [ ] Rotate, expire, and revoke sessions on the server.
+- [ ] Test logout against previously issued credentials.
+- [ ] Clear sensitive cached state when the account context changes.
+
+## 10. References
+
+- [MDN: Using HTTP cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies) — cookie behavior and attributes.
+- [HTML Standard: Web storage](https://html.spec.whatwg.org/multipage/webstorage.html) — local and session storage.
+- [OWASP: Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) — session lifecycle controls.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#005: Cross-Origin Resource Sharing (CORS)](/blog/2026-11-10-websecurity-005-cors) | [Next: WebSecurity#007: Authentication vs. Authorization](/blog/2026-11-10-websecurity-007-authentication-vs-authorization)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#006: Cookies, Sessions, and Browser Storage","date":"$D2026-11-06T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"A web application needs continuity between otherwise independent requests. Cookies can carry a session identifier, while browser storage can retain interface preferences and application data. The security of each choice depends on who can read it, when it travels, and how long it remains useful."}],"\n",["$","p","p-1",{"children":"Start by classifying the value. A theme preference, a cached project title, and a credential that authorizes account access need different treatment."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","h3","h3-0",{"id":"cookies-travel-with-matching-requests","children":"Cookies travel with matching requests"}],"\n",["$","p","p-2",{"children":["A server uses ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Set-Cookie","position":{"start":{"line":12,"column":15,"offset":547},"end":{"line":12,"column":27,"offset":559}}}],"position":{"start":{"line":12,"column":15,"offset":547},"end":{"line":12,"column":27,"offset":559}}},"children":"Set-Cookie"}]," to ask a browser to retain a value. The browser subsequently attaches eligible cookies according to the destination and cookie rules. Cookies are scoped by host or domain and path, with additional controls for transport and cross-site behavior. Ports do not isolate cookies: the two loopback ports used in this series have different origins but share the same cookie host."]}],"\n",["$","$Lb","pre-0,code-0",{"className":"language-http","node":{"type":"element","tagName":"code","properties":{"className":["language-http"]},"children":[{"type":"text","value":"Set-Cookie: __Host-session=opaque-random-value; Path=/; Secure; HttpOnly; SameSite=Lax\n"}],"position":{"start":{"line":14,"column":1,"offset":934},"end":{"line":16,"column":4,"offset":1032}}},"children":"Set-Cookie: __Host-session=opaque-random-value; Path=/; Secure; HttpOnly; SameSite=Lax\n"}],"\n",["$","p","p-3",{"children":["The ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"__Host-","position":{"start":{"line":18,"column":5,"offset":1038},"end":{"line":18,"column":14,"offset":1047}}}],"position":{"start":{"line":18,"column":5,"offset":1038},"end":{"line":18,"column":14,"offset":1047}}},"children":"__Host-"}]," prefix requires ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Secure","position":{"start":{"line":18,"column":31,"offset":1064},"end":{"line":18,"column":39,"offset":1072}}}],"position":{"start":{"line":18,"column":31,"offset":1064},"end":{"line":18,"column":39,"offset":1072}}},"children":"Secure"}],", a root path, and no Domain attribute in supporting browsers. ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"HttpOnly","position":{"start":{"line":18,"column":102,"offset":1135},"end":{"line":18,"column":112,"offset":1145}}}],"position":{"start":{"line":18,"column":102,"offset":1135},"end":{"line":18,"column":112,"offset":1145}}},"children":"HttpOnly"}]," hides the value from script cookie APIs. ",["$","$Lb","code-3",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Secure","position":{"start":{"line":18,"column":154,"offset":1187},"end":{"line":18,"column":162,"offset":1195}}}],"position":{"start":{"line":18,"column":154,"offset":1187},"end":{"line":18,"column":162,"offset":1195}}},"children":"Secure"}]," limits transmission to secure connections, subject to browser localhost treatment. ",["$","$Lb","code-4",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"SameSite","position":{"start":{"line":18,"column":246,"offset":1279},"end":{"line":18,"column":256,"offset":1289}}}],"position":{"start":{"line":18,"column":246,"offset":1279},"end":{"line":18,"column":256,"offset":1289}}},"children":"SameSite"}]," influences cross-site delivery; it is different from the same-origin policy."]}],"\n",["$","h3","h3-1",{"id":"sessions-are-a-lifecycle","children":"Sessions are a lifecycle"}],"\n",["$","p","p-4",{"children":"A server-side session commonly maps an unpredictable identifier to account state. The server establishes it after authentication, rotates it when appropriate, enforces expiration, and invalidates it on logout or revocation. A cookie's expiry and the server session's validity are separate controls."}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43"]}]
+6:["$","$L44",null,{"previousPost":{"title":"WebSecurity#007: Authentication vs. Authorization","date":"Nov 7, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-07-websecurity-007-authentication-vs-authorization","excerpt":"Separate identity verification from permission checks and enforce both at the server's protected operations.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#007: Authentication vs. Authorization cover image","primaryTag":"programming","dateIso":"2026-11-06"},"nextPost":{"title":"WebSecurity#005: Cross-Origin Resource Sharing (CORS)","date":"Nov 5, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-05-websecurity-005-cors","excerpt":"Configure deliberate cross-origin access with exact origin rules, preflight handling, credentials, and cache awareness.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#005: Cross-Origin Resource Sharing (CORS) cover image","primaryTag":"programming","dateIso":"2026-11-04"},"hrefBase":"/blog"}]
+7:["$","$L45",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Cookies travel with matching requests","id":"cookies-travel-with-matching-requests","level":3},{"text":"Sessions are a lifecycle","id":"sessions-are-a-lifecycle","level":3},{"text":"Browser storage is script-accessible","id":"browser-storage-is-script-accessible","level":3},{"text":"Compare storage choices by attacker capability","id":"compare-storage-choices-by-attacker-capability","level":3},{"text":"Define the session state machine","id":"define-the-session-state-machine","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"Choose SameSite behavior with the actual flow in mind","id":"choose-samesite-behavior-with-the-actual-flow-in-mind","level":3},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Build and inspect a server-side session record","id":"build-and-inspect-a-server-side-session-record","level":3},{"text":"Observe cookies without leaking them back into script","id":"observe-cookies-without-leaking-them-back-into-script","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"Logout must cross the server boundary","id":"logout-must-cross-the-server-boundary","level":3},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"Verify the lifecycle using controlled timestamps and identities","id":"verify-the-lifecycle-using-controlled-timestamps-and-identities","level":3},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L46",null,{"children":["$","$47",null,{"name":"Next.MetadataOutlet","children":"$@48"}]}]
+c:["$","p","p-5",{"children":"JWT-based designs change where some claims live but still need expiry, verification, key management, and a revocation strategy. Calling a token stateless does not remove those lifecycle requirements."}]
+d:["$","h3","h3-2",{"id":"browser-storage-is-script-accessible","children":"Browser storage is script-accessible"}]
+e:["$","p","p-6",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"localStorage","position":{"start":{"line":28,"column":1,"offset":1941},"end":{"line":28,"column":15,"offset":1955}}}],"position":{"start":{"line":28,"column":1,"offset":1941},"end":{"line":28,"column":15,"offset":1955}}},"children":"localStorage"}]," persists across ordinary browser restarts until removed, subject to browser behavior. ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"sessionStorage","position":{"start":{"line":28,"column":102,"offset":2042},"end":{"line":28,"column":118,"offset":2058}}}],"position":{"start":{"line":28,"column":102,"offset":2042},"end":{"line":28,"column":118,"offset":2058}}},"children":"sessionStorage"}]," is associated with an origin and a top-level browsing context and generally lasts for that tab's page session, including reloads. IndexedDB supports structured persistent data. These stores do not automatically attach their values to HTTP requests."]}]
+f:["$","p","p-7",{"children":"Unlike HttpOnly cookies, these APIs are accessible to scripts running in the relevant origin. Do not confuse persistence with confidentiality."}]
+10:["$","h3","h3-3",{"id":"compare-storage-choices-by-attacker-capability","children":"Compare storage choices by attacker capability"}]
+11:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Mechanism"}],["$","th","th-1",{"children":"Sent automatically with eligible requests?"}],["$","th","th-2",{"children":"Readable by ordinary same-origin script?"}],["$","th","th-3",{"children":"Typical lifetime"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"HttpOnly cookie"}],["$","td","td-1",{"children":"Yes, subject to request and cookie rules"}],["$","td","td-2",{"children":"Cookie value is hidden"}],["$","td","td-3",{"children":"Session or configured expiry"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Non-HttpOnly cookie"}],["$","td","td-1",{"children":"Yes"}],["$","td","td-2",{"children":"Yes, within applicable cookie visibility"}],["$","td","td-3",{"children":"Session or configured expiry"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"localStorage"}],["$","td","td-1",{"children":"No"}],["$","td","td-2",{"children":"Yes"}],["$","td","td-3",{"children":"Persistent until removal or browser eviction"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"sessionStorage"}],["$","td","td-1",{"children":"No"}],["$","td","td-2",{"children":"Yes"}],["$","td","td-3",{"children":"The relevant tab's page session"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"IndexedDB"}],["$","td","td-1",{"children":"No"}],["$","td","td-2",{"children":"Yes"}],["$","td","td-3",{"children":"Persistent, subject to browser policy"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"JavaScript memory"}],["$","td","td-1",{"children":"No"}],["$","td","td-2",{"children":"Accessible to code sharing the relevant execution context"}],["$","td","td-3",{"children":"Usually until page or process context ends"}]]}]]}]]}]
+12:["$","p","p-8",{"children":"Moving a token between these locations changes exposure, not the authority of the token. A copied bearer token can generally be used by whoever possesses it until validation or revocation stops it. A browser store is therefore part of the credential-handling design, not an encryption boundary protecting data from all other code in the page."}]
+13:["$","p","p-9",{"children":"Memory storage can reduce accidental persistence but complicates refresh and multi-tab behavior. Server-managed HttpOnly sessions reduce direct credential extraction by scripts but still require protection against authenticated actions initiated through XSS. Choose the design from the actual attacker model rather than a universal claim that one storage API makes every application safe."}]
+14:["$","h3","h3-4",{"id":"define-the-session-state-machine","children":"Define the session state machine"}]
+15:["$","p","p-10",{"children":"A session can move through anonymous, authenticated, elevated, expired, and revoked states. Login should create or rotate the authenticated session so a preexisting identifier is not adopted blindly. A sensitive role change can require fresh authentication and a new session context. Logout and account disablement must invalidate the appropriate server-side authority."}]
+16:["$","p","p-11",{"children":"Idle timeout and absolute timeout solve different problems. Idle timeout ends a session after inactivity; absolute timeout caps total lifetime even if requests continue. If reading the page automatically generates background requests, decide whether those requests count as user activity. Otherwise, an apparently idle account may never expire."}]
+17:["$","p","p-12",{"children":"A \"remember me\" feature introduces a longer-lived credential, not an exception to the lifecycle. It needs explicit issuance, rotation, theft handling, device management, and revocation rules. Do not simply set an ordinary high-privilege access credential to expire in a year."}]
+18:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+19:["$","p","p-13",{"children":["Storing a long-lived bearer credential in ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"localStorage","position":{"start":{"line":57,"column":43,"offset":5041},"end":{"line":57,"column":57,"offset":5055}}}],"position":{"start":{"line":57,"column":43,"offset":5041},"end":{"line":57,"column":57,"offset":5055}}},"children":"localStorage"}]," makes it readable to successful same-origin script injection. Cookies reduce that specific exposure when HttpOnly is set, but eligible cookies still accompany requests initiated by injected code. Cookie-based sessions also need CSRF defenses for state changes."]}]
+1a:["$","p","p-14",{"children":"Overly broad cookie domains, session identifiers in URLs, missing invalidation, and private data left behind after logout create additional risks. Cookie paths organize delivery but should not be treated as a strong security boundary between applications sharing an origin."}]
+1b:["$","h3","h3-5",{"id":"choose-samesite-behavior-with-the-actual-flow-in-mind","children":"Choose SameSite behavior with the actual flow in mind"}]
+1c:["$","p","p-15",{"children":"Strict, Lax, and None express different cross-site delivery rules; they are not a ranking that can be selected independently of the product. Strict can disrupt sessions reached through legitimate external navigations. Lax allows selected cross-site top-level navigation behavior but should not be treated as the only CSRF protection. None enables cross-site eligibility and requires Secure in current browsers, while privacy restrictions can still limit delivery."}]
+1d:["$","p","p-16",{"children":"Trace sign-in callbacks, external payment returns, embedded applications, and ordinary navigation before choosing the setting. A federated login flow may also need a separate short-lived transaction cookie with carefully chosen attributes rather than weakening every application cookie globally."}]
+1e:["$","p","p-17",{"children":"Keep the session's server authority separate from these delivery settings. SameSite can affect whether a browser sends a cookie from a particular context; it does not invalidate a copied session identifier or prove a requested operation is authorized."}]
+1f:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+20:["$","p","p-18",{"children":["A dashboard stores its access token in ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"localStorage","position":{"start":{"line":71,"column":40,"offset":6729},"end":{"line":71,"column":54,"offset":6743}}}],"position":{"start":{"line":71,"column":40,"offset":6729},"end":{"line":71,"column":54,"offset":6743}}},"children":"localStorage"}],". A compromised third-party script reads the token and sends it elsewhere. The attacker can reuse it until server policy makes it invalid. Clearing the token from the original browser does not automatically invalidate a copied token."]}]
+21:["$","p","p-19",{"children":"A short token lifetime limits exposure, while preventing script injection and reducing third-party script authority address the underlying entry point."}]
+22:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+23:["$","p","p-20",{"children":["Run the ",["$","a","a-0",{"href":"/assets/websecurity/websecurity-lab.mjs","children":"local lab"}],", open port 8080, and click ",["$","strong","strong-0",{"children":"Set an HttpOnly demo cookie"}],". Inspect the response's ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Set-Cookie","position":{"start":{"line":77,"column":145,"offset":7306},"end":{"line":77,"column":157,"offset":7318}}}],"position":{"start":{"line":77,"column":145,"offset":7306},"end":{"line":77,"column":157,"offset":7318}}},"children":"Set-Cookie"}]," header and the cookie in DevTools storage."]}]
+24:["$","p","p-21",{"children":"In the Console:"}]
+25:["$","$Lb","pre-1,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"localStorage.setItem(\"lab-theme\", \"dark\");\nsessionStorage.setItem(\"lab-draft\", \"synthetic note\");\ndocument.cookie;\n"}],"position":{"start":{"line":81,"column":1,"offset":7380},"end":{"line":85,"column":4,"offset":7504}}},"children":"localStorage.setItem(\"lab-theme\", \"dark\");\nsessionStorage.setItem(\"lab-draft\", \"synthetic note\");\ndocument.cookie;\n"}]
+26:["$","p","p-22",{"children":["The demo cookie is absent from ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"document.cookie","position":{"start":{"line":87,"column":32,"offset":7537},"end":{"line":87,"column":49,"offset":7554}}}],"position":{"start":{"line":87,"column":32,"offset":7537},"end":{"line":87,"column":49,"offset":7554}}},"children":"document.cookie"}]," because it is HttpOnly. In the Network panel, a later same-origin ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/data","position":{"start":{"line":87,"column":116,"offset":7621},"end":{"line":87,"column":123,"offset":7628}}}],"position":{"start":{"line":87,"column":116,"offset":7621},"end":{"line":87,"column":123,"offset":7628}}},"children":"/data"}]," request still carries the eligible cookie. It is only a fixed demonstration value, not a login credential."]}]
+27:["$","p","p-23",{"children":["The local HTTP fixture deliberately omits ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Secure","position":{"start":{"line":89,"column":43,"offset":7779},"end":{"line":89,"column":51,"offset":7787}}}],"position":{"start":{"line":89,"column":43,"offset":7779},"end":{"line":89,"column":51,"offset":7787}}},"children":"Secure"}],"; production session cookies require HTTPS and the Secure attribute. After the exercise, remove the two storage entries and demo cookie through DevTools."]}]
+28:["$","h3","h3-6",{"id":"build-and-inspect-a-server-side-session-record","children":"Build and inspect a server-side session record"}]
+29:["$","p","p-24",{"children":["Save this separate example as ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"session-lifecycle.mjs","position":{"start":{"line":93,"column":31,"offset":8024},"end":{"line":93,"column":54,"offset":8047}}}],"position":{"start":{"line":93,"column":31,"offset":8024},"end":{"line":93,"column":54,"offset":8047}}},"children":"session-lifecycle.mjs"}]," and run ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"node session-lifecycle.mjs","position":{"start":{"line":93,"column":63,"offset":8056},"end":{"line":93,"column":91,"offset":8084}}}],"position":{"start":{"line":93,"column":63,"offset":8056},"end":{"line":93,"column":91,"offset":8084}}},"children":"node session-lifecycle.mjs"}],". It uses random opaque tokens, stores only their SHA-256 digest, and accepts explicit timestamps to make the exercise deterministic:"]}]
+2a:["$","$Lb","pre-2,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"import { randomBytes, createHash } from \"node:crypto\";\n\nconst sessions = new Map();\nconst digest = (token) => createHash(\"sha256\").update(token).digest(\"hex\");\n\nfunction issueSession(userId, now) {\n  const token = randomBytes(32).toString(\"hex\");\n  sessions.set(digest(token), {\n    userId,\n    expiresAt: now + 60_000,\n  });\n  return token;\n}\n\nfunction readSession(token, now) {\n  if (typeof token !== \"string\" || !/^[a-f0-9]{64}$/.test(token)) {\n    return null;\n  }\n  const key = digest(token);\n  const session = sessions.get(key);\n  if (!session || now >= session.expiresAt) {\n    sessions.delete(key);\n    return null;\n  }\n  return { userId: session.userId };\n}\n\nfunction revokeSession(token) {\n  sessions.delete(digest(token));\n}\n\nconst first = issueSession(\"alice\", 0);\nconsole.log(readSession(first, 0)?.userId); // alice\nrevokeSession(first);\nconsole.log(readSession(first, 1));         // null\n\nconst second = issueSession(\"alice\", 0);\nconsole.log(readSession(second, 60_000));   // null\n"}],"position":{"start":{"line":95,"column":1,"offset":8219},"end":{"line":134,"column":4,"offset":9226}}},"children":"import { randomBytes, createHash } from \"node:crypto\";\n\nconst sessions = new Map();\nconst digest = (token) => createHash(\"sha256\").update(token).digest(\"hex\");\n\nfunction issueSession(userId, now) {\n  const token = randomBytes(32).toString(\"hex\");\n  sessions.set(digest(token), {\n    userId,\n    expiresAt: now + 60_000,\n  });\n  return token;\n}\n\nfunction readSession(token, now) {\n  if (typeof token !== \"string\" || !/^[a-f0-9]{64}$/.test(token)) {\n    return null;\n  }\n  const key = digest(token);\n  const session = sessions.get(key);\n  if (!session || now >= session.expiresAt) {\n    sessions.delete(key);\n    return null;\n  }\n  return { userId: session.userId };\n}\n\nfunction revokeSession(token) {\n  sessions.delete(digest(token));\n}\n\nconst first = issueSession(\"alice\", 0);\nconsole.log(readSession(first, 0)?.userId); // alice\nrevokeSession(first);\nconsole.log(readSession(first, 1));         // null\n\nconst second = issueSession(\"alice\", 0);\nconsole.log(readSession(second, 60_000));   // null\n"}]
+2b:["$","p","p-25",{"children":["The caller of ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"issueSession","position":{"start":{"line":136,"column":15,"offset":9242},"end":{"line":136,"column":29,"offset":9256}}}],"position":{"start":{"line":136,"column":15,"offset":9242},"end":{"line":136,"column":29,"offset":9256}}},"children":"issueSession"}]," must already have authenticated Alice. In production, the server supplies its own clock; neither the user ID nor current time should come from an unvalidated client claim. SHA-256 is appropriate here for digesting a uniformly random high-entropy token. It is not a substitute for a password-hashing algorithm when protecting human-chosen passwords."]}]
+2c:["$","p","p-26",{"children":"This map is an educational single-process store. A deployed multi-instance application needs shared persistence or a deliberately designed distributed session strategy, atomic lifecycle operations where required, and cleanup of expired records. Treat a storage outage as an authentication failure for protected operations rather than accepting an unknown session."}]
+2d:["$","h3","h3-7",{"id":"observe-cookies-without-leaking-them-back-into-script","children":"Observe cookies without leaking them back into script"}]
+2e:["$","p","p-27",{"children":["After setting the lab cookie, use the credential-mode experiment in article 005 to inspect only ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"demoCookieReceived","position":{"start":{"line":142,"column":97,"offset":10127},"end":{"line":142,"column":117,"offset":10147}}}],"position":{"start":{"line":142,"column":97,"offset":10127},"end":{"line":142,"column":117,"offset":10147}}},"children":"demoCookieReceived"}],". The endpoint returns a boolean rather than the cookie value. Echoing the raw cookie in a JSON response would make an HttpOnly value script-readable and defeat the purpose of the exercise."]}]
+2f:["$","p","p-28",{"children":"In DevTools, compare the cookie's stored attributes with the outgoing Cookie request header. The browser sends name-value pairs; the request does not repeat HttpOnly or SameSite. The server cannot infer that an incoming cookie was originally set with safe attributes merely by inspecting that header."}]
+30:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+31:["$","p","p-29",{"children":"Compromised session state can permit account impersonation. Persisted application data can also expose private information on shared devices. Impact depends on credential scope, lifetime, server revocation, and the sensitivity of locally retained data."}]
+32:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+33:["$","p","p-30",{"children":"Prefer designs that minimize script-readable credentials. Use strong session identifiers, narrow cookie scope, appropriate SameSite behavior, and server-enforced expiry. Rotate sessions after authentication and privilege changes. Invalidate server state on logout, clear unnecessary client data, and protect state-changing requests from CSRF."}]
+34:["$","h3","h3-8",{"id":"logout-must-cross-the-server-boundary","children":"Logout must cross the server boundary"}]
+35:["$","p","p-31",{"children":"Deleting a browser cookie removes the local copy, while revoking its associated session prevents an already copied identifier from continuing to work. A robust logout generally needs both. Deletion also has to target the original cookie's name, domain, and path; setting an expired cookie at a different path can leave the original credential intact."}]
+36:["$","p","p-32",{"children":"Account switching introduces another boundary. Clear or partition cached private data, cancel outstanding requests where possible, and ensure delayed responses for the prior account cannot populate the next account's interface. Server authorization protects future requests, but it cannot retroactively remove private data already stored in a client cache."}]
+37:["$","p","p-33",{"children":"For a backend-for-frontend design, browser code can use an HttpOnly session while the backend holds upstream tokens. This reduces token exposure to page script but introduces a server credential store that must be protected. The architecture still needs CSRF defenses, access checks, and safe session termination."}]
+38:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+39:["$","p","p-34",{"children":"Inspect actual cookie attributes and request delivery rather than just application code. Verify session rotation and that a previously valid session stops working after logout or expiry. Inventory browser stores, caches, and token locations using synthetic accounts and consider shared-device behavior."}]
+3a:["$","h3","h3-9",{"id":"verify-the-lifecycle-using-controlled-timestamps-and-identities","children":"Verify the lifecycle using controlled timestamps and identities"}]
+3b:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Transition"}],["$","th","th-1",{"children":"Evidence to collect"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Anonymous to authenticated"}],["$","td","td-1",{"children":"Session identifier changes or is newly issued"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Ordinary to elevated privilege"}],["$","td","td-1",{"children":"Intended reauthentication and privilege-lifetime rule applies"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Active to expired"}],["$","td","td-1",{"children":"Server rejects the old identifier despite client persistence"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Active to revoked"}],["$","td","td-1",{"children":"A copied synthetic identifier no longer authorizes requests"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Account A to account B"}],["$","td","td-1",{"children":"Private cache and interface state do not cross accounts"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Session store unavailable"}],["$","td","td-1",{"children":"Protected actions do not proceed with an unverified identity"}]]}]]}]]}]
+3c:["$","p","p-35",{"children":"Use synthetic credentials and avoid putting live tokens in test reports or command history. Record a correlation identifier or digest when possible. Separate expiry in the browser from server expiry: a cookie can remain visible after its session is invalid, and clearing a cookie does not prove server revocation."}]
+3d:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+3e:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Classify every browser-retained value."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Minimize script-readable credentials and private data."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Apply Secure, HttpOnly, and appropriate SameSite rules."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Rotate, expire, and revoke sessions on the server."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Test logout against previously issued credentials."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Clear sensitive cached state when the account context changes."]}],"\n"]}]
+3f:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+40:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies","children":"MDN: Using HTTP cookies"}]," — cookie behavior and attributes."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://html.spec.whatwg.org/multipage/webstorage.html","children":"HTML Standard: Web storage"}]," — local and session storage."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html","children":"OWASP: Session Management"}]," — session lifecycle controls."]}],"\n"]}]
+41:["$","hr","hr-0",{}]
+42:["$","p","p-36",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+43:["$","p","p-37",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-005-cors","children":"Previous: WebSecurity#005: Cross-Origin Resource Sharing (CORS)"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-007-authentication-vs-authorization","children":"Next: WebSecurity#007: Authentication vs. Authorization"}]]}]
+48:null

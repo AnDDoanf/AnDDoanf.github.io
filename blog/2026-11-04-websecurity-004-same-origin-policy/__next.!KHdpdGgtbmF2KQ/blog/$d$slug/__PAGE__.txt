@@ -1,0 +1,285 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+49:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4a:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4b:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+4c:"$Sreact.suspense"
+4:T3612,
+## 1. Introduction
+
+The same-origin policy prevents a page from freely reading data belonging to another origin. Without that boundary, opening an unrelated website could allow its scripts to inspect private pages the user has open elsewhere.
+
+The policy is central to browser security, but it does not block every cross-origin action. Understanding its scope prevents mistakes in API, session, and cross-site request forgery defenses.
+
+## 2. Fundamentals
+
+For HTTP and HTTPS URLs, compare scheme, host, and effective port:
+
+| URL compared with `https://app.example` | Same origin? | Reason |
+| --- | --- | --- |
+| `https://app.example/projects` | Yes | Only the path differs |
+| `https://app.example:443/account` | Yes | 443 is the default HTTPS port |
+| `http://app.example` | No | Different scheme |
+| `https://api.example` | No | Different hostname |
+| `https://app.example:8443` | No | Different port |
+
+An origin is also different from a site. Cookie `SameSite` decisions use a site concept based on scheme and registrable domain, so sibling subdomains can be cross-origin while still being same-site. Avoid applying origin rules to cookies by analogy.
+
+The browser commonly permits cross-origin navigation and some embeddings. Script access to another origin's response or document is much more restricted. A classic external script, for example, can execute in its embedding page; script inclusion is not equivalent to reading a private JSON response through `fetch`.
+
+### Paths, sites, and ports describe different boundaries
+
+Two applications at `https://example.com/editor` and `https://example.com/admin` share an origin. If untrusted script executes in the editor, moving the administration interface to another path does not prevent that script from making requests to it. Server authorization still limits operations, but browser document isolation has not been created.
+
+By comparison, `https://editor.example.com` and `https://admin.example.com` are different origins while normally sharing the same schemeful site. This matters when applying cookie SameSite rules: an action initiated by a compromised sibling subdomain may still be same-site. A design that needs distrust between applications should consider both origin isolation and cookie scope.
+
+Ports are included in origins but not cookie host scope. The local lab's ports 8080 and 8081 isolate script response access, yet a host-scoped cookie can be eligible for requests to either port. Fetch credential mode then separately determines whether the browser includes it in a given fetch.
+
+### Read, send, embed, and navigate are separate operations
+
+| Browser operation | Common cross-origin behavior | Additional conditions |
+| --- | --- | --- |
+| Read another frame's DOM | Restricted | Same origin or a deliberately designed message exchange |
+| Fetch JSON for use by script | Requires permitted CORS sharing | Credentials and preflight rules may also apply |
+| Submit an ordinary form | Often permitted to send | Cookie rules, sandboxing, and server controls still apply |
+| Load an image | Often permitted to display | Resource and embedding policies can restrict it |
+| Read cross-origin pixels from a canvas | Restricted without suitable sharing | Drawing can taint the canvas |
+| Include a classic external script | Commonly permitted | CSP, MIME rules, and other controls can restrict it |
+| Load a JavaScript module | Uses CORS rules | Different from classic script inclusion |
+| Follow a link to another site | Normally permitted navigation | Destination response is not exposed to the old page as readable data |
+
+"Cross-origin access" is too broad a phrase for a useful test result. State the exact operation and the information or side effect involved. A visible image does not establish that its pixels are readable by canvas code, and a successful navigation does not expose the destination's DOM to the page that supplied the link.
+
+### Opaque origins and inherited contexts
+
+Some contexts do not use an ordinary scheme-host-port tuple. Sandboxed documents without `allow-same-origin` and many `data:` documents have opaque origins. Their serialized origin can appear as `null`, but two such documents are not thereby granted shared authority. A blanket CORS allowance for the string `null` can accidentally trust contexts the developer did not intend.
+
+Some blank or embedded documents can inherit an origin from their creator depending on how they are created and sandboxed. Do not infer origin from the visible URL alone. Use the platform rules for that context and test the actual access attempt. Avoid using `file:` URLs for this series' experiments because browser treatment can differ from ordinary HTTP origins.
+
+## 3. Vulnerability
+
+Developers sometimes treat SOP as proof that a foreign website cannot cause requests to reach their backend. However, a cross-origin form or a simple fetch request may be sent even when its response cannot be read by the initiating script.
+
+That distinction matters for state changes. If submitting a request is enough to transfer money or change an email address, blocking response access does not undo the operation. Cookie behavior, CSRF controls, and server-side validation of request intent still matter.
+
+## 4. Attack scenario
+
+A project service changes notification settings through a GET endpoint. An unrelated page embeds a URL pointing at that endpoint. If the browser sends an eligible session cookie, the server may update the setting even though the unrelated page cannot inspect the response.
+
+The weakness combines an unsafe state-changing GET with missing request-intent defenses. SOP remains active throughout the scenario; it simply does not provide the needed application control.
+
+## 5. Technical demonstration
+
+Start the [local lab](/assets/websecurity/websecurity-lab.mjs) with `node websecurity-lab.mjs`, then open port 8080. Click **Same-origin fetch** and **Cross-origin fetch without CORS**.
+
+The first action returns JSON to the page. The second produces a browser error because port 8081 is a different origin. Inspect the Network panel: the server can still receive and answer the simple GET even though page JavaScript cannot read it.
+
+You can run the same comparison directly in the page Console:
+
+```js
+await fetch("/data").then((response) => response.json());
+await fetch("http://127.0.0.1:8081/data");
+```
+
+Do not use `mode: "no-cors"` as a fix. It yields an opaque response in relevant cases, with no readable status, headers, or body. It does not grant cross-origin read authority.
+
+The lab uses only public synthetic responses. A command-line HTTP client can read either endpoint because browser SOP is not a general network access-control system.
+
+### Experiment 1: compare normalized origins
+
+Run this in the lab page's Console:
+
+```js
+const candidates = [
+  "https://app.example/projects",
+  "https://app.example:443/admin",
+  "http://app.example/projects",
+  "https://app.example:8443/projects",
+];
+console.table(candidates.map((url) => ({
+  url,
+  origin: new URL(url).origin,
+})));
+```
+
+The first two values normalize to the same origin. The other two differ by scheme or port. This is useful for understanding URL serialization, but a generic `new URL()` result is not a substitute for the browser's effective origin rules for sandboxed or inherited documents.
+
+### Experiment 2: observe a sent request with an unreadable response
+
+From the homepage on port 8080, run:
+
+```js
+try {
+  await fetch("http://127.0.0.1:8081/data", {
+    method: "POST",
+    headers: { "Content-Type": "text/plain" },
+    body: "synthetic demonstration",
+  });
+} catch (error) {
+  console.log("Script cannot read the response:", error.name);
+}
+```
+
+The method and content type fall within the relevant safelisted conditions, so this example does not need a preflight. The Network panel should show that the POST reached the server and received its 405 response. The page sees a fetch failure because that cross-origin response lacks the required sharing header. There is no business-state change in this fixture, but the request transmission is real.
+
+Now repeat with a non-safelisted method:
+
+```js
+await fetch("http://127.0.0.1:8081/data", {
+  method: "PUT",
+  body: "synthetic demonstration",
+}).catch((error) => console.log(error.name));
+```
+
+This time the browser first sends OPTIONS. The lab does not grant a preflight policy for `/data`, so the browser does not proceed with PUT. Distinguish this result from the prior POST: in one case the actual request was sent and its response withheld; in the other the actual request was prevented after an unsuccessful preflight.
+
+### Design an explicit crossing
+
+If a parent and cross-origin frame need to communicate, use `postMessage` with an exact target origin and a receiver that checks `event.origin`, the expected `event.source`, and the message schema. A permitted sender origin is still allowed to send malformed data, so parse the payload as an application protocol. Keep sensitive decisions on the backend even after a correctly authenticated browser message.
+
+## 6. Impact
+
+Misunderstanding SOP can lead to unprotected state changes, unsafe domain-sharing arrangements, or unnecessary broad CORS permissions. Same-origin XSS also defeats the protection for data in the affected origin because the malicious code already executes inside the trusted boundary.
+
+### A controlled alternative to cross-origin DOM access
+
+Reload the lab homepage on port 8080 so its original port 8081 frame is restored. The parent could accept a narrowly defined resize message instead of granting access to the entire child document:
+
+```js
+const expectedFrame = document.querySelector("#other");
+const expectedOrigin = "http://127.0.0.1:8081";
+
+function receiveHeight(event) {
+  if (event.origin !== expectedOrigin) return;
+  if (event.source !== expectedFrame.contentWindow) return;
+  const value = event.data;
+  if (!value || typeof value !== "object") return;
+  if (value.type !== "lab-height") return;
+  if (!Number.isInteger(value.height) || value.height < 1 || value.height > 2000) return;
+  expectedFrame.style.height = value.height + "px";
+}
+
+window.addEventListener("message", receiveHeight);
+```
+
+In a browser that lets DevTools select the iframe's execution context, run this from the port 8081 child context:
+
+```js
+parent.postMessage(
+  { type: "lab-height", height: 240 },
+  "http://127.0.0.1:8080"
+);
+```
+
+The frame should become 240 pixels tall. Repeat with a negative height or a different message type; it should stay unchanged. A message from a different frame at the same origin should also be rejected because the receiver checks the source window as well as the origin.
+
+The code grants one bounded capability: request a valid height. It does not let the child choose arbitrary CSS, navigate the parent, or declare the user authorized. This is the broader design principle for crossing a browser boundary: define the smallest message vocabulary the feature needs, verify its sender and shape, and map it to a limited operation.
+
+After the exercise, remove the listener with `window.removeEventListener("message", receiveHeight)` or reload the page. Do not retain permissive debug message handlers in application code.
+
+## 7. Prevention
+
+Use CORS for deliberate cross-origin response sharing, CSRF defenses for cookie-authenticated state changes, and authorization for protected data. Keep untrusted applications on separate origins and avoid the deprecated `document.domain` relaxation mechanism. Review sibling subdomains as potential sources of same-site requests.
+
+## 8. Detection and testing
+
+Test from two actual browser origins. Check whether requests were sent separately from whether their responses were readable. Include different schemes, subdomains, and ports in the origin matrix. Use direct HTTP clients to inspect responses, then reproduce browser policy behavior in a real browser.
+
+### Record the boundary you actually verified
+
+For each experiment, capture the initiating document origin, destination origin, request method, credential mode, preflight outcome, actual request presence, and script-visible result. If the concern is a state change, verify the backend state separately. A CORS error is not evidence that no mutation happened.
+
+Avoid testing from a browser extension, a file opened from disk, or a development proxy unless those contexts are the intended production setup. They can change origin and request behavior. A reliable regression exercise uses two ordinary HTTP origins and repeats the same operation after the relevant application control changes.
+
+## 9. Checklist
+
+- [ ] Compare scheme, host, and effective port explicitly.
+- [ ] Distinguish cross-origin from cross-site.
+- [ ] Keep GET and HEAD free of state-changing business actions.
+- [ ] Protect cookie-authenticated changes against CSRF.
+- [ ] Treat `no-cors` responses as opaque, not authorized data access.
+- [ ] Verify cross-origin reads and writes separately.
+
+## 10. References
+
+- [MDN: Same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy) — browser access rules.
+- [HTML Standard: Origins](https://html.spec.whatwg.org/multipage/browsers.html#origin) — origin definitions.
+- [OWASP: CSRF Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html) — request-intent defenses.
+- [MDN: Window.postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) — sender checks and controlled cross-origin communication.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#003: Understanding the Browser Security Model](/blog/2026-11-10-websecurity-003-browser-security-model) | [Next: WebSecurity#005: Cross-Origin Resource Sharing (CORS)](/blog/2026-11-10-websecurity-005-cors)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#004: Same-Origin Policy (SOP)","date":"$D2026-11-04T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"The same-origin policy prevents a page from freely reading data belonging to another origin. Without that boundary, opening an unrelated website could allow its scripts to inspect private pages the user has open elsewhere."}],"\n",["$","p","p-1",{"children":"The policy is central to browser security, but it does not block every cross-origin action. Understanding its scope prevents mistakes in API, session, and cross-site request forgery defenses."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","p","p-2",{"children":"For HTTP and HTTPS URLs, compare scheme, host, and effective port:"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":["URL compared with ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://app.example","position":{"start":{"line":12,"column":21,"offset":546},"end":{"line":12,"column":42,"offset":567}}}],"position":{"start":{"line":12,"column":21,"offset":546},"end":{"line":12,"column":42,"offset":567}}},"children":"https://app.example"}]]}],["$","th","th-1",{"children":"Same origin?"}],["$","th","th-2",{"children":"Reason"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://app.example/projects","position":{"start":{"line":14,"column":3,"offset":616},"end":{"line":14,"column":33,"offset":646}}}],"position":{"start":{"line":14,"column":3,"offset":616},"end":{"line":14,"column":33,"offset":646}}},"children":"https://app.example/projects"}]}],["$","td","td-1",{"children":"Yes"}],["$","td","td-2",{"children":"Only the path differs"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://app.example:443/account","position":{"start":{"line":15,"column":3,"offset":681},"end":{"line":15,"column":36,"offset":714}}}],"position":{"start":{"line":15,"column":3,"offset":681},"end":{"line":15,"column":36,"offset":714}}},"children":"https://app.example:443/account"}]}],["$","td","td-1",{"children":"Yes"}],["$","td","td-2",{"children":"443 is the default HTTPS port"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"http://app.example","position":{"start":{"line":16,"column":3,"offset":757},"end":{"line":16,"column":23,"offset":777}}}],"position":{"start":{"line":16,"column":3,"offset":757},"end":{"line":16,"column":23,"offset":777}}},"children":"http://app.example"}]}],["$","td","td-1",{"children":"No"}],["$","td","td-2",{"children":"Different scheme"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://api.example","position":{"start":{"line":17,"column":3,"offset":806},"end":{"line":17,"column":24,"offset":827}}}],"position":{"start":{"line":17,"column":3,"offset":806},"end":{"line":17,"column":24,"offset":827}}},"children":"https://api.example"}]}],["$","td","td-1",{"children":"No"}],["$","td","td-2",{"children":"Different hostname"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://app.example:8443","position":{"start":{"line":18,"column":3,"offset":858},"end":{"line":18,"column":29,"offset":884}}}],"position":{"start":{"line":18,"column":3,"offset":858},"end":{"line":18,"column":29,"offset":884}}},"children":"https://app.example:8443"}]}],["$","td","td-1",{"children":"No"}],["$","td","td-2",{"children":"Different port"}]]}]]}]]}],"\n",["$","p","p-3",{"children":["An origin is also different from a site. Cookie ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"SameSite","position":{"start":{"line":20,"column":49,"offset":958},"end":{"line":20,"column":59,"offset":968}}}],"position":{"start":{"line":20,"column":49,"offset":958},"end":{"line":20,"column":59,"offset":968}}},"children":"SameSite"}]," decisions use a site concept based on scheme and registrable domain, so sibling subdomains can be cross-origin while still being same-site. Avoid applying origin rules to cookies by analogy."]}],"\n",["$","p","p-4",{"children":["The browser commonly permits cross-origin navigation and some embeddings. Script access to another origin's response or document is much more restricted. A classic external script, for example, can execute in its embedding page; script inclusion is not equivalent to reading a private JSON response through ","$Lc","."]}],"\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48"]}]
+6:["$","$L49",null,{"previousPost":{"title":"WebSecurity#005: Cross-Origin Resource Sharing (CORS)","date":"Nov 5, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-05-websecurity-005-cors","excerpt":"Configure deliberate cross-origin access with exact origin rules, preflight handling, credentials, and cache awareness.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#005: Cross-Origin Resource Sharing (CORS) cover image","primaryTag":"programming","dateIso":"2026-11-04"},"nextPost":{"title":"WebSecurity#003: Understanding the Browser Security Model","date":"Nov 3, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-03-websecurity-003-browser-security-model","excerpt":"Understand origins, execution contexts, browser permissions, and the limits of client-side protection.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#003: Understanding the Browser Security Model cover image","primaryTag":"programming","dateIso":"2026-11-02"},"hrefBase":"/blog"}]
+7:["$","$L4a",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Paths, sites, and ports describe different boundaries","id":"paths-sites-and-ports-describe-different-boundaries","level":3},{"text":"Read, send, embed, and navigate are separate operations","id":"read-send-embed-and-navigate-are-separate-operations","level":3},{"text":"Opaque origins and inherited contexts","id":"opaque-origins-and-inherited-contexts","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Experiment 1: compare normalized origins","id":"experiment-1-compare-normalized-origins","level":3},{"text":"Experiment 2: observe a sent request with an unreadable response","id":"experiment-2-observe-a-sent-request-with-an-unreadable-response","level":3},{"text":"Design an explicit crossing","id":"design-an-explicit-crossing","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"A controlled alternative to cross-origin DOM access","id":"a-controlled-alternative-to-cross-origin-dom-access","level":3},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"Record the boundary you actually verified","id":"record-the-boundary-you-actually-verified","level":3},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L4b",null,{"children":["$","$4c",null,{"name":"Next.MetadataOutlet","children":"$@4d"}]}]
+c:["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"fetch","position":{"start":{"line":22,"column":308,"offset":1468},"end":{"line":22,"column":315,"offset":1475}}}],"position":{"start":{"line":22,"column":308,"offset":1468},"end":{"line":22,"column":315,"offset":1475}}},"children":"fetch"}]
+d:["$","h3","h3-0",{"id":"paths-sites-and-ports-describe-different-boundaries","children":"Paths, sites, and ports describe different boundaries"}]
+e:["$","p","p-5",{"children":["Two applications at ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://example.com/editor","position":{"start":{"line":26,"column":21,"offset":1557},"end":{"line":26,"column":49,"offset":1585}}}],"position":{"start":{"line":26,"column":21,"offset":1557},"end":{"line":26,"column":49,"offset":1585}}},"children":"https://example.com/editor"}]," and ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://example.com/admin","position":{"start":{"line":26,"column":54,"offset":1590},"end":{"line":26,"column":81,"offset":1617}}}],"position":{"start":{"line":26,"column":54,"offset":1590},"end":{"line":26,"column":81,"offset":1617}}},"children":"https://example.com/admin"}]," share an origin. If untrusted script executes in the editor, moving the administration interface to another path does not prevent that script from making requests to it. Server authorization still limits operations, but browser document isolation has not been created."]}]
+f:["$","p","p-6",{"children":["By comparison, ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://editor.example.com","position":{"start":{"line":28,"column":16,"offset":1903},"end":{"line":28,"column":44,"offset":1931}}}],"position":{"start":{"line":28,"column":16,"offset":1903},"end":{"line":28,"column":44,"offset":1931}}},"children":"https://editor.example.com"}]," and ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://admin.example.com","position":{"start":{"line":28,"column":49,"offset":1936},"end":{"line":28,"column":76,"offset":1963}}}],"position":{"start":{"line":28,"column":49,"offset":1936},"end":{"line":28,"column":76,"offset":1963}}},"children":"https://admin.example.com"}]," are different origins while normally sharing the same schemeful site. This matters when applying cookie SameSite rules: an action initiated by a compromised sibling subdomain may still be same-site. A design that needs distrust between applications should consider both origin isolation and cookie scope."]}]
+10:["$","p","p-7",{"children":"Ports are included in origins but not cookie host scope. The local lab's ports 8080 and 8081 isolate script response access, yet a host-scoped cookie can be eligible for requests to either port. Fetch credential mode then separately determines whether the browser includes it in a given fetch."}]
+11:["$","h3","h3-1",{"id":"read-send-embed-and-navigate-are-separate-operations","children":"Read, send, embed, and navigate are separate operations"}]
+12:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Browser operation"}],["$","th","th-1",{"children":"Common cross-origin behavior"}],["$","th","th-2",{"children":"Additional conditions"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Read another frame's DOM"}],["$","td","td-1",{"children":"Restricted"}],["$","td","td-2",{"children":"Same origin or a deliberately designed message exchange"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Fetch JSON for use by script"}],["$","td","td-1",{"children":"Requires permitted CORS sharing"}],["$","td","td-2",{"children":"Credentials and preflight rules may also apply"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Submit an ordinary form"}],["$","td","td-1",{"children":"Often permitted to send"}],["$","td","td-2",{"children":"Cookie rules, sandboxing, and server controls still apply"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Load an image"}],["$","td","td-1",{"children":"Often permitted to display"}],["$","td","td-2",{"children":"Resource and embedding policies can restrict it"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Read cross-origin pixels from a canvas"}],["$","td","td-1",{"children":"Restricted without suitable sharing"}],["$","td","td-2",{"children":"Drawing can taint the canvas"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Include a classic external script"}],["$","td","td-1",{"children":"Commonly permitted"}],["$","td","td-2",{"children":"CSP, MIME rules, and other controls can restrict it"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Load a JavaScript module"}],["$","td","td-1",{"children":"Uses CORS rules"}],["$","td","td-2",{"children":"Different from classic script inclusion"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Follow a link to another site"}],["$","td","td-1",{"children":"Normally permitted navigation"}],["$","td","td-2",{"children":"Destination response is not exposed to the old page as readable data"}]]}]]}]]}]
+13:["$","p","p-8",{"children":"\"Cross-origin access\" is too broad a phrase for a useful test result. State the exact operation and the information or side effect involved. A visible image does not establish that its pixels are readable by canvas code, and a successful navigation does not expose the destination's DOM to the page that supplied the link."}]
+14:["$","h3","h3-2",{"id":"opaque-origins-and-inherited-contexts","children":"Opaque origins and inherited contexts"}]
+15:["$","p","p-9",{"children":["Some contexts do not use an ordinary scheme-host-port tuple. Sandboxed documents without ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"allow-same-origin","position":{"start":{"line":49,"column":90,"offset":4058},"end":{"line":49,"column":109,"offset":4077}}}],"position":{"start":{"line":49,"column":90,"offset":4058},"end":{"line":49,"column":109,"offset":4077}}},"children":"allow-same-origin"}]," and many ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"data:","position":{"start":{"line":49,"column":119,"offset":4087},"end":{"line":49,"column":126,"offset":4094}}}],"position":{"start":{"line":49,"column":119,"offset":4087},"end":{"line":49,"column":126,"offset":4094}}},"children":"data:"}]," documents have opaque origins. Their serialized origin can appear as ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"null","position":{"start":{"line":49,"column":196,"offset":4164},"end":{"line":49,"column":202,"offset":4170}}}],"position":{"start":{"line":49,"column":196,"offset":4164},"end":{"line":49,"column":202,"offset":4170}}},"children":"null"}],", but two such documents are not thereby granted shared authority. A blanket CORS allowance for the string ",["$","$Lb","code-3",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"null","position":{"start":{"line":49,"column":309,"offset":4277},"end":{"line":49,"column":315,"offset":4283}}}],"position":{"start":{"line":49,"column":309,"offset":4277},"end":{"line":49,"column":315,"offset":4283}}},"children":"null"}]," can accidentally trust contexts the developer did not intend."]}]
+16:["$","p","p-10",{"children":["Some blank or embedded documents can inherit an origin from their creator depending on how they are created and sandboxed. Do not infer origin from the visible URL alone. Use the platform rules for that context and test the actual access attempt. Avoid using ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"file:","position":{"start":{"line":51,"column":260,"offset":4606},"end":{"line":51,"column":267,"offset":4613}}}],"position":{"start":{"line":51,"column":260,"offset":4606},"end":{"line":51,"column":267,"offset":4613}}},"children":"file:"}]," URLs for this series' experiments because browser treatment can differ from ordinary HTTP origins."]}]
+17:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+18:["$","p","p-11",{"children":"Developers sometimes treat SOP as proof that a foreign website cannot cause requests to reach their backend. However, a cross-origin form or a simple fetch request may be sent even when its response cannot be read by the initiating script."}]
+19:["$","p","p-12",{"children":"That distinction matters for state changes. If submitting a request is enough to transfer money or change an email address, blocking response access does not undo the operation. Cookie behavior, CSRF controls, and server-side validation of request intent still matter."}]
+1a:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+1b:["$","p","p-13",{"children":"A project service changes notification settings through a GET endpoint. An unrelated page embeds a URL pointing at that endpoint. If the browser sends an eligible session cookie, the server may update the setting even though the unrelated page cannot inspect the response."}]
+1c:["$","p","p-14",{"children":"The weakness combines an unsafe state-changing GET with missing request-intent defenses. SOP remains active throughout the scenario; it simply does not provide the needed application control."}]
+1d:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+1e:["$","p","p-15",{"children":["Start the ",["$","a","a-0",{"href":"/assets/websecurity/websecurity-lab.mjs","children":"local lab"}]," with ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"node websecurity-lab.mjs","position":{"start":{"line":67,"column":69,"offset":5835},"end":{"line":67,"column":95,"offset":5861}}}],"position":{"start":{"line":67,"column":69,"offset":5835},"end":{"line":67,"column":95,"offset":5861}}},"children":"node websecurity-lab.mjs"}],", then open port 8080. Click ",["$","strong","strong-0",{"children":"Same-origin fetch"}]," and ",["$","strong","strong-1",{"children":"Cross-origin fetch without CORS"}],"."]}]
+1f:["$","p","p-16",{"children":"The first action returns JSON to the page. The second produces a browser error because port 8081 is a different origin. Inspect the Network panel: the server can still receive and answer the simple GET even though page JavaScript cannot read it."}]
+20:["$","p","p-17",{"children":"You can run the same comparison directly in the page Console:"}]
+21:["$","$Lb","pre-0,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"await fetch(\"/data\").then((response) => response.json());\nawait fetch(\"http://127.0.0.1:8081/data\");\n"}],"position":{"start":{"line":73,"column":1,"offset":6264},"end":{"line":76,"column":4,"offset":6374}}},"children":"await fetch(\"/data\").then((response) => response.json());\nawait fetch(\"http://127.0.0.1:8081/data\");\n"}]
+22:["$","p","p-18",{"children":["Do not use ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"mode: \"no-cors\"","position":{"start":{"line":78,"column":12,"offset":6387},"end":{"line":78,"column":29,"offset":6404}}}],"position":{"start":{"line":78,"column":12,"offset":6387},"end":{"line":78,"column":29,"offset":6404}}},"children":"mode: \"no-cors\""}]," as a fix. It yields an opaque response in relevant cases, with no readable status, headers, or body. It does not grant cross-origin read authority."]}]
+23:["$","p","p-19",{"children":"The lab uses only public synthetic responses. A command-line HTTP client can read either endpoint because browser SOP is not a general network access-control system."}]
+24:["$","h3","h3-3",{"id":"experiment-1-compare-normalized-origins","children":"Experiment 1: compare normalized origins"}]
+25:["$","p","p-20",{"children":"Run this in the lab page's Console:"}]
+26:["$","$Lb","pre-1,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const candidates = [\n  \"https://app.example/projects\",\n  \"https://app.example:443/admin\",\n  \"http://app.example/projects\",\n  \"https://app.example:8443/projects\",\n];\nconsole.table(candidates.map((url) => ({\n  url,\n  origin: new URL(url).origin,\n})));\n"}],"position":{"start":{"line":86,"column":1,"offset":6804},"end":{"line":97,"column":4,"offset":7063}}},"children":"const candidates = [\n  \"https://app.example/projects\",\n  \"https://app.example:443/admin\",\n  \"http://app.example/projects\",\n  \"https://app.example:8443/projects\",\n];\nconsole.table(candidates.map((url) => ({\n  url,\n  origin: new URL(url).origin,\n})));\n"}]
+27:["$","p","p-21",{"children":["The first two values normalize to the same origin. The other two differ by scheme or port. This is useful for understanding URL serialization, but a generic ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"new URL()","position":{"start":{"line":99,"column":158,"offset":7222},"end":{"line":99,"column":169,"offset":7233}}}],"position":{"start":{"line":99,"column":158,"offset":7222},"end":{"line":99,"column":169,"offset":7233}}},"children":"new URL()"}]," result is not a substitute for the browser's effective origin rules for sandboxed or inherited documents."]}]
+28:["$","h3","h3-4",{"id":"experiment-2-observe-a-sent-request-with-an-unreadable-response","children":"Experiment 2: observe a sent request with an unreadable response"}]
+29:["$","p","p-22",{"children":"From the homepage on port 8080, run:"}]
+2a:["$","$Lb","pre-2,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"try {\n  await fetch(\"http://127.0.0.1:8081/data\", {\n    method: \"POST\",\n    headers: { \"Content-Type\": \"text/plain\" },\n    body: \"synthetic demonstration\",\n  });\n} catch (error) {\n  console.log(\"Script cannot read the response:\", error.name);\n}\n"}],"position":{"start":{"line":105,"column":1,"offset":7449},"end":{"line":115,"column":4,"offset":7703}}},"children":"try {\n  await fetch(\"http://127.0.0.1:8081/data\", {\n    method: \"POST\",\n    headers: { \"Content-Type\": \"text/plain\" },\n    body: \"synthetic demonstration\",\n  });\n} catch (error) {\n  console.log(\"Script cannot read the response:\", error.name);\n}\n"}]
+2b:["$","p","p-23",{"children":"The method and content type fall within the relevant safelisted conditions, so this example does not need a preflight. The Network panel should show that the POST reached the server and received its 405 response. The page sees a fetch failure because that cross-origin response lacks the required sharing header. There is no business-state change in this fixture, but the request transmission is real."}]
+2c:["$","p","p-24",{"children":"Now repeat with a non-safelisted method:"}]
+2d:["$","$Lb","pre-3,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"await fetch(\"http://127.0.0.1:8081/data\", {\n  method: \"PUT\",\n  body: \"synthetic demonstration\",\n}).catch((error) => console.log(error.name));\n"}],"position":{"start":{"line":121,"column":1,"offset":8150},"end":{"line":126,"column":4,"offset":8301}}},"children":"await fetch(\"http://127.0.0.1:8081/data\", {\n  method: \"PUT\",\n  body: \"synthetic demonstration\",\n}).catch((error) => console.log(error.name));\n"}]
+2e:["$","p","p-25",{"children":["This time the browser first sends OPTIONS. The lab does not grant a preflight policy for ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/data","position":{"start":{"line":128,"column":90,"offset":8392},"end":{"line":128,"column":97,"offset":8399}}}],"position":{"start":{"line":128,"column":90,"offset":8392},"end":{"line":128,"column":97,"offset":8399}}},"children":"/data"}],", so the browser does not proceed with PUT. Distinguish this result from the prior POST: in one case the actual request was sent and its response withheld; in the other the actual request was prevented after an unsuccessful preflight."]}]
+2f:["$","h3","h3-5",{"id":"design-an-explicit-crossing","children":"Design an explicit crossing"}]
+30:["$","p","p-26",{"children":["If a parent and cross-origin frame need to communicate, use ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"postMessage","position":{"start":{"line":132,"column":61,"offset":8728},"end":{"line":132,"column":74,"offset":8741}}}],"position":{"start":{"line":132,"column":61,"offset":8728},"end":{"line":132,"column":74,"offset":8741}}},"children":"postMessage"}]," with an exact target origin and a receiver that checks ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"event.origin","position":{"start":{"line":132,"column":130,"offset":8797},"end":{"line":132,"column":144,"offset":8811}}}],"position":{"start":{"line":132,"column":130,"offset":8797},"end":{"line":132,"column":144,"offset":8811}}},"children":"event.origin"}],", the expected ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"event.source","position":{"start":{"line":132,"column":159,"offset":8826},"end":{"line":132,"column":173,"offset":8840}}}],"position":{"start":{"line":132,"column":159,"offset":8826},"end":{"line":132,"column":173,"offset":8840}}},"children":"event.source"}],", and the message schema. A permitted sender origin is still allowed to send malformed data, so parse the payload as an application protocol. Keep sensitive decisions on the backend even after a correctly authenticated browser message."]}]
+31:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+32:["$","p","p-27",{"children":"Misunderstanding SOP can lead to unprotected state changes, unsafe domain-sharing arrangements, or unnecessary broad CORS permissions. Same-origin XSS also defeats the protection for data in the affected origin because the malicious code already executes inside the trusted boundary."}]
+33:["$","h3","h3-6",{"id":"a-controlled-alternative-to-cross-origin-dom-access","children":"A controlled alternative to cross-origin DOM access"}]
+34:["$","p","p-28",{"children":"Reload the lab homepage on port 8080 so its original port 8081 frame is restored. The parent could accept a narrowly defined resize message instead of granting access to the entire child document:"}]
+35:["$","$Lb","pre-4,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const expectedFrame = document.querySelector(\"#other\");\nconst expectedOrigin = \"http://127.0.0.1:8081\";\n\nfunction receiveHeight(event) {\n  if (event.origin !== expectedOrigin) return;\n  if (event.source !== expectedFrame.contentWindow) return;\n  const value = event.data;\n  if (!value || typeof value !== \"object\") return;\n  if (value.type !== \"lab-height\") return;\n  if (!Number.isInteger(value.height) || value.height < 1 || value.height > 2000) return;\n  expectedFrame.style.height = value.height + \"px\";\n}\n\nwindow.addEventListener(\"message\", receiveHeight);\n"}],"position":{"start":{"line":142,"column":1,"offset":9631},"end":{"line":157,"column":4,"offset":10202}}},"children":"const expectedFrame = document.querySelector(\"#other\");\nconst expectedOrigin = \"http://127.0.0.1:8081\";\n\nfunction receiveHeight(event) {\n  if (event.origin !== expectedOrigin) return;\n  if (event.source !== expectedFrame.contentWindow) return;\n  const value = event.data;\n  if (!value || typeof value !== \"object\") return;\n  if (value.type !== \"lab-height\") return;\n  if (!Number.isInteger(value.height) || value.height < 1 || value.height > 2000) return;\n  expectedFrame.style.height = value.height + \"px\";\n}\n\nwindow.addEventListener(\"message\", receiveHeight);\n"}]
+36:["$","p","p-29",{"children":"In a browser that lets DevTools select the iframe's execution context, run this from the port 8081 child context:"}]
+37:["$","$Lb","pre-5,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"parent.postMessage(\n  { type: \"lab-height\", height: 240 },\n  \"http://127.0.0.1:8080\"\n);\n"}],"position":{"start":{"line":161,"column":1,"offset":10319},"end":{"line":166,"column":4,"offset":10416}}},"children":"parent.postMessage(\n  { type: \"lab-height\", height: 240 },\n  \"http://127.0.0.1:8080\"\n);\n"}]
+38:["$","p","p-30",{"children":"The frame should become 240 pixels tall. Repeat with a negative height or a different message type; it should stay unchanged. A message from a different frame at the same origin should also be rejected because the receiver checks the source window as well as the origin."}]
+39:["$","p","p-31",{"children":"The code grants one bounded capability: request a valid height. It does not let the child choose arbitrary CSS, navigate the parent, or declare the user authorized. This is the broader design principle for crossing a browser boundary: define the smallest message vocabulary the feature needs, verify its sender and shape, and map it to a limited operation."}]
+3a:["$","p","p-32",{"children":["After the exercise, remove the listener with ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"window.removeEventListener(\"message\", receiveHeight)","position":{"start":{"line":172,"column":46,"offset":11093},"end":{"line":172,"column":100,"offset":11147}}}],"position":{"start":{"line":172,"column":46,"offset":11093},"end":{"line":172,"column":100,"offset":11147}}},"children":"window.removeEventListener(\"message\", receiveHeight)"}]," or reload the page. Do not retain permissive debug message handlers in application code."]}]
+3b:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+3c:["$","p","p-33",{"children":["Use CORS for deliberate cross-origin response sharing, CSRF defenses for cookie-authenticated state changes, and authorization for protected data. Keep untrusted applications on separate origins and avoid the deprecated ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"document.domain","position":{"start":{"line":176,"column":221,"offset":11476},"end":{"line":176,"column":238,"offset":11493}}}],"position":{"start":{"line":176,"column":221,"offset":11476},"end":{"line":176,"column":238,"offset":11493}}},"children":"document.domain"}]," relaxation mechanism. Review sibling subdomains as potential sources of same-site requests."]}]
+3d:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+3e:["$","p","p-34",{"children":"Test from two actual browser origins. Check whether requests were sent separately from whether their responses were readable. Include different schemes, subdomains, and ports in the origin matrix. Use direct HTTP clients to inspect responses, then reproduce browser policy behavior in a real browser."}]
+3f:["$","h3","h3-7",{"id":"record-the-boundary-you-actually-verified","children":"Record the boundary you actually verified"}]
+40:["$","p","p-35",{"children":"For each experiment, capture the initiating document origin, destination origin, request method, credential mode, preflight outcome, actual request presence, and script-visible result. If the concern is a state change, verify the backend state separately. A CORS error is not evidence that no mutation happened."}]
+41:["$","p","p-36",{"children":"Avoid testing from a browser extension, a file opened from disk, or a development proxy unless those contexts are the intended production setup. They can change origin and request behavior. A reliable regression exercise uses two ordinary HTTP origins and repeats the same operation after the relevant application control changes."}]
+42:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+43:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Compare scheme, host, and effective port explicitly."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Distinguish cross-origin from cross-site."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Keep GET and HEAD free of state-changing business actions."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Protect cookie-authenticated changes against CSRF."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Treat ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"no-cors","position":{"start":{"line":194,"column":13,"offset":12868},"end":{"line":194,"column":22,"offset":12877}}}],"position":{"start":{"line":194,"column":13,"offset":12868},"end":{"line":194,"column":22,"offset":12877}}},"children":"no-cors"}]," responses as opaque, not authorized data access."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Verify cross-origin reads and writes separately."]}],"\n"]}]
+44:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+45:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy","children":"MDN: Same-origin policy"}]," — browser access rules."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://html.spec.whatwg.org/multipage/browsers.html#origin","children":"HTML Standard: Origins"}]," — origin definitions."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html","children":"OWASP: CSRF Prevention"}]," — request-intent defenses."]}],"\n",["$","li","li-3",{"children":[["$","a","a-0",{"href":"https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage","children":"MDN: Window.postMessage"}]," — sender checks and controlled cross-origin communication."]}],"\n"]}]
+46:["$","hr","hr-0",{}]
+47:["$","p","p-37",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+48:["$","p","p-38",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-003-browser-security-model","children":"Previous: WebSecurity#003: Understanding the Browser Security Model"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-005-cors","children":"Next: WebSecurity#005: Cross-Origin Resource Sharing (CORS)"}]]}]
+4d:null

@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[92206,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+3:I[73183,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+4:I[21666,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+5:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+6:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+7:I[36768,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/d0acd1574953bb72.js","/_next/static/chunks/c645d6d4f114b6a7.js"],"default"]
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2c371ea474e7e952.js","async":true}]],["$","div",null,{"className":"app-layout","children":[["$","$L2",null,{}],["$","$L3",null,{}],["$","main",null,{"className":"main-content","children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","$L7",null,{}],[]]}]]}]]}]]}],"loading":null,"isPartial":false}

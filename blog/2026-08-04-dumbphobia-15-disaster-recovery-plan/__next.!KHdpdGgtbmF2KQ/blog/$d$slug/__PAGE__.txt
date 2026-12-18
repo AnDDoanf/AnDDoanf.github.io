@@ -1,0 +1,1730 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+14a:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+14b:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+14c:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+14d:"$Sreact.suspense"
+14f:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4:T9603,
+# 1. Disaster Recovery Planning: How a Business Survives IT Disasters
+
+A **Disaster Recovery Plan**, commonly called a **DRP**, is a documented technical process for restoring IT systems, applications, infrastructure, and data after a serious disruption.
+
+A DRP does not necessarily prevent a disaster from happening. Its purpose is to reduce the impact of the disaster and help the business continue operating or return to normal operations as quickly as possible.
+
+A good DRP should clearly answer questions such as:
+
+* Who is responsible for detecting the incident?
+* Who declares that a disaster has occurred?
+* Who restores the systems and data?
+* Which systems must be restored first?
+* Who communicates with clients and stakeholders?
+* How long can the business operate without each system?
+* How much data can the business afford to lose?
+
+## What Is Considered a Disaster?
+
+In IT, a disaster is any event that causes major disruption to systems, services, infrastructure, or business operations.
+
+Examples include:
+
+* Server or storage failure
+* Database corruption
+* Ransomware or malware attacks
+* Accidental data deletion
+* Cloud service outages
+* Network failure
+* Power outages
+* Fire, flooding, or natural disasters
+* Failed software deployments
+* Human error
+* Unauthorized access
+* Loss of an office or data center
+
+Not every technical incident is a disaster. A minor application bug may be handled through normal incident management. A disaster usually requires special recovery procedures because normal operations cannot continue.
+
+---
+
+# 2. Backup vs. DRP vs. BCP
+
+Backup, Disaster Recovery Planning, and Business Continuity Planning are related, but they are not the same.
+
+## 2.1. Backup
+
+A **backup** is a copy of data that can be used to restore the original data after it is lost, damaged, corrupted, or deleted.
+
+Examples include:
+
+* Database dumps
+* File-system snapshots
+* Virtual-machine snapshots
+* Cloud storage copies
+* Transaction log backups
+* Application configuration backups
+
+A backup answers the question:
+
+> Where can we recover our data from?
+
+However, having backups alone does not guarantee that the business can recover successfully. The backups may be corrupted, outdated, inaccessible, or incomplete.
+
+---
+
+## 2.2. Disaster Recovery Plan
+
+A **Disaster Recovery Plan** describes how the organization restores its technical environment after a disaster.
+
+It covers areas such as:
+
+* Infrastructure recovery
+* Database restoration
+* Application deployment
+* Network reconfiguration
+* Security validation
+* Recovery responsibilities
+* Communication procedures
+* Recovery priorities
+* Recovery testing
+
+A DRP answers the question:
+
+> How will we restore our IT systems after a disaster?
+
+---
+
+## 2.3. Business Continuity Plan
+
+A **Business Continuity Plan**, or **BCP**, describes how the organization continues critical business operations during and after a disruption.
+
+It may include technical recovery, but it also covers areas outside IT, such as:
+
+* Alternative workplaces
+* Manual business processes
+* Customer support procedures
+* Employee communication
+* Supplier management
+* Financial operations
+* Legal and regulatory obligations
+* Public communication
+
+A BCP answers the question:
+
+> How will the business continue operating while systems are unavailable?
+
+---
+
+## 2.4. Comparison
+
+| Area                               | Backup                  | DRP                            | BCP                         |
+| ---------------------------------- | ----------------------- | ------------------------------ | --------------------------- |
+| Primary focus                      | Data copies             | IT system recovery             | Business survival           |
+| Main question                      | Where is the data copy? | How do we restore IT services? | How do operations continue? |
+| Covers infrastructure              | Partially               | Yes                            | Sometimes                   |
+| Covers employees and clients       | No                      | Partially                      | Yes                         |
+| Includes recovery responsibilities | Usually limited         | Yes                            | Yes                         |
+| Requires testing                   | Yes                     | Yes                            | Yes                         |
+| Scope                              | Narrow                  | Technical                      | Organization-wide           |
+
+Backups are a component of a DRP, while the DRP is usually a component of the broader BCP.
+
+---
+
+# 3. Key Components of a Disaster Recovery Plan
+
+## 3.1. Asset Inventory
+
+The first step is identifying everything that must be protected and recovered.
+
+An asset inventory may include:
+
+* Physical servers
+* Virtual machines
+* Cloud resources
+* Databases
+* File storage
+* Source-code repositories
+* Network devices
+* Firewalls
+* DNS configurations
+* SSL certificates
+* Application services
+* Authentication systems
+* Third-party integrations
+* API credentials
+* Environment variables
+* Infrastructure-as-code files
+* Employee devices
+* Monitoring systems
+* Backup systems
+
+For each asset, the organization should record:
+
+| Field               | Description                                   |
+| ------------------- | --------------------------------------------- |
+| Asset name          | Name of the system or service                 |
+| Owner               | Person or team responsible                    |
+| Location            | Cloud, office, data center, or provider       |
+| Business purpose    | Why the asset is required                     |
+| Dependencies        | Other systems needed for operation            |
+| Data classification | Public, internal, confidential, or restricted |
+| Recovery priority   | Critical, high, medium, or low                |
+| Backup method       | How the asset is protected                    |
+| Recovery procedure  | How the asset will be restored                |
+
+The inventory should also identify the order in which systems must be recovered.
+
+For example:
+
+1. Network and security infrastructure
+2. Identity and authentication systems
+3. Primary databases
+4. Core backend services
+5. Customer-facing applications
+6. Internal management systems
+7. Reporting and analytics systems
+
+Recovering systems in the wrong order may cause additional delays. For example, restoring a web application before restoring its database and authentication provider may not produce a usable service.
+
+---
+
+## 3.2. Business Impact Analysis
+
+A **Business Impact Analysis**, or **BIA**, evaluates what happens when a system becomes unavailable.
+
+The analysis should identify:
+
+* Revenue loss
+* Operational disruption
+* Customer impact
+* Legal consequences
+* Regulatory consequences
+* Reputational damage
+* Data-loss impact
+* Employee productivity loss
+* Dependency failures
+
+A simple impact classification may look like this:
+
+| Priority | Description                                  | Example            |
+| -------- | -------------------------------------------- | ------------------ |
+| Critical | Business cannot operate without it           | Payment system     |
+| High     | Major impact but temporary workarounds exist | Customer portal    |
+| Medium   | Limited operational disruption               | Internal reporting |
+| Low      | Minimal immediate impact                     | Archived analytics |
+
+The BIA helps determine which systems need the strictest recovery targets.
+
+---
+
+## 3.3. RTO and RPO Goals
+
+Two of the most important values in disaster recovery are **RTO** and **RPO**.
+
+### 3.3.1. Recovery Time Objective
+
+The **Recovery Time Objective**, or **RTO**, is the maximum acceptable time that a system can remain unavailable.
+
+For example:
+
+```text
+RTO = 4 hours
+```
+
+This means the organization aims to restore the system within four hours after the disaster is declared.
+
+The RTO measures acceptable downtime.
+
+---
+
+### 3.3.2. Recovery Point Objective
+
+The **Recovery Point Objective**, or **RPO**, is the maximum acceptable amount of data loss measured in time.
+
+For example:
+
+```text
+RPO = 15 minutes
+```
+
+This means the organization should be able to restore the system to a state no more than 15 minutes before the incident.
+
+The RPO determines how frequently data must be backed up or replicated.
+
+---
+
+### 3.3.3. RTO and RPO Example
+
+Suppose a database server fails at 14:00.
+
+The organization has:
+
+```text
+RTO = 2 hours
+RPO = 15 minutes
+```
+
+The goals are:
+
+* Restore the database by 16:00.
+* Restore data to at least the state it was in at 13:45.
+
+The RTO does not define how much data may be lost. The RPO does not define how long recovery may take. Both values are required.
+
+---
+
+### 3.3.4. Example Recovery Targets
+
+| System               |        RTO |       RPO | Priority |
+| -------------------- | ---------: | --------: | -------- |
+| Payment database     | 30 minutes |  1 minute | Critical |
+| Customer application |     1 hour | 5 minutes | Critical |
+| Internal HR system   |    8 hours |  24 hours | Medium   |
+| Analytics platform   |   24 hours |  24 hours | Low      |
+| Archived documents   |   72 hours |    7 days | Low      |
+
+Lower RTO and RPO values usually require more advanced and expensive infrastructure.
+
+For example, an RPO of one minute may require:
+
+* Continuous replication
+* Database transaction-log shipping
+* Change data capture
+* Multi-region storage
+* High-availability database clusters
+
+---
+
+# 4. Backup Strategy
+
+A backup strategy defines how data is copied, stored, protected, verified, and restored.
+
+It should answer the following questions:
+
+* What type of backup is used?
+* Where are backups stored?
+* How frequently are backups created?
+* How long are they retained?
+* Who is responsible for monitoring them?
+* How are backups encrypted?
+* How are failed backups detected?
+* How are backups tested?
+* Who is authorized to restore them?
+
+---
+
+## 4.1. Backup Types
+
+### 4.1.1. Full Backup
+
+A full backup creates a complete copy of the selected data.
+
+Advantages:
+
+* Simple restoration
+* Complete recovery point
+* Fewer dependencies during restoration
+
+Disadvantages:
+
+* Requires more storage
+* Takes longer to create
+* Consumes more network bandwidth
+
+Example:
+
+```text
+Full backup every month
+```
+
+---
+
+### 4.1.2. Incremental Backup
+
+An incremental backup stores only changes made since the previous backup.
+
+Advantages:
+
+* Smaller backup size
+* Faster backup process
+* Reduced bandwidth usage
+
+Disadvantages:
+
+* Restoration may require multiple backup files
+* A missing or corrupted incremental backup can affect recovery
+
+Example:
+
+```text
+Full backup on Sunday
+Incremental backups Monday through Saturday
+```
+
+---
+
+### 4.1.3. Differential Backup
+
+A differential backup stores all changes made since the most recent full backup.
+
+Advantages:
+
+* Faster restoration than a long incremental chain
+* Requires only the full backup and latest differential backup
+
+Disadvantages:
+
+* Differential backups grow larger over time
+* Uses more storage than incremental backups
+
+---
+
+### 4.1.4. Snapshot
+
+A snapshot records the state of a disk, volume, virtual machine, or database at a specific point in time.
+
+Snapshots are useful for:
+
+* Fast rollback
+* Virtual-machine recovery
+* Storage-volume recovery
+* Pre-deployment protection
+
+However, a snapshot stored on the same infrastructure is not always a reliable disaster recovery backup. If the entire storage system fails, both the original data and snapshot may be lost.
+
+---
+
+### 4.1.5. Transaction Log Backup
+
+Transaction log backups capture database changes between full or incremental backups.
+
+They support point-in-time recovery.
+
+For example:
+
+```text
+Full database backup: monthly
+Incremental backup: daily
+Transaction log backup: every 1–5 minutes
+```
+
+If the database fails at 10:37, transaction logs may allow restoration to 10:36 or another precise recovery point.
+
+---
+
+## 4.2. Example Backup Schedule
+
+A practical production backup strategy might use:
+
+```text
+Monthly full baseline backup
+Daily incremental backup
+Hourly application-data backup
+Transaction logs every 1–5 minutes
+Pre-deployment snapshot before major releases
+```
+
+Example schedule:
+
+| Backup type               | Frequency       | Retention |
+| ------------------------- | --------------- | --------- |
+| Full baseline             | Monthly         | 12 months |
+| Incremental backup        | Daily           | 30 days   |
+| Database transaction logs | Every 5 minutes | 7 days    |
+| Weekly archive            | Weekly          | 3 months  |
+| Annual archive            | Annually        | 7 years   |
+| Pre-deployment snapshot   | Before release  | 14 days   |
+
+Retention periods should be based on:
+
+* Business requirements
+* Legal requirements
+* Data size
+* Storage costs
+* Security requirements
+* Audit obligations
+
+---
+
+## 4.3. Backup Location
+
+Backups should not all be stored in the same location as the production systems.
+
+Possible backup locations include:
+
+* Separate physical storage
+* Secondary data center
+* Cloud object storage
+* Another cloud region
+* Offline storage
+* Immutable storage
+* Encrypted removable media
+
+A common guideline is the **3-2-1 backup rule**:
+
+```text
+3 copies of the data
+2 different storage media
+1 copy stored off-site
+```
+
+A stronger model for ransomware protection is sometimes expressed as:
+
+```text
+3 copies
+2 storage types
+1 off-site copy
+1 offline or immutable copy
+0 unverified backup errors
+```
+
+---
+
+## 4.4. Backup Security
+
+Backups frequently contain sensitive production information. They must be protected as carefully as the production systems.
+
+Important controls include:
+
+* Encryption at rest
+* Encryption in transit
+* Restricted access
+* Multi-factor authentication
+* Separate backup credentials
+* Immutable retention policies
+* Audit logging
+* Key-management procedures
+* Regular integrity validation
+* Separation from the production network
+
+Backup credentials should not be identical to production administrator credentials. Otherwise, an attacker who compromises production may also delete or encrypt the backups.
+
+---
+
+## 4.5. Backup Responsibility
+
+Every backup process should have a clearly assigned owner.
+
+Example responsibility table:
+
+| Task                       | Responsible role            |
+| -------------------------- | --------------------------- |
+| Configure database backups | Database administrator      |
+| Monitor backup jobs        | Operations engineer         |
+| Review failed backups      | On-call engineer            |
+| Approve restoration        | Incident commander          |
+| Restore database           | Database administrator      |
+| Restore infrastructure     | Infrastructure team         |
+| Validate application       | Application owner           |
+| Audit backup compliance    | Security or compliance team |
+
+Automation is important, but automated backups still require human ownership.
+
+---
+
+# 5. Recovery Procedures
+
+The DRP must contain detailed recovery instructions.
+
+The procedures should be specific enough that an authorized engineer who did not design the original system can still perform the recovery.
+
+A recovery procedure may include:
+
+1. Confirm that the incident qualifies as a disaster.
+2. Declare the disaster and activate the DRP.
+3. Assign an incident commander.
+4. Protect remaining systems from further damage.
+5. Identify the latest valid recovery point.
+6. Prepare replacement infrastructure.
+7. Restore network and security configurations.
+8. Restore identity and authentication services.
+9. Restore databases.
+10. Restore application services.
+11. Restore files and external integrations.
+12. Validate data integrity.
+13. Perform security checks.
+14. Conduct application testing.
+15. Redirect users or DNS traffic.
+16. Inform customers that services are restored.
+17. Monitor the environment closely.
+18. Document the incident and recovery results.
+
+Commands, scripts, credentials, and configuration locations should be documented securely.
+
+For example:
+
+```bash
+pg_restore \
+  --host=recovery-db.internal \
+  --username=postgres \
+  --dbname=production_recovery \
+  --no-owner \
+  latest-backup.dump
+```
+
+The DRP should not include plain-text production passwords. Instead, it should explain how authorized staff can retrieve recovery credentials from a secure secret-management system.
+
+---
+
+# 6. Roles and Responsibilities
+
+During a disaster, unclear responsibilities can cause more damage than the original incident.
+
+The DRP should identify who performs each action.
+
+## 6.1. Incident Detector
+
+The incident may first be detected by:
+
+* Monitoring systems
+* Security tools
+* Support staff
+* Customers
+* Developers
+* Infrastructure engineers
+* Third-party providers
+
+The first detector should know:
+
+* Where to report the issue
+* What information to collect
+* Who must be contacted
+* What actions must not be taken
+
+The person who first detects the incident may not be the person authorized to declare a disaster.
+
+---
+
+## 6.2. Incident Commander
+
+The incident commander coordinates the recovery process.
+
+Responsibilities may include:
+
+* Declaring the disaster
+* Activating the DRP
+* Assigning recovery teams
+* Approving major recovery decisions
+* Tracking recovery progress
+* Coordinating technical and business teams
+* Ensuring communication is consistent
+* Declaring the incident resolved
+
+---
+
+## 6.3.Technical Recovery Team
+
+The technical team restores:
+
+* Servers
+* Cloud infrastructure
+* Networks
+* Databases
+* Applications
+* Storage
+* Authentication services
+* Monitoring services
+
+Different specialists may be responsible for different recovery areas.
+
+---
+
+## 6.4. Data Recovery Owner
+
+The data recovery owner is responsible for:
+
+* Selecting the correct backup
+* Confirming backup integrity
+* Restoring databases and files
+* Applying transaction logs
+* Verifying the recovery point
+* Checking for data corruption
+* Documenting any data loss
+
+---
+
+## 6.5. Security Team
+
+The security team determines whether the environment is safe to restore.
+
+This is especially important after:
+
+* Ransomware
+* Unauthorized access
+* Credential theft
+* Malware infection
+* Supply-chain attacks
+* Data exfiltration
+
+Restoring systems without removing the original threat may allow the attacker to compromise the environment again.
+
+---
+
+## 6.6. Communication Owner
+
+The communication owner informs:
+
+* Senior management
+* Employees
+* Clients
+* Business partners
+* Service providers
+* Regulators
+* Legal teams
+* Public-relations teams
+
+Technical teams should not independently send inconsistent information to customers.
+
+---
+
+## 6.7. Client Communication
+
+Client communication should explain:
+
+* What service is affected
+* When the problem began
+* What users should do
+* Whether data may be affected
+* What recovery actions are underway
+* When the next update will be provided
+* When service has been restored
+
+Avoid making unsupported promises or assigning blame before the investigation is complete.
+
+Example:
+
+```text
+We are currently investigating an interruption affecting access to the
+customer portal. Our recovery procedures have been activated, and the
+technical team is restoring the affected services.
+
+Customer data remains under investigation. We will provide the next update
+through the official status page.
+```
+
+---
+
+# 7. Contact List
+
+The DRP should contain an updated contact list.
+
+It may include:
+
+| Role                   | Primary contact | Secondary contact  | Communication method     |
+| ---------------------- | --------------- | ------------------ | ------------------------ |
+| Incident commander     | Name            | Backup person      | Phone and messaging      |
+| Infrastructure lead    | Name            | Backup person      | Phone and email          |
+| Database administrator | Name            | Backup person      | Phone and messaging      |
+| Security lead          | Name            | Backup person      | Phone and secure channel |
+| Application owner      | Name            | Backup person      | Phone and email          |
+| Client communication   | Name            | Backup person      | Phone and email          |
+| Cloud provider         | Support ID      | Escalation contact | Support portal           |
+| Internet provider      | Account ID      | Escalation contact | Support line             |
+
+The contact list should be available even when internal systems are unavailable.
+
+Do not store the only copy of the DRP inside the system that may fail.
+
+---
+
+# 8. Recovery Testing
+
+A DRP should never be considered complete until it has been tested.
+
+The purpose of recovery testing is to confirm that:
+
+* Backups can be accessed
+* Backups are not corrupted
+* Recovery procedures are accurate
+* Team members understand their roles
+* Credentials are available
+* Infrastructure can be recreated
+* Systems can meet RTO and RPO goals
+* Dependencies are documented
+* Restored applications function correctly
+
+A successful backup notification does not prove that the backup can actually be restored.
+
+---
+
+## 8.1. Types of Recovery Tests
+
+### 8.1.1. Backup Restoration Test
+
+Restore selected files or databases into a temporary environment.
+
+Example:
+
+```text
+Restore the latest database backup every month.
+Run integrity checks.
+Verify record counts.
+Test critical application queries.
+```
+
+---
+
+### 8.1.2. Tabletop Exercise
+
+Team members discuss a simulated disaster and explain what they would do.
+
+Example scenario:
+
+```text
+The primary production database has been encrypted by ransomware.
+The cloud administrator account may also be compromised.
+```
+
+The team discusses:
+
+* Who declares the disaster?
+* Which systems are isolated?
+* Which backup is safe?
+* Who informs customers?
+* How are credentials replaced?
+* How is the clean recovery environment created?
+
+---
+
+### 8.1.3. Partial Failover Test
+
+A selected service is moved to the recovery environment without affecting the entire production system.
+
+This tests individual recovery components with lower operational risk.
+
+---
+
+### 8.1.4. Full Disaster Simulation
+
+The organization simulates a complete failure and attempts to run systems from the disaster recovery environment.
+
+This provides the strongest validation but also carries the greatest cost and risk.
+
+---
+
+## 8.2. Recovery Test Checklist
+
+```markdown
+- [ ] Latest backup located
+- [ ] Backup checksum verified
+- [ ] Recovery credentials available
+- [ ] Replacement infrastructure created
+- [ ] Database restored successfully
+- [ ] Transaction logs applied
+- [ ] Application deployed
+- [ ] Authentication tested
+- [ ] Critical workflows tested
+- [ ] Security scan completed
+- [ ] RTO measured
+- [ ] RPO measured
+- [ ] Recovery issues documented
+- [ ] DRP updated
+```
+
+Every test should result in a written report.
+
+The report should include:
+
+* Test date
+* Participants
+* Scenario
+* Systems tested
+* Recovery time
+* Recovery point
+* Problems encountered
+* Missing documentation
+* Corrective actions
+* Responsible owners
+* Completion deadlines
+
+---
+
+# 9. Communication Plan
+
+Communication should be planned before a disaster occurs.
+
+The plan should define:
+
+* Who communicates internally
+* Who communicates externally
+* Which channels are used
+* How frequently updates are sent
+* Who approves public statements
+* Where customers can check status
+* How regulators are contacted
+* How communication continues if email is unavailable
+
+Possible communication channels include:
+
+* Phone
+* SMS
+* Secure messaging
+* External status page
+* Emergency email provider
+* Video conference
+* Internal chat
+* Public website
+* Social media
+
+The organization should maintain an external communication channel that does not depend on the affected infrastructure.
+
+---
+
+# 10. Recovery Priority and Dependencies
+
+Systems should be restored according to business priority and technical dependencies.
+
+Consider the following dependency chain:
+
+```text
+Network
+  ↓
+DNS and security
+  ↓
+Identity provider
+  ↓
+Database
+  ↓
+Backend API
+  ↓
+Frontend application
+  ↓
+Reporting and analytics
+```
+
+Restoring the frontend before the API and database will not restore the business service.
+
+A dependency map can be represented as follows:
+
+| System          | Depends on               | Required by          |
+| --------------- | ------------------------ | -------------------- |
+| Customer portal | API, authentication, DNS | Customers            |
+| Backend API     | Database, authentication | Customer portal      |
+| Database        | Storage, network         | Backend API          |
+| Authentication  | Directory, network       | All internal systems |
+| Email service   | DNS, identity provider   | Staff communication  |
+
+---
+
+# 11. Example Incident Responsibility Matrix
+
+A RACI matrix can make responsibilities clearer.
+
+RACI means:
+
+* **Responsible:** Performs the task
+* **Accountable:** Owns the result
+* **Consulted:** Provides input
+* **Informed:** Receives updates
+
+| Task                   | Incident Commander | Infrastructure | Database | Security | Client Support |
+| ---------------------- | ------------------ | -------------- | -------- | -------- | -------------- |
+| Detect incident        | I                  | R              | C        | R        | R              |
+| Declare disaster       | A                  | C              | C        | C        | I              |
+| Isolate systems        | A                  | R              | C        | R        | I              |
+| Restore infrastructure | I                  | R/A            | C        | C        | I              |
+| Restore database       | I                  | C              | R/A      | C        | I              |
+| Validate security      | I                  | C              | C        | R/A      | I              |
+| Inform clients         | A                  | I              | I        | C        | R              |
+| Close incident         | A                  | C              | C        | C        | I              |
+
+---
+
+# 12. Disaster Recovery Lifecycle
+
+A DRP is not a one-time document. It must evolve with the system.
+
+A continuous DRP lifecycle includes:
+
+```text
+Identify assets
+      ↓
+Analyze business impact
+      ↓
+Define RTO and RPO
+      ↓
+Design backup and recovery strategy
+      ↓
+Document procedures
+      ↓
+Assign roles
+      ↓
+Test recovery
+      ↓
+Fix weaknesses
+      ↓
+Review after changes
+      ↺
+```
+
+The plan should be reviewed after:
+
+* Major application releases
+* Infrastructure migrations
+* Database changes
+* New third-party integrations
+* Security incidents
+* Failed backup jobs
+* Recovery tests
+* Staff changes
+* Regulatory changes
+* Cloud-provider changes
+
+---
+
+# 13. Common DRP Mistakes
+
+- **Assuming That Backups Equal Recover**: Backups are only useful when they can be restored successfully.
+
+- **Storing Backups With Production**: A single ransomware attack or storage failure may destroy both.
+
+- **Not Testing Restoration**: A backup job may report success while producing incomplete or corrupted files.
+
+- **Missing Dependencies**: The team may restore the application but forget DNS, certificates, secrets, authentication, or external integrations.
+
+- **Undefined Responsibilities**: Multiple people may assume someone else is handling recovery.
+
+- **Outdated Contact Information**: The listed recovery owner may no longer work for the organization.
+
+- **Unrealistic RTO and RPO**: An RTO of five minutes cannot be achieved with a manual restoration process that takes several hours.
+
+- **No Client Communication Process**: Customers may receive delayed, inconsistent, or inaccurate information.
+
+- **Restoring Compromised Systems**: After a security incident, restoring infected images, credentials, or backups may recreate the original compromise.
+
+- **Keeping the DRP Only Online**: If the network, identity provider, or document system is unavailable, the recovery team may not be able to access the plan.
+
+---
+
+# 14. DRP Documentation Template
+
+```markdown
+# Disaster Recovery Plan
+
+## 1. Document Information
+
+- Organization:
+- System:
+- Plan owner:
+- Version:
+- Last updated:
+- Last tested:
+- Next review date:
+
+## 2. Purpose
+
+Describe the purpose and scope of the recovery plan.
+
+## 3. Disaster Declaration Criteria
+
+Define the conditions that activate the DRP.
+
+## 4. Critical Assets
+
+| Asset | Owner | Priority | RTO | RPO |
+|---|---|---|---|---|
+
+## 5. System Dependencies
+
+Document infrastructure, database, network, identity, and vendor dependencies.
+
+## 6. Backup Strategy
+
+| Data | Backup type | Frequency | Location | Retention | Owner |
+|---|---|---|---|---|---|
+
+## 7. Recovery Roles
+
+| Role | Primary contact | Backup contact | Responsibility |
+|---|---|---|---|
+
+## 8. Recovery Procedure
+
+1. Detect and report the incident.
+2. Assess the severity.
+3. Declare the disaster.
+4. Isolate affected systems.
+5. Select the recovery point.
+6. Restore infrastructure.
+7. Restore databases and files.
+8. Deploy applications.
+9. Validate security.
+10. Test critical workflows.
+11. Redirect traffic.
+12. Inform stakeholders.
+13. Monitor restored services.
+
+## 9. Communication Plan
+
+Document internal, client, vendor, and regulatory communication procedures.
+
+## 10. Validation Checklist
+
+- [ ] Infrastructure available
+- [ ] Database restored
+- [ ] Data integrity confirmed
+- [ ] Applications operational
+- [ ] Authentication operational
+- [ ] Security validation completed
+- [ ] Monitoring operational
+- [ ] Clients notified
+
+## 11. Recovery Test History
+
+| Test date | Scenario | Result | RTO achieved | RPO achieved | Issues |
+|---|---|---|---|---|---|
+
+## 12. Improvement Actions
+
+| Issue | Corrective action | Owner | Deadline | Status |
+|---|---|---|---|---|
+```
+
+---
+
+# 15. Real-Life Examples: 
+## 15.1 Maersk and the NotPetya Cyberattack
+
+In June 2017, global shipping company **Maersk** was hit by the NotPetya malware. The attack spread across its network and destroyed access to servers, workstations, and Active Directory services. Shipping terminals and business operations around the world were disrupted. ([WIRED][1])
+
+### What happened?
+
+Maersk had backups for many individual servers, but its approximately 150 domain controllers synchronized with one another. When malware reached the network, the corrupted state spread across those controllers.
+
+Without Active Directory, employees and systems could not authenticate, making it extremely difficult to restore other services.
+
+The recovery team eventually discovered one unaffected domain controller in Ghana. A power outage had disconnected it from the network before the malware spread, leaving it as the only known surviving copy of Maersk’s Active Directory data. ([WIRED][1])
+
+### How Maersk recovered
+
+Maersk established a large emergency recovery operation involving hundreds of Maersk employees and external specialists. The recovery teams:
+
+1. Isolated infected equipment.
+2. Purchased and configured clean laptops.
+3. Recovered the surviving domain controller.
+4. Rebuilt the Active Directory environment.
+5. Restored servers from available backups.
+6. Reinstalled applications and business systems.
+7. Gradually reconnected offices and shipping terminals.
+
+The company reportedly rebuilt thousands of servers and tens of thousands of computers as part of the recovery operation. The incident cost Maersk an estimated **US$250–300 million**.
+
+### DRP responsibilities
+
+| Responsibility        | Example                                                                      |
+| --------------------- | ---------------------------------------------------------------------------- |
+| First detection       | Employees and IT teams noticed systems failing                               |
+| Disaster declaration  | Senior IT and business leadership activated emergency recovery               |
+| Incident coordination | Central recovery teams coordinated the global response                       |
+| Data restoration      | Infrastructure and Active Directory teams restored identity data and servers |
+| Security validation   | Teams isolated old devices to prevent reinfection                            |
+| Client communication  | Maersk informed customers about service and shipping disruptions             |
+| Business continuity   | Some shipping operations continued using temporary and manual processes      |
+
+### DRP lesson
+
+Maersk’s recovery demonstrates that **replication is not the same as backup**.
+
+Because all domain controllers were connected and synchronized, malware could affect all of them. A stronger DRP would include:
+
+```text
+Online replicated domain controllers
+        +
+Offline Active Directory backup
+        +
+Immutable off-site backup
+        +
+Regular full restoration tests
+```
+
+Critical identity systems must have isolated recovery copies. If authentication cannot be restored, many other systems cannot be recovered.
+
+---
+
+## 15.2 GitHub’s 2018 Database Incident
+
+On October 21, 2018, GitHub experienced a network partition between its US East Coast network hub and its primary East Coast data center. The connectivity failure triggered database replication problems and caused inconsistent information to appear on GitHub.com.
+
+The incident caused degraded service for **24 hours and 11 minutes**. GitHub reported that no user data was ultimately lost, although some database writes required manual reconciliation.
+
+### What happened?
+
+When network connectivity failed, some database replicas could not communicate with the primary database.
+
+GitHub’s database system attempted to promote replicas so that services could continue operating. However, the promotion process created conflicting database states in different locations.
+
+GitHub faced an important decision:
+
+```text
+Restore service quickly
+        versus
+Protect data consistency
+```
+
+Instead of immediately forcing all services back online, GitHub prioritized data integrity.
+
+### How GitHub recovered
+
+GitHub’s recovery process included:
+
+1. Detecting the network and database failures.
+2. Pausing webhook delivery and background processing.
+3. Stopping writes to affected systems.
+4. Evaluating which database replicas contained authoritative data.
+5. Restoring database consistency.
+6. Replicating validated data to healthy database servers.
+7. Gradually enabling internal processing.
+8. Restoring normal customer-facing operations.
+9. Manually reconciling a small number of database writes.
+
+GitHub deliberately disabled some features so that new activity would not create additional inconsistent records.
+
+### DRP responsibilities
+
+| Responsibility            | Example                                                                      |
+| ------------------------- | ---------------------------------------------------------------------------- |
+| First detection           | Automated monitoring and operations engineers detected connectivity failures |
+| Incident coordination     | GitHub’s incident-response team coordinated recovery                         |
+| Data restoration          | Database engineers identified and restored authoritative data                |
+| Application recovery      | Service teams gradually restarted background jobs and features               |
+| Data validation           | Engineers checked replication and reconciled conflicting writes              |
+| Client communication      | GitHub published status updates and a post-incident report                   |
+| Post-incident improvement | GitHub reviewed failover behavior and recovery procedures                    |
+
+### DRP lesson
+
+GitHub demonstrated that disaster recovery is not always about restoring the newest backup.
+
+Sometimes the priority is determining:
+
+* Which database contains the correct data
+* Which writes were successfully committed
+* Which replica should become authoritative
+* Whether background jobs can safely restart
+* Whether customers are seeing stale or inconsistent information
+
+A proper database DRP must therefore include:
+
+```markdown
+- Database failover procedures
+- Read-only emergency mode
+- Replication health checks
+- Authoritative-data selection rules
+- Transaction reconciliation procedures
+- Background-job shutdown procedures
+- Incremental service restoration
+```
+
+---
+
+# 16. Final Principles
+
+A reliable Disaster Recovery Plan should be:
+
+* Documented
+* Prioritized
+* Tested
+* Accessible
+* Secure
+* Measurable
+* Regularly updated
+* Assigned to specific people
+* Aligned with business requirements
+
+The core idea is simple:
+
+> A Disaster Recovery Plan does not guarantee that disasters will never happen. It ensures that the organization knows how to respond, restore critical systems, protect its data, communicate with clients, and survive the disruption.
+
+A backup protects data. A DRP restores technology. A BCP keeps the business operating.
+
+All three are necessary for a resilient organization.
+
+# References
+
+1. [The Untold Story of NotPetya, the Most Devastating Cyberattack in History](https://www.wired.com/story/notpetya-cyberattack-ukraine-russia-code-crashed-the-world/?utm_source=chatgpt.com)
+2. [October 21 post-incident analysis](https://github.blog/news-insights/company-news/oct21-post-incident-analysis/?utm_source=chatgpt.com)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#015 Disaster Recovery Plan","date":"$D2026-08-04T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h1","h1-0",{"children":"1. Disaster Recovery Planning: How a Business Survives IT Disasters"}],"\n",["$","p","p-0",{"children":["A ",["$","strong","strong-0",{"children":"Disaster Recovery Plan"}],", commonly called a ",["$","strong","strong-1",{"children":"DRP"}],", is a documented technical process for restoring IT systems, applications, infrastructure, and data after a serious disruption."]}],"\n",["$","p","p-1",{"children":"A DRP does not necessarily prevent a disaster from happening. Its purpose is to reduce the impact of the disaster and help the business continue operating or return to normal operations as quickly as possible."}],"\n",["$","p","p-2",{"children":"A good DRP should clearly answer questions such as:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Who is responsible for detecting the incident?"}],"\n",["$","li","li-1",{"children":"Who declares that a disaster has occurred?"}],"\n",["$","li","li-2",{"children":"Who restores the systems and data?"}],"\n",["$","li","li-3",{"children":"Which systems must be restored first?"}],"\n",["$","li","li-4",{"children":"Who communicates with clients and stakeholders?"}],"\n",["$","li","li-5",{"children":"How long can the business operate without each system?"}],"\n",["$","li","li-6",{"children":"How much data can the business afford to lose?"}],"\n"]}],"\n",["$","h2","h2-0",{"id":"what-is-considered-a-disaster","children":"What Is Considered a Disaster?"}],"\n",["$","p","p-3",{"children":"In IT, a disaster is any event that causes major disruption to systems, services, infrastructure, or business operations."}],"\n",["$","p","p-4",{"children":"Examples include:"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Server or storage failure"}],"\n",["$","li","li-1",{"children":"Database corruption"}],"\n",["$","li","li-2",{"children":"Ransomware or malware attacks"}],"\n",["$","li","li-3",{"children":"Accidental data deletion"}],"\n",["$","li","li-4",{"children":"Cloud service outages"}],"\n",["$","li","li-5",{"children":"Network failure"}],"\n",["$","li","li-6",{"children":"Power outages"}],"\n",["$","li","li-7",{"children":"Fire, flooding, or natural disasters"}],"\n",["$","li","li-8",{"children":"Failed software deployments"}],"\n",["$","li","li-9",{"children":"Human error"}],"\n",["$","li","li-10",{"children":"Unauthorized access"}],"\n",["$","li","li-11",{"children":"Loss of an office or data center"}],"\n"]}],"\n",["$","p","p-5",{"children":"Not every technical incident is a disaster. A minor application bug may be handled through normal incident management. A disaster usually requires special recovery procedures because normal operations cannot continue."}],"\n",["$","hr","hr-0",{}],"\n",["$","h1","h1-1",{"children":"2. Backup vs. DRP vs. BCP"}],"\n",["$","p","p-6",{"children":"Backup, Disaster Recovery Planning, and Business Continuity Planning are related, but they are not the same."}],"\n",["$","h2","h2-1",{"id":"2-1-backup","children":"2.1. Backup"}],"\n",["$","p","p-7",{"children":["A ",["$","strong","strong-0",{"children":"backup"}]," is a copy of data that can be used to restore the original data after it is lost, damaged, corrupted, or deleted."]}],"\n",["$","p","p-8",{"children":"Examples include:"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Database dumps"}],"\n",["$","li","li-1",{"children":"File-system snapshots"}],"\n",["$","li","li-2",{"children":"Virtual-machine snapshots"}],"\n",["$","li","li-3",{"children":"Cloud storage copies"}],"\n",["$","li","li-4",{"children":"Transaction log backups"}],"\n",["$","li","li-5",{"children":"Application configuration backups"}],"\n"]}],"\n",["$","p","p-9",{"children":"A backup answers the question:"}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"Where can we recover our data from?"}],"\n"]}],"\n",["$","p","p-10",{"children":"However, having backups alone does not guarantee that the business can recover successfully. The backups may be corrupted, outdated, inaccessible, or incomplete."}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89","\n","$L8a","\n","$L8b","\n","$L8c","\n","$L8d","\n","$L8e","\n","$L8f","\n","$L90","\n","$L91","\n","$L92","\n","$L93","\n","$L94","\n","$L95","\n","$L96","\n","$L97","\n","$L98","\n","$L99","\n","$L9a","\n","$L9b","\n","$L9c","\n","$L9d","\n","$L9e","\n","$L9f","\n","$La0","\n","$La1","\n","$La2","\n","$La3","\n","$La4","\n","$La5","\n","$La6","\n","$La7","\n","$La8","\n","$La9","\n","$Laa","\n","$Lab","\n","$Lac","\n","$Lad","\n","$Lae","\n","$Laf","\n","$Lb0","\n","$Lb1","\n","$Lb2","\n","$Lb3","\n","$Lb4","\n","$Lb5","\n","$Lb6","\n","$Lb7","\n","$Lb8","\n","$Lb9","\n","$Lba","\n","$Lbb","\n","$Lbc","\n","$Lbd","\n","$Lbe","\n","$Lbf","\n","$Lc0","\n","$Lc1","\n","$Lc2","\n","$Lc3","\n","$Lc4","\n","$Lc5","\n","$Lc6","\n","$Lc7","\n","$Lc8","\n","$Lc9","\n","$Lca","\n","$Lcb","\n","$Lcc","\n","$Lcd","\n","$Lce","\n","$Lcf","\n","$Ld0","\n","$Ld1","\n","$Ld2","\n","$Ld3","\n","$Ld4","\n","$Ld5","\n","$Ld6","\n","$Ld7","\n","$Ld8","\n","$Ld9","\n","$Lda","\n","$Ldb","\n","$Ldc","\n","$Ldd","\n","$Lde","\n","$Ldf","\n","$Le0","\n","$Le1","\n","$Le2","\n","$Le3","\n","$Le4","\n","$Le5","\n","$Le6","\n","$Le7","\n","$Le8","\n","$Le9","\n","$Lea","\n","$Leb","\n","$Lec","\n","$Led","\n","$Lee","\n","$Lef","\n","$Lf0","\n","$Lf1","\n","$Lf2","\n","$Lf3","\n","$Lf4","\n","$Lf5","\n","$Lf6","\n","$Lf7","\n","$Lf8","\n","$Lf9","\n","$Lfa","\n","$Lfb","\n","$Lfc","\n","$Lfd","\n","$Lfe","\n","$Lff","\n","$L100","\n","$L101","\n","$L102","\n","$L103","\n","$L104","\n","$L105","\n","$L106","\n","$L107","\n","$L108","\n","$L109","\n","$L10a","\n","$L10b","\n","$L10c","\n","$L10d","\n","$L10e","\n","$L10f","\n","$L110","\n","$L111","\n","$L112","\n","$L113","\n","$L114","\n","$L115","\n","$L116","\n","$L117","\n","$L118","\n","$L119","\n","$L11a","\n","$L11b","\n","$L11c","\n","$L11d","\n","$L11e","\n","$L11f","\n","$L120","\n","$L121","\n","$L122","\n","$L123","\n","$L124","\n","$L125","\n","$L126","\n","$L127","\n","$L128","\n","$L129","\n","$L12a","\n","$L12b","\n","$L12c","\n","$L12d","\n","$L12e","\n","$L12f","\n","$L130","\n","$L131","\n","$L132","\n","$L133","\n","$L134","\n","$L135","\n","$L136","\n","$L137","\n","$L138","\n","$L139","\n","$L13a","\n","$L13b","\n","$L13c","\n","$L13d","\n","$L13e","\n","$L13f","\n","$L140","\n","$L141","\n","$L142","\n","$L143","\n","$L144","\n","$L145","\n","$L146","\n","$L147","\n","$L148","\n","$L149"]}]
+6:["$","$L14a",null,{"previousPost":{"title":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving","date":"Aug 14, 2026","category":"journal","categories":[],"tags":["system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-08-14-dumbphobia-16-adas","excerpt":"Modern vehicles are rapidly evolving from machines controlled entirely by humans into intelligent systems capable of perceiving their surroundings, predicting...","image":"/assets/post-covers/ADAS-Working.png","imageAlt":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving cover image","primaryTag":"system","dateIso":"2026-08-13"},"nextPost":{"title":"DumbPhobia#014 Image Formats","date":"Jul 9, 2026","category":"journal","categories":[],"tags":["frontend","system"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-07-09-dumbphobia-14-image-formats","excerpt":"Digital images look simple on the screen, but each image format is built from a different scientific idea. Some formats...","image":"/assets/post-covers/dumbphobia-images.jpg","imageAlt":"DumbPhobia#014 Image Formats cover image","primaryTag":"frontend","dateIso":"2026-07-08"},"hrefBase":"/blog"}]
+7:["$","$L14b",null,{"headings":[{"text":"What Is Considered a Disaster?","id":"what-is-considered-a-disaster","level":2},{"text":"2.1. Backup","id":"2-1-backup","level":2},{"text":"2.2. Disaster Recovery Plan","id":"2-2-disaster-recovery-plan","level":2},{"text":"2.3. Business Continuity Plan","id":"2-3-business-continuity-plan","level":2},{"text":"2.4. Comparison","id":"2-4-comparison","level":2},{"text":"3.1. Asset Inventory","id":"3-1-asset-inventory","level":2},{"text":"3.2. Business Impact Analysis","id":"3-2-business-impact-analysis","level":2},{"text":"3.3. RTO and RPO Goals","id":"3-3-rto-and-rpo-goals","level":2},{"text":"3.3.1. Recovery Time Objective","id":"3-3-1-recovery-time-objective","level":3},{"text":"3.3.2. Recovery Point Objective","id":"3-3-2-recovery-point-objective","level":3},{"text":"3.3.3. RTO and RPO Example","id":"3-3-3-rto-and-rpo-example","level":3},{"text":"3.3.4. Example Recovery Targets","id":"3-3-4-example-recovery-targets","level":3},{"text":"4.1. Backup Types","id":"4-1-backup-types","level":2},{"text":"4.1.1. Full Backup","id":"4-1-1-full-backup","level":3},{"text":"4.1.2. Incremental Backup","id":"4-1-2-incremental-backup","level":3},{"text":"4.1.3. Differential Backup","id":"4-1-3-differential-backup","level":3},{"text":"4.1.4. Snapshot","id":"4-1-4-snapshot","level":3},{"text":"4.1.5. Transaction Log Backup","id":"4-1-5-transaction-log-backup","level":3},{"text":"4.2. Example Backup Schedule","id":"4-2-example-backup-schedule","level":2},{"text":"4.3. Backup Location","id":"4-3-backup-location","level":2},{"text":"4.4. Backup Security","id":"4-4-backup-security","level":2},{"text":"4.5. Backup Responsibility","id":"4-5-backup-responsibility","level":2},{"text":"6.1. Incident Detector","id":"6-1-incident-detector","level":2},{"text":"6.2. Incident Commander","id":"6-2-incident-commander","level":2},{"text":"6.3.Technical Recovery Team","id":"6-3-technical-recovery-team","level":2},{"text":"6.4. Data Recovery Owner","id":"6-4-data-recovery-owner","level":2},{"text":"6.5. Security Team","id":"6-5-security-team","level":2},{"text":"6.6. Communication Owner","id":"6-6-communication-owner","level":2},{"text":"6.7. Client Communication","id":"6-7-client-communication","level":2},{"text":"8.1. Types of Recovery Tests","id":"8-1-types-of-recovery-tests","level":2},{"text":"8.1.1. Backup Restoration Test","id":"8-1-1-backup-restoration-test","level":3},{"text":"8.1.2. Tabletop Exercise","id":"8-1-2-tabletop-exercise","level":3},{"text":"8.1.3. Partial Failover Test","id":"8-1-3-partial-failover-test","level":3},{"text":"8.1.4. Full Disaster Simulation","id":"8-1-4-full-disaster-simulation","level":3},{"text":"8.2. Recovery Test Checklist","id":"8-2-recovery-test-checklist","level":2},{"text":"1. Document Information","id":"1-document-information","level":2},{"text":"2. Purpose","id":"2-purpose","level":2},{"text":"3. Disaster Declaration Criteria","id":"3-disaster-declaration-criteria","level":2},{"text":"4. Critical Assets","id":"4-critical-assets","level":2},{"text":"5. System Dependencies","id":"5-system-dependencies","level":2},{"text":"6. Backup Strategy","id":"6-backup-strategy","level":2},{"text":"7. Recovery Roles","id":"7-recovery-roles","level":2},{"text":"8. Recovery Procedure","id":"8-recovery-procedure","level":2},{"text":"9. Communication Plan","id":"9-communication-plan","level":2},{"text":"10. Validation Checklist","id":"10-validation-checklist","level":2},{"text":"11. Recovery Test History","id":"11-recovery-test-history","level":2},{"text":"12. Improvement Actions","id":"12-improvement-actions","level":2},{"text":"15.1 Maersk and the NotPetya Cyberattack","id":"15-1-maersk-and-the-notpetya-cyberattack","level":2},{"text":"What happened?","id":"what-happened","level":3},{"text":"How Maersk recovered","id":"how-maersk-recovered","level":3},{"text":"DRP responsibilities","id":"drp-responsibilities","level":3},{"text":"DRP lesson","id":"drp-lesson","level":3},{"text":"15.2 GitHub’s 2018 Database Incident","id":"15-2-github-s-2018-database-incident","level":2},{"text":"What happened?","id":"what-happened-2","level":3},{"text":"How GitHub recovered","id":"how-github-recovered","level":3},{"text":"DRP responsibilities","id":"drp-responsibilities-2","level":3},{"text":"DRP lesson","id":"drp-lesson-2","level":3}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L14c",null,{"children":["$","$14d",null,{"name":"Next.MetadataOutlet","children":"$@14e"}]}]
+b:["$","hr","hr-1",{}]
+c:["$","h2","h2-2",{"id":"2-2-disaster-recovery-plan","children":"2.2. Disaster Recovery Plan"}]
+d:["$","p","p-11",{"children":["A ",["$","strong","strong-0",{"children":"Disaster Recovery Plan"}]," describes how the organization restores its technical environment after a disaster."]}]
+e:["$","p","p-12",{"children":"It covers areas such as:"}]
+f:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Infrastructure recovery"}],"\n",["$","li","li-1",{"children":"Database restoration"}],"\n",["$","li","li-2",{"children":"Application deployment"}],"\n",["$","li","li-3",{"children":"Network reconfiguration"}],"\n",["$","li","li-4",{"children":"Security validation"}],"\n",["$","li","li-5",{"children":"Recovery responsibilities"}],"\n",["$","li","li-6",{"children":"Communication procedures"}],"\n",["$","li","li-7",{"children":"Recovery priorities"}],"\n",["$","li","li-8",{"children":"Recovery testing"}],"\n"]}]
+10:["$","p","p-13",{"children":"A DRP answers the question:"}]
+11:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":"How will we restore our IT systems after a disaster?"}],"\n"]}]
+12:["$","hr","hr-2",{}]
+13:["$","h2","h2-3",{"id":"2-3-business-continuity-plan","children":"2.3. Business Continuity Plan"}]
+14:["$","p","p-14",{"children":["A ",["$","strong","strong-0",{"children":"Business Continuity Plan"}],", or ",["$","strong","strong-1",{"children":"BCP"}],", describes how the organization continues critical business operations during and after a disruption."]}]
+15:["$","p","p-15",{"children":"It may include technical recovery, but it also covers areas outside IT, such as:"}]
+16:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Alternative workplaces"}],"\n",["$","li","li-1",{"children":"Manual business processes"}],"\n",["$","li","li-2",{"children":"Customer support procedures"}],"\n",["$","li","li-3",{"children":"Employee communication"}],"\n",["$","li","li-4",{"children":"Supplier management"}],"\n",["$","li","li-5",{"children":"Financial operations"}],"\n",["$","li","li-6",{"children":"Legal and regulatory obligations"}],"\n",["$","li","li-7",{"children":"Public communication"}],"\n"]}]
+17:["$","p","p-16",{"children":"A BCP answers the question:"}]
+18:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":"How will the business continue operating while systems are unavailable?"}],"\n"]}]
+19:["$","hr","hr-3",{}]
+1a:["$","h2","h2-4",{"id":"2-4-comparison","children":"2.4. Comparison"}]
+1b:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Area"}],["$","th","th-1",{"children":"Backup"}],["$","th","th-2",{"children":"DRP"}],["$","th","th-3",{"children":"BCP"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Primary focus"}],["$","td","td-1",{"children":"Data copies"}],["$","td","td-2",{"children":"IT system recovery"}],["$","td","td-3",{"children":"Business survival"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Main question"}],["$","td","td-1",{"children":"Where is the data copy?"}],["$","td","td-2",{"children":"How do we restore IT services?"}],["$","td","td-3",{"children":"How do operations continue?"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Covers infrastructure"}],["$","td","td-1",{"children":"Partially"}],["$","td","td-2",{"children":"Yes"}],["$","td","td-3",{"children":"Sometimes"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Covers employees and clients"}],["$","td","td-1",{"children":"No"}],["$","td","td-2",{"children":"Partially"}],["$","td","td-3",{"children":"Yes"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Includes recovery responsibilities"}],["$","td","td-1",{"children":"Usually limited"}],["$","td","td-2",{"children":"Yes"}],["$","td","td-3",{"children":"Yes"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Requires testing"}],["$","td","td-1",{"children":"Yes"}],["$","td","td-2",{"children":"Yes"}],["$","td","td-3",{"children":"Yes"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Scope"}],["$","td","td-1",{"children":"Narrow"}],["$","td","td-2",{"children":"Technical"}],["$","td","td-3",{"children":"Organization-wide"}]]}]]}]]}]
+1c:["$","p","p-17",{"children":"Backups are a component of a DRP, while the DRP is usually a component of the broader BCP."}]
+1d:["$","hr","hr-4",{}]
+1e:["$","h1","h1-2",{"children":"3. Key Components of a Disaster Recovery Plan"}]
+1f:["$","h2","h2-5",{"id":"3-1-asset-inventory","children":"3.1. Asset Inventory"}]
+20:["$","p","p-18",{"children":"The first step is identifying everything that must be protected and recovered."}]
+21:["$","p","p-19",{"children":"An asset inventory may include:"}]
+22:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":"Physical servers"}],"\n",["$","li","li-1",{"children":"Virtual machines"}],"\n",["$","li","li-2",{"children":"Cloud resources"}],"\n",["$","li","li-3",{"children":"Databases"}],"\n",["$","li","li-4",{"children":"File storage"}],"\n",["$","li","li-5",{"children":"Source-code repositories"}],"\n",["$","li","li-6",{"children":"Network devices"}],"\n",["$","li","li-7",{"children":"Firewalls"}],"\n",["$","li","li-8",{"children":"DNS configurations"}],"\n",["$","li","li-9",{"children":"SSL certificates"}],"\n",["$","li","li-10",{"children":"Application services"}],"\n",["$","li","li-11",{"children":"Authentication systems"}],"\n",["$","li","li-12",{"children":"Third-party integrations"}],"\n",["$","li","li-13",{"children":"API credentials"}],"\n",["$","li","li-14",{"children":"Environment variables"}],"\n",["$","li","li-15",{"children":"Infrastructure-as-code files"}],"\n",["$","li","li-16",{"children":"Employee devices"}],"\n",["$","li","li-17",{"children":"Monitoring systems"}],"\n",["$","li","li-18",{"children":"Backup systems"}],"\n"]}]
+23:["$","p","p-20",{"children":"For each asset, the organization should record:"}]
+24:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Field"}],["$","th","th-1",{"children":"Description"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Asset name"}],["$","td","td-1",{"children":"Name of the system or service"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Owner"}],["$","td","td-1",{"children":"Person or team responsible"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Location"}],["$","td","td-1",{"children":"Cloud, office, data center, or provider"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Business purpose"}],["$","td","td-1",{"children":"Why the asset is required"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Dependencies"}],["$","td","td-1",{"children":"Other systems needed for operation"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Data classification"}],["$","td","td-1",{"children":"Public, internal, confidential, or restricted"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Recovery priority"}],["$","td","td-1",{"children":"Critical, high, medium, or low"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Backup method"}],["$","td","td-1",{"children":"How the asset is protected"}]]}],["$","tr","tr-8",{"children":[["$","td","td-0",{"children":"Recovery procedure"}],["$","td","td-1",{"children":"How the asset will be restored"}]]}]]}]]}]
+25:["$","p","p-21",{"children":"The inventory should also identify the order in which systems must be recovered."}]
+26:["$","p","p-22",{"children":"For example:"}]
+27:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":"Network and security infrastructure"}],"\n",["$","li","li-1",{"children":"Identity and authentication systems"}],"\n",["$","li","li-2",{"children":"Primary databases"}],"\n",["$","li","li-3",{"children":"Core backend services"}],"\n",["$","li","li-4",{"children":"Customer-facing applications"}],"\n",["$","li","li-5",{"children":"Internal management systems"}],"\n",["$","li","li-6",{"children":"Reporting and analytics systems"}],"\n"]}]
+28:["$","p","p-23",{"children":"Recovering systems in the wrong order may cause additional delays. For example, restoring a web application before restoring its database and authentication provider may not produce a usable service."}]
+29:["$","hr","hr-5",{}]
+2a:["$","h2","h2-6",{"id":"3-2-business-impact-analysis","children":"3.2. Business Impact Analysis"}]
+2b:["$","p","p-24",{"children":["A ",["$","strong","strong-0",{"children":"Business Impact Analysis"}],", or ",["$","strong","strong-1",{"children":"BIA"}],", evaluates what happens when a system becomes unavailable."]}]
+2c:["$","p","p-25",{"children":"The analysis should identify:"}]
+2d:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"Revenue loss"}],"\n",["$","li","li-1",{"children":"Operational disruption"}],"\n",["$","li","li-2",{"children":"Customer impact"}],"\n",["$","li","li-3",{"children":"Legal consequences"}],"\n",["$","li","li-4",{"children":"Regulatory consequences"}],"\n",["$","li","li-5",{"children":"Reputational damage"}],"\n",["$","li","li-6",{"children":"Data-loss impact"}],"\n",["$","li","li-7",{"children":"Employee productivity loss"}],"\n",["$","li","li-8",{"children":"Dependency failures"}],"\n"]}]
+2e:["$","p","p-26",{"children":"A simple impact classification may look like this:"}]
+2f:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Priority"}],["$","th","th-1",{"children":"Description"}],["$","th","th-2",{"children":"Example"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Critical"}],["$","td","td-1",{"children":"Business cannot operate without it"}],["$","td","td-2",{"children":"Payment system"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"High"}],["$","td","td-1",{"children":"Major impact but temporary workarounds exist"}],["$","td","td-2",{"children":"Customer portal"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Medium"}],["$","td","td-1",{"children":"Limited operational disruption"}],["$","td","td-2",{"children":"Internal reporting"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Low"}],["$","td","td-1",{"children":"Minimal immediate impact"}],["$","td","td-2",{"children":"Archived analytics"}]]}]]}]]}]
+30:["$","p","p-27",{"children":"The BIA helps determine which systems need the strictest recovery targets."}]
+31:["$","hr","hr-6",{}]
+32:["$","h2","h2-7",{"id":"3-3-rto-and-rpo-goals","children":"3.3. RTO and RPO Goals"}]
+33:["$","p","p-28",{"children":["Two of the most important values in disaster recovery are ",["$","strong","strong-0",{"children":"RTO"}]," and ",["$","strong","strong-1",{"children":"RPO"}],"."]}]
+34:["$","h3","h3-0",{"id":"3-3-1-recovery-time-objective","children":"3.3.1. Recovery Time Objective"}]
+35:["$","p","p-29",{"children":["The ",["$","strong","strong-0",{"children":"Recovery Time Objective"}],", or ",["$","strong","strong-1",{"children":"RTO"}],", is the maximum acceptable time that a system can remain unavailable."]}]
+36:["$","p","p-30",{"children":"For example:"}]
+37:["$","$L14f","pre-0,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"RTO = 4 hours\n"}],"position":{"start":{"line":222,"column":1,"offset":8007},"end":{"line":224,"column":4,"offset":8034}}},"children":"RTO = 4 hours\n"}]
+38:["$","p","p-31",{"children":"This means the organization aims to restore the system within four hours after the disaster is declared."}]
+39:["$","p","p-32",{"children":"The RTO measures acceptable downtime."}]
+3a:["$","hr","hr-7",{}]
+3b:["$","h3","h3-1",{"id":"3-3-2-recovery-point-objective","children":"3.3.2. Recovery Point Objective"}]
+3c:["$","p","p-33",{"children":["The ",["$","strong","strong-0",{"children":"Recovery Point Objective"}],", or ",["$","strong","strong-1",{"children":"RPO"}],", is the maximum acceptable amount of data loss measured in time."]}]
+3d:["$","p","p-34",{"children":"For example:"}]
+3e:["$","$L14f","pre-1,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"RPO = 15 minutes\n"}],"position":{"start":{"line":238,"column":1,"offset":8362},"end":{"line":240,"column":4,"offset":8392}}},"children":"RPO = 15 minutes\n"}]
+3f:["$","p","p-35",{"children":"This means the organization should be able to restore the system to a state no more than 15 minutes before the incident."}]
+40:["$","p","p-36",{"children":"The RPO determines how frequently data must be backed up or replicated."}]
+41:["$","hr","hr-8",{}]
+42:["$","h3","h3-2",{"id":"3-3-3-rto-and-rpo-example","children":"3.3.3. RTO and RPO Example"}]
+43:["$","p","p-37",{"children":"Suppose a database server fails at 14:00."}]
+44:["$","p","p-38",{"children":"The organization has:"}]
+45:["$","$L14f","pre-2,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"RTO = 2 hours\r\nRPO = 15 minutes\n"}],"position":{"start":{"line":254,"column":1,"offset":8706},"end":{"line":257,"column":4,"offset":8751}}},"children":"RTO = 2 hours\r\nRPO = 15 minutes\n"}]
+46:["$","p","p-39",{"children":"The goals are:"}]
+47:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Restore the database by 16:00."}],"\n",["$","li","li-1",{"children":"Restore data to at least the state it was in at 13:45."}],"\n"]}]
+48:["$","p","p-40",{"children":"The RTO does not define how much data may be lost. The RPO does not define how long recovery may take. Both values are required."}]
+49:["$","hr","hr-9",{}]
+4a:["$","h3","h3-3",{"id":"3-3-4-example-recovery-targets","children":"3.3.4. Example Recovery Targets"}]
+4b:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"System"}],["$","th","th-1",{"style":{"textAlign":"right"},"children":"RTO"}],["$","th","th-2",{"style":{"textAlign":"right"},"children":"RPO"}],["$","th","th-3",{"children":"Priority"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Payment database"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"30 minutes"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"1 minute"}],["$","td","td-3",{"children":"Critical"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Customer application"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"1 hour"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"5 minutes"}],["$","td","td-3",{"children":"Critical"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Internal HR system"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"8 hours"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"24 hours"}],["$","td","td-3",{"children":"Medium"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Analytics platform"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"24 hours"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"24 hours"}],["$","td","td-3",{"children":"Low"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Archived documents"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"72 hours"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"7 days"}],["$","td","td-3",{"children":"Low"}]]}]]}]]}]
+4c:["$","p","p-41",{"children":"Lower RTO and RPO values usually require more advanced and expensive infrastructure."}]
+4d:["$","p","p-42",{"children":"For example, an RPO of one minute may require:"}]
+4e:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":"Continuous replication"}],"\n",["$","li","li-1",{"children":"Database transaction-log shipping"}],"\n",["$","li","li-2",{"children":"Change data capture"}],"\n",["$","li","li-3",{"children":"Multi-region storage"}],"\n",["$","li","li-4",{"children":"High-availability database clusters"}],"\n"]}]
+4f:["$","hr","hr-10",{}]
+50:["$","h1","h1-3",{"children":"4. Backup Strategy"}]
+51:["$","p","p-43",{"children":"A backup strategy defines how data is copied, stored, protected, verified, and restored."}]
+52:["$","p","p-44",{"children":"It should answer the following questions:"}]
+53:["$","ul","ul-9",{"children":["\n",["$","li","li-0",{"children":"What type of backup is used?"}],"\n",["$","li","li-1",{"children":"Where are backups stored?"}],"\n",["$","li","li-2",{"children":"How frequently are backups created?"}],"\n",["$","li","li-3",{"children":"How long are they retained?"}],"\n",["$","li","li-4",{"children":"Who is responsible for monitoring them?"}],"\n",["$","li","li-5",{"children":"How are backups encrypted?"}],"\n",["$","li","li-6",{"children":"How are failed backups detected?"}],"\n",["$","li","li-7",{"children":"How are backups tested?"}],"\n",["$","li","li-8",{"children":"Who is authorized to restore them?"}],"\n"]}]
+54:["$","hr","hr-11",{}]
+55:["$","h2","h2-8",{"id":"4-1-backup-types","children":"4.1. Backup Types"}]
+56:["$","h3","h3-4",{"id":"4-1-1-full-backup","children":"4.1.1. Full Backup"}]
+57:["$","p","p-45",{"children":"A full backup creates a complete copy of the selected data."}]
+58:["$","p","p-46",{"children":"Advantages:"}]
+59:["$","ul","ul-10",{"children":["\n",["$","li","li-0",{"children":"Simple restoration"}],"\n",["$","li","li-1",{"children":"Complete recovery point"}],"\n",["$","li","li-2",{"children":"Fewer dependencies during restoration"}],"\n"]}]
+5a:["$","p","p-47",{"children":"Disadvantages:"}]
+5b:["$","ul","ul-11",{"children":["\n",["$","li","li-0",{"children":"Requires more storage"}],"\n",["$","li","li-1",{"children":"Takes longer to create"}],"\n",["$","li","li-2",{"children":"Consumes more network bandwidth"}],"\n"]}]
+5c:["$","p","p-48",{"children":"Example:"}]
+5d:["$","$L14f","pre-3,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Full backup every month\n"}],"position":{"start":{"line":328,"column":1,"offset":10590},"end":{"line":330,"column":4,"offset":10627}}},"children":"Full backup every month\n"}]
+5e:["$","hr","hr-12",{}]
+5f:["$","h3","h3-5",{"id":"4-1-2-incremental-backup","children":"4.1.2. Incremental Backup"}]
+60:["$","p","p-49",{"children":"An incremental backup stores only changes made since the previous backup."}]
+61:["$","p","p-50",{"children":"Advantages:"}]
+62:["$","ul","ul-12",{"children":["\n",["$","li","li-0",{"children":"Smaller backup size"}],"\n",["$","li","li-1",{"children":"Faster backup process"}],"\n",["$","li","li-2",{"children":"Reduced bandwidth usage"}],"\n"]}]
+63:["$","p","p-51",{"children":"Disadvantages:"}]
+64:["$","ul","ul-13",{"children":["\n",["$","li","li-0",{"children":"Restoration may require multiple backup files"}],"\n",["$","li","li-1",{"children":"A missing or corrupted incremental backup can affect recovery"}],"\n"]}]
+65:["$","p","p-52",{"children":"Example:"}]
+66:["$","$L14f","pre-4,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Full backup on Sunday\r\nIncremental backups Monday through Saturday\n"}],"position":{"start":{"line":351,"column":1,"offset":10986},"end":{"line":354,"column":4,"offset":11066}}},"children":"Full backup on Sunday\r\nIncremental backups Monday through Saturday\n"}]
+67:["$","hr","hr-13",{}]
+68:["$","h3","h3-6",{"id":"4-1-3-differential-backup","children":"4.1.3. Differential Backup"}]
+69:["$","p","p-53",{"children":"A differential backup stores all changes made since the most recent full backup."}]
+6a:["$","p","p-54",{"children":"Advantages:"}]
+6b:["$","ul","ul-14",{"children":["\n",["$","li","li-0",{"children":"Faster restoration than a long incremental chain"}],"\n",["$","li","li-1",{"children":"Requires only the full backup and latest differential backup"}],"\n"]}]
+6c:["$","p","p-55",{"children":"Disadvantages:"}]
+6d:["$","ul","ul-15",{"children":["\n",["$","li","li-0",{"children":"Differential backups grow larger over time"}],"\n",["$","li","li-1",{"children":"Uses more storage than incremental backups"}],"\n"]}]
+6e:["$","hr","hr-14",{}]
+6f:["$","h3","h3-7",{"id":"4-1-4-snapshot","children":"4.1.4. Snapshot"}]
+70:["$","p","p-56",{"children":"A snapshot records the state of a disk, volume, virtual machine, or database at a specific point in time."}]
+71:["$","p","p-57",{"children":"Snapshots are useful for:"}]
+72:["$","ul","ul-16",{"children":["\n",["$","li","li-0",{"children":"Fast rollback"}],"\n",["$","li","li-1",{"children":"Virtual-machine recovery"}],"\n",["$","li","li-2",{"children":"Storage-volume recovery"}],"\n",["$","li","li-3",{"children":"Pre-deployment protection"}],"\n"]}]
+73:["$","p","p-58",{"children":"However, a snapshot stored on the same infrastructure is not always a reliable disaster recovery backup. If the entire storage system fails, both the original data and snapshot may be lost."}]
+74:["$","hr","hr-15",{}]
+75:["$","h3","h3-8",{"id":"4-1-5-transaction-log-backup","children":"4.1.5. Transaction Log Backup"}]
+76:["$","p","p-59",{"children":"Transaction log backups capture database changes between full or incremental backups."}]
+77:["$","p","p-60",{"children":"They support point-in-time recovery."}]
+78:["$","p","p-61",{"children":"For example:"}]
+79:["$","$L14f","pre-5,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Full database backup: monthly\r\nIncremental backup: daily\r\nTransaction log backup: every 1–5 minutes\n"}],"position":{"start":{"line":397,"column":1,"offset":12093},"end":{"line":401,"column":4,"offset":12206}}},"children":"Full database backup: monthly\r\nIncremental backup: daily\r\nTransaction log backup: every 1–5 minutes\n"}]
+7a:["$","p","p-62",{"children":"If the database fails at 10:37, transaction logs may allow restoration to 10:36 or another precise recovery point."}]
+7b:["$","hr","hr-16",{}]
+7c:["$","h2","h2-9",{"id":"4-2-example-backup-schedule","children":"4.2. Example Backup Schedule"}]
+7d:["$","p","p-63",{"children":"A practical production backup strategy might use:"}]
+7e:["$","$L14f","pre-6,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Monthly full baseline backup\r\nDaily incremental backup\r\nHourly application-data backup\r\nTransaction logs every 1–5 minutes\r\nPre-deployment snapshot before major releases\n"}],"position":{"start":{"line":411,"column":1,"offset":12423},"end":{"line":417,"column":4,"offset":12606}}},"children":"Monthly full baseline backup\r\nDaily incremental backup\r\nHourly application-data backup\r\nTransaction logs every 1–5 minutes\r\nPre-deployment snapshot before major releases\n"}]
+7f:["$","p","p-64",{"children":"Example schedule:"}]
+80:["$","table","table-4",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Backup type"}],["$","th","th-1",{"children":"Frequency"}],["$","th","th-2",{"children":"Retention"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Full baseline"}],["$","td","td-1",{"children":"Monthly"}],["$","td","td-2",{"children":"12 months"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Incremental backup"}],["$","td","td-1",{"children":"Daily"}],["$","td","td-2",{"children":"30 days"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Database transaction logs"}],["$","td","td-1",{"children":"Every 5 minutes"}],["$","td","td-2",{"children":"7 days"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Weekly archive"}],["$","td","td-1",{"children":"Weekly"}],["$","td","td-2",{"children":"3 months"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Annual archive"}],["$","td","td-1",{"children":"Annually"}],["$","td","td-2",{"children":"7 years"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Pre-deployment snapshot"}],["$","td","td-1",{"children":"Before release"}],["$","td","td-2",{"children":"14 days"}]]}]]}]]}]
+81:["$","p","p-65",{"children":"Retention periods should be based on:"}]
+82:["$","ul","ul-17",{"children":["\n",["$","li","li-0",{"children":"Business requirements"}],"\n",["$","li","li-1",{"children":"Legal requirements"}],"\n",["$","li","li-2",{"children":"Data size"}],"\n",["$","li","li-3",{"children":"Storage costs"}],"\n",["$","li","li-4",{"children":"Security requirements"}],"\n",["$","li","li-5",{"children":"Audit obligations"}],"\n"]}]
+83:["$","hr","hr-17",{}]
+84:["$","h2","h2-10",{"id":"4-3-backup-location","children":"4.3. Backup Location"}]
+85:["$","p","p-66",{"children":"Backups should not all be stored in the same location as the production systems."}]
+86:["$","p","p-67",{"children":"Possible backup locations include:"}]
+87:["$","ul","ul-18",{"children":["\n",["$","li","li-0",{"children":"Separate physical storage"}],"\n",["$","li","li-1",{"children":"Secondary data center"}],"\n",["$","li","li-2",{"children":"Cloud object storage"}],"\n",["$","li","li-3",{"children":"Another cloud region"}],"\n",["$","li","li-4",{"children":"Offline storage"}],"\n",["$","li","li-5",{"children":"Immutable storage"}],"\n",["$","li","li-6",{"children":"Encrypted removable media"}],"\n"]}]
+88:["$","p","p-68",{"children":["A common guideline is the ",["$","strong","strong-0",{"children":"3-2-1 backup rule"}],":"]}]
+89:["$","$L14f","pre-7,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"3 copies of the data\r\n2 different storage media\r\n1 copy stored off-site\n"}],"position":{"start":{"line":457,"column":1,"offset":13668},"end":{"line":461,"column":4,"offset":13753}}},"children":"3 copies of the data\r\n2 different storage media\r\n1 copy stored off-site\n"}]
+8a:["$","p","p-69",{"children":"A stronger model for ransomware protection is sometimes expressed as:"}]
+8b:["$","$L14f","pre-8,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"3 copies\r\n2 storage types\r\n1 off-site copy\r\n1 offline or immutable copy\r\n0 unverified backup errors\n"}],"position":{"start":{"line":465,"column":1,"offset":13830},"end":{"line":471,"column":4,"offset":13943}}},"children":"3 copies\r\n2 storage types\r\n1 off-site copy\r\n1 offline or immutable copy\r\n0 unverified backup errors\n"}]
+8c:["$","hr","hr-18",{}]
+8d:["$","h2","h2-11",{"id":"4-4-backup-security","children":"4.4. Backup Security"}]
+8e:["$","p","p-70",{"children":"Backups frequently contain sensitive production information. They must be protected as carefully as the production systems."}]
+8f:["$","p","p-71",{"children":"Important controls include:"}]
+90:["$","ul","ul-19",{"children":["\n",["$","li","li-0",{"children":"Encryption at rest"}],"\n",["$","li","li-1",{"children":"Encryption in transit"}],"\n",["$","li","li-2",{"children":"Restricted access"}],"\n",["$","li","li-3",{"children":"Multi-factor authentication"}],"\n",["$","li","li-4",{"children":"Separate backup credentials"}],"\n",["$","li","li-5",{"children":"Immutable retention policies"}],"\n",["$","li","li-6",{"children":"Audit logging"}],"\n",["$","li","li-7",{"children":"Key-management procedures"}],"\n",["$","li","li-8",{"children":"Regular integrity validation"}],"\n",["$","li","li-9",{"children":"Separation from the production network"}],"\n"]}]
+91:["$","p","p-72",{"children":"Backup credentials should not be identical to production administrator credentials. Otherwise, an attacker who compromises production may also delete or encrypt the backups."}]
+92:["$","hr","hr-19",{}]
+93:["$","h2","h2-12",{"id":"4-5-backup-responsibility","children":"4.5. Backup Responsibility"}]
+94:["$","p","p-73",{"children":"Every backup process should have a clearly assigned owner."}]
+95:["$","p","p-74",{"children":"Example responsibility table:"}]
+96:["$","table","table-5",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Task"}],["$","th","th-1",{"children":"Responsible role"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Configure database backups"}],["$","td","td-1",{"children":"Database administrator"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Monitor backup jobs"}],["$","td","td-1",{"children":"Operations engineer"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Review failed backups"}],["$","td","td-1",{"children":"On-call engineer"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Approve restoration"}],["$","td","td-1",{"children":"Incident commander"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Restore database"}],["$","td","td-1",{"children":"Database administrator"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Restore infrastructure"}],["$","td","td-1",{"children":"Infrastructure team"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Validate application"}],["$","td","td-1",{"children":"Application owner"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Audit backup compliance"}],["$","td","td-1",{"children":"Security or compliance team"}]]}]]}]]}]
+97:["$","p","p-75",{"children":"Automation is important, but automated backups still require human ownership."}]
+98:["$","hr","hr-20",{}]
+99:["$","h1","h1-4",{"children":"5. Recovery Procedures"}]
+9a:["$","p","p-76",{"children":"The DRP must contain detailed recovery instructions."}]
+9b:["$","p","p-77",{"children":"The procedures should be specific enough that an authorized engineer who did not design the original system can still perform the recovery."}]
+9c:["$","p","p-78",{"children":"A recovery procedure may include:"}]
+9d:["$","ol","ol-1",{"children":["\n",["$","li","li-0",{"children":"Confirm that the incident qualifies as a disaster."}],"\n",["$","li","li-1",{"children":"Declare the disaster and activate the DRP."}],"\n",["$","li","li-2",{"children":"Assign an incident commander."}],"\n",["$","li","li-3",{"children":"Protect remaining systems from further damage."}],"\n",["$","li","li-4",{"children":"Identify the latest valid recovery point."}],"\n",["$","li","li-5",{"children":"Prepare replacement infrastructure."}],"\n",["$","li","li-6",{"children":"Restore network and security configurations."}],"\n",["$","li","li-7",{"children":"Restore identity and authentication services."}],"\n",["$","li","li-8",{"children":"Restore databases."}],"\n",["$","li","li-9",{"children":"Restore application services."}],"\n",["$","li","li-10",{"children":"Restore files and external integrations."}],"\n",["$","li","li-11",{"children":"Validate data integrity."}],"\n",["$","li","li-12",{"children":"Perform security checks."}],"\n",["$","li","li-13",{"children":"Conduct application testing."}],"\n",["$","li","li-14",{"children":"Redirect users or DNS traffic."}],"\n",["$","li","li-15",{"children":"Inform customers that services are restored."}],"\n",["$","li","li-16",{"children":"Monitor the environment closely."}],"\n",["$","li","li-17",{"children":"Document the incident and recovery results."}],"\n"]}]
+9e:["$","p","p-79",{"children":"Commands, scripts, credentials, and configuration locations should be documented securely."}]
+9f:["$","p","p-80",{"children":"For example:"}]
+a0:["$","$L14f","pre-9,code-0",{"className":"language-bash","node":{"type":"element","tagName":"code","properties":{"className":["language-bash"]},"children":[{"type":"text","value":"pg_restore \\\r\n  --host=recovery-db.internal \\\r\n  --username=postgres \\\r\n  --dbname=production_recovery \\\r\n  --no-owner \\\r\n  latest-backup.dump\n"}],"position":{"start":{"line":548,"column":1,"offset":16564},"end":{"line":555,"column":4,"offset":16720}}},"children":"pg_restore \\\r\n  --host=recovery-db.internal \\\r\n  --username=postgres \\\r\n  --dbname=production_recovery \\\r\n  --no-owner \\\r\n  latest-backup.dump\n"}]
+a1:["$","p","p-81",{"children":"The DRP should not include plain-text production passwords. Instead, it should explain how authorized staff can retrieve recovery credentials from a secure secret-management system."}]
+a2:["$","hr","hr-21",{}]
+a3:["$","h1","h1-5",{"children":"6. Roles and Responsibilities"}]
+a4:["$","p","p-82",{"children":"During a disaster, unclear responsibilities can cause more damage than the original incident."}]
+a5:["$","p","p-83",{"children":"The DRP should identify who performs each action."}]
+a6:["$","h2","h2-13",{"id":"6-1-incident-detector","children":"6.1. Incident Detector"}]
+a7:["$","p","p-84",{"children":"The incident may first be detected by:"}]
+a8:["$","ul","ul-20",{"children":["\n",["$","li","li-0",{"children":"Monitoring systems"}],"\n",["$","li","li-1",{"children":"Security tools"}],"\n",["$","li","li-2",{"children":"Support staff"}],"\n",["$","li","li-3",{"children":"Customers"}],"\n",["$","li","li-4",{"children":"Developers"}],"\n",["$","li","li-5",{"children":"Infrastructure engineers"}],"\n",["$","li","li-6",{"children":"Third-party providers"}],"\n"]}]
+a9:["$","p","p-85",{"children":"The first detector should know:"}]
+aa:["$","ul","ul-21",{"children":["\n",["$","li","li-0",{"children":"Where to report the issue"}],"\n",["$","li","li-1",{"children":"What information to collect"}],"\n",["$","li","li-2",{"children":"Who must be contacted"}],"\n",["$","li","li-3",{"children":"What actions must not be taken"}],"\n"]}]
+ab:["$","p","p-86",{"children":"The person who first detects the incident may not be the person authorized to declare a disaster."}]
+ac:["$","hr","hr-22",{}]
+ad:["$","h2","h2-14",{"id":"6-2-incident-commander","children":"6.2. Incident Commander"}]
+ae:["$","p","p-87",{"children":"The incident commander coordinates the recovery process."}]
+af:["$","p","p-88",{"children":"Responsibilities may include:"}]
+b0:["$","ul","ul-22",{"children":["\n",["$","li","li-0",{"children":"Declaring the disaster"}],"\n",["$","li","li-1",{"children":"Activating the DRP"}],"\n",["$","li","li-2",{"children":"Assigning recovery teams"}],"\n",["$","li","li-3",{"children":"Approving major recovery decisions"}],"\n",["$","li","li-4",{"children":"Tracking recovery progress"}],"\n",["$","li","li-5",{"children":"Coordinating technical and business teams"}],"\n",["$","li","li-6",{"children":"Ensuring communication is consistent"}],"\n",["$","li","li-7",{"children":"Declaring the incident resolved"}],"\n"]}]
+b1:["$","hr","hr-23",{}]
+b2:["$","h2","h2-15",{"id":"6-3-technical-recovery-team","children":"6.3.Technical Recovery Team"}]
+b3:["$","p","p-89",{"children":"The technical team restores:"}]
+b4:["$","ul","ul-23",{"children":["\n",["$","li","li-0",{"children":"Servers"}],"\n",["$","li","li-1",{"children":"Cloud infrastructure"}],"\n",["$","li","li-2",{"children":"Networks"}],"\n",["$","li","li-3",{"children":"Databases"}],"\n",["$","li","li-4",{"children":"Applications"}],"\n",["$","li","li-5",{"children":"Storage"}],"\n",["$","li","li-6",{"children":"Authentication services"}],"\n",["$","li","li-7",{"children":"Monitoring services"}],"\n"]}]
+b5:["$","p","p-90",{"children":"Different specialists may be responsible for different recovery areas."}]
+b6:["$","hr","hr-24",{}]
+b7:["$","h2","h2-16",{"id":"6-4-data-recovery-owner","children":"6.4. Data Recovery Owner"}]
+b8:["$","p","p-91",{"children":"The data recovery owner is responsible for:"}]
+b9:["$","ul","ul-24",{"children":["\n",["$","li","li-0",{"children":"Selecting the correct backup"}],"\n",["$","li","li-1",{"children":"Confirming backup integrity"}],"\n",["$","li","li-2",{"children":"Restoring databases and files"}],"\n",["$","li","li-3",{"children":"Applying transaction logs"}],"\n",["$","li","li-4",{"children":"Verifying the recovery point"}],"\n",["$","li","li-5",{"children":"Checking for data corruption"}],"\n",["$","li","li-6",{"children":"Documenting any data loss"}],"\n"]}]
+ba:["$","hr","hr-25",{}]
+bb:["$","h2","h2-17",{"id":"6-5-security-team","children":"6.5. Security Team"}]
+bc:["$","p","p-92",{"children":"The security team determines whether the environment is safe to restore."}]
+bd:["$","p","p-93",{"children":"This is especially important after:"}]
+be:["$","ul","ul-25",{"children":["\n",["$","li","li-0",{"children":"Ransomware"}],"\n",["$","li","li-1",{"children":"Unauthorized access"}],"\n",["$","li","li-2",{"children":"Credential theft"}],"\n",["$","li","li-3",{"children":"Malware infection"}],"\n",["$","li","li-4",{"children":"Supply-chain attacks"}],"\n",["$","li","li-5",{"children":"Data exfiltration"}],"\n"]}]
+bf:["$","p","p-94",{"children":"Restoring systems without removing the original threat may allow the attacker to compromise the environment again."}]
+c0:["$","hr","hr-26",{}]
+c1:["$","h2","h2-18",{"id":"6-6-communication-owner","children":"6.6. Communication Owner"}]
+c2:["$","p","p-95",{"children":"The communication owner informs:"}]
+c3:["$","ul","ul-26",{"children":["\n",["$","li","li-0",{"children":"Senior management"}],"\n",["$","li","li-1",{"children":"Employees"}],"\n",["$","li","li-2",{"children":"Clients"}],"\n",["$","li","li-3",{"children":"Business partners"}],"\n",["$","li","li-4",{"children":"Service providers"}],"\n",["$","li","li-5",{"children":"Regulators"}],"\n",["$","li","li-6",{"children":"Legal teams"}],"\n",["$","li","li-7",{"children":"Public-relations teams"}],"\n"]}]
+c4:["$","p","p-96",{"children":"Technical teams should not independently send inconsistent information to customers."}]
+c5:["$","hr","hr-27",{}]
+c6:["$","h2","h2-19",{"id":"6-7-client-communication","children":"6.7. Client Communication"}]
+c7:["$","p","p-97",{"children":"Client communication should explain:"}]
+c8:["$","ul","ul-27",{"children":["\n",["$","li","li-0",{"children":"What service is affected"}],"\n",["$","li","li-1",{"children":"When the problem began"}],"\n",["$","li","li-2",{"children":"What users should do"}],"\n",["$","li","li-3",{"children":"Whether data may be affected"}],"\n",["$","li","li-4",{"children":"What recovery actions are underway"}],"\n",["$","li","li-5",{"children":"When the next update will be provided"}],"\n",["$","li","li-6",{"children":"When service has been restored"}],"\n"]}]
+c9:["$","p","p-98",{"children":"Avoid making unsupported promises or assigning blame before the investigation is complete."}]
+ca:["$","p","p-99",{"children":"Example:"}]
+cb:["$","$L14f","pre-10,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"We are currently investigating an interruption affecting access to the\r\ncustomer portal. Our recovery procedures have been activated, and the\r\ntechnical team is restoring the affected services.\r\n\r\nCustomer data remains under investigation. We will provide the next update\r\nthrough the official status page.\n"}],"position":{"start":{"line":688,"column":1,"offset":19661},"end":{"line":695,"column":4,"offset":19981}}},"children":"We are currently investigating an interruption affecting access to the\r\ncustomer portal. Our recovery procedures have been activated, and the\r\ntechnical team is restoring the affected services.\r\n\r\nCustomer data remains under investigation. We will provide the next update\r\nthrough the official status page.\n"}]
+cc:["$","hr","hr-28",{}]
+cd:["$","h1","h1-6",{"children":"7. Contact List"}]
+ce:["$","p","p-100",{"children":"The DRP should contain an updated contact list."}]
+cf:["$","p","p-101",{"children":"It may include:"}]
+d0:["$","table","table-6",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Role"}],["$","th","th-1",{"children":"Primary contact"}],["$","th","th-2",{"children":"Secondary contact"}],["$","th","th-3",{"children":"Communication method"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Incident commander"}],["$","td","td-1",{"children":"Name"}],["$","td","td-2",{"children":"Backup person"}],["$","td","td-3",{"children":"Phone and messaging"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Infrastructure lead"}],["$","td","td-1",{"children":"Name"}],["$","td","td-2",{"children":"Backup person"}],["$","td","td-3",{"children":"Phone and email"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Database administrator"}],["$","td","td-1",{"children":"Name"}],["$","td","td-2",{"children":"Backup person"}],["$","td","td-3",{"children":"Phone and messaging"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Security lead"}],["$","td","td-1",{"children":"Name"}],["$","td","td-2",{"children":"Backup person"}],["$","td","td-3",{"children":"Phone and secure channel"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Application owner"}],["$","td","td-1",{"children":"Name"}],["$","td","td-2",{"children":"Backup person"}],["$","td","td-3",{"children":"Phone and email"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Client communication"}],["$","td","td-1",{"children":"Name"}],["$","td","td-2",{"children":"Backup person"}],["$","td","td-3",{"children":"Phone and email"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Cloud provider"}],["$","td","td-1",{"children":"Support ID"}],["$","td","td-2",{"children":"Escalation contact"}],["$","td","td-3",{"children":"Support portal"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Internet provider"}],["$","td","td-1",{"children":"Account ID"}],["$","td","td-2",{"children":"Escalation contact"}],["$","td","td-3",{"children":"Support line"}]]}]]}]]}]
+d1:["$","p","p-102",{"children":"The contact list should be available even when internal systems are unavailable."}]
+d2:["$","p","p-103",{"children":"Do not store the only copy of the DRP inside the system that may fail."}]
+d3:["$","hr","hr-29",{}]
+d4:["$","h1","h1-7",{"children":"8. Recovery Testing"}]
+d5:["$","p","p-104",{"children":"A DRP should never be considered complete until it has been tested."}]
+d6:["$","p","p-105",{"children":"The purpose of recovery testing is to confirm that:"}]
+d7:["$","ul","ul-28",{"children":["\n",["$","li","li-0",{"children":"Backups can be accessed"}],"\n",["$","li","li-1",{"children":"Backups are not corrupted"}],"\n",["$","li","li-2",{"children":"Recovery procedures are accurate"}],"\n",["$","li","li-3",{"children":"Team members understand their roles"}],"\n",["$","li","li-4",{"children":"Credentials are available"}],"\n",["$","li","li-5",{"children":"Infrastructure can be recreated"}],"\n",["$","li","li-6",{"children":"Systems can meet RTO and RPO goals"}],"\n",["$","li","li-7",{"children":"Dependencies are documented"}],"\n",["$","li","li-8",{"children":"Restored applications function correctly"}],"\n"]}]
+d8:["$","p","p-106",{"children":"A successful backup notification does not prove that the backup can actually be restored."}]
+d9:["$","hr","hr-30",{}]
+da:["$","h2","h2-20",{"id":"8-1-types-of-recovery-tests","children":"8.1. Types of Recovery Tests"}]
+db:["$","h3","h3-9",{"id":"8-1-1-backup-restoration-test","children":"8.1.1. Backup Restoration Test"}]
+dc:["$","p","p-107",{"children":"Restore selected files or databases into a temporary environment."}]
+dd:["$","p","p-108",{"children":"Example:"}]
+de:["$","$L14f","pre-11,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Restore the latest database backup every month.\r\nRun integrity checks.\r\nVerify record counts.\r\nTest critical application queries.\n"}],"position":{"start":{"line":750,"column":1,"offset":21905},"end":{"line":755,"column":4,"offset":22048}}},"children":"Restore the latest database backup every month.\r\nRun integrity checks.\r\nVerify record counts.\r\nTest critical application queries.\n"}]
+df:["$","hr","hr-31",{}]
+e0:["$","h3","h3-10",{"id":"8-1-2-tabletop-exercise","children":"8.1.2. Tabletop Exercise"}]
+e1:["$","p","p-109",{"children":"Team members discuss a simulated disaster and explain what they would do."}]
+e2:["$","p","p-110",{"children":"Example scenario:"}]
+e3:["$","$L14f","pre-12,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"The primary production database has been encrypted by ransomware.\r\nThe cloud administrator account may also be compromised.\n"}],"position":{"start":{"line":765,"column":1,"offset":22189},"end":{"line":768,"column":4,"offset":22326}}},"children":"The primary production database has been encrypted by ransomware.\r\nThe cloud administrator account may also be compromised.\n"}]
+e4:["$","p","p-111",{"children":"The team discusses:"}]
+e5:["$","ul","ul-29",{"children":["\n",["$","li","li-0",{"children":"Who declares the disaster?"}],"\n",["$","li","li-1",{"children":"Which systems are isolated?"}],"\n",["$","li","li-2",{"children":"Which backup is safe?"}],"\n",["$","li","li-3",{"children":"Who informs customers?"}],"\n",["$","li","li-4",{"children":"How are credentials replaced?"}],"\n",["$","li","li-5",{"children":"How is the clean recovery environment created?"}],"\n"]}]
+e6:["$","hr","hr-32",{}]
+e7:["$","h3","h3-11",{"id":"8-1-3-partial-failover-test","children":"8.1.3. Partial Failover Test"}]
+e8:["$","p","p-112",{"children":"A selected service is moved to the recovery environment without affecting the entire production system."}]
+e9:["$","p","p-113",{"children":"This tests individual recovery components with lower operational risk."}]
+ea:["$","hr","hr-33",{}]
+eb:["$","h3","h3-12",{"id":"8-1-4-full-disaster-simulation","children":"8.1.4. Full Disaster Simulation"}]
+ec:["$","p","p-114",{"children":"The organization simulates a complete failure and attempts to run systems from the disaster recovery environment."}]
+ed:["$","p","p-115",{"children":"This provides the strongest validation but also carries the greatest cost and risk."}]
+ee:["$","hr","hr-34",{}]
+ef:["$","h2","h2-21",{"id":"8-2-recovery-test-checklist","children":"8.2. Recovery Test Checklist"}]
+f0:["$","$L14f","pre-13,code-0",{"className":"language-markdown","node":{"type":"element","tagName":"code","properties":{"className":["language-markdown"]},"children":[{"type":"text","value":"- [ ] Latest backup located\r\n- [ ] Backup checksum verified\r\n- [ ] Recovery credentials available\r\n- [ ] Replacement infrastructure created\r\n- [ ] Database restored successfully\r\n- [ ] Transaction logs applied\r\n- [ ] Application deployed\r\n- [ ] Authentication tested\r\n- [ ] Critical workflows tested\r\n- [ ] Security scan completed\r\n- [ ] RTO measured\r\n- [ ] RPO measured\r\n- [ ] Recovery issues documented\r\n- [ ] DRP updated\n"}],"position":{"start":{"line":799,"column":1,"offset":23066},"end":{"line":814,"column":4,"offset":23507}}},"children":"- [ ] Latest backup located\r\n- [ ] Backup checksum verified\r\n- [ ] Recovery credentials available\r\n- [ ] Replacement infrastructure created\r\n- [ ] Database restored successfully\r\n- [ ] Transaction logs applied\r\n- [ ] Application deployed\r\n- [ ] Authentication tested\r\n- [ ] Critical workflows tested\r\n- [ ] Security scan completed\r\n- [ ] RTO measured\r\n- [ ] RPO measured\r\n- [ ] Recovery issues documented\r\n- [ ] DRP updated\n"}]
+f1:["$","p","p-116",{"children":"Every test should result in a written report."}]
+f2:["$","p","p-117",{"children":"The report should include:"}]
+f3:["$","ul","ul-30",{"children":["\n",["$","li","li-0",{"children":"Test date"}],"\n",["$","li","li-1",{"children":"Participants"}],"\n",["$","li","li-2",{"children":"Scenario"}],"\n",["$","li","li-3",{"children":"Systems tested"}],"\n",["$","li","li-4",{"children":"Recovery time"}],"\n",["$","li","li-5",{"children":"Recovery point"}],"\n",["$","li","li-6",{"children":"Problems encountered"}],"\n",["$","li","li-7",{"children":"Missing documentation"}],"\n",["$","li","li-8",{"children":"Corrective actions"}],"\n",["$","li","li-9",{"children":"Responsible owners"}],"\n",["$","li","li-10",{"children":"Completion deadlines"}],"\n"]}]
+f4:["$","hr","hr-35",{}]
+f5:["$","h1","h1-8",{"children":"9. Communication Plan"}]
+f6:["$","p","p-118",{"children":"Communication should be planned before a disaster occurs."}]
+f7:["$","p","p-119",{"children":"The plan should define:"}]
+f8:["$","ul","ul-31",{"children":["\n",["$","li","li-0",{"children":"Who communicates internally"}],"\n",["$","li","li-1",{"children":"Who communicates externally"}],"\n",["$","li","li-2",{"children":"Which channels are used"}],"\n",["$","li","li-3",{"children":"How frequently updates are sent"}],"\n",["$","li","li-4",{"children":"Who approves public statements"}],"\n",["$","li","li-5",{"children":"Where customers can check status"}],"\n",["$","li","li-6",{"children":"How regulators are contacted"}],"\n",["$","li","li-7",{"children":"How communication continues if email is unavailable"}],"\n"]}]
+f9:["$","p","p-120",{"children":"Possible communication channels include:"}]
+fa:["$","ul","ul-32",{"children":["\n",["$","li","li-0",{"children":"Phone"}],"\n",["$","li","li-1",{"children":"SMS"}],"\n",["$","li","li-2",{"children":"Secure messaging"}],"\n",["$","li","li-3",{"children":"External status page"}],"\n",["$","li","li-4",{"children":"Emergency email provider"}],"\n",["$","li","li-5",{"children":"Video conference"}],"\n",["$","li","li-6",{"children":"Internal chat"}],"\n",["$","li","li-7",{"children":"Public website"}],"\n",["$","li","li-8",{"children":"Social media"}],"\n"]}]
+fb:["$","p","p-121",{"children":"The organization should maintain an external communication channel that does not depend on the affected infrastructure."}]
+fc:["$","hr","hr-36",{}]
+fd:["$","h1","h1-9",{"children":"10. Recovery Priority and Dependencies"}]
+fe:["$","p","p-122",{"children":"Systems should be restored according to business priority and technical dependencies."}]
+ff:["$","p","p-123",{"children":"Consider the following dependency chain:"}]
+100:["$","$L14f","pre-14,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Network\r\n  ↓\r\nDNS and security\r\n  ↓\r\nIdentity provider\r\n  ↓\r\nDatabase\r\n  ↓\r\nBackend API\r\n  ↓\r\nFrontend application\r\n  ↓\r\nReporting and analytics\n"}],"position":{"start":{"line":871,"column":1,"offset":24720},"end":{"line":885,"column":4,"offset":24878}}},"children":"Network\r\n  ↓\r\nDNS and security\r\n  ↓\r\nIdentity provider\r\n  ↓\r\nDatabase\r\n  ↓\r\nBackend API\r\n  ↓\r\nFrontend application\r\n  ↓\r\nReporting and analytics\n"}]
+101:["$","p","p-124",{"children":"Restoring the frontend before the API and database will not restore the business service."}]
+102:["$","p","p-125",{"children":"A dependency map can be represented as follows:"}]
+103:["$","table","table-7",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"System"}],["$","th","th-1",{"children":"Depends on"}],["$","th","th-2",{"children":"Required by"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Customer portal"}],["$","td","td-1",{"children":"API, authentication, DNS"}],["$","td","td-2",{"children":"Customers"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Backend API"}],["$","td","td-1",{"children":"Database, authentication"}],["$","td","td-2",{"children":"Customer portal"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Database"}],["$","td","td-1",{"children":"Storage, network"}],["$","td","td-2",{"children":"Backend API"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Authentication"}],["$","td","td-1",{"children":"Directory, network"}],["$","td","td-2",{"children":"All internal systems"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Email service"}],["$","td","td-1",{"children":"DNS, identity provider"}],["$","td","td-2",{"children":"Staff communication"}]]}]]}]]}]
+104:["$","hr","hr-37",{}]
+105:["$","h1","h1-10",{"children":"11. Example Incident Responsibility Matrix"}]
+106:["$","p","p-126",{"children":"A RACI matrix can make responsibilities clearer."}]
+107:["$","p","p-127",{"children":"RACI means:"}]
+108:["$","ul","ul-33",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Responsible:"}]," Performs the task"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Accountable:"}]," Owns the result"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Consulted:"}]," Provides input"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Informed:"}]," Receives updates"]}],"\n"]}]
+109:["$","table","table-8",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Task"}],["$","th","th-1",{"children":"Incident Commander"}],["$","th","th-2",{"children":"Infrastructure"}],["$","th","th-3",{"children":"Database"}],["$","th","th-4",{"children":"Security"}],["$","th","th-5",{"children":"Client Support"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Detect incident"}],["$","td","td-1",{"children":"I"}],["$","td","td-2",{"children":"R"}],["$","td","td-3",{"children":"C"}],["$","td","td-4",{"children":"R"}],["$","td","td-5",{"children":"R"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Declare disaster"}],["$","td","td-1",{"children":"A"}],["$","td","td-2",{"children":"C"}],["$","td","td-3",{"children":"C"}],["$","td","td-4",{"children":"C"}],["$","td","td-5",{"children":"I"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Isolate systems"}],["$","td","td-1",{"children":"A"}],["$","td","td-2",{"children":"R"}],["$","td","td-3",{"children":"C"}],["$","td","td-4",{"children":"R"}],["$","td","td-5",{"children":"I"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Restore infrastructure"}],["$","td","td-1",{"children":"I"}],["$","td","td-2",{"children":"R/A"}],["$","td","td-3",{"children":"C"}],["$","td","td-4",{"children":"C"}],["$","td","td-5",{"children":"I"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Restore database"}],["$","td","td-1",{"children":"I"}],["$","td","td-2",{"children":"C"}],["$","td","td-3",{"children":"R/A"}],["$","td","td-4",{"children":"C"}],["$","td","td-5",{"children":"I"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Validate security"}],["$","td","td-1",{"children":"I"}],["$","td","td-2",{"children":"C"}],["$","td","td-3",{"children":"C"}],["$","td","td-4",{"children":"R/A"}],["$","td","td-5",{"children":"I"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Inform clients"}],["$","td","td-1",{"children":"A"}],["$","td","td-2",{"children":"I"}],["$","td","td-3",{"children":"I"}],["$","td","td-4",{"children":"C"}],["$","td","td-5",{"children":"R"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Close incident"}],["$","td","td-1",{"children":"A"}],["$","td","td-2",{"children":"C"}],["$","td","td-3",{"children":"C"}],["$","td","td-4",{"children":"C"}],["$","td","td-5",{"children":"I"}]]}]]}]]}]
+10a:["$","hr","hr-38",{}]
+10b:["$","h1","h1-11",{"children":"12. Disaster Recovery Lifecycle"}]
+10c:["$","p","p-128",{"children":"A DRP is not a one-time document. It must evolve with the system."}]
+10d:["$","p","p-129",{"children":"A continuous DRP lifecycle includes:"}]
+10e:["$","$L14f","pre-15,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Identify assets\r\n      ↓\r\nAnalyze business impact\r\n      ↓\r\nDefine RTO and RPO\r\n      ↓\r\nDesign backup and recovery strategy\r\n      ↓\r\nDocument procedures\r\n      ↓\r\nAssign roles\r\n      ↓\r\nTest recovery\r\n      ↓\r\nFix weaknesses\r\n      ↓\r\nReview after changes\r\n      ↺\n"}],"position":{"start":{"line":931,"column":1,"offset":26995},"end":{"line":950,"column":4,"offset":27275}}},"children":"Identify assets\r\n      ↓\r\nAnalyze business impact\r\n      ↓\r\nDefine RTO and RPO\r\n      ↓\r\nDesign backup and recovery strategy\r\n      ↓\r\nDocument procedures\r\n      ↓\r\nAssign roles\r\n      ↓\r\nTest recovery\r\n      ↓\r\nFix weaknesses\r\n      ↓\r\nReview after changes\r\n      ↺\n"}]
+10f:["$","p","p-130",{"children":"The plan should be reviewed after:"}]
+110:["$","ul","ul-34",{"children":["\n",["$","li","li-0",{"children":"Major application releases"}],"\n",["$","li","li-1",{"children":"Infrastructure migrations"}],"\n",["$","li","li-2",{"children":"Database changes"}],"\n",["$","li","li-3",{"children":"New third-party integrations"}],"\n",["$","li","li-4",{"children":"Security incidents"}],"\n",["$","li","li-5",{"children":"Failed backup jobs"}],"\n",["$","li","li-6",{"children":"Recovery tests"}],"\n",["$","li","li-7",{"children":"Staff changes"}],"\n",["$","li","li-8",{"children":"Regulatory changes"}],"\n",["$","li","li-9",{"children":"Cloud-provider changes"}],"\n"]}]
+111:["$","hr","hr-39",{}]
+112:["$","h1","h1-12",{"children":"13. Common DRP Mistakes"}]
+113:["$","ul","ul-35",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Assuming That Backups Equal Recover"}],": Backups are only useful when they can be restored successfully."]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Storing Backups With Production"}],": A single ransomware attack or storage failure may destroy both."]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Not Testing Restoration"}],": A backup job may report success while producing incomplete or corrupted files."]}],"\n"]}],"\n",["$","li","li-3",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Missing Dependencies"}],": The team may restore the application but forget DNS, certificates, secrets, authentication, or external integrations."]}],"\n"]}],"\n",["$","li","li-4",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Undefined Responsibilities"}],": Multiple people may assume someone else is handling recovery."]}],"\n"]}],"\n",["$","li","li-5",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Outdated Contact Information"}],": The listed recovery owner may no longer work for the organization."]}],"\n"]}],"\n",["$","li","li-6",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Unrealistic RTO and RPO"}],": An RTO of five minutes cannot be achieved with a manual restoration process that takes several hours."]}],"\n"]}],"\n",["$","li","li-7",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"No Client Communication Process"}],": Customers may receive delayed, inconsistent, or inaccurate information."]}],"\n"]}],"\n",["$","li","li-8",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Restoring Compromised Systems"}],": After a security incident, restoring infected images, credentials, or backups may recreate the original compromise."]}],"\n"]}],"\n",["$","li","li-9",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Keeping the DRP Only Online"}],": If the network, identity provider, or document system is unavailable, the recovery team may not be able to access the plan."]}],"\n"]}],"\n"]}]
+114:["$","hr","hr-40",{}]
+115:["$","h1","h1-13",{"children":"14. DRP Documentation Template"}]
+150:T6fe,# Disaster Recovery Plan
+
+## 1. Document Information
+
+- Organization:
+- System:
+- Plan owner:
+- Version:
+- Last updated:
+- Last tested:
+- Next review date:
+
+## 2. Purpose
+
+Describe the purpose and scope of the recovery plan.
+
+## 3. Disaster Declaration Criteria
+
+Define the conditions that activate the DRP.
+
+## 4. Critical Assets
+
+| Asset | Owner | Priority | RTO | RPO |
+|---|---|---|---|---|
+
+## 5. System Dependencies
+
+Document infrastructure, database, network, identity, and vendor dependencies.
+
+## 6. Backup Strategy
+
+| Data | Backup type | Frequency | Location | Retention | Owner |
+|---|---|---|---|---|---|
+
+## 7. Recovery Roles
+
+| Role | Primary contact | Backup contact | Responsibility |
+|---|---|---|---|
+
+## 8. Recovery Procedure
+
+1. Detect and report the incident.
+2. Assess the severity.
+3. Declare the disaster.
+4. Isolate affected systems.
+5. Select the recovery point.
+6. Restore infrastructure.
+7. Restore databases and files.
+8. Deploy applications.
+9. Validate security.
+10. Test critical workflows.
+11. Redirect traffic.
+12. Inform stakeholders.
+13. Monitor restored services.
+
+## 9. Communication Plan
+
+Document internal, client, vendor, and regulatory communication procedures.
+
+## 10. Validation Checklist
+
+- [ ] Infrastructure available
+- [ ] Database restored
+- [ ] Data integrity confirmed
+- [ ] Applications operational
+- [ ] Authentication operational
+- [ ] Security validation completed
+- [ ] Monitoring operational
+- [ ] Clients notified
+
+## 11. Recovery Test History
+
+| Test date | Scenario | Result | RTO achieved | RPO achieved | Issues |
+|---|---|---|---|---|---|
+
+## 12. Improvement Actions
+
+| Issue | Corrective action | Owner | Deadline | Status |
+|---|---|---|---|---|
+151:T6fe,# Disaster Recovery Plan
+
+## 1. Document Information
+
+- Organization:
+- System:
+- Plan owner:
+- Version:
+- Last updated:
+- Last tested:
+- Next review date:
+
+## 2. Purpose
+
+Describe the purpose and scope of the recovery plan.
+
+## 3. Disaster Declaration Criteria
+
+Define the conditions that activate the DRP.
+
+## 4. Critical Assets
+
+| Asset | Owner | Priority | RTO | RPO |
+|---|---|---|---|---|
+
+## 5. System Dependencies
+
+Document infrastructure, database, network, identity, and vendor dependencies.
+
+## 6. Backup Strategy
+
+| Data | Backup type | Frequency | Location | Retention | Owner |
+|---|---|---|---|---|---|
+
+## 7. Recovery Roles
+
+| Role | Primary contact | Backup contact | Responsibility |
+|---|---|---|---|
+
+## 8. Recovery Procedure
+
+1. Detect and report the incident.
+2. Assess the severity.
+3. Declare the disaster.
+4. Isolate affected systems.
+5. Select the recovery point.
+6. Restore infrastructure.
+7. Restore databases and files.
+8. Deploy applications.
+9. Validate security.
+10. Test critical workflows.
+11. Redirect traffic.
+12. Inform stakeholders.
+13. Monitor restored services.
+
+## 9. Communication Plan
+
+Document internal, client, vendor, and regulatory communication procedures.
+
+## 10. Validation Checklist
+
+- [ ] Infrastructure available
+- [ ] Database restored
+- [ ] Data integrity confirmed
+- [ ] Applications operational
+- [ ] Authentication operational
+- [ ] Security validation completed
+- [ ] Monitoring operational
+- [ ] Clients notified
+
+## 11. Recovery Test History
+
+| Test date | Scenario | Result | RTO achieved | RPO achieved | Issues |
+|---|---|---|---|---|---|
+
+## 12. Improvement Actions
+
+| Issue | Corrective action | Owner | Deadline | Status |
+|---|---|---|---|---|
+116:["$","$L14f","pre-16,code-0",{"className":"language-markdown","node":{"type":"element","tagName":"code","properties":{"className":["language-markdown"]},"children":[{"type":"text","value":"$150"}],"position":{"start":{"line":993,"column":1,"offset":28887},"end":{"line":1073,"column":4,"offset":30694}}},"children":"$151"}]
+117:["$","hr","hr-41",{}]
+118:["$","h1","h1-14",{"children":"15. Real-Life Examples:"}]
+119:["$","h2","h2-22",{"id":"15-1-maersk-and-the-notpetya-cyberattack","children":"15.1 Maersk and the NotPetya Cyberattack"}]
+11a:["$","p","p-131",{"children":["In June 2017, global shipping company ",["$","strong","strong-0",{"children":"Maersk"}]," was hit by the NotPetya malware. The attack spread across its network and destroyed access to servers, workstations, and Active Directory services. Shipping terminals and business operations around the world were disrupted. ([WIRED][1])"]}]
+11b:["$","h3","h3-13",{"id":"what-happened","children":"What happened?"}]
+11c:["$","p","p-132",{"children":"Maersk had backups for many individual servers, but its approximately 150 domain controllers synchronized with one another. When malware reached the network, the corrupted state spread across those controllers."}]
+11d:["$","p","p-133",{"children":"Without Active Directory, employees and systems could not authenticate, making it extremely difficult to restore other services."}]
+11e:["$","p","p-134",{"children":"The recovery team eventually discovered one unaffected domain controller in Ghana. A power outage had disconnected it from the network before the malware spread, leaving it as the only known surviving copy of Maersk’s Active Directory data. ([WIRED][1])"}]
+11f:["$","h3","h3-14",{"id":"how-maersk-recovered","children":"How Maersk recovered"}]
+120:["$","p","p-135",{"children":"Maersk established a large emergency recovery operation involving hundreds of Maersk employees and external specialists. The recovery teams:"}]
+121:["$","ol","ol-2",{"children":["\n",["$","li","li-0",{"children":"Isolated infected equipment."}],"\n",["$","li","li-1",{"children":"Purchased and configured clean laptops."}],"\n",["$","li","li-2",{"children":"Recovered the surviving domain controller."}],"\n",["$","li","li-3",{"children":"Rebuilt the Active Directory environment."}],"\n",["$","li","li-4",{"children":"Restored servers from available backups."}],"\n",["$","li","li-5",{"children":"Reinstalled applications and business systems."}],"\n",["$","li","li-6",{"children":"Gradually reconnected offices and shipping terminals."}],"\n"]}]
+122:["$","p","p-136",{"children":["The company reportedly rebuilt thousands of servers and tens of thousands of computers as part of the recovery operation. The incident cost Maersk an estimated ",["$","strong","strong-0",{"children":"US$250–300 million"}],"."]}]
+123:["$","h3","h3-15",{"id":"drp-responsibilities","children":"DRP responsibilities"}]
+124:["$","table","table-9",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Responsibility"}],["$","th","th-1",{"children":"Example"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"First detection"}],["$","td","td-1",{"children":"Employees and IT teams noticed systems failing"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Disaster declaration"}],["$","td","td-1",{"children":"Senior IT and business leadership activated emergency recovery"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Incident coordination"}],["$","td","td-1",{"children":"Central recovery teams coordinated the global response"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Data restoration"}],["$","td","td-1",{"children":"Infrastructure and Active Directory teams restored identity data and servers"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Security validation"}],["$","td","td-1",{"children":"Teams isolated old devices to prevent reinfection"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Client communication"}],["$","td","td-1",{"children":"Maersk informed customers about service and shipping disruptions"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Business continuity"}],["$","td","td-1",{"children":"Some shipping operations continued using temporary and manual processes"}]]}]]}]]}]
+125:["$","h3","h3-16",{"id":"drp-lesson","children":"DRP lesson"}]
+126:["$","p","p-137",{"children":["Maersk’s recovery demonstrates that ",["$","strong","strong-0",{"children":"replication is not the same as backup"}],"."]}]
+127:["$","p","p-138",{"children":"Because all domain controllers were connected and synchronized, malware could affect all of them. A stronger DRP would include:"}]
+128:["$","$L14f","pre-17,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Online replicated domain controllers\r\n        +\r\nOffline Active Directory backup\r\n        +\r\nImmutable off-site backup\r\n        +\r\nRegular full restoration tests\n"}],"position":{"start":{"line":1122,"column":1,"offset":33594},"end":{"line":1130,"column":4,"offset":33769}}},"children":"Online replicated domain controllers\r\n        +\r\nOffline Active Directory backup\r\n        +\r\nImmutable off-site backup\r\n        +\r\nRegular full restoration tests\n"}]
+129:["$","p","p-139",{"children":"Critical identity systems must have isolated recovery copies. If authentication cannot be restored, many other systems cannot be recovered."}]
+12a:["$","hr","hr-42",{}]
+12b:["$","h2","h2-23",{"id":"15-2-github-s-2018-database-incident","children":"15.2 GitHub’s 2018 Database Incident"}]
+12c:["$","p","p-140",{"children":"On October 21, 2018, GitHub experienced a network partition between its US East Coast network hub and its primary East Coast data center. The connectivity failure triggered database replication problems and caused inconsistent information to appear on GitHub.com."}]
+12d:["$","p","p-141",{"children":["The incident caused degraded service for ",["$","strong","strong-0",{"children":"24 hours and 11 minutes"}],". GitHub reported that no user data was ultimately lost, although some database writes required manual reconciliation."]}]
+12e:["$","h3","h3-17",{"id":"what-happened-2","children":"What happened?"}]
+12f:["$","p","p-142",{"children":"When network connectivity failed, some database replicas could not communicate with the primary database."}]
+130:["$","p","p-143",{"children":"GitHub’s database system attempted to promote replicas so that services could continue operating. However, the promotion process created conflicting database states in different locations."}]
+131:["$","p","p-144",{"children":"GitHub faced an important decision:"}]
+132:["$","$L14f","pre-18,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Restore service quickly\r\n        versus\r\nProtect data consistency\n"}],"position":{"start":{"line":1150,"column":1,"offset":34785},"end":{"line":1154,"column":4,"offset":34864}}},"children":"Restore service quickly\r\n        versus\r\nProtect data consistency\n"}]
+133:["$","p","p-145",{"children":"Instead of immediately forcing all services back online, GitHub prioritized data integrity."}]
+134:["$","h3","h3-18",{"id":"how-github-recovered","children":"How GitHub recovered"}]
+135:["$","p","p-146",{"children":"GitHub’s recovery process included:"}]
+136:["$","ol","ol-3",{"children":["\n",["$","li","li-0",{"children":"Detecting the network and database failures."}],"\n",["$","li","li-1",{"children":"Pausing webhook delivery and background processing."}],"\n",["$","li","li-2",{"children":"Stopping writes to affected systems."}],"\n",["$","li","li-3",{"children":"Evaluating which database replicas contained authoritative data."}],"\n",["$","li","li-4",{"children":"Restoring database consistency."}],"\n",["$","li","li-5",{"children":"Replicating validated data to healthy database servers."}],"\n",["$","li","li-6",{"children":"Gradually enabling internal processing."}],"\n",["$","li","li-7",{"children":"Restoring normal customer-facing operations."}],"\n",["$","li","li-8",{"children":"Manually reconciling a small number of database writes."}],"\n"]}]
+137:["$","p","p-147",{"children":"GitHub deliberately disabled some features so that new activity would not create additional inconsistent records."}]
+138:["$","h3","h3-19",{"id":"drp-responsibilities-2","children":"DRP responsibilities"}]
+139:["$","table","table-10",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Responsibility"}],["$","th","th-1",{"children":"Example"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"First detection"}],["$","td","td-1",{"children":"Automated monitoring and operations engineers detected connectivity failures"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Incident coordination"}],["$","td","td-1",{"children":"GitHub’s incident-response team coordinated recovery"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Data restoration"}],["$","td","td-1",{"children":"Database engineers identified and restored authoritative data"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Application recovery"}],["$","td","td-1",{"children":"Service teams gradually restarted background jobs and features"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Data validation"}],["$","td","td-1",{"children":"Engineers checked replication and reconciled conflicting writes"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Client communication"}],["$","td","td-1",{"children":"GitHub published status updates and a post-incident report"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Post-incident improvement"}],["$","td","td-1",{"children":"GitHub reviewed failover behavior and recovery procedures"}]]}]]}]]}]
+13a:["$","h3","h3-20",{"id":"drp-lesson-2","children":"DRP lesson"}]
+13b:["$","p","p-148",{"children":"GitHub demonstrated that disaster recovery is not always about restoring the newest backup."}]
+13c:["$","p","p-149",{"children":"Sometimes the priority is determining:"}]
+13d:["$","ul","ul-36",{"children":["\n",["$","li","li-0",{"children":"Which database contains the correct data"}],"\n",["$","li","li-1",{"children":"Which writes were successfully committed"}],"\n",["$","li","li-2",{"children":"Which replica should become authoritative"}],"\n",["$","li","li-3",{"children":"Whether background jobs can safely restart"}],"\n",["$","li","li-4",{"children":"Whether customers are seeing stale or inconsistent information"}],"\n"]}]
+13e:["$","p","p-150",{"children":"A proper database DRP must therefore include:"}]
+13f:["$","$L14f","pre-19,code-0",{"className":"language-markdown","node":{"type":"element","tagName":"code","properties":{"className":["language-markdown"]},"children":[{"type":"text","value":"- Database failover procedures\r\n- Read-only emergency mode\r\n- Replication health checks\r\n- Authoritative-data selection rules\r\n- Transaction reconciliation procedures\r\n- Background-job shutdown procedures\r\n- Incremental service restoration\n"}],"position":{"start":{"line":1200,"column":1,"offset":37084},"end":{"line":1208,"column":4,"offset":37341}}},"children":"- Database failover procedures\r\n- Read-only emergency mode\r\n- Replication health checks\r\n- Authoritative-data selection rules\r\n- Transaction reconciliation procedures\r\n- Background-job shutdown procedures\r\n- Incremental service restoration\n"}]
+140:["$","hr","hr-43",{}]
+141:["$","h1","h1-15",{"children":"16. Final Principles"}]
+142:["$","p","p-151",{"children":"A reliable Disaster Recovery Plan should be:"}]
+143:["$","ul","ul-37",{"children":["\n",["$","li","li-0",{"children":"Documented"}],"\n",["$","li","li-1",{"children":"Prioritized"}],"\n",["$","li","li-2",{"children":"Tested"}],"\n",["$","li","li-3",{"children":"Accessible"}],"\n",["$","li","li-4",{"children":"Secure"}],"\n",["$","li","li-5",{"children":"Measurable"}],"\n",["$","li","li-6",{"children":"Regularly updated"}],"\n",["$","li","li-7",{"children":"Assigned to specific people"}],"\n",["$","li","li-8",{"children":"Aligned with business requirements"}],"\n"]}]
+144:["$","p","p-152",{"children":"The core idea is simple:"}]
+145:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":"A Disaster Recovery Plan does not guarantee that disasters will never happen. It ensures that the organization knows how to respond, restore critical systems, protect its data, communicate with clients, and survive the disruption."}],"\n"]}]
+146:["$","p","p-153",{"children":"A backup protects data. A DRP restores technology. A BCP keeps the business operating."}]
+147:["$","p","p-154",{"children":"All three are necessary for a resilient organization."}]
+148:["$","h1","h1-16",{"children":"References"}]
+149:["$","ol","ol-4",{"children":["\n",["$","li","li-0",{"children":["$","a","a-0",{"href":"https://www.wired.com/story/notpetya-cyberattack-ukraine-russia-code-crashed-the-world/?utm_source=chatgpt.com","children":"The Untold Story of NotPetya, the Most Devastating Cyberattack in History"}]}],"\n",["$","li","li-1",{"children":["$","a","a-0",{"href":"https://github.blog/news-insights/company-news/oct21-post-incident-analysis/?utm_source=chatgpt.com","children":"October 21 post-incident analysis"}]}],"\n"]}]
+14e:null

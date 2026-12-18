@@ -1,0 +1,271 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+40:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+41:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+42:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+43:"$Sreact.suspense"
+4:T3959,
+## 1. Introduction
+
+Search engines can reveal material an organization did not intend to publish: old documents, staging pages, diagnostic output, or file listings. Search engine reconnaissance reviews that public footprint and connects observations to the systems that produced them.
+
+This article begins the roadmap's Information Gathering section and maps to **WSTG-v42-INFO-01**. Its goal is to understand exposure and improve publication controls. An indexed page is not automatically a vulnerability.
+
+## 2. Fundamentals
+
+### Indexing and access are separate
+
+A search engine discovers URLs through links, sitemaps, previous crawls, and other sources. A result can contain a title, URL, snippet, or indexed document text. Those observations can outlive a later change to the underlying page.
+
+Removing a search result does not remove the exposed resource. Restricting the resource also does not guarantee that old snippets or third-party copies immediately disappear. Remediation may require source access control and search-provider removal procedures.
+
+### Look for publication mistakes
+
+Useful review categories include outdated public documents, unexpected subdomains, verbose errors, generated directory indexes, and files inconsistent with their public purpose. A public brochure differs from a customer export even if both are PDFs.
+
+For a domain you operate or are authorized to assess, these example query patterns can organize review:
+
+```text
+site:your-owned-domain.example filetype:pdf
+site:your-owned-domain.example "staging"
+```
+
+Replace the placeholder with the approved domain. Operator support and result coverage vary by provider. A query is a discovery aid rather than proof of complete coverage.
+
+### Keep evidence proportional
+
+Record the query, time, result URL, and a minimal description of suspected exposure. Results may already contain private data or secrets; copying an entire document is often unnecessary to establish a publication problem.
+
+### Establish the publication boundary before searching
+
+Write down which domains, document locations, and brands belong in the review. A search result mentioning an organization can point to a partner, an unrelated namesake, or a former service provider. Ownership of the brand does not establish permission to assess every linked system.
+
+Separate first-party publication from third-party references. A public vendor manual mentioning your application is different from a customer file served from your storage. Both can inform the inventory, but remediation ownership and evidence handling differ.
+
+Use queries to answer concrete questions: which PDFs are intended for public distribution, whether an obsolete staging name remains indexed, or whether a synthetic internal marker appears in the public release. Sending a real secret as a search query would itself disclose that secret to another service; use non-sensitive identifiers and publication markers instead.
+
+### Construct a query plan with expected outcomes
+
+| Review question | Example within an approved domain | What to verify afterward |
+| --- | --- | --- |
+| Which PDFs are discoverable? | `site:your-owned-domain.example filetype:pdf` | Intended audience and current access |
+| Is a retired environment still mentioned? | `site:your-owned-domain.example "staging"` | Host ownership and lifecycle status |
+| Did a synthetic publication marker escape? | `site:your-owned-domain.example "INTERNAL_DEMO_ONLY"` | Source artifact and release workflow |
+| Are old product documents still visible? | `site:your-owned-domain.example "Legacy Product Guide"` | Whether publication remains intentional |
+
+The examples avoid assuming that operators enumerate everything. Results vary by provider, ranking, crawl timing, and query interpretation. Repeatable evidence includes the exact query and time, not a claim that "no results" means "no exposure."
+
+### Distinguish four exposure states
+
+A resource can be currently public and indexed, public but not indexed, restricted now but represented by a stale result, or removed while old references remain elsewhere. Each state requires a different response. Index removal addresses discoverability; authorization addresses current retrieval; secret rotation addresses continued credential value.
+
+Search snippets can combine text in ways that require context. A result mentioning "password" might be a public help page rather than a credential disclosure. Validate the least amount of source content needed to decide what the observation actually means.
+
+## 3. Vulnerability
+
+Leakage arises when sensitive content becomes publicly retrievable or is included in public artifacts and metadata. Search engines increase discoverability, but source systems must enforce the application's access rules.
+
+Crawler directives have limits. A robots exclusion can discourage compliant crawling without preventing direct requests. A crawler blocked from fetching a page may be unable to read a `noindex` instruction on it, so crawling and indexing controls must be planned together.
+
+### Separate present exposure from historical exposure
+
+Consider a synthetic incident timeline. A restricted export is accidentally published, indexed, and later moved behind authentication. The search result still shows its title and a few lines after the source has been restricted.
+
+| Stage | Current source behavior | Search observation | Appropriate conclusion |
+| --- | --- | --- | --- |
+| Accidental publication | Export retrievable without login | Result may not exist yet | A current access-control or publishing failure exists |
+| Discovery | Export remains public | Result includes sensitive text | Indexing increases discoverability of the existing exposure |
+| Source remediation | Login or permitted identity required | Stale result may remain | Current direct access improved; historical disclosure still matters |
+| Index follow-up | Source remains restricted | Result removed or updated | Search visibility improved; prior copying cannot be ruled out from this alone |
+
+This prevents two opposite mistakes: declaring an issue fixed merely because the result disappeared while the file remains public, and declaring current unauthenticated retrieval merely because a stale snippet remains after access was corrected.
+
+Record what can still be learned from the result itself. A document title, person's name, or internal hostname can be sensitive in context even when the full file is no longer public. Explain that specific residual disclosure instead of repeating a broader impact no longer supported by current access.
+
+Do not use search availability as the only monitoring signal. A public file may never enter a particular provider's index, and a result may disappear for reasons unrelated to your fix. The publication pipeline and resource permissions are more direct evidence of the system's intended behavior.
+
+For recurring monitoring, use stable, non-sensitive markers and owned-domain queries. Keep the query log separate from sensitive incident attachments and assign an owner to investigate new results. A match should open a review task with context, not trigger an automatic claim that a data breach occurred.
+
+## 4. Attack scenario
+
+A team uploads sample exports to the public directory used for product documentation. A real export later follows the same workflow. It has no login requirement and becomes linked from a generated listing, allowing a search engine to discover it.
+
+The root cause is a publishing process that mixes public and restricted material. Removing the link leaves the file retrievable by anyone who already has its URL.
+
+## 5. Technical demonstration
+
+A public search engine cannot meaningfully index a loopback lab. Reproduce the publication mistake locally with harmless text instead. Save this as `search-fixture.mjs`:
+
+```js
+const pages = [
+  { path: "/docs/product", text: "Public product documentation" },
+  { path: "/exports/demo", text: "INTERNAL_DEMO_ONLY synthetic export" },
+];
+
+const matches = pages.filter((page) =>
+  page.text.includes("INTERNAL_DEMO_ONLY")
+);
+console.log(matches);
+```
+
+Run `node search-fixture.mjs`. The result shows how searchable content makes an unintended publication easy to identify. It does not emulate actual search ranking, crawler restrictions, or authentication.
+
+For an approved real review, compare an indexed result with its current source using minimal access. Record whether the source is public now, requires authentication, has been removed, or remains uncertain. A stale snippet does not prove current unauthenticated access. Do not test discovered credentials to establish a leak.
+
+### Turn the toy search into a release check
+
+The earlier string filter illustrates discovery. This separate `publication-check.mjs` example models an artifact manifest that a build can evaluate before publishing:
+
+```js
+const release = [
+  { path: "/docs/product.pdf", audience: "public", text: "Product guide" },
+  { path: "/exports/demo.csv", audience: "internal", text: "Synthetic export" },
+  { path: "/docs/draft.html", audience: "public", text: "INTERNAL_DEMO_ONLY" },
+];
+
+function publicationIssues(artifacts) {
+  return artifacts.flatMap((artifact) => {
+    const issues = [];
+    if (artifact.audience !== "public") {
+      issues.push({ path: artifact.path, reason: "non-public artifact in release" });
+    }
+    if (artifact.text.includes("INTERNAL_DEMO_ONLY")) {
+      issues.push({ path: artifact.path, reason: "internal marker in published text" });
+    }
+    return issues;
+  });
+}
+
+const issues = publicationIssues(release);
+console.table(issues);
+if (issues.length > 0) process.exitCode = 1;
+```
+
+Run `node publication-check.mjs`. Expect two findings and a nonzero exit status. Remove the internal artifact and replace the draft with approved public text, then rerun; the issue list becomes empty and the process succeeds.
+
+This manifest check does not understand arbitrary secrets or prove every file is safe. It demonstrates two enforceable rules: published artifacts must be explicitly public, and a known synthetic marker must not appear. A production workflow can add content classification and secret scanning while retaining review for ambiguous matches.
+
+### Validate a result without overclaiming
+
+Suppose a result points to an export. Record the URL and snippet, then inspect the current response only within the approved scope. A 200 may be a login page, an error document, or a public placeholder. Verify content type and a minimal content sample before declaring private records retrievable.
+
+If the resource is restricted now, record that as the current state and separately preserve evidence of the stale disclosure. Avoid appending unrelated filenames or enumerating additional records merely to make the finding look larger. The minimum evidence should establish the publication mistake and affected data class.
+
+### Write a remediation record with separate objectives
+
+```yaml
+finding: synthetic restricted export appears in public search results
+current_source_state: public access confirmed using approved fixture
+source_fix: remove public access and move restricted exports behind authorization
+credential_response: rotate only if real credentials were exposed
+index_follow_up: use the provider's removal workflow after the source fix
+prevention: separate export storage from the public documentation release
+verification:
+  - unauthenticated retrieval no longer returns the restricted fixture
+  - approved members still access their own export
+  - release check rejects internal artifacts
+  - search result removal is tracked independently
+```
+
+The source fix and search follow-up can complete at different times. Keep both visible instead of closing the whole issue as soon as a search result disappears.
+
+## 6. Impact
+
+Exposed material may disclose private records, internal architecture, or credentials requiring rotation. Ordinary public technology references may have little impact by themselves. Assess content, current retrievability, sensitivity, and the useful lifetime of any exposed secret.
+
+## 7. Prevention
+
+Separate public publishing from private storage and require access controls for restricted resources. Review generated artifacts before release. Use indexing directives for publication policy. If secrets were published, revoke or rotate them and investigate possible use; deletion alone does not invalidate copied credentials.
+
+## 8. Detection and testing
+
+Periodically review owned-domain results against the intended public inventory. Track new document locations, unusual subdomains, and recurring sensitive markers. After remediation, verify source restrictions and monitor index removal separately because provider update timing is outside the application's control.
+
+### Look for recurring workflow failures
+
+Group results by publisher and artifact path. Several documents under one export directory may indicate a systematic storage-policy mistake. Similar draft markers across releases may indicate that internal files are copied into the public output automatically. Fixing those shared causes is more valuable than repeatedly removing individual URLs.
+
+After remediation, check direct retrieval, alternate owned hostnames, and the publication pipeline. Recheck the search footprint later, while recognizing that a provider's changing index cannot prove all historic copies are gone. Describe confirmed exposure and remaining uncertainty in the record.
+
+## 9. Checklist
+
+- [ ] Scope queries to approved domains and public sources.
+- [ ] Classify content by its intended audience.
+- [ ] Distinguish indexed evidence from current source exposure.
+- [ ] Retain minimal evidence without unnecessary private data.
+- [ ] Fix source publishing and access controls.
+- [ ] Rotate exposed secrets and track search removal separately.
+
+## 10. References
+
+- [WSTG 4.2: Search Engine Discovery Reconnaissance](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/01-Conduct_Search_Engine_Discovery_Reconnaissance_for_Information_Leakage/) — testing objectives.
+- [Google Search Central: Block indexing](https://developers.google.com/search/docs/crawling-indexing/block-indexing) — `noindex` and crawler access.
+- [RFC 9309: Robots Exclusion Protocol](https://www.rfc-editor.org/rfc/rfc9309) — crawler directives and limitations.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults](/blog/2026-11-10-websecurity-012-security-principles) | [Next: WebSecurity#014: Web Server Fingerprinting](/blog/2026-11-10-websecurity-014-web-server-fingerprinting)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#013: Search Engine Reconnaissance and Information Leakage","date":"$D2026-11-13T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"Search engines can reveal material an organization did not intend to publish: old documents, staging pages, diagnostic output, or file listings. Search engine reconnaissance reviews that public footprint and connects observations to the systems that produced them."}],"\n",["$","p","p-1",{"children":["This article begins the roadmap's Information Gathering section and maps to ",["$","strong","strong-0",{"children":"WSTG-v42-INFO-01"}],". Its goal is to understand exposure and improve publication controls. An indexed page is not automatically a vulnerability."]}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","h3","h3-0",{"id":"indexing-and-access-are-separate","children":"Indexing and access are separate"}],"\n",["$","p","p-2",{"children":"A search engine discovers URLs through links, sitemaps, previous crawls, and other sources. A result can contain a title, URL, snippet, or indexed document text. Those observations can outlive a later change to the underlying page."}],"\n",["$","p","p-3",{"children":"Removing a search result does not remove the exposed resource. Restricting the resource also does not guarantee that old snippets or third-party copies immediately disappear. Remediation may require source access control and search-provider removal procedures."}],"\n",["$","h3","h3-1",{"id":"look-for-publication-mistakes","children":"Look for publication mistakes"}],"\n",["$","p","p-4",{"children":"Useful review categories include outdated public documents, unexpected subdomains, verbose errors, generated directory indexes, and files inconsistent with their public purpose. A public brochure differs from a customer export even if both are PDFs."}],"\n",["$","p","p-5",{"children":"For a domain you operate or are authorized to assess, these example query patterns can organize review:"}],"\n",["$","$Lb","pre-0,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"site:your-owned-domain.example filetype:pdf\nsite:your-owned-domain.example \"staging\"\n"}],"position":{"start":{"line":22,"column":1,"offset":1453},"end":{"line":25,"column":4,"offset":1549}}},"children":"site:your-owned-domain.example filetype:pdf\nsite:your-owned-domain.example \"staging\"\n"}],"\n",["$","p","p-6",{"children":"Replace the placeholder with the approved domain. Operator support and result coverage vary by provider. A query is a discovery aid rather than proof of complete coverage."}],"\n",["$","h3","h3-2",{"id":"keep-evidence-proportional","children":"Keep evidence proportional"}],"\n",["$","p","p-7",{"children":"Record the query, time, result URL, and a minimal description of suspected exposure. Results may already contain private data or secrets; copying an entire document is often unnecessary to establish a publication problem."}],"\n",["$","h3","h3-3",{"id":"establish-the-publication-boundary-before-searching","children":"Establish the publication boundary before searching"}],"\n",["$","p","p-8",{"children":"Write down which domains, document locations, and brands belong in the review. A search result mentioning an organization can point to a partner, an unrelated namesake, or a former service provider. Ownership of the brand does not establish permission to assess every linked system."}],"\n",["$","p","p-9",{"children":"Separate first-party publication from third-party references. A public vendor manual mentioning your application is different from a customer file served from your storage. Both can inform the inventory, but remediation ownership and evidence handling differ."}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f"]}]
+6:["$","$L40",null,{"previousPost":{"title":"WebSecurity#014: Web Server Fingerprinting","date":"Nov 14, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-14-websecurity-014-web-server-fingerprinting","excerpt":"Collect server clues, distinguish edge infrastructure from origin software, and verify technology claims before assigning risk.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#014: Web Server Fingerprinting cover image","primaryTag":"programming","dateIso":"2026-11-13"},"nextPost":{"title":"WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults","date":"Nov 12, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-12-websecurity-012-security-principles","excerpt":"Apply four security principles to permissions, layered controls, service identities, and failure behavior.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults cover image","primaryTag":"programming","dateIso":"2026-11-11"},"hrefBase":"/blog"}]
+7:["$","$L41",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Indexing and access are separate","id":"indexing-and-access-are-separate","level":3},{"text":"Look for publication mistakes","id":"look-for-publication-mistakes","level":3},{"text":"Keep evidence proportional","id":"keep-evidence-proportional","level":3},{"text":"Establish the publication boundary before searching","id":"establish-the-publication-boundary-before-searching","level":3},{"text":"Construct a query plan with expected outcomes","id":"construct-a-query-plan-with-expected-outcomes","level":3},{"text":"Distinguish four exposure states","id":"distinguish-four-exposure-states","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"Separate present exposure from historical exposure","id":"separate-present-exposure-from-historical-exposure","level":3},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Turn the toy search into a release check","id":"turn-the-toy-search-into-a-release-check","level":3},{"text":"Validate a result without overclaiming","id":"validate-a-result-without-overclaiming","level":3},{"text":"Write a remediation record with separate objectives","id":"write-a-remediation-record-with-separate-objectives","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"Look for recurring workflow failures","id":"look-for-recurring-workflow-failures","level":3},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L42",null,{"children":["$","$43",null,{"name":"Next.MetadataOutlet","children":"$@44"}]}]
+c:["$","p","p-10",{"children":"Use queries to answer concrete questions: which PDFs are intended for public distribution, whether an obsolete staging name remains indexed, or whether a synthetic internal marker appears in the public release. Sending a real secret as a search query would itself disclose that secret to another service; use non-sensitive identifiers and publication markers instead."}]
+d:["$","h3","h3-4",{"id":"construct-a-query-plan-with-expected-outcomes","children":"Construct a query plan with expected outcomes"}]
+e:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Review question"}],["$","th","th-1",{"children":"Example within an approved domain"}],["$","th","th-2",{"children":"What to verify afterward"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Which PDFs are discoverable?"}],["$","td","td-1",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"site:your-owned-domain.example filetype:pdf","position":{"start":{"line":45,"column":34,"offset":3137},"end":{"line":45,"column":79,"offset":3182}}}],"position":{"start":{"line":45,"column":34,"offset":3137},"end":{"line":45,"column":79,"offset":3182}}},"children":"site:your-owned-domain.example filetype:pdf"}]}],["$","td","td-2",{"children":"Intended audience and current access"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Is a retired environment still mentioned?"}],["$","td","td-1",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"site:your-owned-domain.example \"staging\"","position":{"start":{"line":46,"column":47,"offset":3270},"end":{"line":46,"column":89,"offset":3312}}}],"position":{"start":{"line":46,"column":47,"offset":3270},"end":{"line":46,"column":89,"offset":3312}}},"children":"site:your-owned-domain.example \"staging\""}]}],["$","td","td-2",{"children":"Host ownership and lifecycle status"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Did a synthetic publication marker escape?"}],["$","td","td-1",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"site:your-owned-domain.example \"INTERNAL_DEMO_ONLY\"","position":{"start":{"line":47,"column":48,"offset":3400},"end":{"line":47,"column":101,"offset":3453}}}],"position":{"start":{"line":47,"column":48,"offset":3400},"end":{"line":47,"column":101,"offset":3453}}},"children":"site:your-owned-domain.example \"INTERNAL_DEMO_ONLY\""}]}],["$","td","td-2",{"children":"Source artifact and release workflow"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Are old product documents still visible?"}],["$","td","td-1",{"children":["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"site:your-owned-domain.example \"Legacy Product Guide\"","position":{"start":{"line":48,"column":46,"offset":3540},"end":{"line":48,"column":101,"offset":3595}}}],"position":{"start":{"line":48,"column":46,"offset":3540},"end":{"line":48,"column":101,"offset":3595}}},"children":"site:your-owned-domain.example \"Legacy Product Guide\""}]}],["$","td","td-2",{"children":"Whether publication remains intentional"}]]}]]}]]}]
+f:["$","p","p-11",{"children":"The examples avoid assuming that operators enumerate everything. Results vary by provider, ranking, crawl timing, and query interpretation. Repeatable evidence includes the exact query and time, not a claim that \"no results\" means \"no exposure.\""}]
+10:["$","h3","h3-5",{"id":"distinguish-four-exposure-states","children":"Distinguish four exposure states"}]
+11:["$","p","p-12",{"children":"A resource can be currently public and indexed, public but not indexed, restricted now but represented by a stale result, or removed while old references remain elsewhere. Each state requires a different response. Index removal addresses discoverability; authorization addresses current retrieval; secret rotation addresses continued credential value."}]
+12:["$","p","p-13",{"children":"Search snippets can combine text in ways that require context. A result mentioning \"password\" might be a public help page rather than a credential disclosure. Validate the least amount of source content needed to decide what the observation actually means."}]
+13:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+14:["$","p","p-14",{"children":"Leakage arises when sensitive content becomes publicly retrievable or is included in public artifacts and metadata. Search engines increase discoverability, but source systems must enforce the application's access rules."}]
+15:["$","p","p-15",{"children":["Crawler directives have limits. A robots exclusion can discourage compliant crawling without preventing direct requests. A crawler blocked from fetching a page may be unable to read a ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"noindex","position":{"start":{"line":62,"column":185,"offset":4964},"end":{"line":62,"column":194,"offset":4973}}}],"position":{"start":{"line":62,"column":185,"offset":4964},"end":{"line":62,"column":194,"offset":4973}}},"children":"noindex"}]," instruction on it, so crawling and indexing controls must be planned together."]}]
+16:["$","h3","h3-6",{"id":"separate-present-exposure-from-historical-exposure","children":"Separate present exposure from historical exposure"}]
+17:["$","p","p-16",{"children":"Consider a synthetic incident timeline. A restricted export is accidentally published, indexed, and later moved behind authentication. The search result still shows its title and a few lines after the source has been restricted."}]
+18:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Stage"}],["$","th","th-1",{"children":"Current source behavior"}],["$","th","th-2",{"children":"Search observation"}],["$","th","th-3",{"children":"Appropriate conclusion"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Accidental publication"}],["$","td","td-1",{"children":"Export retrievable without login"}],["$","td","td-2",{"children":"Result may not exist yet"}],["$","td","td-3",{"children":"A current access-control or publishing failure exists"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Discovery"}],["$","td","td-1",{"children":"Export remains public"}],["$","td","td-2",{"children":"Result includes sensitive text"}],["$","td","td-3",{"children":"Indexing increases discoverability of the existing exposure"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Source remediation"}],["$","td","td-1",{"children":"Login or permitted identity required"}],["$","td","td-2",{"children":"Stale result may remain"}],["$","td","td-3",{"children":"Current direct access improved; historical disclosure still matters"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Index follow-up"}],["$","td","td-1",{"children":"Source remains restricted"}],["$","td","td-2",{"children":"Result removed or updated"}],["$","td","td-3",{"children":"Search visibility improved; prior copying cannot be ruled out from this alone"}]]}]]}]]}]
+19:["$","p","p-17",{"children":"This prevents two opposite mistakes: declaring an issue fixed merely because the result disappeared while the file remains public, and declaring current unauthenticated retrieval merely because a stale snippet remains after access was corrected."}]
+1a:["$","p","p-18",{"children":"Record what can still be learned from the result itself. A document title, person's name, or internal hostname can be sensitive in context even when the full file is no longer public. Explain that specific residual disclosure instead of repeating a broader impact no longer supported by current access."}]
+1b:["$","p","p-19",{"children":"Do not use search availability as the only monitoring signal. A public file may never enter a particular provider's index, and a result may disappear for reasons unrelated to your fix. The publication pipeline and resource permissions are more direct evidence of the system's intended behavior."}]
+1c:["$","p","p-20",{"children":"For recurring monitoring, use stable, non-sensitive markers and owned-domain queries. Keep the query log separate from sensitive incident attachments and assign an owner to investigate new results. A match should open a review task with context, not trigger an automatic claim that a data breach occurred."}]
+1d:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+1e:["$","p","p-21",{"children":"A team uploads sample exports to the public directory used for product documentation. A real export later follows the same workflow. It has no login requirement and becomes linked from a generated listing, allowing a search engine to discover it."}]
+1f:["$","p","p-22",{"children":"The root cause is a publishing process that mixes public and restricted material. Removing the link leaves the file retrievable by anyone who already has its URL."}]
+20:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+21:["$","p","p-23",{"children":["A public search engine cannot meaningfully index a loopback lab. Reproduce the publication mistake locally with harmless text instead. Save this as ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"search-fixture.mjs","position":{"start":{"line":91,"column":149,"offset":7809},"end":{"line":91,"column":169,"offset":7829}}}],"position":{"start":{"line":91,"column":149,"offset":7809},"end":{"line":91,"column":169,"offset":7829}}},"children":"search-fixture.mjs"}],":"]}]
+22:["$","$Lb","pre-1,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const pages = [\n  { path: \"/docs/product\", text: \"Public product documentation\" },\n  { path: \"/exports/demo\", text: \"INTERNAL_DEMO_ONLY synthetic export\" },\n];\n\nconst matches = pages.filter((page) =>\n  page.text.includes(\"INTERNAL_DEMO_ONLY\")\n);\nconsole.log(matches);\n"}],"position":{"start":{"line":93,"column":1,"offset":7832},"end":{"line":103,"column":4,"offset":8109}}},"children":"const pages = [\n  { path: \"/docs/product\", text: \"Public product documentation\" },\n  { path: \"/exports/demo\", text: \"INTERNAL_DEMO_ONLY synthetic export\" },\n];\n\nconst matches = pages.filter((page) =>\n  page.text.includes(\"INTERNAL_DEMO_ONLY\")\n);\nconsole.log(matches);\n"}]
+23:["$","p","p-24",{"children":["Run ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"node search-fixture.mjs","position":{"start":{"line":105,"column":5,"offset":8115},"end":{"line":105,"column":30,"offset":8140}}}],"position":{"start":{"line":105,"column":5,"offset":8115},"end":{"line":105,"column":30,"offset":8140}}},"children":"node search-fixture.mjs"}],". The result shows how searchable content makes an unintended publication easy to identify. It does not emulate actual search ranking, crawler restrictions, or authentication."]}]
+24:["$","p","p-25",{"children":"For an approved real review, compare an indexed result with its current source using minimal access. Record whether the source is public now, requires authentication, has been removed, or remains uncertain. A stale snippet does not prove current unauthenticated access. Do not test discovered credentials to establish a leak."}]
+25:["$","h3","h3-7",{"id":"turn-the-toy-search-into-a-release-check","children":"Turn the toy search into a release check"}]
+26:["$","p","p-26",{"children":["The earlier string filter illustrates discovery. This separate ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"publication-check.mjs","position":{"start":{"line":111,"column":64,"offset":8753},"end":{"line":111,"column":87,"offset":8776}}}],"position":{"start":{"line":111,"column":64,"offset":8753},"end":{"line":111,"column":87,"offset":8776}}},"children":"publication-check.mjs"}]," example models an artifact manifest that a build can evaluate before publishing:"]}]
+27:["$","$Lb","pre-2,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const release = [\n  { path: \"/docs/product.pdf\", audience: \"public\", text: \"Product guide\" },\n  { path: \"/exports/demo.csv\", audience: \"internal\", text: \"Synthetic export\" },\n  { path: \"/docs/draft.html\", audience: \"public\", text: \"INTERNAL_DEMO_ONLY\" },\n];\n\nfunction publicationIssues(artifacts) {\n  return artifacts.flatMap((artifact) => {\n    const issues = [];\n    if (artifact.audience !== \"public\") {\n      issues.push({ path: artifact.path, reason: \"non-public artifact in release\" });\n    }\n    if (artifact.text.includes(\"INTERNAL_DEMO_ONLY\")) {\n      issues.push({ path: artifact.path, reason: \"internal marker in published text\" });\n    }\n    return issues;\n  });\n}\n\nconst issues = publicationIssues(release);\nconsole.table(issues);\nif (issues.length > 0) process.exitCode = 1;\n"}],"position":{"start":{"line":113,"column":1,"offset":8859},"end":{"line":136,"column":4,"offset":9657}}},"children":"const release = [\n  { path: \"/docs/product.pdf\", audience: \"public\", text: \"Product guide\" },\n  { path: \"/exports/demo.csv\", audience: \"internal\", text: \"Synthetic export\" },\n  { path: \"/docs/draft.html\", audience: \"public\", text: \"INTERNAL_DEMO_ONLY\" },\n];\n\nfunction publicationIssues(artifacts) {\n  return artifacts.flatMap((artifact) => {\n    const issues = [];\n    if (artifact.audience !== \"public\") {\n      issues.push({ path: artifact.path, reason: \"non-public artifact in release\" });\n    }\n    if (artifact.text.includes(\"INTERNAL_DEMO_ONLY\")) {\n      issues.push({ path: artifact.path, reason: \"internal marker in published text\" });\n    }\n    return issues;\n  });\n}\n\nconst issues = publicationIssues(release);\nconsole.table(issues);\nif (issues.length > 0) process.exitCode = 1;\n"}]
+28:["$","p","p-27",{"children":["Run ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"node publication-check.mjs","position":{"start":{"line":138,"column":5,"offset":9663},"end":{"line":138,"column":33,"offset":9691}}}],"position":{"start":{"line":138,"column":5,"offset":9663},"end":{"line":138,"column":33,"offset":9691}}},"children":"node publication-check.mjs"}],". Expect two findings and a nonzero exit status. Remove the internal artifact and replace the draft with approved public text, then rerun; the issue list becomes empty and the process succeeds."]}]
+29:["$","p","p-28",{"children":"This manifest check does not understand arbitrary secrets or prove every file is safe. It demonstrates two enforceable rules: published artifacts must be explicitly public, and a known synthetic marker must not appear. A production workflow can add content classification and secret scanning while retaining review for ambiguous matches."}]
+2a:["$","h3","h3-8",{"id":"validate-a-result-without-overclaiming","children":"Validate a result without overclaiming"}]
+2b:["$","p","p-29",{"children":"Suppose a result points to an export. Record the URL and snippet, then inspect the current response only within the approved scope. A 200 may be a login page, an error document, or a public placeholder. Verify content type and a minimal content sample before declaring private records retrievable."}]
+2c:["$","p","p-30",{"children":"If the resource is restricted now, record that as the current state and separately preserve evidence of the stale disclosure. Avoid appending unrelated filenames or enumerating additional records merely to make the finding look larger. The minimum evidence should establish the publication mistake and affected data class."}]
+2d:["$","h3","h3-9",{"id":"write-a-remediation-record-with-separate-objectives","children":"Write a remediation record with separate objectives"}]
+2e:["$","$Lb","pre-3,code-0",{"className":"language-yaml","node":{"type":"element","tagName":"code","properties":{"className":["language-yaml"]},"children":[{"type":"text","value":"finding: synthetic restricted export appears in public search results\ncurrent_source_state: public access confirmed using approved fixture\nsource_fix: remove public access and move restricted exports behind authorization\ncredential_response: rotate only if real credentials were exposed\nindex_follow_up: use the provider's removal workflow after the source fix\nprevention: separate export storage from the public documentation release\nverification:\n  - unauthenticated retrieval no longer returns the restricted fixture\n  - approved members still access their own export\n  - release check rejects internal artifacts\n  - search result removal is tracked independently\n"}],"position":{"start":{"line":150,"column":1,"offset":10949},"end":{"line":162,"column":4,"offset":11627}}},"children":"finding: synthetic restricted export appears in public search results\ncurrent_source_state: public access confirmed using approved fixture\nsource_fix: remove public access and move restricted exports behind authorization\ncredential_response: rotate only if real credentials were exposed\nindex_follow_up: use the provider's removal workflow after the source fix\nprevention: separate export storage from the public documentation release\nverification:\n  - unauthenticated retrieval no longer returns the restricted fixture\n  - approved members still access their own export\n  - release check rejects internal artifacts\n  - search result removal is tracked independently\n"}]
+2f:["$","p","p-31",{"children":"The source fix and search follow-up can complete at different times. Keep both visible instead of closing the whole issue as soon as a search result disappears."}]
+30:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+31:["$","p","p-32",{"children":"Exposed material may disclose private records, internal architecture, or credentials requiring rotation. Ordinary public technology references may have little impact by themselves. Assess content, current retrievability, sensitivity, and the useful lifetime of any exposed secret."}]
+32:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+33:["$","p","p-33",{"children":"Separate public publishing from private storage and require access controls for restricted resources. Review generated artifacts before release. Use indexing directives for publication policy. If secrets were published, revoke or rotate them and investigate possible use; deletion alone does not invalidate copied credentials."}]
+34:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+35:["$","p","p-34",{"children":"Periodically review owned-domain results against the intended public inventory. Track new document locations, unusual subdomains, and recurring sensitive markers. After remediation, verify source restrictions and monitor index removal separately because provider update timing is outside the application's control."}]
+36:["$","h3","h3-10",{"id":"look-for-recurring-workflow-failures","children":"Look for recurring workflow failures"}]
+37:["$","p","p-35",{"children":"Group results by publisher and artifact path. Several documents under one export directory may indicate a systematic storage-policy mistake. Similar draft markers across releases may indicate that internal files are copied into the public output automatically. Fixing those shared causes is more valuable than repeatedly removing individual URLs."}]
+38:["$","p","p-36",{"children":"After remediation, check direct retrieval, alternate owned hostnames, and the publication pipeline. Recheck the search footprint later, while recognizing that a provider's changing index cannot prove all historic copies are gone. Describe confirmed exposure and remaining uncertainty in the record."}]
+39:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+3a:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Scope queries to approved domains and public sources."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Classify content by its intended audience."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Distinguish indexed evidence from current source exposure."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Retain minimal evidence without unnecessary private data."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Fix source publishing and access controls."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Rotate exposed secrets and track search removal separately."]}],"\n"]}]
+3b:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+3c:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/01-Conduct_Search_Engine_Discovery_Reconnaissance_for_Information_Leakage/","children":"WSTG 4.2: Search Engine Discovery Reconnaissance"}]," — testing objectives."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://developers.google.com/search/docs/crawling-indexing/block-indexing","children":"Google Search Central: Block indexing"}]," — ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"noindex","position":{"start":{"line":196,"column":121,"offset":14217},"end":{"line":196,"column":130,"offset":14226}}}],"position":{"start":{"line":196,"column":121,"offset":14217},"end":{"line":196,"column":130,"offset":14226}}},"children":"noindex"}]," and crawler access."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc9309","children":"RFC 9309: Robots Exclusion Protocol"}]," — crawler directives and limitations."]}],"\n"]}]
+3d:["$","hr","hr-0",{}]
+3e:["$","p","p-37",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+3f:["$","p","p-38",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-012-security-principles","children":"Previous: WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-014-web-server-fingerprinting","children":"Next: WebSecurity#014: Web Server Fingerprinting"}]]}]
+44:null

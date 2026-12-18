@@ -1,0 +1,256 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4d:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4e:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4f:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+50:"$Sreact.suspense"
+4:T4767,
+Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là *Yoel* - יוֹאֵל, nghĩa là "CHÚA là Đức Chúa Trời" hay "Yahweh là Thượng Đế") là cuốn sách thứ hai mươi chín trong Kinh Thánh, đứng thứ hai trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / *Trei Asar*) của Cựu Ước. Tác giả là Tiên tri Giô-ên, con trai Bê-tu-ên, thi hành chức vụ tại Vương quốc phía Nam (Giu-đa) và hướng trọng tâm về thành thánh Giê-ru-sa-lem cùng Đền Thờ của Chúa.
+
+Mặc dù sách không ghi rõ niên đại trị vì của các vua, thông điệp của Giô-ên mang tính vượt thời gian và có tầm ảnh hưởng thần học sâu rộng bậc nhất Cựu Ước. Sách lấy bối cảnh một **thảm họa thiên tai kinh hoàng chưa từng có trong lịch sử: đại nạn châu chấu tàn phá sạch sành sanh xứ sở**, kết hợp với hạn hán dữ dội thiêu rụi mùa màng và khiến mọi của lễ trong Đền Thờ bị đình trệ.
+
+Dưới sự soi dẫn của Chúa, Giô-ên nhìn thấu qua thảm họa châu chấu trước mắt để cảnh báo một thực tại tâm linh lớn hơn gấp bội: **"Ngày của CHÚA" (*Yom Yahweh*)** — ngày phán xét tối thượng của Đấng Toàn Năng trên mọi sự gian ác.
+
+Mạch chính xuyên suốt toàn bộ sách là: **Từ thảm họa thiên tai kinh hoàng dẫn đến lời cảnh báo về "Ngày của CHÚA" đáng kinh khiếp; lời hiệu triệu toàn dân ăn năn thật lòng ("Hãy xé lòng chứ đừng xé áo"); sự can thiệp đầy thương xót của Chúa để phục hồi đất đai; đỉnh cao là lời hứa tuôn đổ Đức Thánh Linh trên mọi xác thịt ("Bất cứ ai kêu cầu danh CHÚA đều sẽ được cứu"); và sự phán xét tối hậu trên muôn dân tại Thung lũng Giô-sa-phát.**
+
+Bài viết dưới đây tóm lược toàn diện 3 chương sách Giô-ên, phân tích các biểu tượng tiên tri sâu sắc, giải mã sự ứng nghiệm của Ngày Lễ Ngũ Tuần trong Tân Ước và đúc kết những bài học thuộc linh quý báu cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo **Kinh Thánh Bản Dịch Mới (NVB)**.
+
+---
+
+## 1. Nạn Châu Chấu Kinh Hoàng và Tiếng Kèn Đánh Thức Dân Sự (Chương 1)
+
+Sách Giô-ên mở đầu bằng lời kêu gọi khẩn thiết gửi đến toàn thể các bậc bô lão và mọi cư dân trong xứ hãy lắng nghe một biến cố chưa từng xảy ra trong đời họ cũng như đời tổ phụ họ, một câu chuyện phải truyền lại cho con cháu qua nhiều thế hệ:
+
+### Bốn đợt tàn phá của loài cào cào:
+> 'Những gì sâu cắn lá để lại, châu chấu đã ăn;  
+> Những gì châu chấu để lại, sâu cắn phá đã ăn;  
+> Và những gì sâu cắn phá để lại, sâu cắn rụi đã ăn sạch!' — Giô-ên 1:4[^4]
+
+Đạo quân côn trùng hàng tỷ con như một đám mây đen che khuất mặt trời, quét qua xứ sở và gặm nhấm mọi mầm xanh:
+- Cây nho bị tàn phá, cây vả bị bóc sạch vỏ trắng xóa trơ cành (1:7).
+- Đồng ruộng hoang vu, đất đai than khóc vì lúa mì, mạch nha, dầu mới và rượu nho đều bị cạn kiệt (1:10).
+- Gia súc rên siết, đàn bò ngơ ngác vì không còn đồng cỏ, các suối nước đều khô cạn và lửa thiêu rụi đồng hoang (1:18–20).
+
+### Tóm lược về Thảm họa đại nạn châu chấu và hạn hán:
+- **Mùa màng bị hủy diệt:** Mọi thành quả lao động và nguồn lực kinh tế bị xóa sổ, gây ra sự tiêu điều trên khắp xứ sở.
+- **Tê liệt thờ phượng:** Sự thiếu hụt lúa mì và rượu nho dẫn đến việc các lễ vật chay và lễ quán bị dứt khỏi Nhà Chúa.
+- **Tiếng gọi ăn năn:** Tiên tri kêu gọi mọi thành phần từ bô lão, nông dân đến các thầy tế lễ phải cùng hiệp lại trong một kỳ kiêng ăn và cầu nguyện thống hối.
+
+### Hậu quả tâm linh: Đền Thờ bị dứt lễ vật
+Điều làm đau đớn nhất không phải là sự thiệt hại vật chất, mà là **mối tương giao giao ước bị gián đoạn**: *"Lễ vật chay và lễ quán đã bị dứt khỏi Đền Thờ của Đức Chúa Trời các ngươi!"* (1:9, 13). Khi không còn hạt lúa hay giọt rượu nào để dâng lên bàn thờ, các thầy tế lễ phục vụ Chúa chỉ biết mặc bao gai, nằm suốt đêm trên đất mà khóc than.
+
+Tiên tri kêu gọi một hành động cấp bách:
+
+> 'Hãy biệt riêng một kỳ kiêng ăn thánh; hãy triệu tập một đại hội thánh!  
+> Hãy tập họp các trưởng lão cùng toàn thể cư dân trong xứ tại Đền Thờ của CHÚA, Đức Chúa Trời các ngươi, và hãy kêu cầu cùng CHÚA!' — Giô-ên 1:14[^4]
+
+---
+
+## 2. Tiếng Kèn Báo Động và Đạo Quân "Ngày Của CHÚA" (Chương 2:1–11)
+
+Bước sang chương 2, Giô-ên nâng tầm nhìn từ nạn châu chấu cụ thể lên thành **bức tranh khải huyền về "Ngày của CHÚA" (*Yom Yahweh*)**:
+
+> 'Hãy thổi kèn tại Si-ôn! Hãy cất tiếng báo động trên núi thánh của Ta!  
+> Hãy để mọi cư dân trong xứ run rẩy! Vì Ngày của CHÚA đang đến, kìa, nó đã gần kề!  
+> Đó là ngày tối tăm và u ám, ngày mây mù và dày đặc tăm tối!' — Giô-ên 2:1–2[^4]
+
+### Tiếng kèn báo động tại Si-ôn
+Tiếng kèn thổi lên không chỉ là một lời cảnh báo thông thường, mà là một sự thúc giục khẩn cấp về việc "Ngày của CHÚA" đang đến gần. Đây là một thời điểm phán xét không thể tránh khỏi, mang tính quyết định cho toàn dân.
+
+### Đạo quân phán xét của Đức Chúa Trời
+Đạo quân này được miêu tả với sức mạnh vượt trội:
+- Di chuyển như những kỵ binh chiến trận lao nhanh vun vút.
+- Gây ra sự rúng động khắp đất trời với tiếng ầm ầm như xe trận trên đỉnh núi.
+- Vượt qua mọi hàng rào bảo vệ, leo vào các cửa sổ và mái nhà như một lực lượng không thể ngăn cản.
+- Sự tàn phá đi kèm với bóng tối bao trùm khắp vạn vật.
+
+### Sự kinh khiếp của "Ngày của CHÚA"
+Đỉnh điểm của sự kinh ngạc chính là việc Đấng Tổng Chỉ Huy của đạo quân ấy chính là Đức Chúa Trời. Đây là một cuộc phán xét vĩ đại đến mức khiến mọi người phải đặt câu hỏi: *"Vì Ngày của CHÚA thật lớn lao và vô cùng đáng kinh khiếp; ai có thể chịu nổi?"* (2:11).
+
+---
+
+## 3. Đỉnh Cao Ân Điển: "Hãy Xé Lòng Chứ Đừng Xé Áo!" (Chương 2:12–17)
+
+Ngay giữa bờ vực của sự diệt vong, cánh cửa hy vọng mở toang qua lời mời gọi tha thiết từ chính tấm lòng yêu thương của Đấng Tạo Hóa:
+
+> 'Bây giờ, CHÚA phán: “Hãy hết lòng trở về cùng Ta, với sự kiêng ăn, khóc lóc và than vãn!  
+> **HÃY XÉ LÒNG CÁC NGƯƠI CHỨ ĐỪNG XÉ ÁO!**  
+> **Hãy trở về cùng CHÚA, Đức Chúa Trời các ngươi; vì Ngài là Đấng nhân từ và hay thương xót, chậm giận và giàu lòng nhân ái (*Chesed*), và đổi ý không giáng họa!”**' — Giô-ên 2:12–13[^4]
+
+### So sánh sự xé áo và xé lòng:
+- **Xé áo (Hình thức bên ngoài):** Là một nghi thức tôn giáo, đôi khi chỉ là sự phô diễn bên ngoài nhằm thu hút sự chú ý của người khác, trong khi tấm lòng thực sự không thay đổi.
+- **Xé lòng (Tâm linh bên trong):** Đây là sự ăn năn chân thành, thể hiện qua sự đau đớn vì tội lỗi và tấm lòng tan vỡ, hết lòng quay trở về cùng Chúa. Đây mới là điều mà Đức Chúa Trời mong đợi.
+
+### Sự ăn năn tập thể toàn diện (2:15–17)
+Không một ai được đứng ngoài cuộc đại hội ăn năn thánh:
+- Từ các bậc **trưởng lão** giàu kinh nghiệm đến các **con trẻ còn đang bú mẹ**.
+- Ngay cả **chàng rể và cô dâu mới cưới** cũng phải tạm gác niềm vui riêng tư của phòng khuê để bước ra cầu nguyện.
+- Các **thầy tế lễ** đứng giữa hàng hiên Đền Thờ và bàn thờ, tuôn đổ nước mắt dâng lời cầu thay xin Chúa dung thứ và bảo vệ cơ nghiệp của Ngài khỏi sự sỉ nhục của ngoại bang.
+
+---
+
+## 4. Chúa Đoái Thương Đất Đai và Đền Bù Năm Tháng Bị Cắn Nuốt (Chương 2:18–27)
+
+Khi dân sự thật lòng xé lòng ăn năn, Đức Chúa Trời lập tức hành động để đáp lời:
+
+> 'Bấy giờ CHÚA nổi lòng ghen tương vì đất nước Ngài, và Ngài đoái thương xót dân Ngài!' — Giô-ên 2:18[^4]
+
+### Lời hứa đảo ngược thảm cảnh:
+1. **Quét sạch đạo quân phương bắc**: Chúa xua đuổi bầy châu chấu vào sa mạc khô cằn, nơi chúng bị nhấn chìm giữa hai biển (Biển Chết và Địa Trung Hải).
+2. **Thiên nhiên hồi sinh tươi tốt**: Đất đai phục hồi, mưa đầu mùa và cuối mùa tuôn đổ, mang lại sự xanh tươi và trù phú.
+3. **Mùa màng dư dật**: Sự phục hồi được cụ thể hóa bằng việc các sân đập đầy thóc, thùng rượu mới và dầu ô-liu tràn trề.
+
+### Đền bù vĩ đại:
+Đức Chúa Trời hứa sẽ đền bù cho những năm tháng bị sâu bọ cắn phá. Đây là một thông điệp an ủi về sự phục hồi trọn vẹn:
+> **'Ta sẽ đền bù cho các con những năm tháng mà cào cào, châu chấu, sâu cắn phá và sâu cắn rụi — đạo quân lớn của Ta mà Ta đã sai đến giữa các con — đã cắn nuốt!'** — Giô-ên 2:25
+
+---
+
+## 5. Lời Tiên Tri Vĩ Đại: Tuôn Đổ Đức Thánh Linh và Con Đường Cứu Rỗi (Chương 2:28–32)
+
+Sau sự phục hồi vật chất, Đức Chúa Trời mở ra lời hứa vĩ đại nhất về **sự phục hồi tâm linh qua sự tuôn đổ Đức Thánh Linh**:
+
+> **'Sau đó, Ta sẽ đổ Thần Ta trên mọi xác thịt;**  
+> **Con trai và con gái các con sẽ nói tiên tri; những người già trong các con sẽ thấy chiêm bao; những người trẻ tuổi trong các con sẽ thấy khải tượng!**  
+> **Ngay cả trên các tôi trai tớ gái, trong những ngày ấy Ta cũng sẽ đổ Thần Ta!'** — Giô-ên 2:28–29[^4]
+
+### Cuộc cách mạng tâm linh của Giao Ước Mới:
+Trong thời Cựu Ước, Thần của Chúa chỉ ngự xuống tạm thời trên những cá nhân đặc biệt (như vua, tiên tri, quan xét hay thầy tế lễ). Nhưng Giô-ên tiên tri rằng sẽ đến một ngày:
+- Đức Thánh Linh được ban cho **mọi người tin**: không phân biệt nam hay nữ (*con trai và con gái*), không phân biệt tuổi tác (*người già và người trẻ*), và không phân biệt đẳng cấp xã hội (*tôi trai và tớ gái*).
+- **Điềm lạ vũ trụ**: Lửa, máu, cột khói, mặt trời đổi ra tối tăm và mặt trăng biến thành máu trước ngày vĩ đại của Chúa (2:30–31).
+- **Cứu cánh duy nhất của nhân loại**:
+
+> **'Bấy giờ, bất cứ ai kêu cầu danh CHÚA đều sẽ được cứu; vì trên Núi Si-ôn và tại Giê-ru-sa-lem sẽ có sự giải cứu, đúng như CHÚA đã phán, giữa những người còn sót lại mà CHÚA kêu gọi!'** — Giô-ên 2:32[^4]
+
+---
+
+## 6. Phán Xét Các Nước Tại Thung Lũng Giô-sa-phát và Phước Hạnh Đời Đời (Chương 3)
+
+Chương cuối cùng miêu tả phiên tòa tối hậu của lịch sử nhân loại diễn ra tại **Thung Lũng Giô-sa-phát** (tiếng Hê-bơ-rơ nghĩa là *"CHÚA Phán Xét"*):
+
+### Bản án cho các thế lực bạo quyền ngoại bang (3:1–8)
+Chúa triệu tập các quốc gia ngoại bang (như Ty-rơ, Si-đôn, Phi-li-tin, Ai Cập, Ê-đôm) vì tội ác:
+- Đã chia cắt đất đai của Chúa và phân tán dân sự Ngài giữa các nước.
+- Đã bắt bóc con cái Giê-ru-sa-lem, đem bé trai đổi lấy gái điếm và đem bé gái đổi lấy rượu để uống say sưa (3:3).
+
+### Mùa gặt phán xét và "Thung Lũng Quyết Định" (3:9–16)
+Chúa cất tiếng thách thức đầy mỉa mai các đạo quân kiêu ngạo: *"Hãy rèn lưỡi cày các ngươi thành gươm giáo, và rèn lưỡi liềm thành giáo mác; kẻ yếu đuối hãy nói: 'Ta là dũng sĩ!' "* (3:10).
+
+Khi muôn dân kéo đến thung lũng, thiên sứ của Chúa tra lưỡi hái vào mùa gặt chín rộ, các thùng ép rượu thịnh nộ chứa đầy sự gian ác của chúng:
+
+> 'Đám đông, vô số đám đông trong **Thung Lũng Quyết Định**! Vì Ngày của CHÚA đã gần kề trong Thung Lũng Quyết Định!...  
+> Nhưng CHÚA sẽ là nơi nương náu cho dân Ngài, và là thành lũy bảo vệ con cái Y-sơ-ra-ên!' — Giô-ên 3:14, 16[^4]
+
+### Bức tranh Si-ôn phục hồi huy hoàng (3:18–21)
+- Các ngọn núi sẽ nhỏ giọt rượu mới, các đồi sẽ chảy tràn sữa tươi, và mọi khe suối của Giu-đa sẽ đầy ắp nước.
+- **Một dòng suối sẽ tuôn trào từ Đền Thờ của CHÚA** để tưới mát Thung Lũng Si-tim khô cằn (hình ảnh tương đồng với dòng sông sự sống trong Ê-xê-chi-ên 47 và Khải Huyền 22).
+- Giê-ru-sa-lem sẽ đứng vững đời đời qua mọi thế hệ vì **CHÚA ngự tại Si-ôn!**
+
+---
+
+## 7. Sách Giô-ên trong bức tranh cứu chuộc và sự ứng nghiệm Tân Ước
+
+Sách Giô-ên là một trong những chiếc cầu nối tiên tri quan trọng và trực tiếp nhất bước vào thời kỳ Tân Ước:
+
+1. **Sự Thành Toàn Trong Ngày Lễ Ngũ Tuần (Công Vụ 2)**:
+   - Khi Đức Thánh Linh giáng lâm với tiếng gió thổi ào ào và các lưỡi lửa ngự trên 120 môn đồ, sứ đồ Phi-e-rơ đã đứng lên cùng mười một sứ đồ dõng dạc tuyên bố trước hàng vạn người Do Thái:
+   > 'Nhưng đây chính là điều đã được phán truyền qua nhà tiên tri Giô-ên: “Đức Chúa Trời phán: Trong những ngày cuối cùng, Ta sẽ đổ Thần Ta trên mọi xác thịt... Và bất cứ ai kêu cầu danh Chúa đều sẽ được cứu!”' — Công Vụ 2:16–17, 21[^4]
+
+2. **Nền Tảng Phúc Âm Cứu Rỗi Nhân Loại (Rô-ma 10:13)**:
+   - Sứ đồ Phao-lô trích dẫn nguyên văn Giô-ên 2:32 làm câu then chốt cho thông điệp cứu rỗi toàn cầu:
+   > **'Vì “bất cứ ai kêu cầu danh Chúa đều sẽ được cứu!”'** — Rô-ma 10:13[^4]
+   - Trong Tân Ước, "Danh CHÚA" (*Yahweh*) được mặc khải trọn vẹn trong Danh Cứu Chúa Jêsus Christ — danh duy nhất dưới trời ban cho loài người để chúng ta nhờ đó mà được cứu (Công Vụ 4:12; Phi-líp 2:9–11).
+
+3. **Mùa Gặt Phán Xét Cuối Cùng trong Khải Huyền**:
+   - Hình ảnh "tra lưỡi hái vào mùa gặt" và "bồn ép rượu cơn thịnh nộ của Đức Chúa Trời" trong Giô-ên 3:13 được sứ đồ Giăng tái hiện trực tiếp trong **Khải Huyền 14:14–20**, khi Chúa Giê-xu ngự trên mây trắng cầm lưỡi liềm bén gặt mùa màng của đất.
+
+---
+
+## 8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay
+
+- **Ăn năn chân thật: "Xé lòng chứ đừng xé áo"**: Đừng để đời sống thuộc linh bị ru ngủ trong những nghi thức tôn giáo bề ngoài. Chúa không tìm kiếm sự phô diễn bên ngoài, mà Ngài tìm kiếm một tấm lòng tan vỡ, chân thành đau buồn trước tội lỗi và quyết tâm từ bỏ đường lối xấu xa để quay về cùng Chúa.
+- **Trông cậy nơi Sự Đền Bù của Chúa**: Những năm tháng thanh xuân, cơ hội, sức khỏe hay hạnh phúc bị "cào cào, sâu bọ" của tội lỗi, sai lầm và nghịch cảnh cắn nuốt không phải là dấu chấm hết. Khi chúng ta quay về ăn năn, Chúa có quyền năng chữa lành, biến tro bụi thành hoa mỹ và phục hồi đền bù gấp bội phần cho đời sống chúng ta.
+- **Sống và Phục Vụ trong Năng Quyền Đức Thánh Linh**: Chúng ta đang sống trong thời kỳ phước hạnh của Lời Hứa Giô-ên — nơi Đức Thánh Linh ngự trong lòng mỗi tín hữu. Hãy bước đi theo Thánh Linh mỗi ngày, để Ngài hướng dẫn, ban năng quyền làm chứng nhân và làm sinh bông trái thánh khiết.
+- **Sứ mạng khẩn bách kêu gọi người khác tiếp nhận Chúa**: Trong khi nhân loại đang đứng giữa "Thung Lũng Quyết Định" và Ngày Tái Lâm của Chúa đang đến gần, hãy dốc lòng loan báo Phúc Âm để người thân, bạn bè và mọi người kịp "kêu cầu Danh Chúa Giê-xu" để được cứu rỗi đời đời.
+
+---
+
+[^1]: David Allan Hubbard (1989). *Joel and Amos: An Introduction and Commentary* (Tyndale Old Testament Commentaries - TOTC). InterVarsity Press.
+[^2]: Leslie C. Allen (1976). *The Books of Joel, Obadiah, Jonah, and Micah* (New International Commentary on the Old Testament - NICOT). Eerdmans.
+[^3]: Duane A. Garrett (1997). *Hosea, Joel* (The New American Commentary - NAC). Broadman & Holman.
+[^4]: Mọi trích dẫn Kinh Thánh trong bài viết được trích từ **Kinh Thánh Bản Dịch Mới (NVB)**, Vietnamese Bible, Inc.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên","date":"$D2026-09-12T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là ",["$","em","em-0",{"children":"Yoel"}]," - יוֹאֵל, nghĩa là \"CHÚA là Đức Chúa Trời\" hay \"Yahweh là Thượng Đế\") là cuốn sách thứ hai mươi chín trong Kinh Thánh, đứng thứ hai trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / ",["$","em","em-1",{"children":"Trei Asar"}],") của Cựu Ước. Tác giả là Tiên tri Giô-ên, con trai Bê-tu-ên, thi hành chức vụ tại Vương quốc phía Nam (Giu-đa) và hướng trọng tâm về thành thánh Giê-ru-sa-lem cùng Đền Thờ của Chúa."]}],"\n",["$","p","p-1",{"children":["Mặc dù sách không ghi rõ niên đại trị vì của các vua, thông điệp của Giô-ên mang tính vượt thời gian và có tầm ảnh hưởng thần học sâu rộng bậc nhất Cựu Ước. Sách lấy bối cảnh một ",["$","strong","strong-0",{"children":"thảm họa thiên tai kinh hoàng chưa từng có trong lịch sử: đại nạn châu chấu tàn phá sạch sành sanh xứ sở"}],", kết hợp với hạn hán dữ dội thiêu rụi mùa màng và khiến mọi của lễ trong Đền Thờ bị đình trệ."]}],"\n",["$","p","p-2",{"children":["Dưới sự soi dẫn của Chúa, Giô-ên nhìn thấu qua thảm họa châu chấu trước mắt để cảnh báo một thực tại tâm linh lớn hơn gấp bội: ",["$","strong","strong-0",{"children":["\"Ngày của CHÚA\" (",["$","em","em-0",{"children":"Yom Yahweh"}],")"]}]," — ngày phán xét tối thượng của Đấng Toàn Năng trên mọi sự gian ác."]}],"\n",["$","p","p-3",{"children":["Mạch chính xuyên suốt toàn bộ sách là: ",["$","strong","strong-0",{"children":"Từ thảm họa thiên tai kinh hoàng dẫn đến lời cảnh báo về \"Ngày của CHÚA\" đáng kinh khiếp; lời hiệu triệu toàn dân ăn năn thật lòng (\"Hãy xé lòng chứ đừng xé áo\"); sự can thiệp đầy thương xót của Chúa để phục hồi đất đai; đỉnh cao là lời hứa tuôn đổ Đức Thánh Linh trên mọi xác thịt (\"Bất cứ ai kêu cầu danh CHÚA đều sẽ được cứu\"); và sự phán xét tối hậu trên muôn dân tại Thung lũng Giô-sa-phát."}]]}],"\n",["$","p","p-4",{"children":["Bài viết dưới đây tóm lược toàn diện 3 chương sách Giô-ên, phân tích các biểu tượng tiên tri sâu sắc, giải mã sự ứng nghiệm của Ngày Lễ Ngũ Tuần trong Tân Ước và đúc kết những bài học thuộc linh quý báu cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-n-n-ch-u-ch-u-kinh-ho-ng-v-ti-ng-k-n-nh-th-c-d-n-s-ch-ng-1","children":"1. Nạn Châu Chấu Kinh Hoàng và Tiếng Kèn Đánh Thức Dân Sự (Chương 1)"}],"\n",["$","p","p-5",{"children":"Sách Giô-ên mở đầu bằng lời kêu gọi khẩn thiết gửi đến toàn thể các bậc bô lão và mọi cư dân trong xứ hãy lắng nghe một biến cố chưa từng xảy ra trong đời họ cũng như đời tổ phụ họ, một câu chuyện phải truyền lại cho con cháu qua nhiều thế hệ:"}],"\n",["$","h3","h3-0",{"id":"b-n-t-t-n-ph-c-a-lo-i-c-o-c-o","children":"Bốn đợt tàn phá của loài cào cào:"}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Những gì sâu cắn lá để lại, châu chấu đã ăn;",["$","br","br-0",{}],"\n","Những gì châu chấu để lại, sâu cắn phá đã ăn;",["$","br","br-1",{}],"\n","Và những gì sâu cắn phá để lại, sâu cắn rụi đã ăn sạch!' — Giô-ên 1:4",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n",["$","p","p-6",{"children":"Đạo quân côn trùng hàng tỷ con như một đám mây đen che khuất mặt trời, quét qua xứ sở và gặm nhấm mọi mầm xanh:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Cây nho bị tàn phá, cây vả bị bóc sạch vỏ trắng xóa trơ cành (1:7)."}],"\n","$Lb","\n","$Lc","\n"]}],"\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c"]}]
+6:["$","$L4d",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 30: A-mốt","date":"Sep 13, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-13-tom-luoc-a-mot","excerpt":"Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là Amos - עָמוֹס, nghĩa là \"Người Gánh Vác\" hay \"Gánh Nặng\") là cuốn...","image":"/assets/post-covers/amos.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 30: A-mốt cover image","primaryTag":"christianity","dateIso":"2026-09-12"},"nextPost":{"title":"Tóm lược Kinh Thánh sách thứ 28: Ô-sê","date":"Sep 11, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-11-tom-luoc-o-se","excerpt":"Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là Hoshea - הוֹשֵׁעַ, nghĩa là \"Sự Cứu Rỗi\" hay \"Đấng Cứu Giúp\" —...","image":"/assets/post-covers/hosea.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 28: Ô-sê cover image","primaryTag":"christianity","dateIso":"2026-09-10"},"hrefBase":"/blog"}]
+7:["$","$L4e",null,{"headings":[{"text":"1. Nạn Châu Chấu Kinh Hoàng và Tiếng Kèn Đánh Thức Dân Sự (Chương 1)","id":"1-n-n-ch-u-ch-u-kinh-ho-ng-v-ti-ng-k-n-nh-th-c-d-n-s-ch-ng-1","level":2},{"text":"Bốn đợt tàn phá của loài cào cào:","id":"b-n-t-t-n-ph-c-a-lo-i-c-o-c-o","level":3},{"text":"Tóm lược về Thảm họa đại nạn châu chấu và hạn hán:","id":"t-m-l-c-v-th-m-h-a-i-n-n-ch-u-ch-u-v-h-n-h-n","level":3},{"text":"Hậu quả tâm linh: Đền Thờ bị dứt lễ vật","id":"h-u-qu-t-m-linh-n-th-b-d-t-l-v-t","level":3},{"text":"2. Tiếng Kèn Báo Động và Đạo Quân \"Ngày Của CHÚA\" (Chương 2:1–11)","id":"2-ti-ng-k-n-b-o-ng-v-o-qu-n-ng-y-c-a-ch-a-ch-ng-2-1-11","level":2},{"text":"Tiếng kèn báo động tại Si-ôn","id":"ti-ng-k-n-b-o-ng-t-i-si-n","level":3},{"text":"Đạo quân phán xét của Đức Chúa Trời","id":"o-qu-n-ph-n-x-t-c-a-c-ch-a-tr-i","level":3},{"text":"Sự kinh khiếp của \"Ngày của CHÚA\"","id":"s-kinh-khi-p-c-a-ng-y-c-a-ch-a","level":3},{"text":"3. Đỉnh Cao Ân Điển: \"Hãy Xé Lòng Chứ Đừng Xé Áo!\" (Chương 2:12–17)","id":"3-nh-cao-n-i-n-h-y-x-l-ng-ch-ng-x-o-ch-ng-2-12-17","level":2},{"text":"So sánh sự xé áo và xé lòng:","id":"so-s-nh-s-x-o-v-x-l-ng","level":3},{"text":"Sự ăn năn tập thể toàn diện (2:15–17)","id":"s-n-n-n-t-p-th-to-n-di-n-2-15-17","level":3},{"text":"4. Chúa Đoái Thương Đất Đai và Đền Bù Năm Tháng Bị Cắn Nuốt (Chương 2:18–27)","id":"4-ch-a-o-i-th-ng-t-ai-v-n-b-n-m-th-ng-b-c-n-nu-t-ch-ng-2-18-27","level":2},{"text":"Lời hứa đảo ngược thảm cảnh:","id":"l-i-h-a-o-ng-c-th-m-c-nh","level":3},{"text":"Đền bù vĩ đại:","id":"n-b-v-i","level":3},{"text":"5. Lời Tiên Tri Vĩ Đại: Tuôn Đổ Đức Thánh Linh và Con Đường Cứu Rỗi (Chương 2:28–32)","id":"5-l-i-ti-n-tri-v-i-tu-n-c-th-nh-linh-v-con-ng-c-u-r-i-ch-ng-2-28-32","level":2},{"text":"Cuộc cách mạng tâm linh của Giao Ước Mới:","id":"cu-c-c-ch-m-ng-t-m-linh-c-a-giao-c-m-i","level":3},{"text":"6. Phán Xét Các Nước Tại Thung Lũng Giô-sa-phát và Phước Hạnh Đời Đời (Chương 3)","id":"6-ph-n-x-t-c-c-n-c-t-i-thung-l-ng-gi-sa-ph-t-v-ph-c-h-nh-i-i-ch-ng-3","level":2},{"text":"Bản án cho các thế lực bạo quyền ngoại bang (3:1–8)","id":"b-n-n-cho-c-c-th-l-c-b-o-quy-n-ngo-i-bang-3-1-8","level":3},{"text":"Mùa gặt phán xét và \"Thung Lũng Quyết Định\" (3:9–16)","id":"m-a-g-t-ph-n-x-t-v-thung-l-ng-quy-t-nh-3-9-16","level":3},{"text":"Bức tranh Si-ôn phục hồi huy hoàng (3:18–21)","id":"b-c-tranh-si-n-ph-c-h-i-huy-ho-ng-3-18-21","level":3},{"text":"7. Sách Giô-ên trong bức tranh cứu chuộc và sự ứng nghiệm Tân Ước","id":"7-s-ch-gi-n-trong-b-c-tranh-c-u-chu-c-v-s-ng-nghi-m-t-n-c","level":2},{"text":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay","id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L4f",null,{"children":["$","$50",null,{"name":"Next.MetadataOutlet","children":"$@51"}]}]
+b:["$","li","li-1",{"children":"Đồng ruộng hoang vu, đất đai than khóc vì lúa mì, mạch nha, dầu mới và rượu nho đều bị cạn kiệt (1:10)."}]
+c:["$","li","li-2",{"children":"Gia súc rên siết, đàn bò ngơ ngác vì không còn đồng cỏ, các suối nước đều khô cạn và lửa thiêu rụi đồng hoang (1:18–20)."}]
+d:["$","h3","h3-1",{"id":"t-m-l-c-v-th-m-h-a-i-n-n-ch-u-ch-u-v-h-n-h-n","children":"Tóm lược về Thảm họa đại nạn châu chấu và hạn hán:"}]
+e:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Mùa màng bị hủy diệt:"}]," Mọi thành quả lao động và nguồn lực kinh tế bị xóa sổ, gây ra sự tiêu điều trên khắp xứ sở."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Tê liệt thờ phượng:"}]," Sự thiếu hụt lúa mì và rượu nho dẫn đến việc các lễ vật chay và lễ quán bị dứt khỏi Nhà Chúa."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Tiếng gọi ăn năn:"}]," Tiên tri kêu gọi mọi thành phần từ bô lão, nông dân đến các thầy tế lễ phải cùng hiệp lại trong một kỳ kiêng ăn và cầu nguyện thống hối."]}],"\n"]}]
+f:["$","h3","h3-2",{"id":"h-u-qu-t-m-linh-n-th-b-d-t-l-v-t","children":"Hậu quả tâm linh: Đền Thờ bị dứt lễ vật"}]
+10:["$","p","p-7",{"children":["Điều làm đau đớn nhất không phải là sự thiệt hại vật chất, mà là ",["$","strong","strong-0",{"children":"mối tương giao giao ước bị gián đoạn"}],": ",["$","em","em-0",{"children":"\"Lễ vật chay và lễ quán đã bị dứt khỏi Đền Thờ của Đức Chúa Trời các ngươi!\""}]," (1:9, 13). Khi không còn hạt lúa hay giọt rượu nào để dâng lên bàn thờ, các thầy tế lễ phục vụ Chúa chỉ biết mặc bao gai, nằm suốt đêm trên đất mà khóc than."]}]
+11:["$","p","p-8",{"children":"Tiên tri kêu gọi một hành động cấp bách:"}]
+12:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":["'Hãy biệt riêng một kỳ kiêng ăn thánh; hãy triệu tập một đại hội thánh!",["$","br","br-0",{}],"\n","Hãy tập họp các trưởng lão cùng toàn thể cư dân trong xứ tại Đền Thờ của CHÚA, Đức Chúa Trời các ngươi, và hãy kêu cầu cùng CHÚA!' — Giô-ên 1:14",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-2","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+13:["$","hr","hr-1",{}]
+14:["$","h2","h2-1",{"id":"2-ti-ng-k-n-b-o-ng-v-o-qu-n-ng-y-c-a-ch-a-ch-ng-2-1-11","children":"2. Tiếng Kèn Báo Động và Đạo Quân \"Ngày Của CHÚA\" (Chương 2:1–11)"}]
+15:["$","p","p-9",{"children":["Bước sang chương 2, Giô-ên nâng tầm nhìn từ nạn châu chấu cụ thể lên thành ",["$","strong","strong-0",{"children":["bức tranh khải huyền về \"Ngày của CHÚA\" (",["$","em","em-0",{"children":"Yom Yahweh"}],")"]}],":"]}]
+16:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["'Hãy thổi kèn tại Si-ôn! Hãy cất tiếng báo động trên núi thánh của Ta!",["$","br","br-0",{}],"\n","Hãy để mọi cư dân trong xứ run rẩy! Vì Ngày của CHÚA đang đến, kìa, nó đã gần kề!",["$","br","br-1",{}],"\n","Đó là ngày tối tăm và u ám, ngày mây mù và dày đặc tăm tối!' — Giô-ên 2:1–2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-3","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+17:["$","h3","h3-3",{"id":"ti-ng-k-n-b-o-ng-t-i-si-n","children":"Tiếng kèn báo động tại Si-ôn"}]
+18:["$","p","p-10",{"children":"Tiếng kèn thổi lên không chỉ là một lời cảnh báo thông thường, mà là một sự thúc giục khẩn cấp về việc \"Ngày của CHÚA\" đang đến gần. Đây là một thời điểm phán xét không thể tránh khỏi, mang tính quyết định cho toàn dân."}]
+19:["$","h3","h3-4",{"id":"o-qu-n-ph-n-x-t-c-a-c-ch-a-tr-i","children":"Đạo quân phán xét của Đức Chúa Trời"}]
+1a:["$","p","p-11",{"children":"Đạo quân này được miêu tả với sức mạnh vượt trội:"}]
+1b:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Di chuyển như những kỵ binh chiến trận lao nhanh vun vút."}],"\n",["$","li","li-1",{"children":"Gây ra sự rúng động khắp đất trời với tiếng ầm ầm như xe trận trên đỉnh núi."}],"\n",["$","li","li-2",{"children":"Vượt qua mọi hàng rào bảo vệ, leo vào các cửa sổ và mái nhà như một lực lượng không thể ngăn cản."}],"\n",["$","li","li-3",{"children":"Sự tàn phá đi kèm với bóng tối bao trùm khắp vạn vật."}],"\n"]}]
+1c:["$","h3","h3-5",{"id":"s-kinh-khi-p-c-a-ng-y-c-a-ch-a","children":"Sự kinh khiếp của \"Ngày của CHÚA\""}]
+1d:["$","p","p-12",{"children":["Đỉnh điểm của sự kinh ngạc chính là việc Đấng Tổng Chỉ Huy của đạo quân ấy chính là Đức Chúa Trời. Đây là một cuộc phán xét vĩ đại đến mức khiến mọi người phải đặt câu hỏi: ",["$","em","em-0",{"children":"\"Vì Ngày của CHÚA thật lớn lao và vô cùng đáng kinh khiếp; ai có thể chịu nổi?\""}]," (2:11)."]}]
+1e:["$","hr","hr-2",{}]
+1f:["$","h2","h2-2",{"id":"3-nh-cao-n-i-n-h-y-x-l-ng-ch-ng-x-o-ch-ng-2-12-17","children":"3. Đỉnh Cao Ân Điển: \"Hãy Xé Lòng Chứ Đừng Xé Áo!\" (Chương 2:12–17)"}]
+20:["$","p","p-13",{"children":"Ngay giữa bờ vực của sự diệt vong, cánh cửa hy vọng mở toang qua lời mời gọi tha thiết từ chính tấm lòng yêu thương của Đấng Tạo Hóa:"}]
+21:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["'Bây giờ, CHÚA phán: “Hãy hết lòng trở về cùng Ta, với sự kiêng ăn, khóc lóc và than vãn!",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":"HÃY XÉ LÒNG CÁC NGƯƠI CHỨ ĐỪNG XÉ ÁO!"}],["$","br","br-1",{}],"\n",["$","strong","strong-1",{"children":["Hãy trở về cùng CHÚA, Đức Chúa Trời các ngươi; vì Ngài là Đấng nhân từ và hay thương xót, chậm giận và giàu lòng nhân ái (",["$","em","em-0",{"children":"Chesed"}],"), và đổi ý không giáng họa!”"]}],"' — Giô-ên 2:12–13",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+22:["$","h3","h3-6",{"id":"so-s-nh-s-x-o-v-x-l-ng","children":"So sánh sự xé áo và xé lòng:"}]
+23:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Xé áo (Hình thức bên ngoài):"}]," Là một nghi thức tôn giáo, đôi khi chỉ là sự phô diễn bên ngoài nhằm thu hút sự chú ý của người khác, trong khi tấm lòng thực sự không thay đổi."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Xé lòng (Tâm linh bên trong):"}]," Đây là sự ăn năn chân thành, thể hiện qua sự đau đớn vì tội lỗi và tấm lòng tan vỡ, hết lòng quay trở về cùng Chúa. Đây mới là điều mà Đức Chúa Trời mong đợi."]}],"\n"]}]
+24:["$","h3","h3-7",{"id":"s-n-n-n-t-p-th-to-n-di-n-2-15-17","children":"Sự ăn năn tập thể toàn diện (2:15–17)"}]
+25:["$","p","p-14",{"children":"Không một ai được đứng ngoài cuộc đại hội ăn năn thánh:"}]
+26:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":["Từ các bậc ",["$","strong","strong-0",{"children":"trưởng lão"}]," giàu kinh nghiệm đến các ",["$","strong","strong-1",{"children":"con trẻ còn đang bú mẹ"}],"."]}],"\n",["$","li","li-1",{"children":["Ngay cả ",["$","strong","strong-0",{"children":"chàng rể và cô dâu mới cưới"}]," cũng phải tạm gác niềm vui riêng tư của phòng khuê để bước ra cầu nguyện."]}],"\n",["$","li","li-2",{"children":["Các ",["$","strong","strong-0",{"children":"thầy tế lễ"}]," đứng giữa hàng hiên Đền Thờ và bàn thờ, tuôn đổ nước mắt dâng lời cầu thay xin Chúa dung thứ và bảo vệ cơ nghiệp của Ngài khỏi sự sỉ nhục của ngoại bang."]}],"\n"]}]
+27:["$","hr","hr-3",{}]
+28:["$","h2","h2-3",{"id":"4-ch-a-o-i-th-ng-t-ai-v-n-b-n-m-th-ng-b-c-n-nu-t-ch-ng-2-18-27","children":"4. Chúa Đoái Thương Đất Đai và Đền Bù Năm Tháng Bị Cắn Nuốt (Chương 2:18–27)"}]
+29:["$","p","p-15",{"children":"Khi dân sự thật lòng xé lòng ăn năn, Đức Chúa Trời lập tức hành động để đáp lời:"}]
+2a:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":["'Bấy giờ CHÚA nổi lòng ghen tương vì đất nước Ngài, và Ngài đoái thương xót dân Ngài!' — Giô-ên 2:18",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-5","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+2b:["$","h3","h3-8",{"id":"l-i-h-a-o-ng-c-th-m-c-nh","children":"Lời hứa đảo ngược thảm cảnh:"}]
+2c:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Quét sạch đạo quân phương bắc"}],": Chúa xua đuổi bầy châu chấu vào sa mạc khô cằn, nơi chúng bị nhấn chìm giữa hai biển (Biển Chết và Địa Trung Hải)."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Thiên nhiên hồi sinh tươi tốt"}],": Đất đai phục hồi, mưa đầu mùa và cuối mùa tuôn đổ, mang lại sự xanh tươi và trù phú."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Mùa màng dư dật"}],": Sự phục hồi được cụ thể hóa bằng việc các sân đập đầy thóc, thùng rượu mới và dầu ô-liu tràn trề."]}],"\n"]}]
+2d:["$","h3","h3-9",{"id":"n-b-v-i","children":"Đền bù vĩ đại:"}]
+2e:["$","p","p-16",{"children":"Đức Chúa Trời hứa sẽ đền bù cho những năm tháng bị sâu bọ cắn phá. Đây là một thông điệp an ủi về sự phục hồi trọn vẹn:"}]
+2f:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"'Ta sẽ đền bù cho các con những năm tháng mà cào cào, châu chấu, sâu cắn phá và sâu cắn rụi — đạo quân lớn của Ta mà Ta đã sai đến giữa các con — đã cắn nuốt!'"}]," — Giô-ên 2:25"]}],"\n"]}]
+30:["$","hr","hr-4",{}]
+31:["$","h2","h2-4",{"id":"5-l-i-ti-n-tri-v-i-tu-n-c-th-nh-linh-v-con-ng-c-u-r-i-ch-ng-2-28-32","children":"5. Lời Tiên Tri Vĩ Đại: Tuôn Đổ Đức Thánh Linh và Con Đường Cứu Rỗi (Chương 2:28–32)"}]
+32:["$","p","p-17",{"children":["Sau sự phục hồi vật chất, Đức Chúa Trời mở ra lời hứa vĩ đại nhất về ",["$","strong","strong-0",{"children":"sự phục hồi tâm linh qua sự tuôn đổ Đức Thánh Linh"}],":"]}]
+33:["$","blockquote","blockquote-6",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"'Sau đó, Ta sẽ đổ Thần Ta trên mọi xác thịt;"}],["$","br","br-0",{}],"\n",["$","strong","strong-1",{"children":"Con trai và con gái các con sẽ nói tiên tri; những người già trong các con sẽ thấy chiêm bao; những người trẻ tuổi trong các con sẽ thấy khải tượng!"}],["$","br","br-1",{}],"\n",["$","strong","strong-2",{"children":"Ngay cả trên các tôi trai tớ gái, trong những ngày ấy Ta cũng sẽ đổ Thần Ta!'"}]," — Giô-ên 2:28–29",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-6","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+34:["$","h3","h3-10",{"id":"cu-c-c-ch-m-ng-t-m-linh-c-a-giao-c-m-i","children":"Cuộc cách mạng tâm linh của Giao Ước Mới:"}]
+35:["$","p","p-18",{"children":"Trong thời Cựu Ước, Thần của Chúa chỉ ngự xuống tạm thời trên những cá nhân đặc biệt (như vua, tiên tri, quan xét hay thầy tế lễ). Nhưng Giô-ên tiên tri rằng sẽ đến một ngày:"}]
+36:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":["Đức Thánh Linh được ban cho ",["$","strong","strong-0",{"children":"mọi người tin"}],": không phân biệt nam hay nữ (",["$","em","em-0",{"children":"con trai và con gái"}],"), không phân biệt tuổi tác (",["$","em","em-1",{"children":"người già và người trẻ"}],"), và không phân biệt đẳng cấp xã hội (",["$","em","em-2",{"children":"tôi trai và tớ gái"}],")."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Điềm lạ vũ trụ"}],": Lửa, máu, cột khói, mặt trời đổi ra tối tăm và mặt trăng biến thành máu trước ngày vĩ đại của Chúa (2:30–31)."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Cứu cánh duy nhất của nhân loại"}],":"]}],"\n"]}]
+37:["$","blockquote","blockquote-7",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"'Bấy giờ, bất cứ ai kêu cầu danh CHÚA đều sẽ được cứu; vì trên Núi Si-ôn và tại Giê-ru-sa-lem sẽ có sự giải cứu, đúng như CHÚA đã phán, giữa những người còn sót lại mà CHÚA kêu gọi!'"}]," — Giô-ên 2:32",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-7","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+38:["$","hr","hr-5",{}]
+39:["$","h2","h2-5",{"id":"6-ph-n-x-t-c-c-n-c-t-i-thung-l-ng-gi-sa-ph-t-v-ph-c-h-nh-i-i-ch-ng-3","children":"6. Phán Xét Các Nước Tại Thung Lũng Giô-sa-phát và Phước Hạnh Đời Đời (Chương 3)"}]
+3a:["$","p","p-19",{"children":["Chương cuối cùng miêu tả phiên tòa tối hậu của lịch sử nhân loại diễn ra tại ",["$","strong","strong-0",{"children":"Thung Lũng Giô-sa-phát"}]," (tiếng Hê-bơ-rơ nghĩa là ",["$","em","em-0",{"children":"\"CHÚA Phán Xét\""}],"):"]}]
+3b:["$","h3","h3-11",{"id":"b-n-n-cho-c-c-th-l-c-b-o-quy-n-ngo-i-bang-3-1-8","children":"Bản án cho các thế lực bạo quyền ngoại bang (3:1–8)"}]
+3c:["$","p","p-20",{"children":"Chúa triệu tập các quốc gia ngoại bang (như Ty-rơ, Si-đôn, Phi-li-tin, Ai Cập, Ê-đôm) vì tội ác:"}]
+3d:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"Đã chia cắt đất đai của Chúa và phân tán dân sự Ngài giữa các nước."}],"\n",["$","li","li-1",{"children":"Đã bắt bóc con cái Giê-ru-sa-lem, đem bé trai đổi lấy gái điếm và đem bé gái đổi lấy rượu để uống say sưa (3:3)."}],"\n"]}]
+3e:["$","h3","h3-12",{"id":"m-a-g-t-ph-n-x-t-v-thung-l-ng-quy-t-nh-3-9-16","children":"Mùa gặt phán xét và \"Thung Lũng Quyết Định\" (3:9–16)"}]
+3f:["$","p","p-21",{"children":["Chúa cất tiếng thách thức đầy mỉa mai các đạo quân kiêu ngạo: ",["$","em","em-0",{"children":"\"Hãy rèn lưỡi cày các ngươi thành gươm giáo, và rèn lưỡi liềm thành giáo mác; kẻ yếu đuối hãy nói: 'Ta là dũng sĩ!' \""}]," (3:10)."]}]
+40:["$","p","p-22",{"children":"Khi muôn dân kéo đến thung lũng, thiên sứ của Chúa tra lưỡi hái vào mùa gặt chín rộ, các thùng ép rượu thịnh nộ chứa đầy sự gian ác của chúng:"}]
+41:["$","blockquote","blockquote-8",{"children":["\n",["$","p","p-0",{"children":["'Đám đông, vô số đám đông trong ",["$","strong","strong-0",{"children":"Thung Lũng Quyết Định"}],"! Vì Ngày của CHÚA đã gần kề trong Thung Lũng Quyết Định!...",["$","br","br-0",{}],"\n","Nhưng CHÚA sẽ là nơi nương náu cho dân Ngài, và là thành lũy bảo vệ con cái Y-sơ-ra-ên!' — Giô-ên 3:14, 16",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-8","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+42:["$","h3","h3-13",{"id":"b-c-tranh-si-n-ph-c-h-i-huy-ho-ng-3-18-21","children":"Bức tranh Si-ôn phục hồi huy hoàng (3:18–21)"}]
+43:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Các ngọn núi sẽ nhỏ giọt rượu mới, các đồi sẽ chảy tràn sữa tươi, và mọi khe suối của Giu-đa sẽ đầy ắp nước."}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Một dòng suối sẽ tuôn trào từ Đền Thờ của CHÚA"}]," để tưới mát Thung Lũng Si-tim khô cằn (hình ảnh tương đồng với dòng sông sự sống trong Ê-xê-chi-ên 47 và Khải Huyền 22)."]}],"\n",["$","li","li-2",{"children":["Giê-ru-sa-lem sẽ đứng vững đời đời qua mọi thế hệ vì ",["$","strong","strong-0",{"children":"CHÚA ngự tại Si-ôn!"}]]}],"\n"]}]
+44:["$","hr","hr-6",{}]
+45:["$","h2","h2-6",{"id":"7-s-ch-gi-n-trong-b-c-tranh-c-u-chu-c-v-s-ng-nghi-m-t-n-c","children":"7. Sách Giô-ên trong bức tranh cứu chuộc và sự ứng nghiệm Tân Ước"}]
+46:["$","p","p-23",{"children":"Sách Giô-ên là một trong những chiếc cầu nối tiên tri quan trọng và trực tiếp nhất bước vào thời kỳ Tân Ước:"}]
+47:["$","ol","ol-1",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Sự Thành Toàn Trong Ngày Lễ Ngũ Tuần (Công Vụ 2)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Khi Đức Thánh Linh giáng lâm với tiếng gió thổi ào ào và các lưỡi lửa ngự trên 120 môn đồ, sứ đồ Phi-e-rơ đã đứng lên cùng mười một sứ đồ dõng dạc tuyên bố trước hàng vạn người Do Thái:"}],"\n"]}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Nhưng đây chính là điều đã được phán truyền qua nhà tiên tri Giô-ên: “Đức Chúa Trời phán: Trong những ngày cuối cùng, Ta sẽ đổ Thần Ta trên mọi xác thịt... Và bất cứ ai kêu cầu danh Chúa đều sẽ được cứu!”' — Công Vụ 2:16–17, 21",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-9","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Nền Tảng Phúc Âm Cứu Rỗi Nhân Loại (Rô-ma 10:13)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Sứ đồ Phao-lô trích dẫn nguyên văn Giô-ên 2:32 làm câu then chốt cho thông điệp cứu rỗi toàn cầu:"}],"\n"]}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"'Vì “bất cứ ai kêu cầu danh Chúa đều sẽ được cứu!”'"}]," — Rô-ma 10:13",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-10","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Trong Tân Ước, \"Danh CHÚA\" (",["$","em","em-0",{"children":"Yahweh"}],") được mặc khải trọn vẹn trong Danh Cứu Chúa Jêsus Christ — danh duy nhất dưới trời ban cho loài người để chúng ta nhờ đó mà được cứu (Công Vụ 4:12; Phi-líp 2:9–11)."]}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Mùa Gặt Phán Xét Cuối Cùng trong Khải Huyền"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Hình ảnh \"tra lưỡi hái vào mùa gặt\" và \"bồn ép rượu cơn thịnh nộ của Đức Chúa Trời\" trong Giô-ên 3:13 được sứ đồ Giăng tái hiện trực tiếp trong ",["$","strong","strong-0",{"children":"Khải Huyền 14:14–20"}],", khi Chúa Giê-xu ngự trên mây trắng cầm lưỡi liềm bén gặt mùa màng của đất."]}],"\n"]}],"\n"]}],"\n"]}]
+48:["$","hr","hr-7",{}]
+49:["$","h2","h2-7",{"id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","children":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay"}]
+4a:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Ăn năn chân thật: \"Xé lòng chứ đừng xé áo\""}],": Đừng để đời sống thuộc linh bị ru ngủ trong những nghi thức tôn giáo bề ngoài. Chúa không tìm kiếm sự phô diễn bên ngoài, mà Ngài tìm kiếm một tấm lòng tan vỡ, chân thành đau buồn trước tội lỗi và quyết tâm từ bỏ đường lối xấu xa để quay về cùng Chúa."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Trông cậy nơi Sự Đền Bù của Chúa"}],": Những năm tháng thanh xuân, cơ hội, sức khỏe hay hạnh phúc bị \"cào cào, sâu bọ\" của tội lỗi, sai lầm và nghịch cảnh cắn nuốt không phải là dấu chấm hết. Khi chúng ta quay về ăn năn, Chúa có quyền năng chữa lành, biến tro bụi thành hoa mỹ và phục hồi đền bù gấp bội phần cho đời sống chúng ta."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Sống và Phục Vụ trong Năng Quyền Đức Thánh Linh"}],": Chúng ta đang sống trong thời kỳ phước hạnh của Lời Hứa Giô-ên — nơi Đức Thánh Linh ngự trong lòng mỗi tín hữu. Hãy bước đi theo Thánh Linh mỗi ngày, để Ngài hướng dẫn, ban năng quyền làm chứng nhân và làm sinh bông trái thánh khiết."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Sứ mạng khẩn bách kêu gọi người khác tiếp nhận Chúa"}],": Trong khi nhân loại đang đứng giữa \"Thung Lũng Quyết Định\" và Ngày Tái Lâm của Chúa đang đến gần, hãy dốc lòng loan báo Phúc Âm để người thân, bạn bè và mọi người kịp \"kêu cầu Danh Chúa Giê-xu\" để được cứu rỗi đời đời."]}],"\n"]}]
+4b:["$","hr","hr-8",{}]
+4c:["$","section","section-0",{"data-footnotes":true,"className":"footnotes","children":[["$","h2","h2-0",{"id":"footnotes","children":"Footnotes"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"id":"user-content-fn-4","children":["\n",["$","p","p-0",{"children":["Mọi trích dẫn Kinh Thánh trong bài viết được trích từ ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],", Vietnamese Bible, Inc. ",["$","a","a-0",{"href":"#user-content-fnref-4","data-footnote-backref":"","aria-label":"Back to reference 1","className":"data-footnote-backref","children":"↩"}]," ",["$","a","a-1",{"href":"#user-content-fnref-4-2","data-footnote-backref":"","aria-label":"Back to reference 1-2","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"2"}]]}]," ",["$","a","a-2",{"href":"#user-content-fnref-4-3","data-footnote-backref":"","aria-label":"Back to reference 1-3","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"3"}]]}]," ",["$","a","a-3",{"href":"#user-content-fnref-4-4","data-footnote-backref":"","aria-label":"Back to reference 1-4","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"4"}]]}]," ",["$","a","a-4",{"href":"#user-content-fnref-4-5","data-footnote-backref":"","aria-label":"Back to reference 1-5","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"5"}]]}]," ",["$","a","a-5",{"href":"#user-content-fnref-4-6","data-footnote-backref":"","aria-label":"Back to reference 1-6","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"6"}]]}]," ",["$","a","a-6",{"href":"#user-content-fnref-4-7","data-footnote-backref":"","aria-label":"Back to reference 1-7","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"7"}]]}]," ",["$","a","a-7",{"href":"#user-content-fnref-4-8","data-footnote-backref":"","aria-label":"Back to reference 1-8","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"8"}]]}]," ",["$","a","a-8",{"href":"#user-content-fnref-4-9","data-footnote-backref":"","aria-label":"Back to reference 1-9","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"9"}]]}]," ",["$","a","a-9",{"href":"#user-content-fnref-4-10","data-footnote-backref":"","aria-label":"Back to reference 1-10","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"10"}]]}]]}],"\n"]}],"\n"]}],"\n"]}]
+51:null

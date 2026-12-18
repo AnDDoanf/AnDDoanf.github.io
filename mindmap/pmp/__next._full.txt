@@ -1,0 +1,2623 @@
+1:"$Sreact.fragment"
+2:I[50429,["/_next/static/chunks/0214696fdd2cd127.js"],"I18nProvider"]
+3:I[39756,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+4:I[37457,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"default"]
+5:I[36768,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/d0acd1574953bb72.js","/_next/static/chunks/c645d6d4f114b6a7.js"],"default"]
+6:I[39585,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+d:I[68027,[],"default"]
+:HL["/_next/static/chunks/b2583954c9b6a31a.css","style"]
+:HL["/_next/static/chunks/1bb37e236703f06c.css","style"]
+:HL["/_next/static/chunks/3dde50b618e3d11d.css","style"]
+:HL["/_next/static/chunks/54194a1ebfbedc9f.css","style"]
+:HC["/",""]
+0:{"P":null,"b":"fKW3gV4YsACHyvEIXOn84","c":["","mindmap","pmp"],"q":"","i":false,"f":[[["",{"children":["(with-nav)",{"children":["mindmap",{"children":[["slug","pmp","d"],{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/b2583954c9b6a31a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1bb37e236703f06c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/3dde50b618e3d11d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/54194a1ebfbedc9f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0214696fdd2cd127.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"id":"theme-init","dangerouslySetInnerHTML":{"__html":"\n  (() => {\n    let mode = \"light\";\n    let palette = \"solarized\";\n    try {\n      mode = localStorage.getItem(\"theme\") === \"dark\" ? \"dark\" : \"light\";\n      const saved = localStorage.getItem(\"theme-palette\");\n      if ([\"solarized\",\"ocean\",\"forest\",\"rose\",\"lavender\",\"slate\"].includes(saved)) palette = saved;\n    } catch {}\n    document.documentElement.dataset.theme = mode;\n    document.documentElement.dataset.palette = palette;\n  })();\n"}}]}],["$","body",null,{"className":"container","children":["$","$L2",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L6",null,{"items":[{"id":"blog-2026-12-18-co-nhung-cuoc-doi-mau-xam","title":"Có những cuộc đời màu xám","href":"/blog/2026-12-18-co-nhung-cuoc-doi-mau-xam","group":"Blog","icon":"bi-file-text","description":"\"Nếu một đứa trẻ ra đời là một điều kỳ diệu, thì một đứa trẻ tật nguyền ra đời lại...","tags":["life","reflection"]},{"id":"blog-2026-11-15-websecurity-015-webserver-metafiles","title":"WebSecurity#015: Webserver Metafiles: robots.txt, sitemap.xml, and Security Disclosures","href":"/blog/2026-11-15-websecurity-015-webserver-metafiles","group":"Blog","icon":"bi-file-text","description":"Review crawler directives, sitemaps, and security contact files without confusing discovery metadata with access control.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-14-websecurity-014-web-server-fingerprinting","title":"WebSecurity#014: Web Server Fingerprinting","href":"/blog/2026-11-14-websecurity-014-web-server-fingerprinting","group":"Blog","icon":"bi-file-text","description":"Collect server clues, distinguish edge infrastructure from origin software, and verify technology claims before assigning risk.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-13-websecurity-013-search-engine-reconnaissance","title":"WebSecurity#013: Search Engine Reconnaissance and Information Leakage","href":"/blog/2026-11-13-websecurity-013-search-engine-reconnaissance","group":"Blog","icon":"bi-file-text","description":"Review indexed content for unintended disclosure, validate current exposure, and fix publication controls at the source.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-12-websecurity-012-security-principles","title":"WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults","href":"/blog/2026-11-12-websecurity-012-security-principles","group":"Blog","icon":"bi-file-text","description":"Apply four security principles to permissions, layered controls, service identities, and failure behavior.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","title":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity","href":"/blog/2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","group":"Blog","icon":"bi-file-text","description":"Distinguish vulnerability identifiers, technical severity scores, and deployment-specific remediation priorities.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","title":"WebSecurity#010: OWASP Top 10, WSTG, ASVS, and CWE Explained","href":"/blog/2026-11-10-websecurity-010-owasp-wstg-asvs-cwe","group":"Blog","icon":"bi-file-text","description":"Use awareness categories, security requirements, testing methods, and weakness identifiers for their distinct purposes.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-09-websecurity-009-threat-modeling-trust-boundaries","title":"WebSecurity#009: Threat Modeling and Trust Boundaries","href":"/blog/2026-11-09-websecurity-009-threat-modeling-trust-boundaries","group":"Blog","icon":"bi-file-text","description":"Model data flows, identify changes in trust, and turn plausible threats into specific controls and verification tasks.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-08-websecurity-008-web-application-attack-surface","title":"WebSecurity#008: Understanding the Web Application Attack Surface","href":"/blog/2026-11-08-websecurity-008-web-application-attack-surface","group":"Blog","icon":"bi-file-text","description":"Inventory reachable interfaces, data flows, identities, and dependencies to focus security work on exposed trust boundaries.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-07-websecurity-007-authentication-vs-authorization","title":"WebSecurity#007: Authentication vs. Authorization","href":"/blog/2026-11-07-websecurity-007-authentication-vs-authorization","group":"Blog","icon":"bi-file-text","description":"Separate identity verification from permission checks and enforce both at the server's protected operations.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-06-websecurity-006-cookies-sessions-browser-storage","title":"WebSecurity#006: Cookies, Sessions, and Browser Storage","href":"/blog/2026-11-06-websecurity-006-cookies-sessions-browser-storage","group":"Blog","icon":"bi-file-text","description":"Compare cookie and storage behavior, understand session lifecycles, and choose protections for browser-held state.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-05-websecurity-005-cors","title":"WebSecurity#005: Cross-Origin Resource Sharing (CORS)","href":"/blog/2026-11-05-websecurity-005-cors","group":"Blog","icon":"bi-file-text","description":"Configure deliberate cross-origin access with exact origin rules, preflight handling, credentials, and cache awareness.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-04-websecurity-004-same-origin-policy","title":"WebSecurity#004: Same-Origin Policy (SOP)","href":"/blog/2026-11-04-websecurity-004-same-origin-policy","group":"Blog","icon":"bi-file-text","description":"Learn how origins restrict browser reads, why cross-origin requests can still happen, and where SOP needs supporting controls.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-03-websecurity-003-browser-security-model","title":"WebSecurity#003: Understanding the Browser Security Model","href":"/blog/2026-11-03-websecurity-003-browser-security-model","group":"Blog","icon":"bi-file-text","description":"Understand origins, execution contexts, browser permissions, and the limits of client-side protection.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-02-websecurity-002-how-the-web-works","title":"WebSecurity#002: How the Web Works: HTTP, HTTPS, DNS, TCP/IP","href":"/blog/2026-11-02-websecurity-002-how-the-web-works","group":"Blog","icon":"bi-file-text","description":"Follow a browser request through DNS, transport, TLS, and HTTP to understand where security controls belong.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-11-01-websecurity-001-introduction-to-web-application-security","title":"WebSecurity#001: Introduction to Web Application Security","href":"/blog/2026-11-01-websecurity-001-introduction-to-web-application-security","group":"Blog","icon":"bi-file-text","description":"Learn what web application security protects, how failures happen, and how to begin testing responsibly.","tags":["programming","cybersecurity","WebSecurity"]},{"id":"blog-2026-10-30-dumbphobia-21-oidc-with-keycloak","title":"DumbPhobia#021: OpenID Connect (OIDC) with Keycloak","href":"/blog/2026-10-30-dumbphobia-21-oidc-with-keycloak","group":"Blog","icon":"bi-file-text","description":"Technical article · Authentication and security · Intermediate · 12–15 min read","tags":["system-design"]},{"id":"blog-2026-10-19-tom-luoc-khai-huyen","title":"Tóm lược Kinh Thánh sách thứ 66: Khải Huyền","href":"/blog/2026-10-19-tom-luoc-khai-huyen","group":"Blog","icon":"bi-file-text","description":"Khải Huyền là sách thứ 66 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-18-tom-luoc-giu-de","title":"Tóm lược Kinh Thánh sách thứ 65: Giu-đe","href":"/blog/2026-10-18-tom-luoc-giu-de","group":"Blog","icon":"bi-file-text","description":"Giu-đe là sách thứ 65 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-17-tom-luoc-3-giang","title":"Tóm lược Kinh Thánh sách thứ 64: 3 Giăng","href":"/blog/2026-10-17-tom-luoc-3-giang","group":"Blog","icon":"bi-file-text","description":"3 Giăng là sách thứ 64 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-16-tom-luoc-2-giang","title":"Tóm lược Kinh Thánh sách thứ 63: 2 Giăng","href":"/blog/2026-10-16-tom-luoc-2-giang","group":"Blog","icon":"bi-file-text","description":"2 Giăng là sách thứ 63 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-15-tom-luoc-1-giang","title":"Tóm lược Kinh Thánh sách thứ 62: 1 Giăng","href":"/blog/2026-10-15-tom-luoc-1-giang","group":"Blog","icon":"bi-file-text","description":"1 Giăng là sách thứ 62 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-14-tom-luoc-2-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 61: 2 Phi-e-rơ","href":"/blog/2026-10-14-tom-luoc-2-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"2 Phi-e-rơ là sách thứ 61 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-13-tom-luoc-1-phi-e-ro","title":"Tóm lược Kinh Thánh sách thứ 60: 1 Phi-e-rơ","href":"/blog/2026-10-13-tom-luoc-1-phi-e-ro","group":"Blog","icon":"bi-file-text","description":"1 Phi-e-rơ là sách thứ 60 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-12-tom-luoc-gia-co","title":"Tóm lược Kinh Thánh sách thứ 59: Gia-cơ","href":"/blog/2026-10-12-tom-luoc-gia-co","group":"Blog","icon":"bi-file-text","description":"Gia-cơ là sách thứ 59 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-11-tom-luoc-he-bo-ro","title":"Tóm lược Kinh Thánh sách thứ 58: Hê-bơ-rơ","href":"/blog/2026-10-11-tom-luoc-he-bo-ro","group":"Blog","icon":"bi-file-text","description":"Hê-bơ-rơ là sách thứ 58 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-10-tom-luoc-phi-le-mon","title":"Tóm lược Kinh Thánh sách thứ 57: Phi-lê-môn","href":"/blog/2026-10-10-tom-luoc-phi-le-mon","group":"Blog","icon":"bi-file-text","description":"Phi-lê-môn là sách thứ 57 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-09-tom-luoc-tit","title":"Tóm lược Kinh Thánh sách thứ 56: Tít","href":"/blog/2026-10-09-tom-luoc-tit","group":"Blog","icon":"bi-file-text","description":"Tít là sách thứ 56 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-08-tom-luoc-2-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 55: 2 Ti-mô-thê","href":"/blog/2026-10-08-tom-luoc-2-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"2 Ti-mô-thê là sách thứ 55 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-07-tom-luoc-1-ti-mo-the","title":"Tóm lược Kinh Thánh sách thứ 54: 1 Ti-mô-thê","href":"/blog/2026-10-07-tom-luoc-1-ti-mo-the","group":"Blog","icon":"bi-file-text","description":"1 Ti-mô-thê là sách thứ 54 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 53: 2 Tê-sa-lô-ni-ca","href":"/blog/2026-10-06-tom-luoc-2-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"2 Tê-sa-lô-ni-ca là sách thứ 53 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","title":"Tóm lược Kinh Thánh sách thứ 52: 1 Tê-sa-lô-ni-ca","href":"/blog/2026-10-05-tom-luoc-1-te-sa-lo-ni-ca","group":"Blog","icon":"bi-file-text","description":"1 Tê-sa-lô-ni-ca là sách thứ 52 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-10-04-tom-luoc-co-lo-se","title":"Tóm lược Kinh Thánh sách thứ 51: Cô-lô-se","href":"/blog/2026-10-04-tom-luoc-co-lo-se","group":"Blog","icon":"bi-file-text","description":"Cô-lô-se là sách thứ 51 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-03-tom-luoc-phi-lip","title":"Tóm lược Kinh Thánh sách thứ 50: Phi-líp","href":"/blog/2026-10-03-tom-luoc-phi-lip","group":"Blog","icon":"bi-file-text","description":"Phi-líp là sách thứ 50 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-02-tom-luoc-e-phe-so","title":"Tóm lược Kinh Thánh sách thứ 49: Ê-phê-sô","href":"/blog/2026-10-02-tom-luoc-e-phe-so","group":"Blog","icon":"bi-file-text","description":"Ê-phê-sô là sách thứ 49 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-10-01-tom-luoc-ga-la-ti","title":"Tóm lược Kinh Thánh sách thứ 48: Ga-la-ti","href":"/blog/2026-10-01-tom-luoc-ga-la-ti","group":"Blog","icon":"bi-file-text","description":"Ga-la-ti là sách thứ 48 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-30-tom-luoc-2-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 47: 2 Cô-rinh-tô","href":"/blog/2026-09-30-tom-luoc-2-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"2 Cô-rinh-tô là sách thứ 47 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-29-tom-luoc-1-co-rinh-to","title":"Tóm lược Kinh Thánh sách thứ 46: 1 Cô-rinh-tô","href":"/blog/2026-09-29-tom-luoc-1-co-rinh-to","group":"Blog","icon":"bi-file-text","description":"1 Cô-rinh-tô là sách thứ 46 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-28-tom-luoc-ro-ma","title":"Tóm lược Kinh Thánh sách thứ 45: Rô-ma","href":"/blog/2026-09-28-tom-luoc-ro-ma","group":"Blog","icon":"bi-file-text","description":"Rô-ma là sách thứ 45 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-27-tom-luoc-cong-vu","title":"Tóm lược Kinh Thánh sách thứ 44: Công Vụ","href":"/blog/2026-09-27-tom-luoc-cong-vu","group":"Blog","icon":"bi-file-text","description":"Công Vụ là sách thứ 44 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm...","tags":["christianity"]},{"id":"blog-2026-09-26-tom-luoc-giang","title":"Tóm lược Kinh Thánh sách thứ 43: Giăng","href":"/blog/2026-09-26-tom-luoc-giang","group":"Blog","icon":"bi-file-text","description":"Giăng là sách thứ 43 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-25-tom-luoc-lu-ca","title":"Tóm lược Kinh Thánh sách thứ 42: Lu-ca","href":"/blog/2026-09-25-tom-luoc-lu-ca","group":"Blog","icon":"bi-file-text","description":"Lu-ca là sách thứ 42 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-24-tom-luoc-mac","title":"Tóm lược Kinh Thánh sách thứ 41: Mác","href":"/blog/2026-09-24-tom-luoc-mac","group":"Blog","icon":"bi-file-text","description":"Mác là sách thứ 41 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-23-tom-luoc-ma-thi-o","title":"Tóm lược Kinh Thánh sách thứ 40: Ma-thi-ơ","href":"/blog/2026-09-23-tom-luoc-ma-thi-o","group":"Blog","icon":"bi-file-text","description":"Ma-thi-ơ là sách thứ 40 trong Kinh Thánh và thuộc Tân Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-22-mo-uoc-biet-on","title":"Mơ, ước, biết ơn","href":"/blog/2026-09-22-mo-uoc-biet-on","group":"Blog","icon":"bi-file-text","description":"Có người nói người ta thường mơ về những điều sâu kín nhất trong cuộc đời họ. Họ mơ về...","tags":["reflection","journey"]},{"id":"blog-2026-09-22-tom-luoc-ma-la-chi","title":"Tóm lược Kinh Thánh sách thứ 39: Ma-la-chi","href":"/blog/2026-09-22-tom-luoc-ma-la-chi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ma-la-chi (tiếng Hê-bơ-rơ là Mal'akhi - מַלְאָכִי, nghĩa là \"Sứ Giả Của Ta\" hay \"My Messenger\") là...","tags":["christianity"]},{"id":"blog-2026-09-21-tom-luoc-xa-cha-ri","title":"Tóm lược Kinh Thánh sách thứ 38: Xa-cha-ri","href":"/blog/2026-09-21-tom-luoc-xa-cha-ri","group":"Blog","icon":"bi-file-text","description":"Xa-cha-ri là sách thứ 38 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-20-tom-luoc-a-ghe","title":"Tóm lược Kinh Thánh sách thứ 37: A-ghê","href":"/blog/2026-09-20-tom-luoc-a-ghe","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-ghê (tiếng Hê-bơ-rơ là Chaggai - חַגַּי, nghĩa là \"Lễ Hội\" hoặc \"Đầy Niềm Vui Lễ Hội\",...","tags":["christianity"]},{"id":"blog-2026-09-19-tom-luoc-so-pho-ni","title":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni","href":"/blog/2026-09-19-tom-luoc-so-pho-ni","group":"Blog","icon":"bi-file-text","description":"Sô-phô-ni là sách thứ 36 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","tags":["christianity"]},{"id":"blog-2026-09-18-tom-luoc-ha-ba-cuc","title":"Tóm lược Kinh Thánh sách thứ 35: Ha-ba-cúc","href":"/blog/2026-09-18-tom-luoc-ha-ba-cuc","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ha-ba-cúc (tiếng Hê-bơ-rơ là Chavaqquq - חֲבַקּוּק, có gốc từ động từ chabaq nghĩa là \"Ôm Ấp\",...","tags":["christianity"]},{"id":"blog-2026-09-17-tom-luoc-na-hum","title":"Tóm lược Kinh Thánh sách thứ 34: Na-hum","href":"/blog/2026-09-17-tom-luoc-na-hum","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Na-hum (tiếng Hê-bơ-rơ là Nachum - נַחוּם, nghĩa là \"Sự An Ủi\" hay \"Đấng An Ủi\") là...","tags":["christianity"]},{"id":"blog-2026-09-16-tom-luoc-mi-che","title":"Tóm lược Kinh Thánh sách thứ 33: Mi-chê","href":"/blog/2026-09-16-tom-luoc-mi-che","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Mi-chê (tiếng Hê-bơ-rơ là Mikhayahu - מִיכָיָהוּ, nghĩa là \"Ai Giống Như CHÚA?\" hay \"Ai So Sánh...","tags":["christianity"]},{"id":"blog-2026-09-15-dumbphobia-20-rl-techniques","title":"DumbPhobia#020: The Evolution of Reinforcement Learning","href":"/blog/2026-09-15-dumbphobia-20-rl-techniques","group":"Blog","icon":"bi-file-text","description":"Reinforcement Learning has evolved from relatively simple tabular algorithms into systems that combine deep neural networks, generative models, large offline...","tags":["system-design"]},{"id":"blog-2026-09-15-tom-luoc-gio-na","title":"Tóm lược Kinh Thánh sách thứ 32: Giô-na","href":"/blog/2026-09-15-tom-luoc-gio-na","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-na (tiếng Hê-bơ-rơ là Yonah - יוֹנָה, nghĩa là \"Chim Bồ Câu\") là cuốn sách thứ ba...","tags":["christianity"]},{"id":"blog-2026-09-14-tom-luoc-ap-dia","title":"Tóm lược Kinh Thánh sách thứ 31: Áp-đia","href":"/blog/2026-09-14-tom-luoc-ap-dia","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Áp-đia (tiếng Hê-bơ-rơ là Ovadyah - עֹבַדְיָה, nghĩa là \"Người Phục Vụ CHÚA\" hay \"Tôi Tớ của...","tags":["christianity"]},{"id":"blog-2026-09-13-tom-luoc-a-mot","title":"Tóm lược Kinh Thánh sách thứ 30: A-mốt","href":"/blog/2026-09-13-tom-luoc-a-mot","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri A-mốt (tiếng Hê-bơ-rơ là Amos - עָמוֹס, nghĩa là \"Người Gánh Vác\" hay \"Gánh Nặng\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-12-tom-luoc-gio-en","title":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên","href":"/blog/2026-09-12-tom-luoc-gio-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là Yoel - יוֹאֵל, nghĩa là \"CHÚA là Đức Chúa Trời\" hay \"Yahweh là...","tags":["christianity"]},{"id":"blog-2026-09-11-tom-luoc-o-se","title":"Tóm lược Kinh Thánh sách thứ 28: Ô-sê","href":"/blog/2026-09-11-tom-luoc-o-se","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là Hoshea - הוֹשֵׁעַ, nghĩa là \"Sự Cứu Rỗi\" hay \"Đấng Cứu Giúp\" —...","tags":["christianity"]},{"id":"blog-2026-09-10-tom-luoc-da-ni-en","title":"Tóm lược Kinh Thánh sách thứ 27: Đa-ni-ên","href":"/blog/2026-09-10-tom-luoc-da-ni-en","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Đa-ni-ên (tiếng Hê-bơ-rơ là Daniyyel - דָּנִיֵּאל, nghĩa là \"Đức Chúa Trời là Đấng Phán Xét tôi\"...","tags":["christianity"]},{"id":"blog-2026-09-09-tom-luoc-e-xe-chien","title":"Tóm lược Kinh Thánh sách thứ 26: Ê-xê-chi-ên","href":"/blog/2026-09-09-tom-luoc-e-xe-chien","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-xê-chi-ên (tiếng Hê-bơ-rơ là Yechezqel - יְחֶזְקֵאל, nghĩa là \"Đức Chúa Trời Thêm Sức\" hay \"Đức Chúa...","tags":["christianity"]},{"id":"blog-2026-09-08-dumbphobia-19-cqrs","title":"DumbPhobia#019: Command Query Responsibility Segregation","href":"/blog/2026-09-08-dumbphobia-19-cqrs","group":"Blog","icon":"bi-file-text","description":"CQRS stands for Command Query Responsibility Segregation. It is an architectural pattern that separates operations that change system state from...","tags":["system-design"]},{"id":"blog-2026-09-08-tom-luoc-ca-thuong","title":"Tóm lược Kinh Thánh sách thứ 25: Ca Thương","href":"/blog/2026-09-08-tom-luoc-ca-thuong","group":"Blog","icon":"bi-file-text","description":"Sách Ca Thương (tiếng Hê-bơ-rơ là Eikhah - אֵיכָה, nghĩa là \"Than ôi! Sao đành đoạn...!\" hay Kinot - Điếu...","tags":["christianity"]},{"id":"blog-2026-09-07-dumbphobia-18-wcag-2-dot-2","title":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2","href":"/blog/2026-09-07-dumbphobia-18-wcag-2-dot-2","group":"Blog","icon":"bi-file-text","description":"WCAG — Web Content Accessibility Guidelines is the W3C standard for making websites and web applications accessible to users with...","tags":["system-design"]},{"id":"blog-2026-09-07-tom-luoc-gie-re-mi","title":"Tóm lược Kinh Thánh sách thứ 24: Giê-rê-mi","href":"/blog/2026-09-07-tom-luoc-gie-re-mi","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Giê-rê-mi (tiếng Hê-bơ-rơ là Yirmeyahu - יִרְמְיָהוּ, nghĩa là \"CHÚA Nâng Cao\" hay \"CHÚA Thành Lập\") là...","tags":["christianity"]},{"id":"blog-2026-09-06-tom-luoc-e-sai","title":"Tóm lược Kinh Thánh sách thứ 23: Ê-sai","href":"/blog/2026-09-06-tom-luoc-e-sai","group":"Blog","icon":"bi-file-text","description":"Sách Tiên Tri Ê-sai (tiếng Hê-bơ-rơ là Yeshayahu - יְשַׁעְיָהוּ, nghĩa là \"Sự Cứu Rỗi Thuộc Về CHÚA\") là cuốn...","tags":["christianity"]},{"id":"blog-2026-09-05-tom-luoc-nha-ca","title":"Tóm lược Kinh Thánh sách thứ 22: Nhã Ca","href":"/blog/2026-09-05-tom-luoc-nha-ca","group":"Blog","icon":"bi-file-text","description":"Sách Nhã Ca (tiếng Hê-bơ-rơ là Shir Hashirim - שִׁיר הַשִּׁירִים, nghĩa là \"Bài Ca của các Bài Ca\" hay...","tags":["christianity"]},{"id":"blog-2026-09-04-tom-luoc-truyen-dao","title":"Tóm lược Kinh Thánh sách thứ 21: Truyền Đạo","href":"/blog/2026-09-04-tom-luoc-truyen-dao","group":"Blog","icon":"bi-file-text","description":"Sách Truyền Đạo (tiếng Hê-bơ-rơ là Qoheleth - קֹהֶלֶת, nghĩa là \"Người Giảng Thuyết\", \"Người Triệu Tập Hội Chúng\"; tiếng...","tags":["christianity"]},{"id":"blog-2026-09-03-tom-luoc-cham-ngon","title":"Tóm lược Kinh Thánh sách thứ 20: Châm Ngôn","href":"/blog/2026-09-03-tom-luoc-cham-ngon","group":"Blog","icon":"bi-file-text","description":"Sách Châm Ngôn (tiếng Hê-bơ-rơ là Mishlei - מִשְלֵי) là cuốn sách thứ hai mươi trong Kinh Thánh, đại diện...","tags":["christianity"]},{"id":"blog-2026-09-02-tom-luoc-thi-thien","title":"Tóm lược Kinh Thánh sách thứ 19: Thi Thiên","href":"/blog/2026-09-02-tom-luoc-thi-thien","group":"Blog","icon":"bi-file-text","description":"Sách Thi Thiên (tiếng Hê-bơ-rơ là Tehillim - תְּהִלִּים, nghĩa là \"Những Lời Ca Ngợi\"; tiếng Hy Lạp trong bản...","tags":["christianity"]},{"id":"blog-2026-09-01-tom-luoc-giop","title":"Tóm lược Kinh Thánh sách thứ 18: Gióp","href":"/blog/2026-09-01-tom-luoc-giop","group":"Blog","icon":"bi-file-text","description":"Sách Gióp là cuốn sách thứ mười tám trong Kinh Thánh, mở đầu cho khối Văn Thơ và Văn Chương...","tags":["christianity"]},{"id":"blog-2026-08-31-tom-luoc-e-xo-te","title":"Tóm lược Kinh Thánh sách thứ 17: Ê-xơ-tê","href":"/blog/2026-08-31-tom-luoc-e-xo-te","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-tê là cuốn sách thứ mười bảy trong Kinh Thánh và là sách cuối cùng khép lại khối Sách...","tags":["christianity"]},{"id":"blog-2026-08-30-tom-luoc-ne-he-mi","title":"Tóm lược Kinh Thánh sách thứ 16: Nê-hê-mi","href":"/blog/2026-08-30-tom-luoc-ne-he-mi","group":"Blog","icon":"bi-file-text","description":"Sách Nê-hê-mi tiếp nối dòng lịch sử từ sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ, cả hai hợp...","tags":["christianity"]},{"id":"blog-2026-08-29-tom-luoc-e-xo-ra","title":"Tóm lược Kinh Thánh sách thứ 15: Ê-xơ-ra","href":"/blog/2026-08-29-tom-luoc-e-xo-ra","group":"Blog","icon":"bi-file-text","description":"Sách Ê-xơ-ra (trong nguyên bản Kinh Thánh Hê-bơ-rơ cổ nằm chung một cuộn sách duy nhất với sách Nê-hê-mi) mở...","tags":["christianity"]},{"id":"blog-2026-08-28-tom-luoc-2-su-ky","title":"Tóm lược Kinh Thánh sách thứ 14: 2 Sử Ký","href":"/blog/2026-08-28-tom-luoc-2-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sử Ký tiếp nối mạch lịch sử từ 1 Sử Ký, trong nguyên bản tiếng Hê-bơ-rơ là cuốn...","tags":["christianity"]},{"id":"blog-2026-08-27-tom-luoc-1-su-ky","title":"Tóm lược Kinh Thánh sách thứ 13: 1 Sử Ký","href":"/blog/2026-08-27-tom-luoc-1-su-ky","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sử Ký (trong nguyên bản tiếng Hê-bơ-rơ nằm chung một cuộn sách với 2 Sử Ký mang tên...","tags":["christianity"]},{"id":"blog-2026-08-26-tom-luoc-2-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 12: 2 Các Vua","href":"/blog/2026-08-26-tom-luoc-2-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 2 Các Vua tiếp nối mạch lịch sử bi tráng của dân tộc Do Thái, bao quát một giai...","tags":["christianity"]},{"id":"blog-2026-08-25-tom-luoc-1-cac-vua","title":"Tóm lược Kinh Thánh sách thứ 11: 1 Các Vua","href":"/blog/2026-08-25-tom-luoc-1-cac-vua","group":"Blog","icon":"bi-file-text","description":"Sách 1 Các Vua (nguyên thủy trong Kinh Thánh Hê-bơ-rơ nằm chung một cuộn sách với 2 Các Vua mang...","tags":["christianity"]},{"id":"blog-2026-08-24-tom-luoc-2-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 10: 2 Sa-mu-ên","href":"/blog/2026-08-24-tom-luoc-2-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 2 Sa-mu-ên tiếp nối trọn vẹn mạch lịch sử từ 1 Sa-mu-ên, tập trung toàn bộ vào triều đại...","tags":["christianity"]},{"id":"blog-2026-08-23-tom-luoc-1-sa-mu-en","title":"Tóm lược Kinh Thánh sách thứ 9: 1 Sa-mu-ên","href":"/blog/2026-08-23-tom-luoc-1-sa-mu-en","group":"Blog","icon":"bi-file-text","description":"Sách 1 Sa-mu-ên (cùng với 2 Sa-mu-ên, nguyên thủy trong Kinh Thánh Hê-bơ-rơ là một cuốn sách duy nhất mang...","tags":["christianity"]},{"id":"blog-2026-08-22-tom-luoc-ru-to","title":"Tóm lược Kinh Thánh sách thứ 8: Ru-tơ","href":"/blog/2026-08-22-tom-luoc-ru-to","group":"Blog","icon":"bi-file-text","description":"Sách Ru-tơ là cuốn sách thứ tám trong Kinh Thánh Cựu Ước. Mở đầu bằng cụm từ định vị lịch...","tags":["christianity"]},{"id":"blog-2026-08-21-tom-luoc-cac-quan-xet","title":"Tóm lược Kinh Thánh sách thứ 7: Các Quan Xét","href":"/blog/2026-08-21-tom-luoc-cac-quan-xet","group":"Blog","icon":"bi-file-text","description":"Sách Các Quan Xét (tiếng Hê-bơ-rơ: Shoftim - שֹׁפְטִים, nghĩa là \"Các Đấng Phán Xét\", \"Các Lãnh Tụ\" hay \"Những...","tags":["christianity"]},{"id":"blog-2026-08-20-tom-luoc-gio-sue","title":"Tóm lược Kinh Thánh sách thứ 6: Giô-suê","href":"/blog/2026-08-20-tom-luoc-gio-sue","group":"Blog","icon":"bi-file-text","description":"Sách Giô-suê mở đầu cho phần Sách Lịch Sử trong quy điển Cựu Ước (thuộc nhóm Tiền Tiên Tri trong...","tags":["christianity"]},{"id":"blog-2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","title":"Tóm lược Kinh Thánh sách thứ 5: Phục Truyền Luật Lệ Ký","href":"/blog/2026-08-19-tom-luoc-phuc-truyen-luat-le-ky","group":"Blog","icon":"bi-file-text","description":"Phục Truyền Luật Lệ Ký là sách thứ năm và cũng là cuốn sách khép lại bộ Ngũ Kinh Môi-se...","tags":["christianity"]},{"id":"blog-2026-08-18-tom-luoc-dan-so-ky","title":"Tóm lược Kinh Thánh sách thứ 4: Dân Số Ký","href":"/blog/2026-08-18-tom-luoc-dan-so-ky","group":"Blog","icon":"bi-file-text","description":"Dân Số Ký là sách thứ tư trong Ngũ Kinh Môi-se, tiếp nối ngay sau biến cố lập giao ước...","tags":["christianity"]},{"id":"blog-2026-08-17-tom-luoc-le-vi-ky","title":"Tóm lược Kinh Thánh sách thứ 3: Lê-vi Ký","href":"/blog/2026-08-17-tom-luoc-le-vi-ky","group":"Blog","icon":"bi-file-text","description":"Lê-vi Ký thường bị xem là một trong những sách khó đọc nhất Kinh Thánh vì phần lớn nội dung...","tags":["christianity"]},{"id":"blog-2026-08-16-tom-luoc-xuat-hanh","title":"Tóm lược Kinh Thánh sách thứ 2: Xuất Hành","href":"/blog/2026-08-16-tom-luoc-xuat-hanh","group":"Blog","icon":"bi-file-text","description":"Sách Xuất Hành tiếp nối câu chuyện Sáng Thế Ký: gia đình bảy mươi người của Gia-cốp đến Ai Cập...","tags":["christianity"]},{"id":"blog-2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","title":"DumbPhobia#017: Cách Đọc Thông Số Kỹ Thuật Xe Hơi","href":"/blog/2026-08-15-dumbphobia-17-cach-doc-thong-so-xe-hoi","group":"Blog","icon":"bi-file-text","description":"Mua xe là một trong những quyết định tài chính lớn nhất mà nhiều người phải đưa ra. Thế nhưng...","tags":["automotive","learning"]},{"id":"blog-2026-08-15-tom-luoc-sang-the-ky","title":"Tóm lược Kinh Thánh sách thứ 1: Sáng Thế Ký","href":"/blog/2026-08-15-tom-luoc-sang-the-ky","group":"Blog","icon":"bi-file-text","description":"Sáng Thế ký là một trong 5 sách Ngũ Kinh, nguồn gốc của mọi tôn giáo Abrahamic, là Lời của...","tags":["christianity"]},{"id":"blog-2026-08-14-dumbphobia-16-adas","title":"DumbPhobia#016 ADAS: From Driver Assistance to Fully Autonomous Driving","href":"/blog/2026-08-14-dumbphobia-16-adas","group":"Blog","icon":"bi-file-text","description":"Modern vehicles are rapidly evolving from machines controlled entirely by humans into intelligent systems capable of perceiving their surroundings, predicting...","tags":["system"]},{"id":"blog-2026-08-04-dumbphobia-15-disaster-recovery-plan","title":"DumbPhobia#015 Disaster Recovery Plan","href":"/blog/2026-08-04-dumbphobia-15-disaster-recovery-plan","group":"Blog","icon":"bi-file-text","description":"A Disaster Recovery Plan, commonly called a DRP, is a documented technical process for restoring IT systems, applications, infrastructure, and...","tags":["system"]},{"id":"blog-2026-07-09-dumbphobia-14-image-formats","title":"DumbPhobia#014 Image Formats","href":"/blog/2026-07-09-dumbphobia-14-image-formats","group":"Blog","icon":"bi-file-text","description":"Digital images look simple on the screen, but each image format is built from a different scientific idea. Some formats...","tags":["frontend","system"]},{"id":"blog-2026-06-21-bay","title":"Bẫy","href":"/blog/2026-06-21-bay","group":"Blog","icon":"bi-file-text","description":"Có sự khác biệt rõ ràng về nhu cầu, mong muốn, khát vọng và sở thích, mỗi khái niệm trả...","tags":["christianity"]},{"id":"blog-2026-05-24-nguoi-cha-theo-kinh-thanh","title":"Người Cha Theo Kinh Thánh","href":"/blog/2026-05-24-nguoi-cha-theo-kinh-thanh","group":"Blog","icon":"bi-file-text","description":"Ghi chép từ bài giảng Be A Man - Biblical Manhood Explained trong lúc tìm kiếm về Biblical Manhood.","tags":["christianity"]},{"id":"blog-2026-04-13-dumbphobia-13-the-radio-framework","title":"DumbPhobia#013 The RADIO Framework","href":"/blog/2026-04-13-dumbphobia-13-the-radio-framework","group":"Blog","icon":"bi-file-text","description":"---","tags":["frontend","system"]},{"id":"blog-2026-04-10-dumbphobia-12-rbac-and-abac","title":"DumbPhobia#012 RBAC and ABAC","href":"/blog/2026-04-10-dumbphobia-12-rbac-and-abac","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-04-09-dumbphobia-11-acid-in-dbms","title":"DumbPhobia#011 ACID Principles in DBMS","href":"/blog/2026-04-09-dumbphobia-11-acid-in-dbms","group":"Blog","icon":"bi-file-text","description":"Before ACID makes sense, you need to understand what a transaction is.","tags":["system-design"]},{"id":"blog-2026-04-08-dumbphobia-10-cap-theorem","title":"DumbPhobia#010 CAP Theorem","href":"/blog/2026-04-08-dumbphobia-10-cap-theorem","group":"Blog","icon":"bi-file-text","description":"Formally proposed by Eric Brewer in 2000 and later proved by Gilbert and Lynch in 2002, CAP theorem states:","tags":["system-design"]},{"id":"blog-2026-04-07-dumbphobia-9-es6","title":"DumbPhobia#009 ECMAScript 6","href":"/blog/2026-04-07-dumbphobia-9-es6","group":"Blog","icon":"bi-file-text","description":"ES6, officially called ECMAScript 2015, was the largest single update to JavaScript in its history. Released in June 2015, it...","tags":["frontend"]},{"id":"blog-2026-04-06-dumbphobia-8-solid-principles","title":"DumbPhobia#008 SOLID Principles","href":"/blog/2026-04-06-dumbphobia-8-solid-principles","group":"Blog","icon":"bi-file-text","description":"SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert...","tags":["frontend"]},{"id":"blog-2026-04-05-dumbphobia-7-web-rendering-strategies","title":"DumbPhobia#007 Web Rendering Strategies","href":"/blog/2026-04-05-dumbphobia-7-web-rendering-strategies","group":"Blog","icon":"bi-file-text","description":"A rendering strategy defines where and when your HTML is generated. Every web application has to answer:","tags":["frontend","rendering"]},{"id":"blog-2026-04-04-dumbphobia-6-react-hooks","title":"DumbPhobia#006 30 React Hooks","href":"/blog/2026-04-04-dumbphobia-6-react-hooks","group":"Blog","icon":"bi-file-text","description":"|  | Hook | Category |","tags":["react","frontend"]},{"id":"blog-2026-04-03-dumbphobia-5-frontend-system-design-concepts","title":"DumbPhobia#005 14 Essential Frontend System Design Concepts","href":"/blog/2026-04-03-dumbphobia-5-frontend-system-design-concepts","group":"Blog","icon":"bi-file-text","description":"Before anything else, decide how your application renders content. There are five main strategies:","tags":["frontend","system"]},{"id":"blog-2026-04-02-dumbphobia-4-react-core-concepts","title":"DumbPhobia#004 React Core Concepts","href":"/blog/2026-04-02-dumbphobia-4-react-core-concepts","group":"Blog","icon":"bi-file-text","description":"Components are the building blocks of every React app. They represent all visible parts of an application — buttons, inputs,...","tags":["react","frontend"]},{"id":"blog-2026-04-01-dumbphobia-3-15-frontend-mental-models","title":"DumbPhobia#003 15 Mental Models Every Senior Frontend Engineer Has Mastered","href":"/blog/2026-04-01-dumbphobia-3-15-frontend-mental-models","group":"Blog","icon":"bi-file-text","description":"The critical rendering path describes every step a browser takes to go from raw HTML, CSS, and JavaScript to actual...","tags":["frontend","engineering"]},{"id":"blog-2026-03-23-dumbphobia-2-rbac-and-abac-methods","title":"DumbPhobia#002 RBAC and ABAC methods","href":"/blog/2026-03-23-dumbphobia-2-rbac-and-abac-methods","group":"Blog","icon":"bi-file-text","description":"Access control answers one question: can this user do this thing?","tags":["frontend","system"]},{"id":"blog-2026-03-09-dumbphobia-1-rest-apis","title":"DumbPhobia#001 REST APIs","href":"/blog/2026-03-09-dumbphobia-1-rest-apis","group":"Blog","icon":"bi-file-text","description":"REST (Representational State Transfer) APIs are widely used for communication between systems such as web applications, mobile apps, and backend...","tags":["programming","fullstack"]},{"id":"blog-2026-02-24-chao-bac-ninh","title":"Chào Bắc Ninh","href":"/blog/2026-02-24-chao-bac-ninh","group":"Blog","icon":"bi-file-text","description":"24-02-2026 ngồi trên chuyến xe cuối cùng, nhìn những món đồ cuối cùng chuyển đi khỏi ngôi nhà thân thương...","tags":["reflection","journey"]},{"id":"blog-2026-02-21-dieu-ran-thu-nam","title":"Điều răn thứ NĂM","href":"/blog/2026-02-21-dieu-ran-thu-nam","group":"Blog","icon":"bi-file-text","description":"1. Vai trò của hiếu kinh trong đời sống xã hội Trung Quốc, THS. NGUYỄN THỊ KIỀU MINH | Nghiên...","tags":["growth","disipleship"]},{"id":"blog-2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","title":"Quan điểm Cơ Đốc về ĐẠO ĐỨC NGHỀ","href":"/blog/2026-02-18-quan-diem-co-doc-ve-dao-duc-nghe","group":"Blog","icon":"bi-file-text","description":"Dựa theo Goodheart-Willcox Workplace Expectations, các nhà tuyển dụng hiện đại mong muốn nhân viên đi làm đúng giờ mỗi...","tags":["growth","disipleship"]},{"id":"blog-2026-02-10-toi-loi","title":"Tội lỗi","href":"/blog/2026-02-10-toi-loi","group":"Blog","icon":"bi-file-text","description":"Đã bao giờ bạn nói dối? Đã bao giờ bạn vượt đèn đỏ trong lúc vội vã đến chỗ làm?...","tags":["chritianity","disipleship"]},{"id":"blog-2025-08-31-nha-la-noi-con-tim-huong-ve","title":"Nhà Là Nơi Con Tim Hướng Về","href":"/blog/2025-08-31-nha-la-noi-con-tim-huong-ve","group":"Blog","icon":"bi-file-text","description":"Đây là những dòng thơ xuất hiện trong series Ginny & Georgia giữa lúc Ginny, nữ chính, đang đối diện...","tags":["life","reflection"]},{"id":"blog-2025-05-01-xung-dang-ben-em","title":"Xứng đáng bên em","href":"/blog/2025-05-01-xung-dang-ben-em","group":"Blog","icon":"bi-file-text","description":"\"Nếu số phận đã định tình yêu chúng ta không sẽ có kết quả, vậy tất cả những điều đang...","tags":["life","reflection"]},{"id":"blog-2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","title":"Cầu nguyện từ các sách thư tín của Phao-lô","href":"/blog/2025-03-22-cau-nguyen-tu-cac-sach-thu-tin","group":"Blog","icon":"bi-file-text","description":"Con người đầy tội lỗi và bị chia cắt khỏi sự sống, sự thật - Đức Chúa TrờiVì tình yêu...","tags":["christianity","discipleship"]},{"id":"blog-2025-02-04-Tet-tuoi-23","title":"Tết tuổi 23","href":"/blog/2025-02-04-Tet-tuoi-23","group":"Blog","icon":"bi-file-text","description":"Xuân 2025 thật là xuân đáng nhớ, nó bắt đầu với cảm giác chẳng màng đến về nhà vì nỗi...","tags":["reflection","growth"]},{"id":"blog-2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","title":"Hun đúc, nuôi dưỡng chí khí độc lập ra sao?","href":"/blog/2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","group":"Blog","icon":"bi-file-text","description":"Phần Ba trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","title":"Câu Chuyện Người Cha Và Hai Con Trai - Người Em","href":"/blog/2024-11-10-cau-chuyen-nguoi-cha-va-hai-con-trai-nguoi-em","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ dụ ngôn \"Đứa con hoang đàng\" mà Chúa Giê-xu đã dạy cho các môn đệ,...","tags":["christianity","devotional"]},{"id":"blog-2024-11-07-ki-luat-thuoc-linh-phan-hai","title":"Kỷ Luật Thuộc Linh (phần 2)","href":"/blog/2024-11-07-ki-luat-thuoc-linh-phan-hai","group":"Blog","icon":"bi-file-text","description":"Như Kinh Thánh cho chúng ta biết, Chúa Giê-xu không tổ chức bất kỳ hội thảo cầu nguyện nào, không...","tags":["christianity","discipleship"]},{"id":"blog-2024-11-02-ki-luat-thuoc-linh-phan-mot","title":"Kỷ Luật Thuộc Linh (phần 1)","href":"/blog/2024-11-02-ki-luat-thuoc-linh-phan-mot","group":"Blog","icon":"bi-file-text","description":"Khi nhắc đến từ \"học\" với một số người, sẽ dễ thấy họ rùng mình khi nhớ lại những ngày...","tags":["christianity","discipleship"]},{"id":"blog-2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","title":"Người chịu thiệt thòi nhất là những kẻ vô học","href":"/blog/2024-09-30-nguoi-chiu-thiet-thoi-nhat-la-nhung-ke-vo-hoc","group":"Blog","icon":"bi-file-text","description":"Phần Hai trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","title":"Trời không tạo ra người đứng trên người","href":"/blog/2024-09-28-troi-khong-tao-ra-nguoi-dung-tren-nguoi","group":"Blog","icon":"bi-file-text","description":"Phần Một trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","tags":["learning"]},{"id":"blog-2024-08-28-phuoc","title":"Phước","href":"/blog/2024-08-28-phuoc","group":"Blog","icon":"bi-file-text","description":"Khái niệm \"Phước\" vượt qua ranh giới văn hóa, mang nhiều ý nghĩa khác nhau trong các xã hội đa...","tags":["devotional","discipleship"]},{"id":"blog-2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","title":"Con người và thẩm mỹ","href":"/blog/2024-08-18-con-nguoi-va-xu-huong-danh-gia-tham-my","group":"Blog","icon":"bi-file-text","description":"- Zangwill, Nick, \"Aesthetic Judgment\", The Stanford Encyclopedia of Philosophy (Summer 2023 Edition), Edward N. Zalta & Uri Nodelman (eds.),...","tags":["learning"]},{"id":"blog-2024-08-15-tinh-yeu-la-gi","title":"Tình yêu là gì?","href":"/blog/2024-08-15-tinh-yeu-la-gi","group":"Blog","icon":"bi-file-text","description":"Tình yêu, từ ngàn đời nay, đã trở thành nguồn cảm hứng vô tận cho văn chương, nghệ thuật và...","tags":["learning","devotional"]},{"id":"blog-2024-08-10-su-song-cai-chet-va-khon-ngoan","title":"Sự sống, Cái chết và Khôn ngoan","href":"/blog/2024-08-10-su-song-cai-chet-va-khon-ngoan","group":"Blog","icon":"bi-file-text","description":"Danh thơm tiếng tốt gắn liền với ngày chết, vì biết rằng con người là không toàn hảo, cuộc đời...","tags":["christianity","devotional"]},{"id":"blog-2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","title":"Làm thế nào để làm chủ THÓI QUEN?","href":"/blog/2024-07-10-lam-the-nao-de-lam-chu-thoi-quen","group":"Blog","icon":"bi-file-text","description":"Bài học rút ra từ sách \"Sức mạnh của thói quen\" của tác giả Charles Duhigg.","tags":["learning","growth"]},{"id":"blog-2023-11-27-dich-95-luan-de-cua-martin-luther","title":"Dịch 95 luận đề của Martin Luther (1517)","href":"/blog/2023-11-27-dich-95-luan-de-cua-martin-luther","group":"Blog","icon":"bi-file-text","description":"1. Đức Chúa và Thầy Giê-xu Christ của chúng ta, khi Ngài nói Poenitentiam agite [\"Ăn năn\"], ý muốn rằng...","tags":["chritianity"]},{"id":"blog-2023-11-14-xep-bac-cap-bac","title":"Xếp bậc cấp bậc","href":"/blog/2023-11-14-xep-bac-cap-bac","group":"Blog","icon":"bi-file-text","description":"Hệ thống cấp bậc là một khái niệm bắt nguồn từ văn hóa trò chơi điện tử trong đó các...","tags":["forfun"]},{"id":"blog-2023-10-30-vi-sao-tin-chua","title":"Vì sao tin Chúa?","href":"/blog/2023-10-30-vi-sao-tin-chua","group":"Blog","icon":"bi-file-text","description":"Làm thế nào tôi biết được Chúa tồn tại? Tôi không thể nhìn, nghe, đụng, ngửi và nếm Chúa; tôi...","tags":["testimony","faith"]},{"id":"proj-anchi","title":"Anchi Tracker","href":"/portfolio/anchi","group":"Projects","icon":"bi-briefcase","description":"A private personal finance web application featuring RBAC, audit timelines, budget templates, and dynamic financial health dashboards.","tags":["Next.js","NestJS","PostgreSQL","TypeORM","Tailwind CSS","Zod"]},{"id":"proj-anhoc","title":"Anhoc Gamify","href":"/portfolio/anhoc","group":"Projects","icon":"bi-briefcase","description":"An AI-augmented math learning application for students, featuring timed auto-graded tests, gamified XP shop, and Gemini AI Chatbot.","tags":["Next.js","Express","FastAPI","Google Gemini","Redis","BullMQ","PostgreSQL"]},{"id":"proj-bit-heroes","title":"Familiar Fusion Atlas","href":"/portfolio/bit-heroes","group":"Projects","icon":"bi-briefcase","description":"A static fusion tracking and loadout database for the game Bit Heroes, synced with Fandom snapshots.","tags":["Next.js","React","Static Site Export","Node.js parser","GitHub Pages"]},{"id":"proj-blueoc-timesheet","title":"BlueOC Timesheet","href":"/portfolio/blueoc-timesheet","group":"Projects","icon":"bi-briefcase","description":"An internal full-stack employee timesheet and HR portal solving automated check-ins and multi-level leave approval flows.","tags":["React 18","Express 4","PostgreSQL","Azure AD SSO","AWS S3","Vite"]},{"id":"proj-blueoc-website","title":"BlueOC Website","href":"/portfolio/blueoc-website","group":"Projects","icon":"bi-briefcase","description":"The primary multilingual landing website for BlueOC Technology, featuring localized routing, solution grids, case studies, and Strapi CMS.","tags":["Next.js","React","Tailwind CSS","Strapi CMS","TypeScript","EmailJS"]},{"id":"proj-httlnc","title":"HTNC Platform","href":"/portfolio/httlnc","group":"Projects","icon":"bi-briefcase","description":"A monorepo platform designed for learning, event management, and fellowship within Christian church networks.","tags":["Next.js","NestJS","PostgreSQL","Redis","monorepo (pnpm)"]},{"id":"proj-pss","title":"Aurora PSS Analytics","href":"/portfolio/pss","group":"Projects","icon":"bi-briefcase","description":"A React analytics and ship-building exploration platform for the MMO game Pixel Starships.","tags":["React","Vite","Tailwind CSS","Local Storage","API integration"]},{"id":"proj-song-collections","title":"Song Collections","href":"/portfolio/song-collections","group":"Projects","icon":"bi-briefcase","description":"A real-time search and projection web application for Christian hymns, optimized for desktop and mobile devices.","tags":["React","Create React App","LocalStorage","Excel integration"]},{"id":"proj-yahsaka","title":"Yahsaka Ecosystem","href":"/portfolio/yahsaka","group":"Projects","icon":"bi-briefcase","description":"A multi-platform employee time tracking and workplace management ecosystem supporting multi-organization configurations and GPS spatial-data check-ins.","tags":["Laravel 8","Flutter","React 19","Stripe","PostgreSQL","Riverpod"]}]}],"$L7"]}]}]]}]]}],{"children":["$L8",{"children":["$L9",{"children":["$La",{"children":["$Lb",{},null,false,false]},null,false,false]},null,false,false]},null,false,false]},null,false,false],"$Lc",false]],"m":"$undefined","G":["$d",[]],"S":true}
+e:I[3569,["/_next/static/chunks/0214696fdd2cd127.js"],"default"]
+f:I[92206,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+10:I[73183,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+11:I[21666,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js"],"default"]
+13:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"MetadataBoundary"]
+7:["$","$Le",null,{}]
+8:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/2c371ea474e7e952.js","async":true,"nonce":"$undefined"}]],["$","div",null,{"className":"app-layout","children":[["$","$Lf",null,{}],["$","$L10",null,{}],["$","main",null,{"className":"main-content","children":[["$","$L11",null,{}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L5",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]]}]]}]
+9:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+b:["$","$1","c",{"children":["$L12",[["$","script","script-0",{"src":"/_next/static/chunks/4130f7ccb749ca79.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/183cb13fb51f56fe.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/4ac575bab15fda16.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/98cdf6b3c9ed9713.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}]
+c:["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$14",null,{"name":"Next.Metadata","children":"$L19"}]}]}],null]}]
+1a:I[46177,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/4130f7ccb749ca79.js","/_next/static/chunks/183cb13fb51f56fe.js","/_next/static/chunks/4ac575bab15fda16.js","/_next/static/chunks/98cdf6b3c9ed9713.js"],"default"]
+1b:Tb5fc,
+# Project management overview
+## Overview of Projects
+- Importance of Project
+- Project Drive Change
+- Portfolio, Programs and Projects (Business as usual BAU)
+- Project Lifecycles and Phases (Predictve/Interative/Increamental/Adaptive)
+- Project Management Data and Information
+- Tailoring your Project
+- Managing Benefits and Project Success Measures
+- Project Charter and PM Plan
+
+## The Project management environments
+- Enterprise Environmental Factors
+- Organizational Process Assets
+- Organizational and Project Governance
+- Management Elements
+- Organizational structures
+	- PMO and Project Oriented
+	- Matrix - Strong to Weak
+	- Functional and Organic
+- PMO Types
+	- Directive
+	- Controlling
+	- Supportive
+
+## The Role of the Project Manager
+- The Sphere of Influence
+- Project Manager Competences
+- Qualities and Skills of a Leader
+- Performing Integration
+
+# Process
+## Initiating a Project
+### Develop Project Charter
+#### Inputs
+- Business Documents: Business Case, Benefits Management Plan
+- Agreements
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Brainstorming, Focus Groups, Interviews
+- Interpersonal and Team Skills: Conflict Management, Facilitation, Meeting Management
+- Meetings
+
+#### Outputs
+- Project Charter
+- Assumption Log
+
+### Identify Stakeholders 
+#### Inputs
+- Project Charter
+- Business Documents: Business Case, Benefits Management Plan
+- Project Management Plan: Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents: Change Log, Issue Log, Requirements Documentation
+- Agreements
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Questionnaires and Surveys, Brainstorming
+- Data Analysis: Stakeholder Analysis, Document Analysis
+- Data Representation: Stakeholder Mapping/Presentation
+- Meetings
+
+#### Outputs
+- Stakeholder Register
+- Change Requests
+- Project Management Plan Updates: Requirements Management Plan, Communications Management Plan, Risk Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Assumption Log, Issue Log, Risk Register
+
+## Planning a Project
+### Develop Project Management Plan
+- Project Charter
+#### Inputs
+- Outputs from Other Processes
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Brainstorming, Checklists, Focus Groups, Interview
+- Interpersonal and Team Skills: Conflict Management, Facilitation, Meeting Management
+- Meetings
+
+#### Outputs
+- Project Management Plan
+
+### Plan Scope Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Quality Management Plan, Project Lifecycle Description, Development Approach
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis
+- Meetings
+
+#### Outputs
+- Scope Management Plan
+- Requirements Management Plan
+
+### Collect Requirements
+#### Inputs
+- Project Charter
+- Project Management Plan: Scope Management Plan, Requirements Management Plan, Stakeholder Engagement Plan
+- Project Documents: Assumption Log, Lessons Learned Register, Stakeholder Register
+- Business Documents: Business Case
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Brainstorming, Interviews, Focus Groups, Questionnaires and Surveys, Benchmarking
+- Data Analysis: Document Analysis
+- Decision Making: Voting, Multi-Criteria Decision Analysis
+- Data Representation: Affinity Diagrams, Mind Mapping
+- Interpersonal and Team Skills: Nominal Group Technique, Observation / Conversation, Facilitation
+- Context Diagram
+- Prototypes
+
+#### Outputs
+- Requirements Documentation
+- Requirements Traceability Matrix
+
+### Define Scope
+#### Inputs
+- Project Charter
+- Project Management Plan: Scope Management Plan
+- Project Documents: Assumption Log, Requirements Documentation, Risk Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis
+- Decision Making: Multi-Criteria Decision Making
+- Interpersonal and Team Skills: Facilitation
+- Product Analysis
+
+#### Outputs
+- Project Scope Statement
+- Project Documents Updates: Assumption Log, Requirements Documentation, Requirements Traceability Matrix, Stakeholder Register
+
+### Create WBS
+#### Inputs
+- Project Management Plan: Scope Management Plan
+- Project Documents: Project Scope Statement, Requirements Documentation
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Decomposition
+
+#### Outputs
+- Scope Baseline
+- Project Documents Updates: Assumption Log, Requirements Documentation
+
+### Plan Schedule Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Scope Management Plan, Development Approach
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis
+- Meetings
+
+#### Outputs
+- Schedule Management Plan
+
+### Define Activities
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Scope Baseline
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Decomposition
+- Rolling Wave Planning
+- Meetings
+
+#### Outputs
+- Activity List
+- Activity Attributes
+- Milestone List
+- Change Requests
+- Project Management Plan Updates: Schedule Baseline, Cost Baseline
+
+### Sequence Activities
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Scope Baseline
+- Project Documents: Activity Attributes, Activity List, Assumption Log, Milestone List
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Precedence Diagramming Method
+- Dependency Determination and Integration
+- Leads and Lags
+- Project Management Information System
+
+#### Outputs
+- Project Schedule Network Diagrams
+- Project Documents Updates: Activity Attributes, Activity List, Assumption Log, Milestone List
+
+### Estimate Activity Duration
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Scope Baseline
+- Project Documents: Activity Attributes, Activity List, Assumption Log, Lessons Learned Register, Milestone List, Project Team Assignments, Resource Breakdown Structure, Resource Calendars, Resource Requirements, Risk Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Analogous Estimating
+- Parametric Estimating
+- Three Point Estimating
+- Bottom-Up Estimating
+- Data Analysis: Alternatives Analysis, Reserve Analysis
+- Decision Making: Voting
+- Meetings
+
+#### Outputs
+- Duration Estimates
+- Basis of Estimates
+- Project Documents Updates: Activity Attributes, Assumption Log, Lessons Learned Register
+
+### Develop Schedule
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Scope Baseline
+- Project Documents: Activity Attributes, Activity List, Assumption Log, Basis of Estimates, Duration Estimates, Lessons Learned Register, Milestone List, Project Schedule Network Diagrams, Project Team Assignments, Resource Calendars, Resource Requirements, Risk Register
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Schedule Network Analysis
+- Critical Path Method
+- Resource Optimization
+- Data Analysis: What-if Scenario Analysis, Simulation
+- Leads and Lags
+- Schedule Compression
+- Project Management Information System
+- Agile Release Planning
+
+#### Outputs
+- Schedule Baseline
+- Project Schedule
+- Schedule Data: Schedule Management Plan, Cost Baseline
+- Project Calendars: Activity Attributes, Assumption Log, Duration Estimates, Lessons Learned Register, Resource Requirements, Risk Register
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates
+
+### Plan Cost Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Schedule Management Plan, Risk Management Plan
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis
+- Meetings
+
+#### Outputs
+- Cost Management Plan
+
+### Estimate Costs
+#### Inputs
+- Project Management Plan: Cost Management Plan, Quality Management Plan, Scope Baseline
+- Project Documents: Lessons Learned Register, Project Schedule, Resource Requirements, Risk Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Analogous Estimating
+- Parametric Estimating
+- Bottom-Up Estimating
+- Three-Point Estimating
+- Data Analysis: Alternatives Analysis, Reserve Analysis, Cost of Quality
+- Project Management Information System
+- Decision Making
+
+#### Outputs
+- Cost Estimates
+- Basis of Estimates
+- Project Documents Updates: Assumption Log, Lessons Learned Register, Risk Register
+
+### Determine Budget
+#### Inputs
+- Project Management Plan: Cost Management Plan, Resource Management Plan, Scope Baseline
+- Project Documents: Basis of Estimates, Cost Estimates, Project Schedule, Risk Register
+- Business Documents: Business Case, Benefits Management Plan
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Cost Aggregation
+- Data Analysis: Reserve Analysis
+- Historical Information Review
+- Funding Limit Reconciliation
+- Financing
+
+#### Outputs
+- Cost Baseline
+- Project Funding Requirements
+- Project Documents Updates: Cost Estimates, Project Schedule, Risk Register
+
+### Plan Quality Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Requirements Management Plan, Risk Management Plan, Stakeholder Engagement Plan, Scope Baseline
+- Project Documents: Assumption Log, Requirements Documents, Requirements Traceability Matrix, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Benchmarking, Brainstorming, Interviews
+- Data Analysis: Cost-Benefit Analysis, Cost of Quality
+- Decision Making: Multi-Criteria Decision Analysis
+- Data Representation: Flowcharts, Logical Data Model, Matrix Diagrams, Mind Mapping
+- Test and Inspection Planning
+- Meetings
+
+#### Outputs
+- Quality Management Plan
+- Quality Metrics
+- Project Management Plan Updates: Risk Management Plan, Scope Baseline
+- Project Documents Updates: Lessons Learned Register, Requirements Traceability Matrix, Risk Register, Stakeholder Register
+
+### Plan Resource Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Quality Management Plan, Scope Baseline
+- Project Documents: Project Schedule, Requirements Documentation, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Representation: Hierarchical Charts, Responsibility Assignment Matrix, Text-oriented Formats
+- Organizational Theory
+- Meetings
+
+#### Outputs
+- Resource Management Plan
+- Team Charter
+- Project Documents Updates: Assumption Log, Risk Register
+- Meetings
+- Interpersonal and Team Skills
+- Meetings
+
+### Estimate Activity Resources
+#### Inputs
+- Project Management Plan: Resource Management Plan, Scope Baseline
+- Project Documents: Activity Attributes, Activity List, Assumption Log, Cost Estimates, Resource Calendars, Risk Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Bottom-Up Estimating
+- Analogous Estimating
+- Parametric Estimating
+- Data Analysis: Alternatives Analysis
+- Project Management Information System
+- Meetings
+
+#### Outputs
+- Resource Requirements
+- Basis of Estimates
+- Resource Breakdown Structure
+- Project Documents Updates: Activity Attributes, Assumption Log, Lessons Learned Register
+
+### Plan Communications Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Resource Management Plan, Stakeholder Engagement Plan
+- Project Documents: Requirements Documentation, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Communication Requirements Analysis
+- Communication Technology
+- Communication Models
+- Communication Methods
+- Interpersonal and Team Skills: Communication Styles Assessment, Political Awareness, Cultural Awareness
+- Data Representation: Stakeholder Engagement Assessment Matrix
+- Meetings
+
+#### Outputs
+- Communications Management Plan
+- Project Management Plan Updates: Stakeholder Engagement Plan
+- Project Documents Updates: Project Schedule, Stakeholder Register
+
+### Plan Risk Management
+#### Inputs
+- Project Charter
+- Project Management Plan
+- Project Documents: Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Stakeholder Analysis
+- Meetings
+
+#### Outputs
+- Risk Management Plan
+
+### Identify Risks
+#### Inputs
+- Project Management Plan: Requirements Management Plan, Schedule Management Plan, Cost Management Plan, Quality Management Plan, Resource Management Plan, Risk Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents: Assumption Log, Cost Estimates, Duration Estimates, Issue Log, Lessons Learned Register, Requirements Documentation, Resource Requirements, Stakeholder Register
+- Agreements
+- Project Documentation
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Brainstorming, Checklists, Interviews
+- Data Analysis: Root Cause Analysis, Assumption and Constraint Analysis, SWOT Analysis, Document Analysis
+- Interpersonal and Team Skills: Facilitation
+- Prompt Lists
+- Meetings
+
+#### Outputs
+- Risk Register
+- Risk Report
+- Project Documents Updates: Assumption Log, Issue Log, Lessons Learned Register
+
+### Perform Qualitative Risk Analysis
+#### Inputs
+- Project Management Plan: Risk Management Plan
+- Project Documents: Assumption Log, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering
+- Data Analysis: Risk Data Quality Assessment, Risk Probability and Impact Assessment, Assessment of Other Risk Parameters
+- Interpersonal and Team Skills: Facilitation
+- Risk Categorization
+- Data Representation: Probability and Impact Matrix, Hierarchical Charts
+- Meetings
+
+#### Outputs
+- Project Documents Updates: Assumption Log, Issue Log, Risk Register, Risk Report
+
+### Perform Quantitative Risk Analysis
+#### Inputs
+- Project Management Plan: Risk Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents: Assumption Log, Basis of Estimates, Cost Estimates, Cost Forecasts, Duration Estimates, Milestone List, Resource Requirements, Risk Register, Risk Report, Schedule Forecasts
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Interviews
+- Interpersonal and Team Skills: Facilitation
+- Representations of Uncertainty
+- Data Analysis: Simulations, Sensitivity Analysis, Decision Tree Analysis, Influence Diagrams
+
+#### Outputs
+- Project Documents Updates: Risk Report
+
+### Plan Risk Responses
+#### Inputs
+- Project Management Plan: Resource Management Plan, Risk Management Plan, Cost Baseline
+- Project Documents: Lessons Learned Register, Project Schedule, Project Team Assignments, Resource Calendars, Risk Register, Risk Report, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement: Interviews
+- Data Gathering
+- Interpersonal and Team Skills: Facilitation
+- Strategies for Threats
+- Strategies for Opportunities
+- Contingent Response Strategies
+- Strategies for Overall Project Risk
+- Data Analysis: Alternatives Analysis, Cost-Benefit Analysis
+- Decision Making: Multi-Criteria Decision Analysis
+
+#### Outputs
+- Change Requests
+- Project Management Plan Updates: Schedule Management Plan, Cost Management Plan, Quality Management Plan, Resource Management Plan, Procurement Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Assumption Log, Cost Forecasts, Lessons Learned Register, Project Schedule, Project Team Assignments, Risk Register, Risk Report
+
+### Plan Procurement Management
+#### Inputs
+- Project Charter
+- Business Documents: Business Case, Benefits Management Plan
+- Project Management Plan: Scope Management Plan, Quality Management Plan, Resource Management Plan, Scope Baseline
+- Project Documents: Milestone List, Project Team Assignments, Requirements Documentation, Requirements Traceability Matrix, Resource Requirements, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Market Research
+- Data Analysis: Make-or-Buy Analysis
+- Source Selection Analysis
+- Meetings
+
+#### Outputs
+- Procurement Management Plan
+- Procurement Strategy
+- Bid Documents
+- Procurement Statement of Work
+- Source Selection Criteria
+- Make or Buy Decisions
+- Independent Cost Estimates
+- Change Requests
+- Project Documents Updates: Lessons Learned Register, Milestone List, Requirements Documentation, Requirements Traceability Matrix
+- Organisational Process Assets Updates
+
+### Plan Stakeholder Engagement
+#### Inputs
+- Project Charter
+- Project Management Plan: Resource Management Plan, Communications Management Plan, Risk Management Plan
+- Project Documents: Assumption Log, Change Log, Issue Log, Project Schedule, Risk Register, Stakeholder Register
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Benchmarking
+- Data Analysis: Assumption and Constraint Analysis
+- Decision Making: Prioritization / Ranking
+- Data Representation: Mind Mapping, Stakeholder Engagement Assessment Matrix
+- Meetings
+
+#### Outputs
+- Stakeholder Engagement Plan
+
+## Executing a Project
+### Direct and Manage Project Work
+#### Inputs
+- Project Management Plan
+- Project Documents: Change Log, Lessons Learned Register, Milestone List, Project Communications, Project Schedule, Requirements Traceability Matrix, Risk Register, Risk Report
+- Approved Change Requests
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Project Management Information System
+- Meetings
+
+#### Outputs
+- Deliverables
+- Work Performance Data
+- Issue Log
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Activity List, Assumption Log, Lessons Learned Register, Requirements Documentation, Risk Register, Stakeholder Register
+- Organisational Process Assets Updates
+
+### Manage Project Knowledge
+#### Inputs
+- Project Management Plan
+- Project Documents: Lessons Learned Register, Project Team Assignments, Resource Breakdown Structure, Stakeholder Register
+- Deliverables
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Knowledge Management
+- Information Management
+- Interpersonal and Team Skills: Active Listening, Facilitation, Leadership, Networking, Political Awareness
+
+#### Outputs
+- Lessons Learned Register
+- Project Management Plan Updates
+- Organisational Process Assets Updates
+
+### Manage Quality
+#### Inputs
+- Project Management Plan: Quality Management Plan
+- Project Documents: Lessons Learned Register, Quality Control Measurements, Quality Metrics, Risk Report
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Gathering: Checklists
+- Data Analysis: Alternatives Analysis, Document Analysis, Process Analysis, Root Cause Analysis
+- Decision Making: Multi-Criteria Decision Analysis
+- Data Representation: Affinity Diagrams, Cause and Effect Diagrams, Flowcharts, Histograms, Matrix Diagrams, Scatter Diagrams
+- Problem Solving
+- Audits
+- Quality Improvement Methods
+- Design for X
+
+#### Outputs
+- Quality Reports
+- Test and Evaluation Documents
+- Change Requests
+- Project Management Plan Updates: Quality Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Issue Log, Lessons Learned Register, Risk Register
+
+### Acquire Resources
+#### Inputs
+- Project Management Plan: Resource Management Plan, Procurement Management Plan, Cost Baseline
+- Project Documents: Project Schedule, Resource Calendars, Resource Requirements, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Decision Making: Multi-Criteria Decision Analysis
+- Interpersonal and Team Skills: Negotiation
+- Pre-assignment
+- Virtual Teams
+
+#### Outputs
+- Physical Resource Assignments
+- Project Team Assignments
+- Resource Calendars: Resource Management Plan, Cost Baseline
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Lessons Learned Register, Project Schedule, Resource Breakdown Structure, Resource Requirements, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors Updates
+- Organisational Process Assets Updates
+
+### Develop Team
+#### Inputs
+- Project Management Plan: Resource Management Plan
+- Project Documents: Lessons Learned Register, Project Schedule, Project Team Assignments, Resource Calendars, Team Charter
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Co-location
+- Virtual Teams
+- Communication Technology
+- Conflict Management: Influencing, Motivation, Negotiation, Team Building
+- Recognition and Rewards
+- Training
+- Individual and Team Assessments
+- Meetings
+
+#### Outputs
+- Team Performance Assessments
+- Change Requests
+- Project Management Plan Updates: Resource Management Plan
+- Project Documents Updates: Lessons Learned Register, Project Schedule, Project Team Assignments, Resource Calendars, Team Charter
+- Enterprise Environmental Factors Updates
+- Organisational Process Assets Updates
+
+### Manage Team
+#### Inputs
+- Project Management Plan: Resource Management Plan
+- Project Documents: Issue Log, Lessons Learned Register, Project Team Assignments, Team Charter
+- Work Performance Reports
+- Team Performance Assessments
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Interpersonal and Team Skills: Conflict Management, Decision Making, Emotional Intelligence, Influencing, Leadership
+- Project Management Information System
+
+#### Outputs
+- Change Requests
+- Project Management Plan Updates: Resource Management Plan, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Issue Log, Lessons Learned Register, Project Team Assignments
+- Enterprise Environmental Factors Updates
+
+### Manage Communication
+#### Inputs
+- Project Management Plan: Resource Management Plan, Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents: Change Log, Issue Log, Lessons Learned Register, Quality Report, Risk Report, Stakeholder Register
+- Work Performance Reports
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Communication Technology
+- Communication Methods: Communication Competence, Feedback, Non-verbal, Presentations
+- Communication Skills
+- Project Management Information System
+- Project Reporting
+- Interpersonal and Team Skills: Active Listening, Conflict Management, Cultural Awareness, Meeting Management, Networking, Political Awareness
+- Meetings
+
+#### Outputs
+- Project Communications
+- Project Management Plan Updates: Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Issue Log, Lessons Learned Register, Project Schedule, Risk Register, Stakeholder Register
+- Organisational Process Assets Updates
+
+### Implement Risk Response
+#### Inputs
+- Project Management Plan: Risk Management Plan
+- Project Documents: Lessons Learned Register, Risk Register, Risk Report
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Interpersonal and Team Skills: Influencing
+- Project Management Information System
+
+#### Outputs
+- Change Requests
+- Project Documents Updates: Issue Log, Lessons Learned Register, Project Team Assignments, Risk Register, Risk Report
+
+### Conduct Procurements
+#### Inputs
+- Project Management Plan: Scope Management Plan, Requirements Management Plan, Communications Management Plan, Risk Management Plan, Procurement Management Plan, Configuration Management Plan, Cost Baseline
+- Project Documents: Lessons Learned Register, Project Schedule, Requirements Documentation, Risk Register, Stakeholder Register
+- Procurement Documentation
+- Seller Proposals
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Advertising
+- Bidder Conferences
+- Data Analysis: Proposal Evaluation
+- Interpersonal and Team Skills: Negotiation
+
+#### Outputs
+- Selected Sellers
+- Agreements
+- Change Requests
+- Project Management Plan Updates: Requirements Management Plan, Quality Management Plan, Communications Management Plan, Risk Management Plan, Procurement Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Lessons Learned Register, Requirements Documentation, Requirements Traceability Matrix, Resource Calendars, Risk Register, Stakeholder Register
+- Organisational Process Assets Updates
+
+### Manage Stakeholder Engagement
+#### Inputs
+- Project Management Plan: Communications Management Plan, Risk Management Plan, Stakeholder Engagement Plan, Change Management Plan
+- Project Documents: Change Log, Issue Log, Lessons Learned Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Communication Skills: Feedback
+- Interpersonal and Team Skills: Conflict Management, Cultural Awareness, Negotiation, Observation / Conversation, Political Awareness
+- Ground Rules
+- Meetings
+
+#### Outputs
+- Change Requests
+- Project Management Plan Updates: Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Change Log, Issue Log, Lessons Learned Register, Stakeholder Register
+
+## Monitoring and Controlling a Project
+### Monitor and Control Project Work
+#### Inputs
+- Project Management Plan
+- Project Documents: Assumption Log, Basis of Estimates, Cost Forecasts, Issue Log, Lessons Learned Register, Milestone List, Quality Reports, Risk Register, Risk Report, Schedule Forecasts
+- Work Performance Information
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis, Cost-Benefit Analysis, Earned Value Analysis, Root Cause Analysis, Trend Analysis, Variance Analysis
+- Decision Making: Voting
+- Meetings
+
+#### Outputs
+- Work Performance Reports
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Cost Forecasts, Issue Log, Lessons Learned Register, Risk Register, Schedule Forecasts
+
+### Perform Integrated Change Control
+#### Inputs
+- Project Management Plan: Change Management Plan, Configuration Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents: Basis of Estimates, Change Log, Requirements Traceability Matrix, Risk Report
+- Work Performance Reports
+- Change Requests
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Change Control Tools
+- Data Analysis: Alternatives Analysis, Cost-Benefit Analysis
+- Decision Making: Voting, Autocratic Decision Making, Multicriteria Decision Analysis
+- Meetings
+
+#### Outputs
+- Approved Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Change Log
+
+### Validate Scope
+#### Inputs
+- Project Management Plan: Scope Management Plan, Requirements Management Plan, Scope Baseline
+- Project Documents: Lessons Learned Register, Quality Reports, Requirements Documentation, Requirements Traceability Matrix
+- Verified Deliverables
+- Work Performance Data
+
+#### Tools & Techniques
+- Inspection
+- Decision Making: Voting
+
+#### Outputs
+- Accepted Deliverables
+- Work Performance Information
+- Change Requests
+- Project Documents Updates: Lessons Learned Register, Requirements Documentation, Requirements Traceability Matrix
+
+### Control Scope
+#### Inputs
+- Project Management Plan: Scope Management Plan, Requirements Management Plan, Change Management Plan, Configuration Management Plan, Scope Baseline, Performance Measurement Baseline
+- Project Documents: Lessons Learned Register, Requirements Documentation, Requirements Traceability Matrix
+- Work Performance Data
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Analysis: Variance Analysis, Trend Analysis
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Scope Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline, Performance Measurement Baseline
+- Project Documents Updates: Lessons Learned Register, Requirements Documentation, Requirements Traceability Matrix
+
+### Control Schedule
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Schedule Baseline, Scope Baseline, Performance Measurement Baseline
+- Project Documents: Lessons Learned Register, Project Calendars, Project Schedule, Resource Calendars, Schedule Data
+- Work Performance Data
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Analysis: Earned Value Analysis, Iteration Burndown Chart, Performance Reviews, Trend Analysis, Variance Analysis, What-if Scenario Analysis
+- Critical Path Method
+- Project Management Information System
+- Resource Optimization
+- Leads and Lags
+- Schedule Compression
+
+#### Outputs
+- Work Performance Information
+- Schedule Forecasts
+- Change Requests
+- Project Management Plan Updates: Schedule Management Plan, Schedule Baseline, Cost Baseline, Performance Measurement Baseline
+- Project Documents Updates: Assumption Log, Basis of Estimates, Lessons Learned Register, Project Schedule, Resource Calendars, Risk Register, Schedule Data
+
+### Control Costs
+#### Inputs
+- Project Management Plan: Cost Management Plan, Cost Baseline, Performance Measurement Baseline
+- Project Documents: Lessons Learned Register
+- Project Funding Requirements
+- Work Performance Data
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Earned Value Analysis, Variance Analysis, Trend Analysis, Reserve Analysis
+- To-Complete Performance Index
+- Project Management Information System
+
+#### Outputs
+- Work Performance Information
+- Cost Forecasts
+- Change Requests
+- Project Management Plan Updates: Cost Management Plan, Cost Baseline, Performance Measurement Baseline
+- Project Documents Updates: Assumption Log, Basis of Estimates, Cost Estimates, Lessons Learned Register, Risk Register
+
+### Control Quality
+#### Inputs
+- Project Management Plan: Quality Management Plan
+- Project Documents: Lessons Learned Register, Quality Metrics, Test and Evaluation Documents
+- Approved Test Cases
+- Deliverables
+- Work Performance Data
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Gathering: Checklists, Check Sheets, Statistical Sampling, Questionnaires and Surveys
+- Data Analysis: Performance Reviews, Root Cause Analysis
+- Inspection
+- Testing / Product Evaluations
+- Data Representation: Cause and Effect Diagrams, Control Charts, Histogram, Scatter Diagrams
+- Meetings
+
+#### Outputs
+- Quality Control Measurements
+- Verified Deliverables
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Quality Management Plan
+- Project Documents Updates: Issue Log, Lessons Learned Register, Risk Register, Test and Evaluation Documents
+
+### Control Resources
+#### Inputs
+- Project Management Plan: Resource Management Plan
+- Project Documents: Issue Log, Lessons Learned Register, Physical Resource Assignments, Project Schedule, Resource Breakdown Structure, Resource Requirements, Risk Register
+- Work Performance Data
+- Agreements
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Analysis: Alternatives Analysis, Cost-Benefit Analysis, Performance Reviews, Trend Analysis
+- Problem Solving
+- Interpersonal and Team Skills: Negotiation, Influencing
+- Project Management Information System
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Resource Management Plan, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Assumption Log, Issue Log, Lessons Learned Register, Physical Resource Assignments, Resource Breakdown Structure, Risk Register
+
+### Monitor Communications
+#### Inputs
+- Project Management Plan: Resource Management Plan, Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents: Issue Log, Lessons Learned Register, Project Communications
+- Work Performance Data
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Project Management Information System
+- Data Representation: Stakeholder Engagement Assessment Matrix
+- Interpersonal and Team Skills: Observation / Conversation
+- Meetings
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Issue Log, Lessons Learned Register, Stakeholder Register
+
+### Monitor Risks
+#### Inputs
+- Project Management Plan: Risk Management Plan
+- Project Documents: Issue Log, Lessons Learned Register, Risk Register, Risk Report
+- Work Performance Data
+- Work Performance Reports
+
+#### Tools & Techniques
+- Data Analysis: Performance Analysis, Reserve Analysis
+- Audits
+- Meetings
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Assumption Log, Issue Log, Lessons Learned Register, Risk Register, Risk Report
+- Organisational Process Assets Updates
+
+### Control Procurements
+#### Inputs
+- Project Management Plan: Requirements Management Plan, Risk Management Plan, Procurement Management Plan, Change Management Plan, Schedule Baseline
+- Project Documents: Assumption Log, Lessons Learned Register, Milestone List, Quality Reports, Requirements Traceability Matrix, Risk Register, Stakeholder Register
+- Agreements
+- Procurement Documentation
+- Approved Change Requests
+- Work Performance Data
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Claims Administration
+- Data Analysis: Performance Reviews, Earned Value Analysis, Trend Analysis
+- Inspection
+- Audits
+
+#### Outputs
+- Closed Procurements
+- Work Performance Information
+- Procurement Documentation Updates
+- Change Requests
+- Project Management Plan Updates: Risk Management Plan, Procurement Management Plan, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Lessons Learned Register, Resource Requirements, Requirements Traceability Matrix, Risk Register, Stakeholder Register
+- Organisational Process Assets Updates
+
+### Monitor Stakeholder Engagement
+#### Inputs
+- Project Management Plan: Resource Management Plan, Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents: Issue Log, Lessons Learned Register, Project Communications, Risk Register, Stakeholder Register
+- Work Performance Data
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Analysis: Alternatives Analysis, Root Cause Analysis, Stakeholder Analysis
+- Decision Making: Multi-criteria Decision Making, Voting
+- Data Representation: Stakeholder Engagement Assessment Matrix
+- Communication Skills: Feedback, Presentations
+- Interpersonal and Team Skills: Active Listening, Cultural Awareness, Leadership, Networking, Political Awareness
+- Meetings
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Resource Management Plan, Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Issue Log, Lessons Learned Register, Risk Register, Stakeholder Register
+
+## Closing a Project
+### Close Project or Phases
+#### Inputs
+- Project Charter
+- Project Management Plan
+- Project Documents: Assumption Log, Basis of Estimates, Change Log, Issue Log, Lessons Learned Register, Milestone List, Project Communications, Quality Control Measurements, Quality Reports, Requirements Documentation, Risk Register, Risk Report
+- Accepted Deliverables
+- Business Documents: Business Case, Benefits Management Plan
+- Agreements
+- Procurement Documentation
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Document Analysis, Regression Analysis, Trend Analysis, Variance Analysis
+- Meetings
+
+#### Outputs
+- Project Documents Updates: Lessons Learned Register
+- Final Product, Service or Result Transition
+- Final Report
+- Organisational Process Assets Updates
+
+# Full checklist
+
+[ ] Business Case — Business justification, alternatives, costs, expected value (Core)
+[ ] Benefits Management Plan — Expected benefits, KPIs, realization dates, benefit owners (Core)
+[ ] Agreements / Contracts — Initial commercial or internal authorization agreements (Conditional)
+[ ] Project Charter — Objectives, high-level scope, budget, milestones, authority (Core)
+[ ] Assumption Log — Initial assumptions, constraints, uncertainties (Core)
+[ ] Stakeholder Register — Stakeholder roles, interests, influence, expectations (Core)
+[ ] Project Management Plan — Integrated execution, governance, and control framework (Core)
+[ ] Change Management Plan — Change request, assessment, approval, implementation process (Core)
+[ ] Configuration Management Plan — Version, baseline, and configuration controls (Conditional)
+[ ] Scope Management Plan — How scope is defined, accepted, and controlled (Core)
+[ ] Requirements Management Plan — Requirements collection, prioritization, and change rules (Core)
+[ ] Requirements Documentation — Functional, nonfunctional, business and stakeholder requirements (Core)
+[ ] Requirements Traceability Matrix — Requirements mapped to deliverables, validation, and acceptance (Core)
+[ ] Project Scope Statement — Boundaries, inclusions, exclusions, acceptance criteria (Core)
+[ ] Work Breakdown Structure (WBS) — Hierarchical decomposition of project deliverables (Core)
+[ ] WBS Dictionary — Work-package details, boundaries, owners, acceptance criteria (Core)
+[ ] Scope Baseline — Approved scope statement, WBS, WBS dictionary (Core)
+[ ] Schedule Management Plan — Scheduling method, units, update frequency, thresholds (Core)
+[ ] Activity List — Individual work activities derived from work packages (Core)
+[ ] Activity Attributes — Dependencies, assumptions, constraints, resources, activity details (Core)
+[ ] Milestone List — Key checkpoints and planned milestone dates (Core)
+[ ] Project Schedule Network Diagram — Sequence and relationships among activities (Conditional)
+[ ] Duration Estimates — Estimated effort or elapsed duration by activity (Core)
+[ ] Basis of Estimates — Methods, assumptions, and confidence behind estimates (Core)
+[ ] Project Schedule — Timeline, dependencies, dates, critical path (Core)
+[ ] Schedule Data — Underlying activity and scheduling calculations (Conditional)
+[ ] Project Calendars — Project working days, holidays, nonworking periods (Core)
+[ ] Schedule Baseline — Approved schedule used for performance comparison (Core)
+[ ] Cost Management Plan — Cost estimating, funding, reporting, and control approach (Core)
+[ ] Cost Estimates — Estimated expenses by activity, resource, or work package (Core)
+[ ] Cost Baseline — Approved time-phased project budget (Core)
+[ ] Project Funding Requirements — Funding amounts and when funds are required (Conditional)
+[ ] Quality Management Plan — Quality standards, assurance, testing, acceptance methods (Core)
+[ ] Quality Metrics — Measurable quality targets and tolerances (Core)
+[ ] Resource Management Plan — Staffing, acquisition, development, resource controls (Core)
+[ ] Team Charter — Roles, working agreements, team values, conflict rules (Core)
+[ ] Resource Requirements — Required people, equipment, materials and other resources (Core)
+[ ] Resource Breakdown Structure — Hierarchy of resource categories (Conditional)
+[ ] Resource Calendars — Resource capacity and availability (Core)
+[ ] Responsibility Assignment Matrix (RACI) — Who performs, owns, consults, or receives updates (Recommended)
+[ ] Communications Management Plan — Audience, channels, cadence, formats, responsibility (Core)
+[ ] Stakeholder Engagement Plan — Engagement strategies and stakeholder expectations (Core)
+[ ] Stakeholder Engagement Assessment Matrix — Current versus desired levels of engagement (Recommended)
+[ ] Risk Management Plan — Risk methodology, categories, appetite, escalation thresholds (Core)
+[ ] Risk Register — Threats and opportunities, probability, impact, owners, actions (Core)
+[ ] Risk Report — Overall risk exposure, trends, key uncertainties (Core)
+[ ] Probability and Impact Matrix — Qualitative prioritization of risks (Recommended)
+[ ] Risk Response Plan / Actions — Mitigation, avoidance, transfer, escalation, contingency actions (Recommended)
+[ ] Quantitative Risk Analysis — Simulations, sensitivity analysis, quantified exposure (Conditional)
+[ ] Procurement Management Plan — Procurement process, ownership, contract controls (Conditional)
+[ ] Procurement Strategy — What to source, how to source, contracting approach (Conditional)
+[ ] Make-or-Buy Decision Record — Decision to build internally or source externally (Conditional)
+[ ] Procurement Statement of Work — Supplier deliverables and expectations (Conditional)
+[ ] Bid Documents — RFI, RFQ, RFP or other supplier solicitation documents (Conditional)
+[ ] Source Selection Criteria — Scoring and evaluation rules for suppliers (Conditional)
+[ ] Independent Cost Estimates — Independent benchmarks for supplier cost (Conditional)
+[ ] Deliverables Register — Completed or in-progress deliverables and their owners (Core)
+[ ] Work Performance Data — Raw progress, actual cost, effort and quality observations (Core)
+[ ] Issue Log — Current obstacles, owners, impact, resolutions (Core)
+[ ] Change Request Forms — Formal proposed changes and impact analysis (Core)
+[ ] Change Log — Requests, decisions, approval dates, implementation state (Core)
+[ ] Lessons Learned Register — Continuous learning during delivery (Core)
+[ ] Project Communications / Meeting Records — Meeting minutes, decisions, distribution and follow-ups (Core)
+[ ] Quality Reports — Process quality findings, audits, improvements (Core)
+[ ] Test and Evaluation Documents — Test plans, cases, results, acceptance evidence (Core)
+[ ] Physical Resource Assignments — Allocation of equipment and physical assets (Conditional)
+[ ] Project Team Assignments — Assigned personnel and responsibilities (Core)
+[ ] Team Performance Assessments — Capability, collaboration and team effectiveness (Recommended)
+[ ] Seller Evaluation / Selection Records — Supplier assessments and award decisions (Conditional)
+[ ] Selected Seller Register — Selected external vendors (Conditional)
+[ ] Executed Procurement Agreements — Signed contracts and purchase commitments (Conditional)
+[ ] Work Performance Information — Analyzed progress relative to expectations (Core)
+[ ] Work Performance Reports — Integrated project status and performance summaries (Core)
+[ ] Schedule Forecasts — Projected finish dates and schedule deviations (Core)
+[ ] Cost Forecasts — Estimated final costs and funding outlook (Core)
+[ ] Quality Control Measurements — Results of inspections, tests and quality measurements (Core)
+[ ] Verified Deliverables — Deliverables passing internal quality verification (Core)
+[ ] Accepted Deliverables — Stakeholder/customer acceptance evidence (Core)
+[ ] Approved Change Requests — Approved changes with authorization and implementation tracking (Core)
+[ ] Baseline Revision History — Controlled revisions to scope, schedule and cost baselines (Core)
+[ ] Procurement Performance Records — Vendor performance, claims, inspections, audit evidence (Conditional)
+[ ] Closed Procurement Records — Completed supplier contracts and closure evidence (Conditional)
+[ ] Final Report — Final scope, schedule, cost, quality, benefits outlook and outcomes (Core)
+[ ] Final Acceptance / Sign-Off — Formal confirmation that project deliverables are accepted (Core)
+[ ] Final Product / Service Transition Record — Handover to operations, customer or owning team (Core)
+[ ] Final Lessons Learned Register — Consolidated delivery lessons and recommendations (Core)
+[ ] Project Archive / Records Index — Final approved versions and project evidence (Core)
+[ ] Organizational Process Assets Updates — Reusable templates, process improvements, historical data (Recommended)
+1c:Teabd,---
+type: learning
+title: 'PMP: Project Management'
+titleVi: 'PMP: Quản lý dự án'
+description: Project management foundations and 49 processes, with brief summaries arranged by process group.
+order: 3
+nodes:
+  - id: pmp
+    label: 'PMP: Project Management'
+    description: Project foundations and the 49 processes across five process groups.
+  - id: project-management-overview
+    label: Project management overview
+    description: Understand projects, their working environment, and the project manager role.
+  - id: overview-of-projects
+    label: Overview of Projects
+    description: Explore project value, life cycles, tailoring, and measures of success.
+  - id: the-project-management-environments
+    label: The Project management environments
+    description: Understand how organizational structures, governance, and assets shape projects.
+  - id: the-role-of-the-project-manager
+    label: The Role of the Project Manager
+    description: Lead the team, influence stakeholders, and coordinate project work.
+  - id: process
+    label: Process
+    description: Follow the processes for initiating, planning, executing, monitoring, and closing.
+  - id: initiating-a-project
+    label: Initiating a Project
+    description: Authorize the project and identify the people it affects.
+  - id: develop-project-charter
+    label: Develop Project Charter
+    description: Authorize the project and establish its purpose, objectives, and manager authority.
+  - id: identify-stakeholders
+    label: Identify Stakeholders
+    description: Identify stakeholders and understand their interests, influence, and expectations.
+  - id: planning-a-project
+    label: Planning a Project
+    description: Define the work and plan how to deliver, measure, and control it.
+  - id: develop-project-management-plan
+    label: Develop Project Management Plan
+    description: Integrate the plans and baselines that guide project delivery.
+  - id: plan-scope-management
+    label: Plan Scope Management
+    description: Decide how scope and requirements will be defined, validated, and controlled.
+  - id: collect-requirements
+    label: Collect Requirements
+    description: Capture stakeholder needs and trace them to project deliverables.
+  - id: define-scope
+    label: Define Scope
+    description: Clarify deliverables, boundaries, exclusions, and acceptance criteria.
+  - id: create-wbs
+    label: Create WBS
+    description: Break deliverables into manageable work packages.
+  - id: plan-schedule-management
+    label: Plan Schedule Management
+    description: Set the approach for developing and controlling the schedule.
+  - id: define-activities
+    label: Define Activities
+    description: Identify the activities needed to produce each work package.
+  - id: sequence-activities
+    label: Sequence Activities
+    description: Connect activities through dependencies and logical order.
+  - id: estimate-activity-duration
+    label: Estimate Activity Duration
+    description: Estimate the time needed to complete each activity.
+  - id: develop-schedule
+    label: Develop Schedule
+    description: Combine activities, dependencies, durations, and resources into a schedule.
+  - id: plan-cost-management
+    label: Plan Cost Management
+    description: Define how project costs will be estimated, budgeted, and controlled.
+  - id: estimate-costs
+    label: Estimate Costs
+    description: Estimate the funding needed for project activities and resources.
+  - id: determine-budget
+    label: Determine Budget
+    description: Combine cost estimates and reserves into an approved cost baseline.
+  - id: plan-quality-management
+    label: Plan Quality Management
+    description: Define quality standards and how compliance will be demonstrated.
+  - id: plan-resource-management
+    label: Plan Resource Management
+    description: Plan team roles and the management of people and physical resources.
+  - id: estimate-activity-resources
+    label: Estimate Activity Resources
+    description: Determine the people, equipment, and materials each activity needs.
+  - id: plan-communications-management
+    label: Plan Communications Management
+    description: Decide what information stakeholders need, when, and through which channels.
+  - id: plan-risk-management
+    label: Plan Risk Management
+    description: Set the approach, roles, and criteria for managing project risk.
+  - id: identify-risks
+    label: Identify Risks
+    description: Record potential threats, opportunities, and their causes.
+  - id: perform-qualitative-risk-analysis
+    label: Perform Qualitative Risk Analysis
+    description: Prioritize risks by probability, impact, and other relevant factors.
+  - id: perform-quantitative-risk-analysis
+    label: Perform Quantitative Risk Analysis
+    description: Assess the combined numerical effect of uncertainty on project objectives.
+  - id: plan-risk-responses
+    label: Plan Risk Responses
+    description: Choose actions and owners to address threats and opportunities.
+  - id: plan-procurement-management
+    label: Plan Procurement Management
+    description: Decide what to purchase and how to approach suppliers.
+  - id: plan-stakeholder-engagement
+    label: Plan Stakeholder Engagement
+    description: Plan how to involve stakeholders based on their needs and influence.
+  - id: executing-a-project
+    label: Executing a Project
+    description: Carry out the plan and coordinate people, resources, and stakeholders.
+  - id: direct-and-manage-project-work
+    label: Direct and Manage Project Work
+    description: Lead planned work and implement approved changes to create deliverables.
+  - id: manage-project-knowledge
+    label: Manage Project Knowledge
+    description: Use existing knowledge and capture lessons throughout delivery.
+  - id: manage-quality
+    label: Manage Quality
+    description: Improve processes and build quality into the work.
+  - id: acquire-resources
+    label: Acquire Resources
+    description: Obtain the people, equipment, and materials needed for delivery.
+  - id: develop-team
+    label: Develop Team
+    description: Strengthen team skills, collaboration, and performance.
+  - id: manage-team
+    label: Manage Team
+    description: Track performance, provide feedback, and resolve team issues.
+  - id: manage-communication
+    label: Manage Communication
+    description: Create, share, and store project information for stakeholders.
+  - id: implement-risk-response
+    label: Implement Risk Response
+    description: Carry out the agreed actions for threats and opportunities.
+  - id: conduct-procurements
+    label: Conduct Procurements
+    description: Evaluate supplier proposals, select sellers, and award contracts.
+  - id: manage-stakeholder-engagement
+    label: Manage Stakeholder Engagement
+    description: Work with stakeholders to address concerns and sustain participation.
+  - id: monitoring-and-controlling-a-project
+    label: Monitoring and Controlling a Project
+    description: Compare results with the plan and manage changes and corrective actions.
+  - id: monitor-and-control-project-work
+    label: Monitor and Control Project Work
+    description: Assess overall progress and report performance against project objectives.
+  - id: perform-integrated-change-control
+    label: Perform Integrated Change Control
+    description: Review change requests and coordinate approved changes across the project.
+  - id: validate-scope
+    label: Validate Scope
+    description: Obtain formal acceptance of completed deliverables.
+  - id: control-scope
+    label: Control Scope
+    description: Monitor scope and manage changes to the scope baseline.
+  - id: control-schedule
+    label: Control Schedule
+    description: Track schedule performance and manage changes to the schedule baseline.
+  - id: control-costs
+    label: Control Costs
+    description: Monitor spending, forecast costs, and manage budget changes.
+  - id: control-quality
+    label: Control Quality
+    description: Inspect and test deliverables to verify they meet quality requirements.
+  - id: control-resources
+    label: Control Resources
+    description: Check physical resource use and address shortages or allocation issues.
+  - id: monitor-communications
+    label: Monitor Communications
+    description: Check whether communications meet stakeholder information needs.
+  - id: monitor-risks
+    label: Monitor Risks
+    description: Review risk responses, track existing risks, and identify new risks.
+  - id: control-procurements
+    label: Control Procurements
+    description: Monitor supplier performance, manage contracts, and close procurements.
+  - id: monitor-stakeholder-engagement
+    label: Monitor Stakeholder Engagement
+    description: Review stakeholder relationships and adjust engagement strategies.
+  - id: closing-a-project
+    label: Closing a Project
+    description: Complete the project or phase and hand over its outcomes.
+  - id: close-project-or-phases
+    label: Close Project or Phases
+    description: Finalize activities, hand over results, and archive records and lessons.
+  - id: full-checklist
+    label: Full checklist
+    description: Review essential project records from business case through final handover.
+edges:
+  - source: pmp
+    target: project-management-overview
+  - source: project-management-overview
+    target: overview-of-projects
+  - source: project-management-overview
+    target: the-project-management-environments
+  - source: project-management-overview
+    target: the-role-of-the-project-manager
+  - source: pmp
+    target: process
+  - source: process
+    target: initiating-a-project
+  - source: initiating-a-project
+    target: develop-project-charter
+  - source: develop-project-charter
+    target: identify-stakeholders
+  - source: process
+    target: planning-a-project
+  - source: planning-a-project
+    target: develop-project-management-plan
+  - source: develop-project-management-plan
+    target: plan-scope-management
+  - source: plan-scope-management
+    target: collect-requirements
+  - source: collect-requirements
+    target: define-scope
+  - source: define-scope
+    target: create-wbs
+  - source: create-wbs
+    target: plan-schedule-management
+  - source: plan-schedule-management
+    target: define-activities
+  - source: define-activities
+    target: sequence-activities
+  - source: sequence-activities
+    target: estimate-activity-duration
+  - source: estimate-activity-duration
+    target: develop-schedule
+  - source: develop-schedule
+    target: plan-cost-management
+  - source: plan-cost-management
+    target: estimate-costs
+  - source: estimate-costs
+    target: determine-budget
+  - source: determine-budget
+    target: plan-quality-management
+  - source: plan-quality-management
+    target: plan-resource-management
+  - source: plan-resource-management
+    target: estimate-activity-resources
+  - source: estimate-activity-resources
+    target: plan-communications-management
+  - source: plan-communications-management
+    target: plan-risk-management
+  - source: plan-risk-management
+    target: identify-risks
+  - source: identify-risks
+    target: perform-qualitative-risk-analysis
+  - source: perform-qualitative-risk-analysis
+    target: perform-quantitative-risk-analysis
+  - source: perform-quantitative-risk-analysis
+    target: plan-risk-responses
+  - source: plan-risk-responses
+    target: plan-procurement-management
+  - source: plan-procurement-management
+    target: plan-stakeholder-engagement
+  - source: process
+    target: executing-a-project
+  - source: executing-a-project
+    target: direct-and-manage-project-work
+  - source: direct-and-manage-project-work
+    target: manage-project-knowledge
+  - source: manage-project-knowledge
+    target: manage-quality
+  - source: manage-quality
+    target: acquire-resources
+  - source: acquire-resources
+    target: develop-team
+  - source: develop-team
+    target: manage-team
+  - source: manage-team
+    target: manage-communication
+  - source: manage-communication
+    target: implement-risk-response
+  - source: implement-risk-response
+    target: conduct-procurements
+  - source: conduct-procurements
+    target: manage-stakeholder-engagement
+  - source: process
+    target: monitoring-and-controlling-a-project
+  - source: monitoring-and-controlling-a-project
+    target: monitor-and-control-project-work
+  - source: monitor-and-control-project-work
+    target: perform-integrated-change-control
+  - source: perform-integrated-change-control
+    target: validate-scope
+  - source: validate-scope
+    target: control-scope
+  - source: control-scope
+    target: control-schedule
+  - source: control-schedule
+    target: control-costs
+  - source: control-costs
+    target: control-quality
+  - source: control-quality
+    target: control-resources
+  - source: control-resources
+    target: monitor-communications
+  - source: monitor-communications
+    target: monitor-risks
+  - source: monitor-risks
+    target: control-procurements
+  - source: control-procurements
+    target: monitor-stakeholder-engagement
+  - source: process
+    target: closing-a-project
+  - source: closing-a-project
+    target: close-project-or-phases
+  - source: pmp
+    target: full-checklist
+---
+
+# Project management overview
+## Overview of Projects
+- Importance of Project
+- Project Drive Change
+- Portfolio, Programs and Projects (Business as usual BAU)
+- Project Lifecycles and Phases (Predictve/Interative/Increamental/Adaptive)
+- Project Management Data and Information
+- Tailoring your Project
+- Managing Benefits and Project Success Measures
+- Project Charter and PM Plan
+
+## The Project management environments
+- Enterprise Environmental Factors
+- Organizational Process Assets
+- Organizational and Project Governance
+- Management Elements
+- Organizational structures
+	- PMO and Project Oriented
+	- Matrix - Strong to Weak
+	- Functional and Organic
+- PMO Types
+	- Directive
+	- Controlling
+	- Supportive
+
+## The Role of the Project Manager
+- The Sphere of Influence
+- Project Manager Competences
+- Qualities and Skills of a Leader
+- Performing Integration
+
+# Process
+## Initiating a Project
+### Develop Project Charter
+#### Inputs
+- Business Documents: Business Case, Benefits Management Plan
+- Agreements
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Brainstorming, Focus Groups, Interviews
+- Interpersonal and Team Skills: Conflict Management, Facilitation, Meeting Management
+- Meetings
+
+#### Outputs
+- Project Charter
+- Assumption Log
+
+### Identify Stakeholders 
+#### Inputs
+- Project Charter
+- Business Documents: Business Case, Benefits Management Plan
+- Project Management Plan: Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents: Change Log, Issue Log, Requirements Documentation
+- Agreements
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Questionnaires and Surveys, Brainstorming
+- Data Analysis: Stakeholder Analysis, Document Analysis
+- Data Representation: Stakeholder Mapping/Presentation
+- Meetings
+
+#### Outputs
+- Stakeholder Register
+- Change Requests
+- Project Management Plan Updates: Requirements Management Plan, Communications Management Plan, Risk Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Assumption Log, Issue Log, Risk Register
+
+## Planning a Project
+### Develop Project Management Plan
+- Project Charter
+#### Inputs
+- Outputs from Other Processes
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Brainstorming, Checklists, Focus Groups, Interview
+- Interpersonal and Team Skills: Conflict Management, Facilitation, Meeting Management
+- Meetings
+
+#### Outputs
+- Project Management Plan
+
+### Plan Scope Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Quality Management Plan, Project Lifecycle Description, Development Approach
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis
+- Meetings
+
+#### Outputs
+- Scope Management Plan
+- Requirements Management Plan
+
+### Collect Requirements
+#### Inputs
+- Project Charter
+- Project Management Plan: Scope Management Plan, Requirements Management Plan, Stakeholder Engagement Plan
+- Project Documents: Assumption Log, Lessons Learned Register, Stakeholder Register
+- Business Documents: Business Case
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Brainstorming, Interviews, Focus Groups, Questionnaires and Surveys, Benchmarking
+- Data Analysis: Document Analysis
+- Decision Making: Voting, Multi-Criteria Decision Analysis
+- Data Representation: Affinity Diagrams, Mind Mapping
+- Interpersonal and Team Skills: Nominal Group Technique, Observation / Conversation, Facilitation
+- Context Diagram
+- Prototypes
+
+#### Outputs
+- Requirements Documentation
+- Requirements Traceability Matrix
+
+### Define Scope
+#### Inputs
+- Project Charter
+- Project Management Plan: Scope Management Plan
+- Project Documents: Assumption Log, Requirements Documentation, Risk Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis
+- Decision Making: Multi-Criteria Decision Making
+- Interpersonal and Team Skills: Facilitation
+- Product Analysis
+
+#### Outputs
+- Project Scope Statement
+- Project Documents Updates: Assumption Log, Requirements Documentation, Requirements Traceability Matrix, Stakeholder Register
+
+### Create WBS
+#### Inputs
+- Project Management Plan: Scope Management Plan
+- Project Documents: Project Scope Statement, Requirements Documentation
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Decomposition
+
+#### Outputs
+- Scope Baseline
+- Project Documents Updates: Assumption Log, Requirements Documentation
+
+### Plan Schedule Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Scope Management Plan, Development Approach
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis
+- Meetings
+
+#### Outputs
+- Schedule Management Plan
+
+### Define Activities
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Scope Baseline
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Decomposition
+- Rolling Wave Planning
+- Meetings
+
+#### Outputs
+- Activity List
+- Activity Attributes
+- Milestone List
+- Change Requests
+- Project Management Plan Updates: Schedule Baseline, Cost Baseline
+
+### Sequence Activities
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Scope Baseline
+- Project Documents: Activity Attributes, Activity List, Assumption Log, Milestone List
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Precedence Diagramming Method
+- Dependency Determination and Integration
+- Leads and Lags
+- Project Management Information System
+
+#### Outputs
+- Project Schedule Network Diagrams
+- Project Documents Updates: Activity Attributes, Activity List, Assumption Log, Milestone List
+
+### Estimate Activity Duration
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Scope Baseline
+- Project Documents: Activity Attributes, Activity List, Assumption Log, Lessons Learned Register, Milestone List, Project Team Assignments, Resource Breakdown Structure, Resource Calendars, Resource Requirements, Risk Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Analogous Estimating
+- Parametric Estimating
+- Three Point Estimating
+- Bottom-Up Estimating
+- Data Analysis: Alternatives Analysis, Reserve Analysis
+- Decision Making: Voting
+- Meetings
+
+#### Outputs
+- Duration Estimates
+- Basis of Estimates
+- Project Documents Updates: Activity Attributes, Assumption Log, Lessons Learned Register
+
+### Develop Schedule
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Scope Baseline
+- Project Documents: Activity Attributes, Activity List, Assumption Log, Basis of Estimates, Duration Estimates, Lessons Learned Register, Milestone List, Project Schedule Network Diagrams, Project Team Assignments, Resource Calendars, Resource Requirements, Risk Register
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Schedule Network Analysis
+- Critical Path Method
+- Resource Optimization
+- Data Analysis: What-if Scenario Analysis, Simulation
+- Leads and Lags
+- Schedule Compression
+- Project Management Information System
+- Agile Release Planning
+
+#### Outputs
+- Schedule Baseline
+- Project Schedule
+- Schedule Data: Schedule Management Plan, Cost Baseline
+- Project Calendars: Activity Attributes, Assumption Log, Duration Estimates, Lessons Learned Register, Resource Requirements, Risk Register
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates
+
+### Plan Cost Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Schedule Management Plan, Risk Management Plan
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis
+- Meetings
+
+#### Outputs
+- Cost Management Plan
+
+### Estimate Costs
+#### Inputs
+- Project Management Plan: Cost Management Plan, Quality Management Plan, Scope Baseline
+- Project Documents: Lessons Learned Register, Project Schedule, Resource Requirements, Risk Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Analogous Estimating
+- Parametric Estimating
+- Bottom-Up Estimating
+- Three-Point Estimating
+- Data Analysis: Alternatives Analysis, Reserve Analysis, Cost of Quality
+- Project Management Information System
+- Decision Making
+
+#### Outputs
+- Cost Estimates
+- Basis of Estimates
+- Project Documents Updates: Assumption Log, Lessons Learned Register, Risk Register
+
+### Determine Budget
+#### Inputs
+- Project Management Plan: Cost Management Plan, Resource Management Plan, Scope Baseline
+- Project Documents: Basis of Estimates, Cost Estimates, Project Schedule, Risk Register
+- Business Documents: Business Case, Benefits Management Plan
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Cost Aggregation
+- Data Analysis: Reserve Analysis
+- Historical Information Review
+- Funding Limit Reconciliation
+- Financing
+
+#### Outputs
+- Cost Baseline
+- Project Funding Requirements
+- Project Documents Updates: Cost Estimates, Project Schedule, Risk Register
+
+### Plan Quality Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Requirements Management Plan, Risk Management Plan, Stakeholder Engagement Plan, Scope Baseline
+- Project Documents: Assumption Log, Requirements Documents, Requirements Traceability Matrix, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Benchmarking, Brainstorming, Interviews
+- Data Analysis: Cost-Benefit Analysis, Cost of Quality
+- Decision Making: Multi-Criteria Decision Analysis
+- Data Representation: Flowcharts, Logical Data Model, Matrix Diagrams, Mind Mapping
+- Test and Inspection Planning
+- Meetings
+
+#### Outputs
+- Quality Management Plan
+- Quality Metrics
+- Project Management Plan Updates: Risk Management Plan, Scope Baseline
+- Project Documents Updates: Lessons Learned Register, Requirements Traceability Matrix, Risk Register, Stakeholder Register
+
+### Plan Resource Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Quality Management Plan, Scope Baseline
+- Project Documents: Project Schedule, Requirements Documentation, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Representation: Hierarchical Charts, Responsibility Assignment Matrix, Text-oriented Formats
+- Organizational Theory
+- Meetings
+
+#### Outputs
+- Resource Management Plan
+- Team Charter
+- Project Documents Updates: Assumption Log, Risk Register
+- Meetings
+- Interpersonal and Team Skills
+- Meetings
+
+### Estimate Activity Resources
+#### Inputs
+- Project Management Plan: Resource Management Plan, Scope Baseline
+- Project Documents: Activity Attributes, Activity List, Assumption Log, Cost Estimates, Resource Calendars, Risk Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Bottom-Up Estimating
+- Analogous Estimating
+- Parametric Estimating
+- Data Analysis: Alternatives Analysis
+- Project Management Information System
+- Meetings
+
+#### Outputs
+- Resource Requirements
+- Basis of Estimates
+- Resource Breakdown Structure
+- Project Documents Updates: Activity Attributes, Assumption Log, Lessons Learned Register
+
+### Plan Communications Management
+#### Inputs
+- Project Charter
+- Project Management Plan: Resource Management Plan, Stakeholder Engagement Plan
+- Project Documents: Requirements Documentation, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Communication Requirements Analysis
+- Communication Technology
+- Communication Models
+- Communication Methods
+- Interpersonal and Team Skills: Communication Styles Assessment, Political Awareness, Cultural Awareness
+- Data Representation: Stakeholder Engagement Assessment Matrix
+- Meetings
+
+#### Outputs
+- Communications Management Plan
+- Project Management Plan Updates: Stakeholder Engagement Plan
+- Project Documents Updates: Project Schedule, Stakeholder Register
+
+### Plan Risk Management
+#### Inputs
+- Project Charter
+- Project Management Plan
+- Project Documents: Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Stakeholder Analysis
+- Meetings
+
+#### Outputs
+- Risk Management Plan
+
+### Identify Risks
+#### Inputs
+- Project Management Plan: Requirements Management Plan, Schedule Management Plan, Cost Management Plan, Quality Management Plan, Resource Management Plan, Risk Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents: Assumption Log, Cost Estimates, Duration Estimates, Issue Log, Lessons Learned Register, Requirements Documentation, Resource Requirements, Stakeholder Register
+- Agreements
+- Project Documentation
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Brainstorming, Checklists, Interviews
+- Data Analysis: Root Cause Analysis, Assumption and Constraint Analysis, SWOT Analysis, Document Analysis
+- Interpersonal and Team Skills: Facilitation
+- Prompt Lists
+- Meetings
+
+#### Outputs
+- Risk Register
+- Risk Report
+- Project Documents Updates: Assumption Log, Issue Log, Lessons Learned Register
+
+### Perform Qualitative Risk Analysis
+#### Inputs
+- Project Management Plan: Risk Management Plan
+- Project Documents: Assumption Log, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering
+- Data Analysis: Risk Data Quality Assessment, Risk Probability and Impact Assessment, Assessment of Other Risk Parameters
+- Interpersonal and Team Skills: Facilitation
+- Risk Categorization
+- Data Representation: Probability and Impact Matrix, Hierarchical Charts
+- Meetings
+
+#### Outputs
+- Project Documents Updates: Assumption Log, Issue Log, Risk Register, Risk Report
+
+### Perform Quantitative Risk Analysis
+#### Inputs
+- Project Management Plan: Risk Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents: Assumption Log, Basis of Estimates, Cost Estimates, Cost Forecasts, Duration Estimates, Milestone List, Resource Requirements, Risk Register, Risk Report, Schedule Forecasts
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Interviews
+- Interpersonal and Team Skills: Facilitation
+- Representations of Uncertainty
+- Data Analysis: Simulations, Sensitivity Analysis, Decision Tree Analysis, Influence Diagrams
+
+#### Outputs
+- Project Documents Updates: Risk Report
+
+### Plan Risk Responses
+#### Inputs
+- Project Management Plan: Resource Management Plan, Risk Management Plan, Cost Baseline
+- Project Documents: Lessons Learned Register, Project Schedule, Project Team Assignments, Resource Calendars, Risk Register, Risk Report, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement: Interviews
+- Data Gathering
+- Interpersonal and Team Skills: Facilitation
+- Strategies for Threats
+- Strategies for Opportunities
+- Contingent Response Strategies
+- Strategies for Overall Project Risk
+- Data Analysis: Alternatives Analysis, Cost-Benefit Analysis
+- Decision Making: Multi-Criteria Decision Analysis
+
+#### Outputs
+- Change Requests
+- Project Management Plan Updates: Schedule Management Plan, Cost Management Plan, Quality Management Plan, Resource Management Plan, Procurement Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Assumption Log, Cost Forecasts, Lessons Learned Register, Project Schedule, Project Team Assignments, Risk Register, Risk Report
+
+### Plan Procurement Management
+#### Inputs
+- Project Charter
+- Business Documents: Business Case, Benefits Management Plan
+- Project Management Plan: Scope Management Plan, Quality Management Plan, Resource Management Plan, Scope Baseline
+- Project Documents: Milestone List, Project Team Assignments, Requirements Documentation, Requirements Traceability Matrix, Resource Requirements, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Market Research
+- Data Analysis: Make-or-Buy Analysis
+- Source Selection Analysis
+- Meetings
+
+#### Outputs
+- Procurement Management Plan
+- Procurement Strategy
+- Bid Documents
+- Procurement Statement of Work
+- Source Selection Criteria
+- Make or Buy Decisions
+- Independent Cost Estimates
+- Change Requests
+- Project Documents Updates: Lessons Learned Register, Milestone List, Requirements Documentation, Requirements Traceability Matrix
+- Organisational Process Assets Updates
+
+### Plan Stakeholder Engagement
+#### Inputs
+- Project Charter
+- Project Management Plan: Resource Management Plan, Communications Management Plan, Risk Management Plan
+- Project Documents: Assumption Log, Change Log, Issue Log, Project Schedule, Risk Register, Stakeholder Register
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Gathering: Benchmarking
+- Data Analysis: Assumption and Constraint Analysis
+- Decision Making: Prioritization / Ranking
+- Data Representation: Mind Mapping, Stakeholder Engagement Assessment Matrix
+- Meetings
+
+#### Outputs
+- Stakeholder Engagement Plan
+
+## Executing a Project
+### Direct and Manage Project Work
+#### Inputs
+- Project Management Plan
+- Project Documents: Change Log, Lessons Learned Register, Milestone List, Project Communications, Project Schedule, Requirements Traceability Matrix, Risk Register, Risk Report
+- Approved Change Requests
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Project Management Information System
+- Meetings
+
+#### Outputs
+- Deliverables
+- Work Performance Data
+- Issue Log
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Activity List, Assumption Log, Lessons Learned Register, Requirements Documentation, Risk Register, Stakeholder Register
+- Organisational Process Assets Updates
+
+### Manage Project Knowledge
+#### Inputs
+- Project Management Plan
+- Project Documents: Lessons Learned Register, Project Team Assignments, Resource Breakdown Structure, Stakeholder Register
+- Deliverables
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Knowledge Management
+- Information Management
+- Interpersonal and Team Skills: Active Listening, Facilitation, Leadership, Networking, Political Awareness
+
+#### Outputs
+- Lessons Learned Register
+- Project Management Plan Updates
+- Organisational Process Assets Updates
+
+### Manage Quality
+#### Inputs
+- Project Management Plan: Quality Management Plan
+- Project Documents: Lessons Learned Register, Quality Control Measurements, Quality Metrics, Risk Report
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Gathering: Checklists
+- Data Analysis: Alternatives Analysis, Document Analysis, Process Analysis, Root Cause Analysis
+- Decision Making: Multi-Criteria Decision Analysis
+- Data Representation: Affinity Diagrams, Cause and Effect Diagrams, Flowcharts, Histograms, Matrix Diagrams, Scatter Diagrams
+- Problem Solving
+- Audits
+- Quality Improvement Methods
+- Design for X
+
+#### Outputs
+- Quality Reports
+- Test and Evaluation Documents
+- Change Requests
+- Project Management Plan Updates: Quality Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Issue Log, Lessons Learned Register, Risk Register
+
+### Acquire Resources
+#### Inputs
+- Project Management Plan: Resource Management Plan, Procurement Management Plan, Cost Baseline
+- Project Documents: Project Schedule, Resource Calendars, Resource Requirements, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Decision Making: Multi-Criteria Decision Analysis
+- Interpersonal and Team Skills: Negotiation
+- Pre-assignment
+- Virtual Teams
+
+#### Outputs
+- Physical Resource Assignments
+- Project Team Assignments
+- Resource Calendars: Resource Management Plan, Cost Baseline
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Lessons Learned Register, Project Schedule, Resource Breakdown Structure, Resource Requirements, Risk Register, Stakeholder Register
+- Enterprise Environmental Factors Updates
+- Organisational Process Assets Updates
+
+### Develop Team
+#### Inputs
+- Project Management Plan: Resource Management Plan
+- Project Documents: Lessons Learned Register, Project Schedule, Project Team Assignments, Resource Calendars, Team Charter
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Co-location
+- Virtual Teams
+- Communication Technology
+- Conflict Management: Influencing, Motivation, Negotiation, Team Building
+- Recognition and Rewards
+- Training
+- Individual and Team Assessments
+- Meetings
+
+#### Outputs
+- Team Performance Assessments
+- Change Requests
+- Project Management Plan Updates: Resource Management Plan
+- Project Documents Updates: Lessons Learned Register, Project Schedule, Project Team Assignments, Resource Calendars, Team Charter
+- Enterprise Environmental Factors Updates
+- Organisational Process Assets Updates
+
+### Manage Team
+#### Inputs
+- Project Management Plan: Resource Management Plan
+- Project Documents: Issue Log, Lessons Learned Register, Project Team Assignments, Team Charter
+- Work Performance Reports
+- Team Performance Assessments
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Interpersonal and Team Skills: Conflict Management, Decision Making, Emotional Intelligence, Influencing, Leadership
+- Project Management Information System
+
+#### Outputs
+- Change Requests
+- Project Management Plan Updates: Resource Management Plan, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Issue Log, Lessons Learned Register, Project Team Assignments
+- Enterprise Environmental Factors Updates
+
+### Manage Communication
+#### Inputs
+- Project Management Plan: Resource Management Plan, Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents: Change Log, Issue Log, Lessons Learned Register, Quality Report, Risk Report, Stakeholder Register
+- Work Performance Reports
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Communication Technology
+- Communication Methods: Communication Competence, Feedback, Non-verbal, Presentations
+- Communication Skills
+- Project Management Information System
+- Project Reporting
+- Interpersonal and Team Skills: Active Listening, Conflict Management, Cultural Awareness, Meeting Management, Networking, Political Awareness
+- Meetings
+
+#### Outputs
+- Project Communications
+- Project Management Plan Updates: Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Issue Log, Lessons Learned Register, Project Schedule, Risk Register, Stakeholder Register
+- Organisational Process Assets Updates
+
+### Implement Risk Response
+#### Inputs
+- Project Management Plan: Risk Management Plan
+- Project Documents: Lessons Learned Register, Risk Register, Risk Report
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Interpersonal and Team Skills: Influencing
+- Project Management Information System
+
+#### Outputs
+- Change Requests
+- Project Documents Updates: Issue Log, Lessons Learned Register, Project Team Assignments, Risk Register, Risk Report
+
+### Conduct Procurements
+#### Inputs
+- Project Management Plan: Scope Management Plan, Requirements Management Plan, Communications Management Plan, Risk Management Plan, Procurement Management Plan, Configuration Management Plan, Cost Baseline
+- Project Documents: Lessons Learned Register, Project Schedule, Requirements Documentation, Risk Register, Stakeholder Register
+- Procurement Documentation
+- Seller Proposals
+- Enterprise Environmental Factors
+- Organizational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Advertising
+- Bidder Conferences
+- Data Analysis: Proposal Evaluation
+- Interpersonal and Team Skills: Negotiation
+
+#### Outputs
+- Selected Sellers
+- Agreements
+- Change Requests
+- Project Management Plan Updates: Requirements Management Plan, Quality Management Plan, Communications Management Plan, Risk Management Plan, Procurement Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Lessons Learned Register, Requirements Documentation, Requirements Traceability Matrix, Resource Calendars, Risk Register, Stakeholder Register
+- Organisational Process Assets Updates
+
+### Manage Stakeholder Engagement
+#### Inputs
+- Project Management Plan: Communications Management Plan, Risk Management Plan, Stakeholder Engagement Plan, Change Management Plan
+- Project Documents: Change Log, Issue Log, Lessons Learned Register, Stakeholder Register
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Communication Skills: Feedback
+- Interpersonal and Team Skills: Conflict Management, Cultural Awareness, Negotiation, Observation / Conversation, Political Awareness
+- Ground Rules
+- Meetings
+
+#### Outputs
+- Change Requests
+- Project Management Plan Updates: Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Change Log, Issue Log, Lessons Learned Register, Stakeholder Register
+
+## Monitoring and Controlling a Project
+### Monitor and Control Project Work
+#### Inputs
+- Project Management Plan
+- Project Documents: Assumption Log, Basis of Estimates, Cost Forecasts, Issue Log, Lessons Learned Register, Milestone List, Quality Reports, Risk Register, Risk Report, Schedule Forecasts
+- Work Performance Information
+- Agreements
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Alternatives Analysis, Cost-Benefit Analysis, Earned Value Analysis, Root Cause Analysis, Trend Analysis, Variance Analysis
+- Decision Making: Voting
+- Meetings
+
+#### Outputs
+- Work Performance Reports
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Cost Forecasts, Issue Log, Lessons Learned Register, Risk Register, Schedule Forecasts
+
+### Perform Integrated Change Control
+#### Inputs
+- Project Management Plan: Change Management Plan, Configuration Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline
+- Project Documents: Basis of Estimates, Change Log, Requirements Traceability Matrix, Risk Report
+- Work Performance Reports
+- Change Requests
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Change Control Tools
+- Data Analysis: Alternatives Analysis, Cost-Benefit Analysis
+- Decision Making: Voting, Autocratic Decision Making, Multicriteria Decision Analysis
+- Meetings
+
+#### Outputs
+- Approved Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Change Log
+
+### Validate Scope
+#### Inputs
+- Project Management Plan: Scope Management Plan, Requirements Management Plan, Scope Baseline
+- Project Documents: Lessons Learned Register, Quality Reports, Requirements Documentation, Requirements Traceability Matrix
+- Verified Deliverables
+- Work Performance Data
+
+#### Tools & Techniques
+- Inspection
+- Decision Making: Voting
+
+#### Outputs
+- Accepted Deliverables
+- Work Performance Information
+- Change Requests
+- Project Documents Updates: Lessons Learned Register, Requirements Documentation, Requirements Traceability Matrix
+
+### Control Scope
+#### Inputs
+- Project Management Plan: Scope Management Plan, Requirements Management Plan, Change Management Plan, Configuration Management Plan, Scope Baseline, Performance Measurement Baseline
+- Project Documents: Lessons Learned Register, Requirements Documentation, Requirements Traceability Matrix
+- Work Performance Data
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Analysis: Variance Analysis, Trend Analysis
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Scope Management Plan, Scope Baseline, Schedule Baseline, Cost Baseline, Performance Measurement Baseline
+- Project Documents Updates: Lessons Learned Register, Requirements Documentation, Requirements Traceability Matrix
+
+### Control Schedule
+#### Inputs
+- Project Management Plan: Schedule Management Plan, Schedule Baseline, Scope Baseline, Performance Measurement Baseline
+- Project Documents: Lessons Learned Register, Project Calendars, Project Schedule, Resource Calendars, Schedule Data
+- Work Performance Data
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Analysis: Earned Value Analysis, Iteration Burndown Chart, Performance Reviews, Trend Analysis, Variance Analysis, What-if Scenario Analysis
+- Critical Path Method
+- Project Management Information System
+- Resource Optimization
+- Leads and Lags
+- Schedule Compression
+
+#### Outputs
+- Work Performance Information
+- Schedule Forecasts
+- Change Requests
+- Project Management Plan Updates: Schedule Management Plan, Schedule Baseline, Cost Baseline, Performance Measurement Baseline
+- Project Documents Updates: Assumption Log, Basis of Estimates, Lessons Learned Register, Project Schedule, Resource Calendars, Risk Register, Schedule Data
+
+### Control Costs
+#### Inputs
+- Project Management Plan: Cost Management Plan, Cost Baseline, Performance Measurement Baseline
+- Project Documents: Lessons Learned Register
+- Project Funding Requirements
+- Work Performance Data
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Earned Value Analysis, Variance Analysis, Trend Analysis, Reserve Analysis
+- To-Complete Performance Index
+- Project Management Information System
+
+#### Outputs
+- Work Performance Information
+- Cost Forecasts
+- Change Requests
+- Project Management Plan Updates: Cost Management Plan, Cost Baseline, Performance Measurement Baseline
+- Project Documents Updates: Assumption Log, Basis of Estimates, Cost Estimates, Lessons Learned Register, Risk Register
+
+### Control Quality
+#### Inputs
+- Project Management Plan: Quality Management Plan
+- Project Documents: Lessons Learned Register, Quality Metrics, Test and Evaluation Documents
+- Approved Test Cases
+- Deliverables
+- Work Performance Data
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Gathering: Checklists, Check Sheets, Statistical Sampling, Questionnaires and Surveys
+- Data Analysis: Performance Reviews, Root Cause Analysis
+- Inspection
+- Testing / Product Evaluations
+- Data Representation: Cause and Effect Diagrams, Control Charts, Histogram, Scatter Diagrams
+- Meetings
+
+#### Outputs
+- Quality Control Measurements
+- Verified Deliverables
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Quality Management Plan
+- Project Documents Updates: Issue Log, Lessons Learned Register, Risk Register, Test and Evaluation Documents
+
+### Control Resources
+#### Inputs
+- Project Management Plan: Resource Management Plan
+- Project Documents: Issue Log, Lessons Learned Register, Physical Resource Assignments, Project Schedule, Resource Breakdown Structure, Resource Requirements, Risk Register
+- Work Performance Data
+- Agreements
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Analysis: Alternatives Analysis, Cost-Benefit Analysis, Performance Reviews, Trend Analysis
+- Problem Solving
+- Interpersonal and Team Skills: Negotiation, Influencing
+- Project Management Information System
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Resource Management Plan, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Assumption Log, Issue Log, Lessons Learned Register, Physical Resource Assignments, Resource Breakdown Structure, Risk Register
+
+### Monitor Communications
+#### Inputs
+- Project Management Plan: Resource Management Plan, Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents: Issue Log, Lessons Learned Register, Project Communications
+- Work Performance Data
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Project Management Information System
+- Data Representation: Stakeholder Engagement Assessment Matrix
+- Interpersonal and Team Skills: Observation / Conversation
+- Meetings
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Issue Log, Lessons Learned Register, Stakeholder Register
+
+### Monitor Risks
+#### Inputs
+- Project Management Plan: Risk Management Plan
+- Project Documents: Issue Log, Lessons Learned Register, Risk Register, Risk Report
+- Work Performance Data
+- Work Performance Reports
+
+#### Tools & Techniques
+- Data Analysis: Performance Analysis, Reserve Analysis
+- Audits
+- Meetings
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates
+- Project Documents Updates: Assumption Log, Issue Log, Lessons Learned Register, Risk Register, Risk Report
+- Organisational Process Assets Updates
+
+### Control Procurements
+#### Inputs
+- Project Management Plan: Requirements Management Plan, Risk Management Plan, Procurement Management Plan, Change Management Plan, Schedule Baseline
+- Project Documents: Assumption Log, Lessons Learned Register, Milestone List, Quality Reports, Requirements Traceability Matrix, Risk Register, Stakeholder Register
+- Agreements
+- Procurement Documentation
+- Approved Change Requests
+- Work Performance Data
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Claims Administration
+- Data Analysis: Performance Reviews, Earned Value Analysis, Trend Analysis
+- Inspection
+- Audits
+
+#### Outputs
+- Closed Procurements
+- Work Performance Information
+- Procurement Documentation Updates
+- Change Requests
+- Project Management Plan Updates: Risk Management Plan, Procurement Management Plan, Schedule Baseline, Cost Baseline
+- Project Documents Updates: Lessons Learned Register, Resource Requirements, Requirements Traceability Matrix, Risk Register, Stakeholder Register
+- Organisational Process Assets Updates
+
+### Monitor Stakeholder Engagement
+#### Inputs
+- Project Management Plan: Resource Management Plan, Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents: Issue Log, Lessons Learned Register, Project Communications, Risk Register, Stakeholder Register
+- Work Performance Data
+- Enterprise Environmental Factors
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Data Analysis: Alternatives Analysis, Root Cause Analysis, Stakeholder Analysis
+- Decision Making: Multi-criteria Decision Making, Voting
+- Data Representation: Stakeholder Engagement Assessment Matrix
+- Communication Skills: Feedback, Presentations
+- Interpersonal and Team Skills: Active Listening, Cultural Awareness, Leadership, Networking, Political Awareness
+- Meetings
+
+#### Outputs
+- Work Performance Information
+- Change Requests
+- Project Management Plan Updates: Resource Management Plan, Communications Management Plan, Stakeholder Engagement Plan
+- Project Documents Updates: Issue Log, Lessons Learned Register, Risk Register, Stakeholder Register
+
+## Closing a Project
+### Close Project or Phases
+#### Inputs
+- Project Charter
+- Project Management Plan
+- Project Documents: Assumption Log, Basis of Estimates, Change Log, Issue Log, Lessons Learned Register, Milestone List, Project Communications, Quality Control Measurements, Quality Reports, Requirements Documentation, Risk Register, Risk Report
+- Accepted Deliverables
+- Business Documents: Business Case, Benefits Management Plan
+- Agreements
+- Procurement Documentation
+- Organisational Process Assets
+
+#### Tools & Techniques
+- Expert Judgement
+- Data Analysis: Document Analysis, Regression Analysis, Trend Analysis, Variance Analysis
+- Meetings
+
+#### Outputs
+- Project Documents Updates: Lessons Learned Register
+- Final Product, Service or Result Transition
+- Final Report
+- Organisational Process Assets Updates
+
+# Full checklist
+
+[ ] Business Case — Business justification, alternatives, costs, expected value (Core)
+[ ] Benefits Management Plan — Expected benefits, KPIs, realization dates, benefit owners (Core)
+[ ] Agreements / Contracts — Initial commercial or internal authorization agreements (Conditional)
+[ ] Project Charter — Objectives, high-level scope, budget, milestones, authority (Core)
+[ ] Assumption Log — Initial assumptions, constraints, uncertainties (Core)
+[ ] Stakeholder Register — Stakeholder roles, interests, influence, expectations (Core)
+[ ] Project Management Plan — Integrated execution, governance, and control framework (Core)
+[ ] Change Management Plan — Change request, assessment, approval, implementation process (Core)
+[ ] Configuration Management Plan — Version, baseline, and configuration controls (Conditional)
+[ ] Scope Management Plan — How scope is defined, accepted, and controlled (Core)
+[ ] Requirements Management Plan — Requirements collection, prioritization, and change rules (Core)
+[ ] Requirements Documentation — Functional, nonfunctional, business and stakeholder requirements (Core)
+[ ] Requirements Traceability Matrix — Requirements mapped to deliverables, validation, and acceptance (Core)
+[ ] Project Scope Statement — Boundaries, inclusions, exclusions, acceptance criteria (Core)
+[ ] Work Breakdown Structure (WBS) — Hierarchical decomposition of project deliverables (Core)
+[ ] WBS Dictionary — Work-package details, boundaries, owners, acceptance criteria (Core)
+[ ] Scope Baseline — Approved scope statement, WBS, WBS dictionary (Core)
+[ ] Schedule Management Plan — Scheduling method, units, update frequency, thresholds (Core)
+[ ] Activity List — Individual work activities derived from work packages (Core)
+[ ] Activity Attributes — Dependencies, assumptions, constraints, resources, activity details (Core)
+[ ] Milestone List — Key checkpoints and planned milestone dates (Core)
+[ ] Project Schedule Network Diagram — Sequence and relationships among activities (Conditional)
+[ ] Duration Estimates — Estimated effort or elapsed duration by activity (Core)
+[ ] Basis of Estimates — Methods, assumptions, and confidence behind estimates (Core)
+[ ] Project Schedule — Timeline, dependencies, dates, critical path (Core)
+[ ] Schedule Data — Underlying activity and scheduling calculations (Conditional)
+[ ] Project Calendars — Project working days, holidays, nonworking periods (Core)
+[ ] Schedule Baseline — Approved schedule used for performance comparison (Core)
+[ ] Cost Management Plan — Cost estimating, funding, reporting, and control approach (Core)
+[ ] Cost Estimates — Estimated expenses by activity, resource, or work package (Core)
+[ ] Cost Baseline — Approved time-phased project budget (Core)
+[ ] Project Funding Requirements — Funding amounts and when funds are required (Conditional)
+[ ] Quality Management Plan — Quality standards, assurance, testing, acceptance methods (Core)
+[ ] Quality Metrics — Measurable quality targets and tolerances (Core)
+[ ] Resource Management Plan — Staffing, acquisition, development, resource controls (Core)
+[ ] Team Charter — Roles, working agreements, team values, conflict rules (Core)
+[ ] Resource Requirements — Required people, equipment, materials and other resources (Core)
+[ ] Resource Breakdown Structure — Hierarchy of resource categories (Conditional)
+[ ] Resource Calendars — Resource capacity and availability (Core)
+[ ] Responsibility Assignment Matrix (RACI) — Who performs, owns, consults, or receives updates (Recommended)
+[ ] Communications Management Plan — Audience, channels, cadence, formats, responsibility (Core)
+[ ] Stakeholder Engagement Plan — Engagement strategies and stakeholder expectations (Core)
+[ ] Stakeholder Engagement Assessment Matrix — Current versus desired levels of engagement (Recommended)
+[ ] Risk Management Plan — Risk methodology, categories, appetite, escalation thresholds (Core)
+[ ] Risk Register — Threats and opportunities, probability, impact, owners, actions (Core)
+[ ] Risk Report — Overall risk exposure, trends, key uncertainties (Core)
+[ ] Probability and Impact Matrix — Qualitative prioritization of risks (Recommended)
+[ ] Risk Response Plan / Actions — Mitigation, avoidance, transfer, escalation, contingency actions (Recommended)
+[ ] Quantitative Risk Analysis — Simulations, sensitivity analysis, quantified exposure (Conditional)
+[ ] Procurement Management Plan — Procurement process, ownership, contract controls (Conditional)
+[ ] Procurement Strategy — What to source, how to source, contracting approach (Conditional)
+[ ] Make-or-Buy Decision Record — Decision to build internally or source externally (Conditional)
+[ ] Procurement Statement of Work — Supplier deliverables and expectations (Conditional)
+[ ] Bid Documents — RFI, RFQ, RFP or other supplier solicitation documents (Conditional)
+[ ] Source Selection Criteria — Scoring and evaluation rules for suppliers (Conditional)
+[ ] Independent Cost Estimates — Independent benchmarks for supplier cost (Conditional)
+[ ] Deliverables Register — Completed or in-progress deliverables and their owners (Core)
+[ ] Work Performance Data — Raw progress, actual cost, effort and quality observations (Core)
+[ ] Issue Log — Current obstacles, owners, impact, resolutions (Core)
+[ ] Change Request Forms — Formal proposed changes and impact analysis (Core)
+[ ] Change Log — Requests, decisions, approval dates, implementation state (Core)
+[ ] Lessons Learned Register — Continuous learning during delivery (Core)
+[ ] Project Communications / Meeting Records — Meeting minutes, decisions, distribution and follow-ups (Core)
+[ ] Quality Reports — Process quality findings, audits, improvements (Core)
+[ ] Test and Evaluation Documents — Test plans, cases, results, acceptance evidence (Core)
+[ ] Physical Resource Assignments — Allocation of equipment and physical assets (Conditional)
+[ ] Project Team Assignments — Assigned personnel and responsibilities (Core)
+[ ] Team Performance Assessments — Capability, collaboration and team effectiveness (Recommended)
+[ ] Seller Evaluation / Selection Records — Supplier assessments and award decisions (Conditional)
+[ ] Selected Seller Register — Selected external vendors (Conditional)
+[ ] Executed Procurement Agreements — Signed contracts and purchase commitments (Conditional)
+[ ] Work Performance Information — Analyzed progress relative to expectations (Core)
+[ ] Work Performance Reports — Integrated project status and performance summaries (Core)
+[ ] Schedule Forecasts — Projected finish dates and schedule deviations (Core)
+[ ] Cost Forecasts — Estimated final costs and funding outlook (Core)
+[ ] Quality Control Measurements — Results of inspections, tests and quality measurements (Core)
+[ ] Verified Deliverables — Deliverables passing internal quality verification (Core)
+[ ] Accepted Deliverables — Stakeholder/customer acceptance evidence (Core)
+[ ] Approved Change Requests — Approved changes with authorization and implementation tracking (Core)
+[ ] Baseline Revision History — Controlled revisions to scope, schedule and cost baselines (Core)
+[ ] Procurement Performance Records — Vendor performance, claims, inspections, audit evidence (Conditional)
+[ ] Closed Procurement Records — Completed supplier contracts and closure evidence (Conditional)
+[ ] Final Report — Final scope, schedule, cost, quality, benefits outlook and outcomes (Core)
+[ ] Final Acceptance / Sign-Off — Formal confirmation that project deliverables are accepted (Core)
+[ ] Final Product / Service Transition Record — Handover to operations, customer or owning team (Core)
+[ ] Final Lessons Learned Register — Consolidated delivery lessons and recommendations (Core)
+[ ] Project Archive / Records Index — Final approved versions and project evidence (Core)
+[ ] Organizational Process Assets Updates — Reusable templates, process improvements, historical data (Recommended)
+12:[["$","$L1a","pmp",{"map":{"slug":"pmp","data":{"type":"learning","title":"PMP: Project Management","titleVi":"PMP: Quản lý dự án","description":"Project management foundations and 49 processes, with brief summaries arranged by process group.","order":3,"nodes":[{"id":"pmp","label":"PMP: Project Management","description":"Project foundations and the 49 processes across five process groups."},{"id":"project-management-overview","label":"Project management overview","description":"Understand projects, their working environment, and the project manager role."},{"id":"overview-of-projects","label":"Overview of Projects","description":"Explore project value, life cycles, tailoring, and measures of success."},{"id":"the-project-management-environments","label":"The Project management environments","description":"Understand how organizational structures, governance, and assets shape projects."},{"id":"the-role-of-the-project-manager","label":"The Role of the Project Manager","description":"Lead the team, influence stakeholders, and coordinate project work."},{"id":"process","label":"Process","description":"Follow the processes for initiating, planning, executing, monitoring, and closing."},{"id":"initiating-a-project","label":"Initiating a Project","description":"Authorize the project and identify the people it affects."},{"id":"develop-project-charter","label":"Develop Project Charter","description":"Authorize the project and establish its purpose, objectives, and manager authority."},{"id":"identify-stakeholders","label":"Identify Stakeholders","description":"Identify stakeholders and understand their interests, influence, and expectations."},{"id":"planning-a-project","label":"Planning a Project","description":"Define the work and plan how to deliver, measure, and control it."},{"id":"develop-project-management-plan","label":"Develop Project Management Plan","description":"Integrate the plans and baselines that guide project delivery."},{"id":"plan-scope-management","label":"Plan Scope Management","description":"Decide how scope and requirements will be defined, validated, and controlled."},{"id":"collect-requirements","label":"Collect Requirements","description":"Capture stakeholder needs and trace them to project deliverables."},{"id":"define-scope","label":"Define Scope","description":"Clarify deliverables, boundaries, exclusions, and acceptance criteria."},{"id":"create-wbs","label":"Create WBS","description":"Break deliverables into manageable work packages."},{"id":"plan-schedule-management","label":"Plan Schedule Management","description":"Set the approach for developing and controlling the schedule."},{"id":"define-activities","label":"Define Activities","description":"Identify the activities needed to produce each work package."},{"id":"sequence-activities","label":"Sequence Activities","description":"Connect activities through dependencies and logical order."},{"id":"estimate-activity-duration","label":"Estimate Activity Duration","description":"Estimate the time needed to complete each activity."},{"id":"develop-schedule","label":"Develop Schedule","description":"Combine activities, dependencies, durations, and resources into a schedule."},{"id":"plan-cost-management","label":"Plan Cost Management","description":"Define how project costs will be estimated, budgeted, and controlled."},{"id":"estimate-costs","label":"Estimate Costs","description":"Estimate the funding needed for project activities and resources."},{"id":"determine-budget","label":"Determine Budget","description":"Combine cost estimates and reserves into an approved cost baseline."},{"id":"plan-quality-management","label":"Plan Quality Management","description":"Define quality standards and how compliance will be demonstrated."},{"id":"plan-resource-management","label":"Plan Resource Management","description":"Plan team roles and the management of people and physical resources."},{"id":"estimate-activity-resources","label":"Estimate Activity Resources","description":"Determine the people, equipment, and materials each activity needs."},{"id":"plan-communications-management","label":"Plan Communications Management","description":"Decide what information stakeholders need, when, and through which channels."},{"id":"plan-risk-management","label":"Plan Risk Management","description":"Set the approach, roles, and criteria for managing project risk."},{"id":"identify-risks","label":"Identify Risks","description":"Record potential threats, opportunities, and their causes."},{"id":"perform-qualitative-risk-analysis","label":"Perform Qualitative Risk Analysis","description":"Prioritize risks by probability, impact, and other relevant factors."},{"id":"perform-quantitative-risk-analysis","label":"Perform Quantitative Risk Analysis","description":"Assess the combined numerical effect of uncertainty on project objectives."},{"id":"plan-risk-responses","label":"Plan Risk Responses","description":"Choose actions and owners to address threats and opportunities."},{"id":"plan-procurement-management","label":"Plan Procurement Management","description":"Decide what to purchase and how to approach suppliers."},{"id":"plan-stakeholder-engagement","label":"Plan Stakeholder Engagement","description":"Plan how to involve stakeholders based on their needs and influence."},{"id":"executing-a-project","label":"Executing a Project","description":"Carry out the plan and coordinate people, resources, and stakeholders."},{"id":"direct-and-manage-project-work","label":"Direct and Manage Project Work","description":"Lead planned work and implement approved changes to create deliverables."},{"id":"manage-project-knowledge","label":"Manage Project Knowledge","description":"Use existing knowledge and capture lessons throughout delivery."},{"id":"manage-quality","label":"Manage Quality","description":"Improve processes and build quality into the work."},{"id":"acquire-resources","label":"Acquire Resources","description":"Obtain the people, equipment, and materials needed for delivery."},{"id":"develop-team","label":"Develop Team","description":"Strengthen team skills, collaboration, and performance."},{"id":"manage-team","label":"Manage Team","description":"Track performance, provide feedback, and resolve team issues."},{"id":"manage-communication","label":"Manage Communication","description":"Create, share, and store project information for stakeholders."},{"id":"implement-risk-response","label":"Implement Risk Response","description":"Carry out the agreed actions for threats and opportunities."},{"id":"conduct-procurements","label":"Conduct Procurements","description":"Evaluate supplier proposals, select sellers, and award contracts."},{"id":"manage-stakeholder-engagement","label":"Manage Stakeholder Engagement","description":"Work with stakeholders to address concerns and sustain participation."},{"id":"monitoring-and-controlling-a-project","label":"Monitoring and Controlling a Project","description":"Compare results with the plan and manage changes and corrective actions."},{"id":"monitor-and-control-project-work","label":"Monitor and Control Project Work","description":"Assess overall progress and report performance against project objectives."},{"id":"perform-integrated-change-control","label":"Perform Integrated Change Control","description":"Review change requests and coordinate approved changes across the project."},{"id":"validate-scope","label":"Validate Scope","description":"Obtain formal acceptance of completed deliverables."},{"id":"control-scope","label":"Control Scope","description":"Monitor scope and manage changes to the scope baseline."},{"id":"control-schedule","label":"Control Schedule","description":"Track schedule performance and manage changes to the schedule baseline."},{"id":"control-costs","label":"Control Costs","description":"Monitor spending, forecast costs, and manage budget changes."},{"id":"control-quality","label":"Control Quality","description":"Inspect and test deliverables to verify they meet quality requirements."},{"id":"control-resources","label":"Control Resources","description":"Check physical resource use and address shortages or allocation issues."},{"id":"monitor-communications","label":"Monitor Communications","description":"Check whether communications meet stakeholder information needs."},{"id":"monitor-risks","label":"Monitor Risks","description":"Review risk responses, track existing risks, and identify new risks."},{"id":"control-procurements","label":"Control Procurements","description":"Monitor supplier performance, manage contracts, and close procurements."},{"id":"monitor-stakeholder-engagement","label":"Monitor Stakeholder Engagement","description":"Review stakeholder relationships and adjust engagement strategies."},{"id":"closing-a-project","label":"Closing a Project","description":"Complete the project or phase and hand over its outcomes."},{"id":"close-project-or-phases","label":"Close Project or Phases","description":"Finalize activities, hand over results, and archive records and lessons."},{"id":"full-checklist","label":"Full checklist","description":"Review essential project records from business case through final handover."}],"edges":[{"source":"pmp","target":"project-management-overview"},{"source":"project-management-overview","target":"overview-of-projects"},{"source":"project-management-overview","target":"the-project-management-environments"},{"source":"project-management-overview","target":"the-role-of-the-project-manager"},{"source":"pmp","target":"process"},{"source":"process","target":"initiating-a-project"},{"source":"initiating-a-project","target":"develop-project-charter"},{"source":"develop-project-charter","target":"identify-stakeholders"},{"source":"process","target":"planning-a-project"},{"source":"planning-a-project","target":"develop-project-management-plan"},{"source":"develop-project-management-plan","target":"plan-scope-management"},{"source":"plan-scope-management","target":"collect-requirements"},{"source":"collect-requirements","target":"define-scope"},{"source":"define-scope","target":"create-wbs"},{"source":"create-wbs","target":"plan-schedule-management"},{"source":"plan-schedule-management","target":"define-activities"},{"source":"define-activities","target":"sequence-activities"},{"source":"sequence-activities","target":"estimate-activity-duration"},{"source":"estimate-activity-duration","target":"develop-schedule"},{"source":"develop-schedule","target":"plan-cost-management"},{"source":"plan-cost-management","target":"estimate-costs"},{"source":"estimate-costs","target":"determine-budget"},{"source":"determine-budget","target":"plan-quality-management"},{"source":"plan-quality-management","target":"plan-resource-management"},{"source":"plan-resource-management","target":"estimate-activity-resources"},{"source":"estimate-activity-resources","target":"plan-communications-management"},{"source":"plan-communications-management","target":"plan-risk-management"},{"source":"plan-risk-management","target":"identify-risks"},{"source":"identify-risks","target":"perform-qualitative-risk-analysis"},{"source":"perform-qualitative-risk-analysis","target":"perform-quantitative-risk-analysis"},{"source":"perform-quantitative-risk-analysis","target":"plan-risk-responses"},{"source":"plan-risk-responses","target":"plan-procurement-management"},{"source":"plan-procurement-management","target":"plan-stakeholder-engagement"},{"source":"process","target":"executing-a-project"},{"source":"executing-a-project","target":"direct-and-manage-project-work"},{"source":"direct-and-manage-project-work","target":"manage-project-knowledge"},{"source":"manage-project-knowledge","target":"manage-quality"},{"source":"manage-quality","target":"acquire-resources"},{"source":"acquire-resources","target":"develop-team"},{"source":"develop-team","target":"manage-team"},{"source":"manage-team","target":"manage-communication"},{"source":"manage-communication","target":"implement-risk-response"},{"source":"implement-risk-response","target":"conduct-procurements"},{"source":"conduct-procurements","target":"manage-stakeholder-engagement"},{"source":"process","target":"monitoring-and-controlling-a-project"},{"source":"monitoring-and-controlling-a-project","target":"monitor-and-control-project-work"},{"source":"monitor-and-control-project-work","target":"perform-integrated-change-control"},{"source":"perform-integrated-change-control","target":"validate-scope"},{"source":"validate-scope","target":"control-scope"},{"source":"control-scope","target":"control-schedule"},{"source":"control-schedule","target":"control-costs"},{"source":"control-costs","target":"control-quality"},{"source":"control-quality","target":"control-resources"},{"source":"control-resources","target":"monitor-communications"},{"source":"monitor-communications","target":"monitor-risks"},{"source":"monitor-risks","target":"control-procurements"},{"source":"control-procurements","target":"monitor-stakeholder-engagement"},{"source":"process","target":"closing-a-project"},{"source":"closing-a-project","target":"close-project-or-phases"},{"source":"pmp","target":"full-checklist"}]},"content":"$1b","raw":"$1c","tree":null}}]]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1d:I[27201,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"IconMark"]
+15:null
+19:[["$","title","0",{"children":"PMP: Project Management"}],["$","meta","1",{"name":"description","content":"Project management foundations and 49 processes, with brief summaries arranged by process group."}],["$","link","2",{"rel":"alternate","type":"application/rss+xml","href":"https://anddoanf.github.io/rss.xml"}],["$","link","3",{"rel":"icon","href":"/favicon.ico?favicon.7735bbc3.ico","sizes":"26x32","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"app/favicon.ico"}],["$","$L1d","5",{}]]

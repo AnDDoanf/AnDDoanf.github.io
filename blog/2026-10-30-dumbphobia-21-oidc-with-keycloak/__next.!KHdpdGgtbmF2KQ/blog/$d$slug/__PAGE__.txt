@@ -1,0 +1,866 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+bb:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+bc:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+bd:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+be:"$Sreact.suspense"
+c0:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4:T64c1,
+# Understanding OpenID Connect (OIDC) with Keycloak: From Authentication Theory to Implementation
+
+**Technical article** · Authentication and security · Intermediate · 12–15 min read
+
+Authentication is one of the most important parts of modern web applications, but implementing it correctly is surprisingly difficult.
+
+A typical application needs to handle user credentials, login sessions, token expiration, password resets, multi-factor authentication, and sometimes Single Sign-On (SSO) across multiple services.
+
+Instead of implementing all these features independently, we can delegate authentication to a dedicated Identity Provider (IdP).
+
+This is where OpenID Connect (OIDC) and Keycloak come into play.
+
+In this article, we'll explore how OIDC works internally, how Keycloak implements it, and how to integrate it into a React frontend with a protected Node.js API.
+
+## 1. Understanding the authentication problem
+
+Imagine we're building a system with three applications:
+
+- An employee management application
+- A timesheet management application
+- An analytics dashboard
+
+Each application has its own frontend and backend.
+
+Without centralized authentication, users might need to log in separately to every application. Each backend must also maintain its own authentication mechanisms.
+
+**Without centralized authentication**
+
+This creates several problems: duplicated account management, inconsistent security policies, complicated user provisioning, and higher maintenance costs.
+
+Now imagine replacing the three authentication systems with one centralized identity service.
+
+**Centralized authentication with Keycloak**
+
+All three applications can now trust Keycloak to authenticate their users.
+
+This is the fundamental motivation behind centralized identity management.
+
+## 2. What is OpenID Connect?
+
+OpenID Connect (OIDC) is an identity layer built on top of OAuth 2.0.
+
+Its primary purpose is to allow an application to verify a user's identity through a trusted authentication provider.
+
+To understand OIDC, we first need to distinguish authentication from authorization.
+
+| Concept                | Question             | Example                                            |
+| ---------------------- | -------------------- | -------------------------------------------------- |
+| Authentication (AuthN) | Who are you?         | Verifying that a user is Alice                     |
+| Authorization (AuthZ)  | What can you access? | Alice may view reports but cannot delete employees |
+
+OAuth 2.0 is primarily a framework for delegated authorization. It lets applications obtain access tokens for protected resources.
+
+OIDC adds a standardized authentication layer, including an ID Token, allowing applications to verify who authenticated.
+
+### OAuth 2.0 vs OIDC
+
+| Protocol | Purpose | Token | Use |
+| --- | --- | --- | --- |
+| OAuth 2.0 | Delegated authorization | Access Token | Access protected resources |
+| OpenID Connect | Authentication | ID Token | Describe the authenticated user |
+| OpenID Connect | API authorization | Access Token | Access protected APIs |
+
+For example, suppose a user logs in using Keycloak.
+
+Keycloak can issue both an ID Token containing authentication information and an Access Token for calling a backend service.
+
+These tokens serve different purposes and should not be used interchangeably.
+
+## 3. What is Keycloak?
+
+Keycloak is an open-source Identity and Access Management (IAM) platform.
+
+It implements standards including OpenID Connect, OAuth 2.0, and SAML, providing a ready-made solution for authentication and identity-related workflows.
+
+Keycloak supports capabilities such as SSO, user management, role mapping, external identity providers, authentication flows, and multi-factor authentication.
+
+### Core Keycloak concepts
+
+| Component         | Responsibility                                            |
+| ----------------- | --------------------------------------------------------- |
+| Realm             | An isolated identity space with its own users and clients |
+| Client            | An application or service registered with Keycloak        |
+| User              | An identity authenticated through Keycloak                |
+| Role              | A named permission or group of permissions                |
+| Group             | A collection of users, often with shared roles            |
+| Identity Provider | An external authentication provider, such as Google       |
+| Client Scope      | Controls protocol scopes and claims exposed to clients    |
+
+A useful way to think about Keycloak is that a realm is an isolated authentication domain.
+
+A realm can contain multiple clients, users, groups, and roles.
+
+Applications registered inside the same realm can participate in SSO through the browser's Keycloak session.
+
+However, being authenticated does not automatically mean that a user is authorized to access every application or API. Each application still needs to enforce its authorization rules.
+
+## 4. Understanding the OIDC Authorization Code Flow
+
+The most important OIDC flow for modern interactive web applications is the Authorization Code Flow with PKCE.
+
+PKCE stands for Proof Key for Code Exchange.
+
+This mechanism protects the authorization code exchange by binding it to the client that initiated the login attempt.
+
+Let's examine the complete flow.
+
+### Authorization Code Flow with PKCE
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant Browser
+    participant App as React application
+    participant Keycloak
+    participant API as Node.js API
+
+    User->>Browser: Open /dashboard
+    Browser->>App: Load application
+    App->>Browser: Redirect to authorization endpoint
+    Browser->>Keycloak: Authorization request with state, nonce, and code challenge
+    Keycloak-->>User: Display sign-in page
+    User->>Keycloak: Authenticate
+    Keycloak-->>Browser: Redirect with authorization code and state
+    Browser->>App: Load callback URL
+    App->>Keycloak: Exchange code and PKCE verifier
+    Keycloak-->>App: ID Token, Access Token, optional Refresh Token
+    App->>API: Request with Access Token
+    API->>Keycloak: Retrieve signing keys when needed
+    API->>API: Validate signature, issuer, audience, expiry, and permissions
+    API-->>App: Protected response
+```
+
+### Step 1 — User opens the application
+
+A user visits:
+
+```
+https://app.example.com/dashboard
+```
+
+The application checks whether the user is authenticated.
+
+If no valid authentication state exists, the application initiates a login redirect.
+
+### Step 2 — Redirect to Keycloak
+
+The application sends the browser to Keycloak's authorization endpoint with parameters similar to:
+
+```
+GET /realms/company/protocol/openid-connect/auth
+  ?client_id=employee-web
+  &response_type=code
+  &scope=openid profile email
+  &redirect_uri=https://app.example.com/callback
+  &state=<random-state>
+  &nonce=<random-nonce>
+  &code_challenge=<pkce-challenge>
+  &code_challenge_method=S256
+```
+
+The `state` parameter protects the login flow against request forgery and response mix-ups. The `nonce` is used to bind the resulting ID Token to the authentication request.
+
+The `code_challenge` is derived from a randomly generated `code_verifier` using SHA-256.
+
+### Step 3 — User authenticates
+
+Keycloak displays its login interface.
+
+The user enters their credentials or authenticates using an external identity provider.
+
+The application does not need to receive or handle the user's password.
+
+### Step 4 — Keycloak returns an authorization code
+
+After authentication succeeds, Keycloak redirects the browser back to the registered callback URL.
+
+```
+https://app.example.com/callback
+  ?code=abc123
+  &state=<original-state>
+```
+
+The returned code is short-lived and single-use.
+
+It is not yet an Access Token.
+
+### Step 5 — Exchange the code for tokens
+
+The OIDC client submits the authorization code together with its original PKCE verifier.
+
+```
+POST /realms/company/protocol/openid-connect/token
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=authorization_code
+&client_id=employee-web
+&code=abc123
+&redirect_uri=https://app.example.com/callback
+&code_verifier=<original-verifier>
+```
+
+Keycloak validates the code, registered client, redirect URI, and PKCE verifier.
+
+For a confidential server-side client, client authentication is also required.
+
+### Step 6 — Receive tokens
+
+An illustrative response looks like this:
+
+```
+{
+  "access_token": "eyJhbGciOiJSUzI1NiIs...",
+  "id_token": "eyJhbGciOiJSUzI1NiIs...",
+  "refresh_token": "eyJhbGciOiJSUzI1NiIs...",
+  "token_type": "Bearer",
+  "expires_in": 300
+}
+```
+
+The client can now establish an authenticated application state and use the Access Token for appropriately authorized API requests.
+
+## 5. Understanding the three tokens
+
+OIDC commonly involves three different tokens.
+
+ID Token
+
+Contains standardized authentication claims such as the subject (`sub`), issuer (`iss`), audience (`aud`), and authentication timestamps. It is intended for the OIDC client.
+
+Access Token
+
+Represents authorization to access protected resources. It is sent to resource servers such as a backend API.
+
+Refresh Token
+
+Allows a client to obtain a new Access Token without prompting the user to authenticate again, subject to session lifetime and refresh-token policies.
+
+### What does an ID Token contain?
+
+A decoded ID Token payload might look like:
+
+```
+{
+  "iss": "https://auth.example.com/realms/company",
+  "sub": "f3c6e2d8-1234-5678-9012-abcdef123456",
+  "aud": "employee-web",
+  "exp": 1793451600,
+  "iat": 1793451300,
+  "auth_time": 1793451250,
+  "nonce": "random-nonce",
+  "preferred_username": "alice",
+  "email": "alice@example.com"
+}
+```
+
+The application validates the token's signature, issuer, audience, expiry, and applicable nonce before trusting its authentication claims.
+
+Not every deployment includes the same optional claims; scopes and protocol mappers determine what is available.
+
+### Why doesn't the backend simply use the ID Token?
+
+Because the ID Token is meant to communicate the authentication result to the OIDC client, not authorize requests to an arbitrary API.
+
+The backend should receive an Access Token intended for it and validate that token according to its issuer, signature, audience, expiry, and authorization requirements.
+
+## 6. Setting up Keycloak locally
+
+Let's create a local development environment.
+
+We'll use Docker and run Keycloak on port `8080`.
+
+```bash
+docker run -d \
+  --name keycloak \
+  -p 8080:8080 \
+  -e KC_BOOTSTRAP_ADMIN_USERNAME=admin \
+  -e KC_BOOTSTRAP_ADMIN_PASSWORD=admin \
+  quay.io/keycloak/keycloak:26.8.0 \
+  start-dev
+
+```
+
+This example uses a Keycloak 26.8 release and the development server mode. The release line includes Keycloak 26.8.0, published in October 2026.
+
+
+In a real deployment, pin the image to a reviewed release, configure a persistent database, enable TLS, and use production server settings rather than `start-dev`.
+
+Open the administration console:
+
+`http://localhost:8080/admin`
+
+Log in with the bootstrap admin credentials.
+
+### Configure the realm
+
+Create a realm named:
+
+```
+company
+```
+
+Then create an OIDC client:
+
+| Setting               | Value                     |
+| --------------------- | ------------------------- |
+| Client ID             | `employee-web`            |
+| Client type           | OpenID Connect            |
+| Client authentication | Off                       |
+| Standard flow         | Enabled                   |
+| Implicit flow         | Disabled                  |
+| Direct access grants  | Disabled                  |
+| PKCE method           | S256                      |
+| Valid redirect URIs   | `http://localhost:5173/*` |
+| Web origins           | `http://localhost:5173`   |
+
+This client is public because a browser application cannot securely store a client secret.
+
+For production, restrict redirect URIs to the exact application callback routes wherever possible. Do not use unrestricted redirect patterns.
+
+Create a test user and assign a password through Keycloak's user management interface.
+
+## 7. Implementing OIDC in React
+
+We'll implement a simple React application using Keycloak's official JavaScript adapter.
+
+Install the dependency:
+
+```
+npm install keycloak-js
+```
+
+The official adapter handles the authorization redirect, PKCE exchange, token refresh, and authentication state.
+
+
+Keycloak
+
+
+
+### Create the Keycloak configuration
+
+`src/auth/keycloak.ts`
+
+```
+
+import Keycloak from "keycloak-js";
+
+export const keycloak = new Keycloak({
+  url: "http://localhost:8080",
+  realm: "company",
+  clientId: "employee-web",
+});
+
+```
+
+### Initialize authentication
+
+`src/main.tsx`
+
+```
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { keycloak } from "./auth/keycloak";
+import App from "./App";
+
+async function bootstrap() {
+  try {
+    await keycloak.init({
+      onLoad: "login-required",
+      pkceMethod: "S256",
+      checkLoginIframe: false,
+    });
+
+    ReactDOM.createRoot(
+      document.getElementById("root")!
+    ).render(
+      <React.StrictMode>
+        <App />
+      </React.StrictMode>
+    );
+  } catch (error) {
+    console.error("Authentication failed:", error);
+  }
+}
+
+void bootstrap();
+
+```
+
+With `login-required`, the adapter initiates authentication when the user is not logged in.
+
+After successful authentication, the application renders normally.
+
+For a public landing page with optional authentication, `check-sso` may be a better choice, although silent SSO checks can be limited by browser tracking protection.
+
+### Display the authenticated user
+
+`src/App.tsx`
+
+```
+
+import { keycloak } from "./auth/keycloak";
+
+export default function App() {
+  const username =
+    keycloak.tokenParsed?.preferred_username;
+
+  async function logout() {
+    await keycloak.logout({
+      redirectUri: window.location.origin,
+    });
+  }
+
+  return (
+    <main>
+      <h1>Welcome, {username}</h1>
+      <p>You are authenticated through Keycloak.</p>
+
+      <button onClick={logout}>
+        Logout
+      </button>
+    </main>
+  );
+}
+
+```
+
+At this point, our React application delegates authentication to Keycloak.
+
+But displaying a logged-in user is only half the implementation.
+
+The next challenge is securing the backend.
+
+## 8. Protecting a Node.js API
+
+
+
+The React application calls `GET http://localhost:3001/api/profile` with a Keycloak Access Token. Before sending the request, it refreshes the token if it is close to expiring.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant React as React application
+    participant Keycloak
+    participant API as Node.js API
+    participant JWKS as Keycloak signing keys
+
+    User->>React: Open profile
+    React->>Keycloak: Refresh token if near expiry
+    Keycloak-->>React: Return current Access Token
+    React->>API: GET /api/profile with Bearer Access Token
+    API->>API: Check Authorization header
+    alt Missing or malformed Bearer token
+        API-->>React: 401 Unauthorized
+    else Bearer token present
+        API->>JWKS: Get trusted public signing keys
+        JWKS-->>API: Return JWKS
+        API->>API: Verify signature, issuer, audience, and expiry
+        alt Token invalid or wrong audience
+            API-->>React: 401 Unauthorized
+        else Token valid
+            API->>API: Apply endpoint authorization rules
+            API-->>React: 200 OK with profile data
+        end
+    end
+```
+
+The API must validate every Access Token independently. A valid signature alone is not enough: check the expected issuer, the API audience (`backend-api`), expiry, and required permissions. Return `401 Unauthorized` when authentication fails and enforce application authorization before returning protected data.
+
+Configure Keycloak to include `backend-api` in the Access Token's `aud` claim, for example with an Audience mapper in an assigned client scope. Creating a client named `backend-api` does not add that audience automatically. A Node.js implementation can use `jose` to verify tokens against Keycloak's published JWKS.
+
+## 9. How Keycloak enables Single Sign-On
+
+Now assume we have two React applications:
+
+```
+employee.example.com
+timesheet.example.com
+```
+
+Both use the same Keycloak realm.
+
+A user logs into the Employee application and establishes an authenticated session with Keycloak.
+
+Later, the user opens the Timesheet application.
+
+The Timesheet application redirects to Keycloak as part of its own OIDC authentication flow.
+
+Because the browser already has a valid Keycloak session, Keycloak can issue a new authorization code without asking the user to enter their credentials again.
+
+### Single Sign-On across applications
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor User
+    participant Browser
+    participant Employee as Employee application
+    participant Timesheet as Timesheet application
+    participant Keycloak
+
+    User->>Browser: Open employee.example.com
+    Browser->>Employee: Load application
+    Employee->>Browser: Redirect to Keycloak
+    Browser->>Keycloak: OIDC authorization request
+    Keycloak-->>User: Request credentials
+    User->>Keycloak: Authenticate
+    Keycloak-->>Browser: Return authorization code
+    Browser->>Employee: Complete sign-in
+    User->>Browser: Open timesheet.example.com
+    Browser->>Timesheet: Load application
+    Timesheet->>Browser: Redirect to Keycloak
+    Browser->>Keycloak: OIDC authorization request
+    Keycloak-->>Browser: Return code using existing SSO session
+    Browser->>Timesheet: Complete sign-in
+```
+
+The critical point is that SSO does not mean the two applications share identical tokens or local application sessions.
+
+Instead, they share trust in a central identity provider and benefit from its existing browser authentication session.
+
+## 10. Refresh Tokens and session management
+
+Access Tokens usually have relatively short lifetimes.
+
+Suppose an Access Token expires after five minutes. Without a refresh mechanism, users would need to reauthenticate frequently.
+
+OIDC clients can use Refresh Tokens to request new Access Tokens.
+
+Keycloak provides a refresh endpoint through the same token endpoint, using the `refresh_token` grant type.
+
+When using `keycloak-js`, the adapter handles this process through `updateToken()`.
+
+```
+try {
+  await keycloak.updateToken(30);
+
+  // Continue with authenticated API request.
+} catch {
+  // Refresh failed; prompt reauthentication.
+  await keycloak.login();
+}
+```
+
+Keycloak also supports configurable SSO session lifetimes and refresh-token rotation.
+
+
+
+For a browser-based application, avoid persisting raw tokens in `localStorage`. Keycloak's JavaScript adapter intentionally keeps its tokens in memory.
+
+For systems with stricter security requirements, consider a Backend-for-Frontend (BFF) architecture, where a trusted server manages OAuth tokens and the browser holds a secure, HttpOnly session cookie.
+
+## 11. Authentication vs authorization in Keycloak
+
+A successfully authenticated user should not automatically have access to every resource.
+
+For example, an employee might be allowed to read their own timesheets but should not be able to approve payroll.
+
+Keycloak supports roles at multiple levels.
+
+| Role type              | Scope                   | Example                     |
+| ---------------------- | ----------------------- | --------------------------- |
+| Realm role             | Realm-wide              | `employee`, `system-admin`  |
+| Client role            | Specific client         | `timesheet:approve`         |
+| Application permission | Enforced by application | Approve only direct reports |
+
+Keycloak can place role mappings into tokens through protocol mappers.
+
+For example, an Access Token may include:
+
+```
+{
+  "realm_access": {
+    "roles": ["employee"]
+  },
+  "resource_access": {
+    "timesheet-api": {
+      "roles": ["read", "approve"]
+    }
+  }
+}
+```
+
+However, the presence of a role alone is not enough to implement complex business authorization.
+
+Imagine a manager who may approve timesheets, but only for employees in their own team.
+
+Keycloak can tell the backend that the user has the `approve` role. The backend must still verify whether the timesheet belongs to the manager's team.
+
+This separation is essential:
+
+Keycloak manages identity and centrally configured access claims. The application enforces domain-specific business rules.
+
+## 12. Security practices for production systems
+
+When integrating OIDC, it is easy to build something that works but is not properly secured.
+
+The following checklist covers common implementation mistakes.
+
+**OIDC production checklist**
+
+- [ ] Use Authorization Code Flow with PKCE (S256) for browser-based clients.
+- [ ] Use HTTPS for all production authentication and API endpoints.
+- [ ] Register exact redirect URIs and restrict Web Origins.
+- [ ] Never expose a confidential client secret in browser code.
+- [ ] Validate JWT signatures, issuer, audience, and expiry on the backend.
+- [ ] Use ID Tokens for authentication and suitable Access Tokens for APIs.
+- [ ] Validate state and nonce as appropriate for the OIDC flow.
+- [ ] Keep browser tokens in memory and avoid persistent JavaScript-accessible storage.
+- [ ] Enforce authorization rules independently on every protected API.
+- [ ] Configure session expiration, logout, MFA, and appropriate refresh-token policies.
+
+A few especially important pitfalls deserve attention.
+
+First, a browser cannot securely hold a client secret. Browser-only applications must be treated as public clients.
+
+Second, verifying a JWT's signature is not sufficient if the API does not also validate the token's intended audience.
+
+Third, logging out of a local application and terminating the Keycloak SSO session are different operations. Logout behavior should be designed across the entire application ecosystem.
+
+Finally, a centralized identity provider is a critical infrastructure dependency. Production Keycloak deployments need proper monitoring, backup strategies, high availability where necessary, and secure key management.
+
+## 13. When should you use Keycloak?
+
+Keycloak is a particularly strong fit when multiple applications need to share user identities and authentication policies.
+
+For example, an organization with a React frontend, a Java Spring Boot backend, a NestJS API, and several internal tools can centralize authentication in Keycloak while keeping business authorization inside the individual services.
+
+It is also useful when the organization needs self-hosted identity management, SSO, external identity provider federation, or flexible role and user management.
+
+However, Keycloak introduces operational responsibility. For a small application with minimal authentication requirements, a managed identity platform or framework-native authentication solution may be simpler.
+
+The correct decision depends on the number of applications, security requirements, infrastructure capabilities, and long-term ownership costs.
+
+## 14. Final architecture
+
+Let's put all the pieces together.
+
+In this architecture:
+
+- The React application uses OIDC to initiate login and obtain authentication tokens.
+- Keycloak authenticates users, manages SSO sessions, and issues tokens according to realm and client configuration.
+- The backend independently validates Access Tokens and enforces authorization rules.
+- The application database stores business data, while Keycloak maintains identity-related information.
+
+This separation reduces duplicated authentication logic and establishes clearer security boundaries between components.
+
+## Conclusion
+
+OpenID Connect is much more than a login redirect. It defines a standardized way for applications to establish user identity through a trusted provider.
+
+Keycloak implements the identity infrastructure required to support OIDC, centralized authentication, SSO, and many associated identity management capabilities.
+
+The most important ideas to remember are:
+
+1. OIDC builds an authentication layer on OAuth 2.0.
+2. Keycloak acts as the Identity Provider, not as a replacement for application-level authorization.
+3. Authorization Code Flow with PKCE is the preferred approach for modern browser-based authentication.
+4. ID Tokens and Access Tokens have different audiences and responsibilities.
+5. Backend APIs must validate tokens and enforce permissions independently.
+
+With these concepts in place, developers can build multi-application authentication systems without reimplementing identity management from scratch.
+
+## References and further reading
+
+- [OpenID Connect Core Specification](https://openid.net/specs/openid-connect-core-1_0.html?utm_source=chatgpt.com)
+- [Keycloak Server Administration Guide](https://www.keycloak.org/docs/latest/server_admin/?utm_source=chatgpt.com)
+- [Securing Applications with OpenID Connect](https://www.keycloak.org/securing-apps/oidc-layers?utm_source=chatgpt.com)
+- [Keycloak JavaScript Adapter Documentation](https://www.keycloak.org/securing-apps/javascript-adapter?utm_source=chatgpt.com)
+
+Suggested tags: Authentication · OpenID Connect · OAuth 2.0 · Keycloak · React · Node.js · Security · SSO0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#021: OpenID Connect (OIDC) with Keycloak","date":"$D2026-10-30T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h1","h1-0",{"children":"Understanding OpenID Connect (OIDC) with Keycloak: From Authentication Theory to Implementation"}],"\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Technical article"}]," · Authentication and security · Intermediate · 12–15 min read"]}],"\n",["$","p","p-1",{"children":"Authentication is one of the most important parts of modern web applications, but implementing it correctly is surprisingly difficult."}],"\n",["$","p","p-2",{"children":"A typical application needs to handle user credentials, login sessions, token expiration, password resets, multi-factor authentication, and sometimes Single Sign-On (SSO) across multiple services."}],"\n",["$","p","p-3",{"children":"Instead of implementing all these features independently, we can delegate authentication to a dedicated Identity Provider (IdP)."}],"\n",["$","p","p-4",{"children":"This is where OpenID Connect (OIDC) and Keycloak come into play."}],"\n",["$","p","p-5",{"children":"In this article, we'll explore how OIDC works internally, how Keycloak implements it, and how to integrate it into a React frontend with a protected Node.js API."}],"\n",["$","h2","h2-0",{"id":"1-understanding-the-authentication-problem","children":"1. Understanding the authentication problem"}],"\n",["$","p","p-6",{"children":"Imagine we're building a system with three applications:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"An employee management application"}],"\n",["$","li","li-1",{"children":"A timesheet management application"}],"\n",["$","li","li-2",{"children":"An analytics dashboard"}],"\n"]}],"\n",["$","p","p-7",{"children":"Each application has its own frontend and backend."}],"\n",["$","p","p-8",{"children":"Without centralized authentication, users might need to log in separately to every application. Each backend must also maintain its own authentication mechanisms."}],"\n",["$","p","p-9",{"children":["$","strong","strong-0",{"children":"Without centralized authentication"}]}],"\n",["$","p","p-10",{"children":"This creates several problems: duplicated account management, inconsistent security policies, complicated user provisioning, and higher maintenance costs."}],"\n",["$","p","p-11",{"children":"Now imagine replacing the three authentication systems with one centralized identity service."}],"\n",["$","p","p-12",{"children":["$","strong","strong-0",{"children":"Centralized authentication with Keycloak"}]}],"\n",["$","p","p-13",{"children":"All three applications can now trust Keycloak to authenticate their users."}],"\n",["$","p","p-14",{"children":"This is the fundamental motivation behind centralized identity management."}],"\n",["$","h2","h2-1",{"id":"2-what-is-openid-connect","children":"2. What is OpenID Connect?"}],"\n",["$","p","p-15",{"children":"OpenID Connect (OIDC) is an identity layer built on top of OAuth 2.0."}],"\n",["$","p","p-16",{"children":"Its primary purpose is to allow an application to verify a user's identity through a trusted authentication provider."}],"\n",["$","p","p-17",{"children":"To understand OIDC, we first need to distinguish authentication from authorization."}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Concept"}],["$","th","th-1",{"children":"Question"}],["$","th","th-2",{"children":"Example"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Authentication (AuthN)"}],["$","td","td-1",{"children":"Who are you?"}],["$","td","td-2",{"children":"Verifying that a user is Alice"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Authorization (AuthZ)"}],["$","td","td-1",{"children":"What can you access?"}],["$","td","td-2",{"children":"Alice may view reports but cannot delete employees"}]]}]]}]]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89","\n","$L8a","\n","$L8b","\n","$L8c","\n","$L8d","\n","$L8e","\n","$L8f","\n","$L90","\n","$L91","\n","$L92","\n","$L93","\n","$L94","\n","$L95","\n","$L96","\n","$L97","\n","$L98","\n","$L99","\n","$L9a","\n","$L9b","\n","$L9c","\n","$L9d","\n","$L9e","\n","$L9f","\n","$La0","\n","$La1","\n","$La2","\n","$La3","\n","$La4","\n","$La5","\n","$La6","\n","$La7","\n","$La8","\n","$La9","\n","$Laa","\n","$Lab","\n","$Lac","\n","$Lad","\n","$Lae","\n","$Laf","\n","$Lb0","\n","$Lb1","\n","$Lb2","\n","$Lb3","\n","$Lb4","\n","$Lb5","\n","$Lb6","\n","$Lb7","\n","$Lb8","\n","$Lb9","\n","$Lba"]}]
+6:["$","$Lbb",null,{"previousPost":{"title":"WebSecurity#001: Introduction to Web Application Security","date":"Nov 1, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-01-websecurity-001-introduction-to-web-application-security","excerpt":"Learn what web application security protects, how failures happen, and how to begin testing responsibly.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#001: Introduction to Web Application Security cover image","primaryTag":"programming","dateIso":"2026-10-31"},"nextPost":{"title":"DumbPhobia#020: The Evolution of Reinforcement Learning","date":"Sep 15, 2026","category":"journal","categories":[],"tags":["system-design"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-15-dumbphobia-20-rl-techniques","excerpt":"Reinforcement Learning has evolved from relatively simple tabular algorithms into systems that combine deep neural networks, generative models, large offline...","image":"/assets/post-covers/rl.png","imageAlt":"DumbPhobia#020: The Evolution of Reinforcement Learning cover image","primaryTag":"system-design","dateIso":"2026-09-14"},"hrefBase":"/blog"}]
+7:["$","$Lbc",null,{"headings":[{"text":"1. Understanding the authentication problem","id":"1-understanding-the-authentication-problem","level":2},{"text":"2. What is OpenID Connect?","id":"2-what-is-openid-connect","level":2},{"text":"OAuth 2.0 vs OIDC","id":"oauth-2-0-vs-oidc","level":3},{"text":"3. What is Keycloak?","id":"3-what-is-keycloak","level":2},{"text":"Core Keycloak concepts","id":"core-keycloak-concepts","level":3},{"text":"4. Understanding the OIDC Authorization Code Flow","id":"4-understanding-the-oidc-authorization-code-flow","level":2},{"text":"Authorization Code Flow with PKCE","id":"authorization-code-flow-with-pkce","level":3},{"text":"Step 1 — User opens the application","id":"step-1-user-opens-the-application","level":3},{"text":"Step 2 — Redirect to Keycloak","id":"step-2-redirect-to-keycloak","level":3},{"text":"Step 3 — User authenticates","id":"step-3-user-authenticates","level":3},{"text":"Step 4 — Keycloak returns an authorization code","id":"step-4-keycloak-returns-an-authorization-code","level":3},{"text":"Step 5 — Exchange the code for tokens","id":"step-5-exchange-the-code-for-tokens","level":3},{"text":"Step 6 — Receive tokens","id":"step-6-receive-tokens","level":3},{"text":"5. Understanding the three tokens","id":"5-understanding-the-three-tokens","level":2},{"text":"What does an ID Token contain?","id":"what-does-an-id-token-contain","level":3},{"text":"Why doesn't the backend simply use the ID Token?","id":"why-doesn-t-the-backend-simply-use-the-id-token","level":3},{"text":"6. Setting up Keycloak locally","id":"6-setting-up-keycloak-locally","level":2},{"text":"Configure the realm","id":"configure-the-realm","level":3},{"text":"7. Implementing OIDC in React","id":"7-implementing-oidc-in-react","level":2},{"text":"Create the Keycloak configuration","id":"create-the-keycloak-configuration","level":3},{"text":"Initialize authentication","id":"initialize-authentication","level":3},{"text":"Display the authenticated user","id":"display-the-authenticated-user","level":3},{"text":"8. Protecting a Node.js API","id":"8-protecting-a-node-js-api","level":2},{"text":"9. How Keycloak enables Single Sign-On","id":"9-how-keycloak-enables-single-sign-on","level":2},{"text":"Single Sign-On across applications","id":"single-sign-on-across-applications","level":3},{"text":"10. Refresh Tokens and session management","id":"10-refresh-tokens-and-session-management","level":2},{"text":"11. Authentication vs authorization in Keycloak","id":"11-authentication-vs-authorization-in-keycloak","level":2},{"text":"12. Security practices for production systems","id":"12-security-practices-for-production-systems","level":2},{"text":"13. When should you use Keycloak?","id":"13-when-should-you-use-keycloak","level":2},{"text":"14. Final architecture","id":"14-final-architecture","level":2},{"text":"Conclusion","id":"conclusion","level":2},{"text":"References and further reading","id":"references-and-further-reading","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$Lbd",null,{"children":["$","$be",null,{"name":"Next.MetadataOutlet","children":"$@bf"}]}]
+b:["$","p","p-18",{"children":"OAuth 2.0 is primarily a framework for delegated authorization. It lets applications obtain access tokens for protected resources."}]
+c:["$","p","p-19",{"children":"OIDC adds a standardized authentication layer, including an ID Token, allowing applications to verify who authenticated."}]
+d:["$","h3","h3-0",{"id":"oauth-2-0-vs-oidc","children":"OAuth 2.0 vs OIDC"}]
+e:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Protocol"}],["$","th","th-1",{"children":"Purpose"}],["$","th","th-2",{"children":"Token"}],["$","th","th-3",{"children":"Use"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"OAuth 2.0"}],["$","td","td-1",{"children":"Delegated authorization"}],["$","td","td-2",{"children":"Access Token"}],["$","td","td-3",{"children":"Access protected resources"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"OpenID Connect"}],["$","td","td-1",{"children":"Authentication"}],["$","td","td-2",{"children":"ID Token"}],["$","td","td-3",{"children":"Describe the authenticated user"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"OpenID Connect"}],["$","td","td-1",{"children":"API authorization"}],["$","td","td-2",{"children":"Access Token"}],["$","td","td-3",{"children":"Access protected APIs"}]]}]]}]]}]
+f:["$","p","p-20",{"children":"For example, suppose a user logs in using Keycloak."}]
+10:["$","p","p-21",{"children":"Keycloak can issue both an ID Token containing authentication information and an Access Token for calling a backend service."}]
+11:["$","p","p-22",{"children":"These tokens serve different purposes and should not be used interchangeably."}]
+12:["$","h2","h2-2",{"id":"3-what-is-keycloak","children":"3. What is Keycloak?"}]
+13:["$","p","p-23",{"children":"Keycloak is an open-source Identity and Access Management (IAM) platform."}]
+14:["$","p","p-24",{"children":"It implements standards including OpenID Connect, OAuth 2.0, and SAML, providing a ready-made solution for authentication and identity-related workflows."}]
+15:["$","p","p-25",{"children":"Keycloak supports capabilities such as SSO, user management, role mapping, external identity providers, authentication flows, and multi-factor authentication."}]
+16:["$","h3","h3-1",{"id":"core-keycloak-concepts","children":"Core Keycloak concepts"}]
+17:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Component"}],["$","th","th-1",{"children":"Responsibility"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Realm"}],["$","td","td-1",{"children":"An isolated identity space with its own users and clients"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Client"}],["$","td","td-1",{"children":"An application or service registered with Keycloak"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"User"}],["$","td","td-1",{"children":"An identity authenticated through Keycloak"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Role"}],["$","td","td-1",{"children":"A named permission or group of permissions"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Group"}],["$","td","td-1",{"children":"A collection of users, often with shared roles"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Identity Provider"}],["$","td","td-1",{"children":"An external authentication provider, such as Google"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Client Scope"}],["$","td","td-1",{"children":"Controls protocol scopes and claims exposed to clients"}]]}]]}]]}]
+18:["$","p","p-26",{"children":"A useful way to think about Keycloak is that a realm is an isolated authentication domain."}]
+19:["$","p","p-27",{"children":"A realm can contain multiple clients, users, groups, and roles."}]
+1a:["$","p","p-28",{"children":"Applications registered inside the same realm can participate in SSO through the browser's Keycloak session."}]
+1b:["$","p","p-29",{"children":"However, being authenticated does not automatically mean that a user is authorized to access every application or API. Each application still needs to enforce its authorization rules."}]
+1c:["$","h2","h2-3",{"id":"4-understanding-the-oidc-authorization-code-flow","children":"4. Understanding the OIDC Authorization Code Flow"}]
+1d:["$","p","p-30",{"children":"The most important OIDC flow for modern interactive web applications is the Authorization Code Flow with PKCE."}]
+1e:["$","p","p-31",{"children":"PKCE stands for Proof Key for Code Exchange."}]
+1f:["$","p","p-32",{"children":"This mechanism protects the authorization code exchange by binding it to the client that initiated the login attempt."}]
+20:["$","p","p-33",{"children":"Let's examine the complete flow."}]
+21:["$","h3","h3-2",{"id":"authorization-code-flow-with-pkce","children":"Authorization Code Flow with PKCE"}]
+22:["$","$Lc0","pre-0,code-0",{"className":"language-mermaid","node":{"type":"element","tagName":"code","properties":{"className":["language-mermaid"]},"children":[{"type":"text","value":"sequenceDiagram\r\n    autonumber\r\n    actor User\r\n    participant Browser\r\n    participant App as React application\r\n    participant Keycloak\r\n    participant API as Node.js API\r\n\r\n    User->>Browser: Open /dashboard\r\n    Browser->>App: Load application\r\n    App->>Browser: Redirect to authorization endpoint\r\n    Browser->>Keycloak: Authorization request with state, nonce, and code challenge\r\n    Keycloak-->>User: Display sign-in page\r\n    User->>Keycloak: Authenticate\r\n    Keycloak-->>Browser: Redirect with authorization code and state\r\n    Browser->>App: Load callback URL\r\n    App->>Keycloak: Exchange code and PKCE verifier\r\n    Keycloak-->>App: ID Token, Access Token, optional Refresh Token\r\n    App->>API: Request with Access Token\r\n    API->>Keycloak: Retrieve signing keys when needed\r\n    API->>API: Validate signature, issuer, audience, expiry, and permissions\r\n    API-->>App: Protected response\n"}],"position":{"start":{"line":111,"column":1,"offset":5498},"end":{"line":134,"column":4,"offset":6426}}},"children":"sequenceDiagram\r\n    autonumber\r\n    actor User\r\n    participant Browser\r\n    participant App as React application\r\n    participant Keycloak\r\n    participant API as Node.js API\r\n\r\n    User->>Browser: Open /dashboard\r\n    Browser->>App: Load application\r\n    App->>Browser: Redirect to authorization endpoint\r\n    Browser->>Keycloak: Authorization request with state, nonce, and code challenge\r\n    Keycloak-->>User: Display sign-in page\r\n    User->>Keycloak: Authenticate\r\n    Keycloak-->>Browser: Redirect with authorization code and state\r\n    Browser->>App: Load callback URL\r\n    App->>Keycloak: Exchange code and PKCE verifier\r\n    Keycloak-->>App: ID Token, Access Token, optional Refresh Token\r\n    App->>API: Request with Access Token\r\n    API->>Keycloak: Retrieve signing keys when needed\r\n    API->>API: Validate signature, issuer, audience, expiry, and permissions\r\n    API-->>App: Protected response\n"}]
+23:["$","h3","h3-3",{"id":"step-1-user-opens-the-application","children":"Step 1 — User opens the application"}]
+24:["$","p","p-34",{"children":"A user visits:"}]
+25:["$","$Lc0","pre-1,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://app.example.com/dashboard\n"}],"position":{"start":{"line":140,"column":1,"offset":6491},"end":{"line":142,"column":4,"offset":6534}}},"children":"https://app.example.com/dashboard\n"}]
+26:["$","p","p-35",{"children":"The application checks whether the user is authenticated."}]
+27:["$","p","p-36",{"children":"If no valid authentication state exists, the application initiates a login redirect."}]
+28:["$","h3","h3-4",{"id":"step-2-redirect-to-keycloak","children":"Step 2 — Redirect to Keycloak"}]
+29:["$","p","p-37",{"children":"The application sends the browser to Keycloak's authorization endpoint with parameters similar to:"}]
+2a:["$","$Lc0","pre-2,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET /realms/company/protocol/openid-connect/auth\r\n  ?client_id=employee-web\r\n  &response_type=code\r\n  &scope=openid profile email\r\n  &redirect_uri=https://app.example.com/callback\r\n  &state=<random-state>\r\n  &nonce=<random-nonce>\r\n  &code_challenge=<pkce-challenge>\r\n  &code_challenge_method=S256\n"}],"position":{"start":{"line":152,"column":1,"offset":6826},"end":{"line":162,"column":4,"offset":7132}}},"children":"GET /realms/company/protocol/openid-connect/auth\r\n  ?client_id=employee-web\r\n  &response_type=code\r\n  &scope=openid profile email\r\n  &redirect_uri=https://app.example.com/callback\r\n  &state=<random-state>\r\n  &nonce=<random-nonce>\r\n  &code_challenge=<pkce-challenge>\r\n  &code_challenge_method=S256\n"}]
+2b:["$","p","p-38",{"children":["The ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"state","position":{"start":{"line":164,"column":5,"offset":7140},"end":{"line":164,"column":12,"offset":7147}}}],"position":{"start":{"line":164,"column":5,"offset":7140},"end":{"line":164,"column":12,"offset":7147}}},"children":"state"}]," parameter protects the login flow against request forgery and response mix-ups. The ",["$","$Lc0","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"nonce","position":{"start":{"line":164,"column":97,"offset":7232},"end":{"line":164,"column":104,"offset":7239}}}],"position":{"start":{"line":164,"column":97,"offset":7232},"end":{"line":164,"column":104,"offset":7239}}},"children":"nonce"}]," is used to bind the resulting ID Token to the authentication request."]}]
+2c:["$","p","p-39",{"children":["The ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"code_challenge","position":{"start":{"line":166,"column":5,"offset":7317},"end":{"line":166,"column":21,"offset":7333}}}],"position":{"start":{"line":166,"column":5,"offset":7317},"end":{"line":166,"column":21,"offset":7333}}},"children":"code_challenge"}]," is derived from a randomly generated ",["$","$Lc0","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"code_verifier","position":{"start":{"line":166,"column":59,"offset":7371},"end":{"line":166,"column":74,"offset":7386}}}],"position":{"start":{"line":166,"column":59,"offset":7371},"end":{"line":166,"column":74,"offset":7386}}},"children":"code_verifier"}]," using SHA-256."]}]
+2d:["$","h3","h3-5",{"id":"step-3-user-authenticates","children":"Step 3 — User authenticates"}]
+2e:["$","p","p-40",{"children":"Keycloak displays its login interface."}]
+2f:["$","p","p-41",{"children":"The user enters their credentials or authenticates using an external identity provider."}]
+30:["$","p","p-42",{"children":"The application does not need to receive or handle the user's password."}]
+31:["$","h3","h3-6",{"id":"step-4-keycloak-returns-an-authorization-code","children":"Step 4 — Keycloak returns an authorization code"}]
+32:["$","p","p-43",{"children":"After authentication succeeds, Keycloak redirects the browser back to the registered callback URL."}]
+33:["$","$Lc0","pre-3,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"https://app.example.com/callback\r\n  ?code=abc123\r\n  &state=<original-state>\n"}],"position":{"start":{"line":180,"column":1,"offset":7805},"end":{"line":184,"column":4,"offset":7890}}},"children":"https://app.example.com/callback\r\n  ?code=abc123\r\n  &state=<original-state>\n"}]
+34:["$","p","p-44",{"children":"The returned code is short-lived and single-use."}]
+35:["$","p","p-45",{"children":"It is not yet an Access Token."}]
+36:["$","h3","h3-7",{"id":"step-5-exchange-the-code-for-tokens","children":"Step 5 — Exchange the code for tokens"}]
+37:["$","p","p-46",{"children":"The OIDC client submits the authorization code together with its original PKCE verifier."}]
+38:["$","$Lc0","pre-4,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"POST /realms/company/protocol/openid-connect/token\r\nContent-Type: application/x-www-form-urlencoded\r\n\r\ngrant_type=authorization_code\r\n&client_id=employee-web\r\n&code=abc123\r\n&redirect_uri=https://app.example.com/callback\r\n&code_verifier=<original-verifier>\n"}],"position":{"start":{"line":194,"column":1,"offset":8117},"end":{"line":203,"column":4,"offset":8382}}},"children":"POST /realms/company/protocol/openid-connect/token\r\nContent-Type: application/x-www-form-urlencoded\r\n\r\ngrant_type=authorization_code\r\n&client_id=employee-web\r\n&code=abc123\r\n&redirect_uri=https://app.example.com/callback\r\n&code_verifier=<original-verifier>\n"}]
+39:["$","p","p-47",{"children":"Keycloak validates the code, registered client, redirect URI, and PKCE verifier."}]
+3a:["$","p","p-48",{"children":"For a confidential server-side client, client authentication is also required."}]
+3b:["$","h3","h3-8",{"id":"step-6-receive-tokens","children":"Step 6 — Receive tokens"}]
+3c:["$","p","p-49",{"children":"An illustrative response looks like this:"}]
+3d:["$","$Lc0","pre-5,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"{\r\n  \"access_token\": \"eyJhbGciOiJSUzI1NiIs...\",\r\n  \"id_token\": \"eyJhbGciOiJSUzI1NiIs...\",\r\n  \"refresh_token\": \"eyJhbGciOiJSUzI1NiIs...\",\r\n  \"token_type\": \"Bearer\",\r\n  \"expires_in\": 300\r\n}\n"}],"position":{"start":{"line":213,"column":1,"offset":8628},"end":{"line":221,"column":4,"offset":8825}}},"children":"{\r\n  \"access_token\": \"eyJhbGciOiJSUzI1NiIs...\",\r\n  \"id_token\": \"eyJhbGciOiJSUzI1NiIs...\",\r\n  \"refresh_token\": \"eyJhbGciOiJSUzI1NiIs...\",\r\n  \"token_type\": \"Bearer\",\r\n  \"expires_in\": 300\r\n}\n"}]
+3e:["$","p","p-50",{"children":"The client can now establish an authenticated application state and use the Access Token for appropriately authorized API requests."}]
+3f:["$","h2","h2-4",{"id":"5-understanding-the-three-tokens","children":"5. Understanding the three tokens"}]
+40:["$","p","p-51",{"children":"OIDC commonly involves three different tokens."}]
+41:["$","p","p-52",{"children":"ID Token"}]
+42:["$","p","p-53",{"children":["Contains standardized authentication claims such as the subject (",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"sub","position":{"start":{"line":231,"column":66,"offset":9131},"end":{"line":231,"column":71,"offset":9136}}}],"position":{"start":{"line":231,"column":66,"offset":9131},"end":{"line":231,"column":71,"offset":9136}}},"children":"sub"}],"), issuer (",["$","$Lc0","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"iss","position":{"start":{"line":231,"column":82,"offset":9147},"end":{"line":231,"column":87,"offset":9152}}}],"position":{"start":{"line":231,"column":82,"offset":9147},"end":{"line":231,"column":87,"offset":9152}}},"children":"iss"}],"), audience (",["$","$Lc0","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"aud","position":{"start":{"line":231,"column":100,"offset":9165},"end":{"line":231,"column":105,"offset":9170}}}],"position":{"start":{"line":231,"column":100,"offset":9165},"end":{"line":231,"column":105,"offset":9170}}},"children":"aud"}],"), and authentication timestamps. It is intended for the OIDC client."]}]
+43:["$","p","p-54",{"children":"Access Token"}]
+44:["$","p","p-55",{"children":"Represents authorization to access protected resources. It is sent to resource servers such as a backend API."}]
+45:["$","p","p-56",{"children":"Refresh Token"}]
+46:["$","p","p-57",{"children":"Allows a client to obtain a new Access Token without prompting the user to authenticate again, subject to session lifetime and refresh-token policies."}]
+47:["$","h3","h3-9",{"id":"what-does-an-id-token-contain","children":"What does an ID Token contain?"}]
+48:["$","p","p-58",{"children":"A decoded ID Token payload might look like:"}]
+49:["$","$Lc0","pre-6,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"{\r\n  \"iss\": \"https://auth.example.com/realms/company\",\r\n  \"sub\": \"f3c6e2d8-1234-5678-9012-abcdef123456\",\r\n  \"aud\": \"employee-web\",\r\n  \"exp\": 1793451600,\r\n  \"iat\": 1793451300,\r\n  \"auth_time\": 1793451250,\r\n  \"nonce\": \"random-nonce\",\r\n  \"preferred_username\": \"alice\",\r\n  \"email\": \"alice@example.com\"\r\n}\n"}],"position":{"start":{"line":245,"column":1,"offset":9628},"end":{"line":257,"column":4,"offset":9937}}},"children":"{\r\n  \"iss\": \"https://auth.example.com/realms/company\",\r\n  \"sub\": \"f3c6e2d8-1234-5678-9012-abcdef123456\",\r\n  \"aud\": \"employee-web\",\r\n  \"exp\": 1793451600,\r\n  \"iat\": 1793451300,\r\n  \"auth_time\": 1793451250,\r\n  \"nonce\": \"random-nonce\",\r\n  \"preferred_username\": \"alice\",\r\n  \"email\": \"alice@example.com\"\r\n}\n"}]
+4a:["$","p","p-59",{"children":"The application validates the token's signature, issuer, audience, expiry, and applicable nonce before trusting its authentication claims."}]
+4b:["$","p","p-60",{"children":"Not every deployment includes the same optional claims; scopes and protocol mappers determine what is available."}]
+4c:["$","h3","h3-10",{"id":"why-doesn-t-the-backend-simply-use-the-id-token","children":"Why doesn't the backend simply use the ID Token?"}]
+4d:["$","p","p-61",{"children":"Because the ID Token is meant to communicate the authentication result to the OIDC client, not authorize requests to an arbitrary API."}]
+4e:["$","p","p-62",{"children":"The backend should receive an Access Token intended for it and validate that token according to its issuer, signature, audience, expiry, and authorization requirements."}]
+4f:["$","h2","h2-5",{"id":"6-setting-up-keycloak-locally","children":"6. Setting up Keycloak locally"}]
+50:["$","p","p-63",{"children":"Let's create a local development environment."}]
+51:["$","p","p-64",{"children":["We'll use Docker and run Keycloak on port ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"8080","position":{"start":{"line":273,"column":43,"offset":10693},"end":{"line":273,"column":49,"offset":10699}}}],"position":{"start":{"line":273,"column":43,"offset":10693},"end":{"line":273,"column":49,"offset":10699}}},"children":"8080"}],"."]}]
+52:["$","$Lc0","pre-7,code-0",{"className":"language-bash","node":{"type":"element","tagName":"code","properties":{"className":["language-bash"]},"children":[{"type":"text","value":"docker run -d \\\r\n  --name keycloak \\\r\n  -p 8080:8080 \\\r\n  -e KC_BOOTSTRAP_ADMIN_USERNAME=admin \\\r\n  -e KC_BOOTSTRAP_ADMIN_PASSWORD=admin \\\r\n  quay.io/keycloak/keycloak:26.8.0 \\\r\n  start-dev\r\n\n"}],"position":{"start":{"line":275,"column":1,"offset":10704},"end":{"line":284,"column":4,"offset":10909}}},"children":"docker run -d \\\r\n  --name keycloak \\\r\n  -p 8080:8080 \\\r\n  -e KC_BOOTSTRAP_ADMIN_USERNAME=admin \\\r\n  -e KC_BOOTSTRAP_ADMIN_PASSWORD=admin \\\r\n  quay.io/keycloak/keycloak:26.8.0 \\\r\n  start-dev\r\n\n"}]
+53:["$","p","p-65",{"children":"This example uses a Keycloak 26.8 release and the development server mode. The release line includes Keycloak 26.8.0, published in October 2026."}]
+54:["$","p","p-66",{"children":["In a real deployment, pin the image to a reviewed release, configure a persistent database, enable TLS, and use production server settings rather than ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"start-dev","position":{"start":{"line":289,"column":152,"offset":11214},"end":{"line":289,"column":163,"offset":11225}}}],"position":{"start":{"line":289,"column":152,"offset":11214},"end":{"line":289,"column":163,"offset":11225}}},"children":"start-dev"}],"."]}]
+55:["$","p","p-67",{"children":"Open the administration console:"}]
+56:["$","p","p-68",{"children":["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"http://localhost:8080/admin","position":{"start":{"line":293,"column":1,"offset":11266},"end":{"line":293,"column":30,"offset":11295}}}],"position":{"start":{"line":293,"column":1,"offset":11266},"end":{"line":293,"column":30,"offset":11295}}},"children":"http://localhost:8080/admin"}]}]
+57:["$","p","p-69",{"children":"Log in with the bootstrap admin credentials."}]
+58:["$","h3","h3-11",{"id":"configure-the-realm","children":"Configure the realm"}]
+59:["$","p","p-70",{"children":"Create a realm named:"}]
+5a:["$","$Lc0","pre-8,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"company\n"}],"position":{"start":{"line":301,"column":1,"offset":11399},"end":{"line":303,"column":4,"offset":11416}}},"children":"company\n"}]
+5b:["$","p","p-71",{"children":"Then create an OIDC client:"}]
+5c:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Setting"}],["$","th","th-1",{"children":"Value"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Client ID"}],["$","td","td-1",{"children":["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"employee-web","position":{"start":{"line":309,"column":27,"offset":11587},"end":{"line":309,"column":41,"offset":11601}}}],"position":{"start":{"line":309,"column":27,"offset":11587},"end":{"line":309,"column":41,"offset":11601}}},"children":"employee-web"}]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Client type"}],["$","td","td-1",{"children":"OpenID Connect"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Client authentication"}],["$","td","td-1",{"children":"Off"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Standard flow"}],["$","td","td-1",{"children":"Enabled"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Implicit flow"}],["$","td","td-1",{"children":"Disabled"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Direct access grants"}],["$","td","td-1",{"children":"Disabled"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"PKCE method"}],["$","td","td-1",{"children":"S256"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Valid redirect URIs"}],["$","td","td-1",{"children":["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"http://localhost:5173/*","position":{"start":{"line":316,"column":27,"offset":11972},"end":{"line":316,"column":52,"offset":11997}}}],"position":{"start":{"line":316,"column":27,"offset":11972},"end":{"line":316,"column":52,"offset":11997}}},"children":"http://localhost:5173/*"}]}]]}],["$","tr","tr-8",{"children":[["$","td","td-0",{"children":"Web origins"}],["$","td","td-1",{"children":["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"http://localhost:5173","position":{"start":{"line":317,"column":27,"offset":12027},"end":{"line":317,"column":50,"offset":12050}}}],"position":{"start":{"line":317,"column":27,"offset":12027},"end":{"line":317,"column":50,"offset":12050}}},"children":"http://localhost:5173"}]}]]}]]}]]}]
+5d:["$","p","p-72",{"children":"This client is public because a browser application cannot securely store a client secret."}]
+5e:["$","p","p-73",{"children":"For production, restrict redirect URIs to the exact application callback routes wherever possible. Do not use unrestricted redirect patterns."}]
+5f:["$","p","p-74",{"children":"Create a test user and assign a password through Keycloak's user management interface."}]
+60:["$","h2","h2-6",{"id":"7-implementing-oidc-in-react","children":"7. Implementing OIDC in React"}]
+61:["$","p","p-75",{"children":"We'll implement a simple React application using Keycloak's official JavaScript adapter."}]
+62:["$","p","p-76",{"children":"Install the dependency:"}]
+63:["$","$Lc0","pre-9,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"npm install keycloak-js\n"}],"position":{"start":{"line":331,"column":1,"offset":12542},"end":{"line":333,"column":4,"offset":12575}}},"children":"npm install keycloak-js\n"}]
+64:["$","p","p-77",{"children":"The official adapter handles the authorization redirect, PKCE exchange, token refresh, and authentication state."}]
+65:["$","p","p-78",{"children":"Keycloak"}]
+66:["$","h3","h3-12",{"id":"create-the-keycloak-configuration","children":"Create the Keycloak configuration"}]
+67:["$","p","p-79",{"children":["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"src/auth/keycloak.ts","position":{"start":{"line":344,"column":1,"offset":12754},"end":{"line":344,"column":23,"offset":12776}}}],"position":{"start":{"line":344,"column":1,"offset":12754},"end":{"line":344,"column":23,"offset":12776}}},"children":"src/auth/keycloak.ts"}]}]
+68:["$","$Lc0","pre-10,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"\r\nimport Keycloak from \"keycloak-js\";\r\n\r\nexport const keycloak = new Keycloak({\r\n  url: \"http://localhost:8080\",\r\n  realm: \"company\",\r\n  clientId: \"employee-web\",\r\n});\r\n\n"}],"position":{"start":{"line":346,"column":1,"offset":12780},"end":{"line":356,"column":4,"offset":12959}}},"children":"\r\nimport Keycloak from \"keycloak-js\";\r\n\r\nexport const keycloak = new Keycloak({\r\n  url: \"http://localhost:8080\",\r\n  realm: \"company\",\r\n  clientId: \"employee-web\",\r\n});\r\n\n"}]
+69:["$","h3","h3-13",{"id":"initialize-authentication","children":"Initialize authentication"}]
+6a:["$","p","p-80",{"children":["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"src/main.tsx","position":{"start":{"line":360,"column":1,"offset":12996},"end":{"line":360,"column":15,"offset":13010}}}],"position":{"start":{"line":360,"column":1,"offset":12996},"end":{"line":360,"column":15,"offset":13010}}},"children":"src/main.tsx"}]}]
+6b:["$","$Lc0","pre-11,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"\r\nimport React from \"react\";\r\nimport ReactDOM from \"react-dom/client\";\r\nimport { keycloak } from \"./auth/keycloak\";\r\nimport App from \"./App\";\r\n\r\nasync function bootstrap() {\r\n  try {\r\n    await keycloak.init({\r\n      onLoad: \"login-required\",\r\n      pkceMethod: \"S256\",\r\n      checkLoginIframe: false,\r\n    });\r\n\r\n    ReactDOM.createRoot(\r\n      document.getElementById(\"root\")!\r\n    ).render(\r\n      <React.StrictMode>\r\n        <App />\r\n      </React.StrictMode>\r\n    );\r\n  } catch (error) {\r\n    console.error(\"Authentication failed:\", error);\r\n  }\r\n}\r\n\r\nvoid bootstrap();\r\n\n"}],"position":{"start":{"line":362,"column":1,"offset":13014},"end":{"line":391,"column":4,"offset":13600}}},"children":"\r\nimport React from \"react\";\r\nimport ReactDOM from \"react-dom/client\";\r\nimport { keycloak } from \"./auth/keycloak\";\r\nimport App from \"./App\";\r\n\r\nasync function bootstrap() {\r\n  try {\r\n    await keycloak.init({\r\n      onLoad: \"login-required\",\r\n      pkceMethod: \"S256\",\r\n      checkLoginIframe: false,\r\n    });\r\n\r\n    ReactDOM.createRoot(\r\n      document.getElementById(\"root\")!\r\n    ).render(\r\n      <React.StrictMode>\r\n        <App />\r\n      </React.StrictMode>\r\n    );\r\n  } catch (error) {\r\n    console.error(\"Authentication failed:\", error);\r\n  }\r\n}\r\n\r\nvoid bootstrap();\r\n\n"}]
+6c:["$","p","p-81",{"children":["With ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"login-required","position":{"start":{"line":393,"column":6,"offset":13609},"end":{"line":393,"column":22,"offset":13625}}}],"position":{"start":{"line":393,"column":6,"offset":13609},"end":{"line":393,"column":22,"offset":13625}}},"children":"login-required"}],", the adapter initiates authentication when the user is not logged in."]}]
+6d:["$","p","p-82",{"children":"After successful authentication, the application renders normally."}]
+6e:["$","p","p-83",{"children":["For a public landing page with optional authentication, ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"check-sso","position":{"start":{"line":397,"column":57,"offset":13825},"end":{"line":397,"column":68,"offset":13836}}}],"position":{"start":{"line":397,"column":57,"offset":13825},"end":{"line":397,"column":68,"offset":13836}}},"children":"check-sso"}]," may be a better choice, although silent SSO checks can be limited by browser tracking protection."]}]
+6f:["$","h3","h3-14",{"id":"display-the-authenticated-user","children":"Display the authenticated user"}]
+70:["$","p","p-84",{"children":["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"src/App.tsx","position":{"start":{"line":401,"column":1,"offset":13976},"end":{"line":401,"column":14,"offset":13989}}}],"position":{"start":{"line":401,"column":1,"offset":13976},"end":{"line":401,"column":14,"offset":13989}}},"children":"src/App.tsx"}]}]
+71:["$","$Lc0","pre-12,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"\r\nimport { keycloak } from \"./auth/keycloak\";\r\n\r\nexport default function App() {\r\n  const username =\r\n    keycloak.tokenParsed?.preferred_username;\r\n\r\n  async function logout() {\r\n    await keycloak.logout({\r\n      redirectUri: window.location.origin,\r\n    });\r\n  }\r\n\r\n  return (\r\n    <main>\r\n      <h1>Welcome, {username}</h1>\r\n      <p>You are authenticated through Keycloak.</p>\r\n\r\n      <button onClick={logout}>\r\n        Logout\r\n      </button>\r\n    </main>\r\n  );\r\n}\r\n\n"}],"position":{"start":{"line":403,"column":1,"offset":13993},"end":{"line":429,"column":4,"offset":14476}}},"children":"\r\nimport { keycloak } from \"./auth/keycloak\";\r\n\r\nexport default function App() {\r\n  const username =\r\n    keycloak.tokenParsed?.preferred_username;\r\n\r\n  async function logout() {\r\n    await keycloak.logout({\r\n      redirectUri: window.location.origin,\r\n    });\r\n  }\r\n\r\n  return (\r\n    <main>\r\n      <h1>Welcome, {username}</h1>\r\n      <p>You are authenticated through Keycloak.</p>\r\n\r\n      <button onClick={logout}>\r\n        Logout\r\n      </button>\r\n    </main>\r\n  );\r\n}\r\n\n"}]
+72:["$","p","p-85",{"children":"At this point, our React application delegates authentication to Keycloak."}]
+73:["$","p","p-86",{"children":"But displaying a logged-in user is only half the implementation."}]
+74:["$","p","p-87",{"children":"The next challenge is securing the backend."}]
+75:["$","h2","h2-7",{"id":"8-protecting-a-node-js-api","children":"8. Protecting a Node.js API"}]
+76:["$","p","p-88",{"children":["The React application calls ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET http://localhost:3001/api/profile","position":{"start":{"line":441,"column":29,"offset":14739},"end":{"line":441,"column":68,"offset":14778}}}],"position":{"start":{"line":441,"column":29,"offset":14739},"end":{"line":441,"column":68,"offset":14778}}},"children":"GET http://localhost:3001/api/profile"}]," with a Keycloak Access Token. Before sending the request, it refreshes the token if it is close to expiring."]}]
+77:["$","$Lc0","pre-13,code-0",{"className":"language-mermaid","node":{"type":"element","tagName":"code","properties":{"className":["language-mermaid"]},"children":[{"type":"text","value":"sequenceDiagram\r\n    autonumber\r\n    actor User\r\n    participant React as React application\r\n    participant Keycloak\r\n    participant API as Node.js API\r\n    participant JWKS as Keycloak signing keys\r\n\r\n    User->>React: Open profile\r\n    React->>Keycloak: Refresh token if near expiry\r\n    Keycloak-->>React: Return current Access Token\r\n    React->>API: GET /api/profile with Bearer Access Token\r\n    API->>API: Check Authorization header\r\n    alt Missing or malformed Bearer token\r\n        API-->>React: 401 Unauthorized\r\n    else Bearer token present\r\n        API->>JWKS: Get trusted public signing keys\r\n        JWKS-->>API: Return JWKS\r\n        API->>API: Verify signature, issuer, audience, and expiry\r\n        alt Token invalid or wrong audience\r\n            API-->>React: 401 Unauthorized\r\n        else Token valid\r\n            API->>API: Apply endpoint authorization rules\r\n            API-->>React: 200 OK with profile data\r\n        end\r\n    end\n"}],"position":{"start":{"line":443,"column":1,"offset":14891},"end":{"line":470,"column":4,"offset":15865}}},"children":"sequenceDiagram\r\n    autonumber\r\n    actor User\r\n    participant React as React application\r\n    participant Keycloak\r\n    participant API as Node.js API\r\n    participant JWKS as Keycloak signing keys\r\n\r\n    User->>React: Open profile\r\n    React->>Keycloak: Refresh token if near expiry\r\n    Keycloak-->>React: Return current Access Token\r\n    React->>API: GET /api/profile with Bearer Access Token\r\n    API->>API: Check Authorization header\r\n    alt Missing or malformed Bearer token\r\n        API-->>React: 401 Unauthorized\r\n    else Bearer token present\r\n        API->>JWKS: Get trusted public signing keys\r\n        JWKS-->>API: Return JWKS\r\n        API->>API: Verify signature, issuer, audience, and expiry\r\n        alt Token invalid or wrong audience\r\n            API-->>React: 401 Unauthorized\r\n        else Token valid\r\n            API->>API: Apply endpoint authorization rules\r\n            API-->>React: 200 OK with profile data\r\n        end\r\n    end\n"}]
+78:["$","p","p-89",{"children":["The API must validate every Access Token independently. A valid signature alone is not enough: check the expected issuer, the API audience (",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"backend-api","position":{"start":{"line":472,"column":141,"offset":16009},"end":{"line":472,"column":154,"offset":16022}}}],"position":{"start":{"line":472,"column":141,"offset":16009},"end":{"line":472,"column":154,"offset":16022}}},"children":"backend-api"}],"), expiry, and required permissions. Return ",["$","$Lc0","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"401 Unauthorized","position":{"start":{"line":472,"column":198,"offset":16066},"end":{"line":472,"column":216,"offset":16084}}}],"position":{"start":{"line":472,"column":198,"offset":16066},"end":{"line":472,"column":216,"offset":16084}}},"children":"401 Unauthorized"}]," when authentication fails and enforce application authorization before returning protected data."]}]
+79:["$","p","p-90",{"children":["Configure Keycloak to include ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"backend-api","position":{"start":{"line":474,"column":31,"offset":16215},"end":{"line":474,"column":44,"offset":16228}}}],"position":{"start":{"line":474,"column":31,"offset":16215},"end":{"line":474,"column":44,"offset":16228}}},"children":"backend-api"}]," in the Access Token's ",["$","$Lc0","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"aud","position":{"start":{"line":474,"column":67,"offset":16251},"end":{"line":474,"column":72,"offset":16256}}}],"position":{"start":{"line":474,"column":67,"offset":16251},"end":{"line":474,"column":72,"offset":16256}}},"children":"aud"}]," claim, for example with an Audience mapper in an assigned client scope. Creating a client named ",["$","$Lc0","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"backend-api","position":{"start":{"line":474,"column":169,"offset":16353},"end":{"line":474,"column":182,"offset":16366}}}],"position":{"start":{"line":474,"column":169,"offset":16353},"end":{"line":474,"column":182,"offset":16366}}},"children":"backend-api"}]," does not add that audience automatically. A Node.js implementation can use ",["$","$Lc0","code-3",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"jose","position":{"start":{"line":474,"column":258,"offset":16442},"end":{"line":474,"column":264,"offset":16448}}}],"position":{"start":{"line":474,"column":258,"offset":16442},"end":{"line":474,"column":264,"offset":16448}}},"children":"jose"}]," to verify tokens against Keycloak's published JWKS."]}]
+7a:["$","h2","h2-8",{"id":"9-how-keycloak-enables-single-sign-on","children":"9. How Keycloak enables Single Sign-On"}]
+7b:["$","p","p-91",{"children":"Now assume we have two React applications:"}]
+7c:["$","$Lc0","pre-14,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"employee.example.com\r\ntimesheet.example.com\n"}],"position":{"start":{"line":480,"column":1,"offset":16595},"end":{"line":483,"column":4,"offset":16648}}},"children":"employee.example.com\r\ntimesheet.example.com\n"}]
+7d:["$","p","p-92",{"children":"Both use the same Keycloak realm."}]
+7e:["$","p","p-93",{"children":"A user logs into the Employee application and establishes an authenticated session with Keycloak."}]
+7f:["$","p","p-94",{"children":"Later, the user opens the Timesheet application."}]
+80:["$","p","p-95",{"children":"The Timesheet application redirects to Keycloak as part of its own OIDC authentication flow."}]
+81:["$","p","p-96",{"children":"Because the browser already has a valid Keycloak session, Keycloak can issue a new authorization code without asking the user to enter their credentials again."}]
+82:["$","h3","h3-15",{"id":"single-sign-on-across-applications","children":"Single Sign-On across applications"}]
+83:["$","$Lc0","pre-15,code-0",{"className":"language-mermaid","node":{"type":"element","tagName":"code","properties":{"className":["language-mermaid"]},"children":[{"type":"text","value":"sequenceDiagram\r\n    autonumber\r\n    actor User\r\n    participant Browser\r\n    participant Employee as Employee application\r\n    participant Timesheet as Timesheet application\r\n    participant Keycloak\r\n\r\n    User->>Browser: Open employee.example.com\r\n    Browser->>Employee: Load application\r\n    Employee->>Browser: Redirect to Keycloak\r\n    Browser->>Keycloak: OIDC authorization request\r\n    Keycloak-->>User: Request credentials\r\n    User->>Keycloak: Authenticate\r\n    Keycloak-->>Browser: Return authorization code\r\n    Browser->>Employee: Complete sign-in\r\n    User->>Browser: Open timesheet.example.com\r\n    Browser->>Timesheet: Load application\r\n    Timesheet->>Browser: Redirect to Keycloak\r\n    Browser->>Keycloak: OIDC authorization request\r\n    Keycloak-->>Browser: Return code using existing SSO session\r\n    Browser->>Timesheet: Complete sign-in\n"}],"position":{"start":{"line":497,"column":1,"offset":17143},"end":{"line":520,"column":4,"offset":18019}}},"children":"sequenceDiagram\r\n    autonumber\r\n    actor User\r\n    participant Browser\r\n    participant Employee as Employee application\r\n    participant Timesheet as Timesheet application\r\n    participant Keycloak\r\n\r\n    User->>Browser: Open employee.example.com\r\n    Browser->>Employee: Load application\r\n    Employee->>Browser: Redirect to Keycloak\r\n    Browser->>Keycloak: OIDC authorization request\r\n    Keycloak-->>User: Request credentials\r\n    User->>Keycloak: Authenticate\r\n    Keycloak-->>Browser: Return authorization code\r\n    Browser->>Employee: Complete sign-in\r\n    User->>Browser: Open timesheet.example.com\r\n    Browser->>Timesheet: Load application\r\n    Timesheet->>Browser: Redirect to Keycloak\r\n    Browser->>Keycloak: OIDC authorization request\r\n    Keycloak-->>Browser: Return code using existing SSO session\r\n    Browser->>Timesheet: Complete sign-in\n"}]
+84:["$","p","p-97",{"children":"The critical point is that SSO does not mean the two applications share identical tokens or local application sessions."}]
+85:["$","p","p-98",{"children":"Instead, they share trust in a central identity provider and benefit from its existing browser authentication session."}]
+86:["$","h2","h2-9",{"id":"10-refresh-tokens-and-session-management","children":"10. Refresh Tokens and session management"}]
+87:["$","p","p-99",{"children":"Access Tokens usually have relatively short lifetimes."}]
+88:["$","p","p-100",{"children":"Suppose an Access Token expires after five minutes. Without a refresh mechanism, users would need to reauthenticate frequently."}]
+89:["$","p","p-101",{"children":"OIDC clients can use Refresh Tokens to request new Access Tokens."}]
+8a:["$","p","p-102",{"children":["Keycloak provides a refresh endpoint through the same token endpoint, using the ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"refresh_token","position":{"start":{"line":534,"column":81,"offset":18654},"end":{"line":534,"column":96,"offset":18669}}}],"position":{"start":{"line":534,"column":81,"offset":18654},"end":{"line":534,"column":96,"offset":18669}}},"children":"refresh_token"}]," grant type."]}]
+8b:["$","p","p-103",{"children":["When using ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"keycloak-js","position":{"start":{"line":536,"column":12,"offset":18696},"end":{"line":536,"column":25,"offset":18709}}}],"position":{"start":{"line":536,"column":12,"offset":18696},"end":{"line":536,"column":25,"offset":18709}}},"children":"keycloak-js"}],", the adapter handles this process through ",["$","$Lc0","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"updateToken()","position":{"start":{"line":536,"column":68,"offset":18752},"end":{"line":536,"column":83,"offset":18767}}}],"position":{"start":{"line":536,"column":68,"offset":18752},"end":{"line":536,"column":83,"offset":18767}}},"children":"updateToken()"}],"."]}]
+8c:["$","$Lc0","pre-16,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"try {\r\n  await keycloak.updateToken(30);\r\n\r\n  // Continue with authenticated API request.\r\n} catch {\r\n  // Refresh failed; prompt reauthentication.\r\n  await keycloak.login();\r\n}\n"}],"position":{"start":{"line":538,"column":1,"offset":18772},"end":{"line":547,"column":4,"offset":18959}}},"children":"try {\r\n  await keycloak.updateToken(30);\r\n\r\n  // Continue with authenticated API request.\r\n} catch {\r\n  // Refresh failed; prompt reauthentication.\r\n  await keycloak.login();\r\n}\n"}]
+8d:["$","p","p-104",{"children":"Keycloak also supports configurable SSO session lifetimes and refresh-token rotation."}]
+8e:["$","p","p-105",{"children":["For a browser-based application, avoid persisting raw tokens in ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"localStorage","position":{"start":{"line":553,"column":65,"offset":19120},"end":{"line":553,"column":79,"offset":19134}}}],"position":{"start":{"line":553,"column":65,"offset":19120},"end":{"line":553,"column":79,"offset":19134}}},"children":"localStorage"}],". Keycloak's JavaScript adapter intentionally keeps its tokens in memory."]}]
+8f:["$","p","p-106",{"children":"For systems with stricter security requirements, consider a Backend-for-Frontend (BFF) architecture, where a trusted server manages OAuth tokens and the browser holds a secure, HttpOnly session cookie."}]
+90:["$","h2","h2-10",{"id":"11-authentication-vs-authorization-in-keycloak","children":"11. Authentication vs authorization in Keycloak"}]
+91:["$","p","p-107",{"children":"A successfully authenticated user should not automatically have access to every resource."}]
+92:["$","p","p-108",{"children":"For example, an employee might be allowed to read their own timesheets but should not be able to approve payroll."}]
+93:["$","p","p-109",{"children":"Keycloak supports roles at multiple levels."}]
+94:["$","table","table-4",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Role type"}],["$","th","th-1",{"children":"Scope"}],["$","th","th-2",{"children":"Example"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Realm role"}],["$","td","td-1",{"children":"Realm-wide"}],["$","td","td-2",{"children":[["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"employee","position":{"start":{"line":567,"column":54,"offset":19948},"end":{"line":567,"column":64,"offset":19958}}}],"position":{"start":{"line":567,"column":54,"offset":19948},"end":{"line":567,"column":64,"offset":19958}}},"children":"employee"}],", ",["$","$Lc0","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"system-admin","position":{"start":{"line":567,"column":66,"offset":19960},"end":{"line":567,"column":80,"offset":19974}}}],"position":{"start":{"line":567,"column":66,"offset":19960},"end":{"line":567,"column":80,"offset":19974}}},"children":"system-admin"}]]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Client role"}],["$","td","td-1",{"children":"Specific client"}],["$","td","td-2",{"children":["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"timesheet:approve","position":{"start":{"line":568,"column":54,"offset":20032},"end":{"line":568,"column":73,"offset":20051}}}],"position":{"start":{"line":568,"column":54,"offset":20032},"end":{"line":568,"column":73,"offset":20051}}},"children":"timesheet:approve"}]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Application permission"}],["$","td","td-1",{"children":"Enforced by application"}],["$","td","td-2",{"children":"Approve only direct reports"}]]}]]}]]}]
+95:["$","p","p-110",{"children":"Keycloak can place role mappings into tokens through protocol mappers."}]
+96:["$","p","p-111",{"children":"For example, an Access Token may include:"}]
+97:["$","$Lc0","pre-17,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"{\r\n  \"realm_access\": {\r\n    \"roles\": [\"employee\"]\r\n  },\r\n  \"resource_access\": {\r\n    \"timesheet-api\": {\r\n      \"roles\": [\"read\", \"approve\"]\r\n    }\r\n  }\r\n}\n"}],"position":{"start":{"line":575,"column":1,"offset":20268},"end":{"line":586,"column":4,"offset":20432}}},"children":"{\r\n  \"realm_access\": {\r\n    \"roles\": [\"employee\"]\r\n  },\r\n  \"resource_access\": {\r\n    \"timesheet-api\": {\r\n      \"roles\": [\"read\", \"approve\"]\r\n    }\r\n  }\r\n}\n"}]
+98:["$","p","p-112",{"children":"However, the presence of a role alone is not enough to implement complex business authorization."}]
+99:["$","p","p-113",{"children":"Imagine a manager who may approve timesheets, but only for employees in their own team."}]
+9a:["$","p","p-114",{"children":["Keycloak can tell the backend that the user has the ",["$","$Lc0","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"approve","position":{"start":{"line":592,"column":53,"offset":20679},"end":{"line":592,"column":62,"offset":20688}}}],"position":{"start":{"line":592,"column":53,"offset":20679},"end":{"line":592,"column":62,"offset":20688}}},"children":"approve"}]," role. The backend must still verify whether the timesheet belongs to the manager's team."]}]
+9b:["$","p","p-115",{"children":"This separation is essential:"}]
+9c:["$","p","p-116",{"children":"Keycloak manages identity and centrally configured access claims. The application enforces domain-specific business rules."}]
+9d:["$","h2","h2-11",{"id":"12-security-practices-for-production-systems","children":"12. Security practices for production systems"}]
+9e:["$","p","p-117",{"children":"When integrating OIDC, it is easy to build something that works but is not properly secured."}]
+9f:["$","p","p-118",{"children":"The following checklist covers common implementation mistakes."}]
+a0:["$","p","p-119",{"children":["$","strong","strong-0",{"children":"OIDC production checklist"}]}]
+a1:["$","ul","ul-1",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Use Authorization Code Flow with PKCE (S256) for browser-based clients."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Use HTTPS for all production authentication and API endpoints."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Register exact redirect URIs and restrict Web Origins."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Never expose a confidential client secret in browser code."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Validate JWT signatures, issuer, audience, and expiry on the backend."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Use ID Tokens for authentication and suitable Access Tokens for APIs."]}],"\n",["$","li","li-6",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Validate state and nonce as appropriate for the OIDC flow."]}],"\n",["$","li","li-7",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Keep browser tokens in memory and avoid persistent JavaScript-accessible storage."]}],"\n",["$","li","li-8",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Enforce authorization rules independently on every protected API."]}],"\n",["$","li","li-9",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Configure session expiration, logout, MFA, and appropriate refresh-token policies."]}],"\n"]}]
+a2:["$","p","p-120",{"children":"A few especially important pitfalls deserve attention."}]
+a3:["$","p","p-121",{"children":"First, a browser cannot securely hold a client secret. Browser-only applications must be treated as public clients."}]
+a4:["$","p","p-122",{"children":"Second, verifying a JWT's signature is not sufficient if the API does not also validate the token's intended audience."}]
+a5:["$","p","p-123",{"children":"Third, logging out of a local application and terminating the Keycloak SSO session are different operations. Logout behavior should be designed across the entire application ecosystem."}]
+a6:["$","p","p-124",{"children":"Finally, a centralized identity provider is a critical infrastructure dependency. Production Keycloak deployments need proper monitoring, backup strategies, high availability where necessary, and secure key management."}]
+a7:["$","h2","h2-12",{"id":"13-when-should-you-use-keycloak","children":"13. When should you use Keycloak?"}]
+a8:["$","p","p-125",{"children":"Keycloak is a particularly strong fit when multiple applications need to share user identities and authentication policies."}]
+a9:["$","p","p-126",{"children":"For example, an organization with a React frontend, a Java Spring Boot backend, a NestJS API, and several internal tools can centralize authentication in Keycloak while keeping business authorization inside the individual services."}]
+aa:["$","p","p-127",{"children":"It is also useful when the organization needs self-hosted identity management, SSO, external identity provider federation, or flexible role and user management."}]
+ab:["$","p","p-128",{"children":"However, Keycloak introduces operational responsibility. For a small application with minimal authentication requirements, a managed identity platform or framework-native authentication solution may be simpler."}]
+ac:["$","p","p-129",{"children":"The correct decision depends on the number of applications, security requirements, infrastructure capabilities, and long-term ownership costs."}]
+ad:["$","h2","h2-13",{"id":"14-final-architecture","children":"14. Final architecture"}]
+ae:["$","p","p-130",{"children":"Let's put all the pieces together."}]
+af:["$","p","p-131",{"children":"In this architecture:"}]
+b0:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"The React application uses OIDC to initiate login and obtain authentication tokens."}],"\n",["$","li","li-1",{"children":"Keycloak authenticates users, manages SSO sessions, and issues tokens according to realm and client configuration."}],"\n",["$","li","li-2",{"children":"The backend independently validates Access Tokens and enforces authorization rules."}],"\n",["$","li","li-3",{"children":"The application database stores business data, while Keycloak maintains identity-related information."}],"\n"]}]
+b1:["$","p","p-132",{"children":"This separation reduces duplicated authentication logic and establishes clearer security boundaries between components."}]
+b2:["$","h2","h2-14",{"id":"conclusion","children":"Conclusion"}]
+b3:["$","p","p-133",{"children":"OpenID Connect is much more than a login redirect. It defines a standardized way for applications to establish user identity through a trusted provider."}]
+b4:["$","p","p-134",{"children":"Keycloak implements the identity infrastructure required to support OIDC, centralized authentication, SSO, and many associated identity management capabilities."}]
+b5:["$","p","p-135",{"children":"The most important ideas to remember are:"}]
+b6:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":"OIDC builds an authentication layer on OAuth 2.0."}],"\n",["$","li","li-1",{"children":"Keycloak acts as the Identity Provider, not as a replacement for application-level authorization."}],"\n",["$","li","li-2",{"children":"Authorization Code Flow with PKCE is the preferred approach for modern browser-based authentication."}],"\n",["$","li","li-3",{"children":"ID Tokens and Access Tokens have different audiences and responsibilities."}],"\n",["$","li","li-4",{"children":"Backend APIs must validate tokens and enforce permissions independently."}],"\n"]}]
+b7:["$","p","p-136",{"children":"With these concepts in place, developers can build multi-application authentication systems without reimplementing identity management from scratch."}]
+b8:["$","h2","h2-15",{"id":"references-and-further-reading","children":"References and further reading"}]
+b9:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":["$","a","a-0",{"href":"https://openid.net/specs/openid-connect-core-1_0.html?utm_source=chatgpt.com","children":"OpenID Connect Core Specification"}]}],"\n",["$","li","li-1",{"children":["$","a","a-0",{"href":"https://www.keycloak.org/docs/latest/server_admin/?utm_source=chatgpt.com","children":"Keycloak Server Administration Guide"}]}],"\n",["$","li","li-2",{"children":["$","a","a-0",{"href":"https://www.keycloak.org/securing-apps/oidc-layers?utm_source=chatgpt.com","children":"Securing Applications with OpenID Connect"}]}],"\n",["$","li","li-3",{"children":["$","a","a-0",{"href":"https://www.keycloak.org/securing-apps/javascript-adapter?utm_source=chatgpt.com","children":"Keycloak JavaScript Adapter Documentation"}]}],"\n"]}]
+ba:["$","p","p-137",{"children":"Suggested tags: Authentication · OpenID Connect · OAuth 2.0 · Keycloak · React · Node.js · Security · SSO"}]
+bf:null

@@ -1,0 +1,251 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+45:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+46:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+47:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+48:"$Sreact.suspense"
+4:T4b46,
+Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là *Hoshea* - הוֹשֵׁעַ, nghĩa là "Sự Cứu Rỗi" hay "Đấng Cứu Giúp" — cùng gốc từ với tên của Giô-suê và Giê-xu) là cuốn sách thứ hai mươi tám trong Kinh Thánh, đứng đầu nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / *Trei Asar*) của Cựu Ước. Tác giả là Tiên tri Ô-sê, con trai Bê-ê-ri, thi hành chức vụ suốt hơn bốn mươi năm (khoảng 755–715 TCN) chủ yếu tại Vương quốc phía Bắc (Y-sơ-ra-ên / Ép-ra-im / Sa-ma-ri).
+
+Ô-sê phục vụ trong giai đoạn lịch sử đầy biến động và đen tối: bắt đầu từ những năm cuối hưng thịnh nhưng suy đồi dưới triều vua Giê-rô-bô-am II, trải qua sáu triều vua kế tiếp chìm trong bạo lực, phản loạn, ám sát cướp ngôi, cho đến khi thủ đô Sa-ma-ri bị đế quốc A-si-ri san phẳng vào năm 722 TCN và toàn bộ mười chi phái phía Bắc bị xóa sổ, lưu đày vĩnh viễn.
+
+Khác với những bài giảng thuần túy bằng lời nói, Đức Chúa Trời đã truyền lệnh cho Ô-sê biến chính đời sống hôn nhân và gia đình ông thành một **vở kịch tiên tri sống động đầy đau đớn**: cưới một người vợ làm gái điếm, chịu đựng sự phản bội nhục nhã, rồi chuộc nàng về từ chợ nô lệ để minh họa cho tình yêu giao ước của Ngài.
+
+Mạch chính xuyên suốt toàn bộ sách là: **Tình yêu giao ước kiên định, mãnh liệt và không bao giờ từ bỏ của Đức Chúa Trời (*Chesed*) đối nghịch với sự bất trung, ngoại tình thuộc linh của tuyển dân; sự phán xét nghiêm minh không thể tránh khỏi đối với tội thờ ngẫu tượng; và đỉnh cao là sự chuộc mua, tha thứ và chữa lành kỳ diệu của Đấng Tạo Hóa dành cho người vợ bội phản.**
+
+Bài viết dưới đây tóm lược toàn diện 14 chương sách Ô-sê, giải mã bi kịch gia đình tiên tri, vạch trần vụ kiện giao ước, hé mở tấm lòng quặn thắt của Đức Chúa Cha, liên hệ với sự thành toàn nơi Đấng Christ và rút ra những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo **Kinh Thánh Bản Dịch Mới (NVB)**.
+
+---
+
+## 1. Bi Kịch Hôn Nhân Tiên Tri và Ba Đứa Con Định Mệnh (Chương 1–2)
+
+Ngay từ chương mở đầu, Đức Chúa Trời đã đưa ra một mệnh lệnh gây rúng động lương tâm và phá vỡ mọi quy chuẩn xã hội thời bấy giờ:
+
+> 'CHÚA phán cùng Ô-sê: “Hãy đi, lấy một người đàn bà làm nghề đĩ điếm và sinh những đứa con ngoại tình; vì xứ này đã phạm tội gian dâm nặng nề khi lìa bỏ CHÚA!”' — Ô-sê 1:2[^4]
+
+Ô-sê đã vâng lời và cưới **Gô-me**, con gái Đíp-la-im. Cuộc đời ông trở thành tấm gương phản chiếu chính xác mối quan hệ tan vỡ giữa Đức Chúa Trời (Người Chồng chung thủy) và dân Y-sơ-ra-ên (Người Vợ bội bạc, ngoại tình thuộc linh khi chạy theo thần Ba-anh).
+
+
+
+### Ý nghĩa tiên tri qua tên của ba người con:
+1. **Giê-xơ-rê-ên** (Con trai đầu lòng - nghĩa là "Đức Chúa Trời gieo rắc" hoặc gợi nhớ thung lũng Giê-xơ-rê-ên): Chúa sẽ trừng phạt dòng dõi vua Giê-hu vì cuộc thảm sát đẫm máu tại Giê-xơ-rê-ên và bẻ gãy cung tên của Y-sơ-ra-ên (1:4–5).
+2. **Lô-Ru-ha-ma** (Con gái thứ hai - nghĩa là "Không được thương xót"): Chúa tuyên bố Ngài sẽ không còn thương xót hay tha thứ cho vương quốc phía Bắc nữa (1:6).
+3. **Lô-Am-mi** (Con trai thứ ba - nghĩa là "Không phải dân Ta"): Đỉnh điểm của sự phán xét — mối quan hệ giao ước Si-na-i (*"Các ngươi sẽ làm dân Ta, Ta sẽ làm Đức Chúa Trời các ngươi"*) chính thức bị đảo ngược: *"Vì các ngươi không phải là dân Ta, và Ta không phải là Đức Chúa Trời của các ngươi!"* (1:9).
+
+### Ân điển đảo ngược tuyệt mỹ ngay giữa phán xét
+Ngay khi bản án đoạn tuyệt vừa được tuyên bố, tia sáng hy vọng rực rỡ lập tức bừng lên:
+
+> 'Dầu vậy, số con cái Y-sơ-ra-ên sẽ đông như cát biển, không thể lường, không thể đếm được; và tại chính nơi đã bảo chúng: “Các ngươi không phải là dân Ta!” thì người ta sẽ gọi chúng là: **“Con cái của Đức Chúa Trời hằng sống!”**' — Ô-sê 1:10[^4]
+
+Chúa hứa sẽ đổi tên *Lô-Am-mi* thành **Am-mi** ("Dân Ta"), và *Lô-Ru-ha-ma* thành **Ru-ha-ma** ("Người được thương xót") (2:1, 23).
+
+---
+
+## 2. Cuộc Chuộc Mua Phi Thường Nơi Chợ Nô Lệ (Chương 2–3)
+
+Sau khi sinh con, bản chất của Gô-me lại trỗi dậy: nàng bỏ rơi người chồng yêu thương mình để chạy theo những kẻ tình nhân ngoại bang. Nàng mù quáng tin rằng lúa mì, rượu mới, dầu thơm, vải gai và bạc vàng là do các thần Ba-anh ban tặng, mà không hề nhận biết rằng **chính Chúa là Đấng đã ban cho nàng mọi điều ấy** (2:5, 8).
+
+### Đưa vào đồng vắng để bày tỏ tình yêu (2:14–23)
+Đức Chúa Trời không tiêu diệt người vợ phản bội ngay lập tức. Ngài rào đường nàng bằng gai góc để nàng không tìm thấy lối đi, tước bỏ sự phồn vinh giả tạo để nàng nhận ra sự bế tắc của tội lỗi, rồi Ngài chủ động quyến dụ nàng:
+
+> 'Vì vậy, kìa, Ta sẽ quyến dụ nàng, đem nàng vào đồng vắng, và **nói lời êm ái với lòng nàng**...  
+> Tại đó, Ta sẽ ban các vườn nho cho nàng, và biến **Thung Lũng A-cô (Khốn Khổ) thành Cửa Hy Vọng**...  
+> Trong ngày đó, CHÚA phán: Ngươi sẽ gọi Ta là: **“Chồng tôi” (*Ishi*)**, và không còn gọi Ta là: “Chủ tôi” (*Baali*) nữa!' — Ô-sê 2:14–16[^4]
+
+Chúa hứa lập một hôn ước vĩnh cửu mới: *"Ta sẽ đính hôn với ngươi đời đời; Ta sẽ đính hôn với ngươi trong sự công chính, công lý, lòng nhân từ (*Chesed*) và lòng thương xót!"* (2:19).
+
+
+
+### Đỉnh cao ân điển: Chuộc lại người vợ phản bội (Chương 3)
+Gô-me cuối cùng bị những kẻ tình nhân ruồng bỏ, rơi vào bước đường cùng và bị bán làm nô lệ tình dục nơi chợ người. Chúa phán cùng Ô-sê: *"Hãy đi một lần nữa, yêu một người đàn bà đang được tình nhân yêu và là kẻ ngoại tình, y như CHÚA yêu con cái Y-sơ-ra-ên dù chúng hướng về các thần khác!"* (3:1).
+
+Ô-sê đã không dùng sự cay đắng để trả thù. Ông mang **mười lăm siếc-lơ bạc và một hôme rưỡi lúa mạch** (giá trị của một nô lệ hèn mọn) đến tận chợ nô lệ để **chuộc mua lại chính người vợ đã phản bội mình**, đưa nàng về nhà và bảo nàng: *"Ngươi hãy ở với ta nhiều ngày; đừng làm nghề đĩ điếm nữa... và ta cũng sẽ đối đãi với ngươi như vậy!"* (3:2–3). Đây là một trong những bức tranh cảm động và vĩ đại nhất về ân điển cứu chuộc trong toàn bộ Kinh Thánh.
+
+---
+
+## 3. Vụ Kiện Thuộc Linh: "Dân Ta Bị Diệt Vì Thiếu Sự Hiểu Biết" (Chương 4–7)
+
+Từ chương 4 đến chương 10, sách chuyển từ câu chuyện gia đình sang các bài giảng tiên tri đanh thép. Đức Chúa Trời mở một **vụ kiện giao ước (*Rib*)** đối với toàn thể xứ sở:
+
+> 'Hãy nghe lời CHÚA, hỡi con cái Y-sơ-ra-ên! Vì CHÚA có vụ kiện với cư dân trong xứ:  
+> **Vì trong xứ không có sự chân thật, không có lòng nhân từ (*Chesed*), và không có sự nhận biết Đức Chúa Trời (*Da'at Elohim*)!**  
+> Chỉ có thề dối, thất tín, giết người, trộm cắp và tà dâm; chúng vượt mọi giới hạn, và máu chồng chất trên máu!' — Ô-sê 4:1–2[^4]
+
+### Tội ác của giới lãnh đạo và Căn nguyên của sự suy đồi (Chương 4–5)
+- **Các thầy tế lễ bị cáo buộc nặng nề nhất**: Họ nuôi mình bằng tội lỗi của dân sự, vui mừng khi dân phạm tội để thu lợi từ các của lễ chuộc tội. Vì thế, Chúa tuyên bố bản án bất hủ:
+
+> **'Dân Ta bị diệt mất vì thiếu sự hiểu biết!  
+> Vì ngươi đã khước từ sự hiểu biết, nên Ta cũng khước từ ngươi làm thầy tế lễ cho Ta;  
+> Vì ngươi đã quên Luật Pháp của Đức Chúa Trời ngươi, nên Ta cũng sẽ quên con cái ngươi!'** — Ô-sê 4:6[^4]
+
+*"Sự hiểu biết Đức Chúa Trời"* (*Da'at Elohim*) trong tiếng Hê-bơ-rơ không phải là việc thu thập thông tin giáo lý trên đầu óc, mà là **mối tương giao sống động, mật thiết, trung tín và vâng phục Lời Chúa trong đời sống hằng ngày**.
+
+### Ảo tưởng về các liên minh chính trị (Chương 7)
+Thay vì ăn năn quay về cùng Chúa, vương quốc Ép-ra-im lại tìm kiếm sự giải cứu nơi các đế quốc ngoại bang tà giáo:
+- Ép-ra-im giống như *"chiếc bánh chưa lật"* (cháy đen một mặt nhưng sống sượng mặt kia — một đời sống thỏa hiệp nửa vời, vô dụng) (7:8).
+- Ép-ra-im giống như *"con bồ câu ngây thơ không có trí khôn"* — khi thì kêu cầu Ai Cập, lúc lại chạy sang quỵ lụy A-si-ri (7:11).
+
+---
+
+## 4. Tôn Giáo Hình Thức và Cơn Thịnh Nộ Như Sư Tử (Chương 8–10)
+
+Y-sơ-ra-ên vẫn duy trì các đền thờ nguy nga tại Bê-tên và Đan, vẫn tấp nập dâng hàng ngàn sinh tế mỗi ngày, nhưng Đức Chúa Trời gớm ghiếc sự giả hình ấy:
+
+> **'Vì Ta muốn lòng nhân từ (*Chesed*) chứ không muốn sinh tế;  
+> Ta muốn sự nhận biết Đức Chúa Trời hơn là các của lễ thiêu!'** — Ô-sê 6:6[^4]
+
+### Gieo gió gặt bão lốc
+- Họ dựng vua chúa mà không hỏi ý Chúa, lập quan tướng mà Ngài không hề biết (8:4).
+- Họ đúc con bò con bằng vàng tại Bê-tên để thờ lạy. Ô-sê mỉa mai gọi Bê-tên ("Nhà của Đức Chúa Trời") thành **Bết-A-ven** ("Nhà của sự gian ác / Thần tượng hư không").
+- Lời cảnh báo bất hủ về luật nhân quả thuộc linh:
+
+> 'Vì chúng đã gieo gió, nên chúng sẽ gặt bão lốc!... Y-sơ-ra-ên đã nuốt chửng; nay chúng ở giữa các dân tộc như một món đồ vô dụng!' — Ô-sê 8:7–8[^4]
+
+---
+
+## 5. Trái Tim Người Cha Quặn Thắt (Chương 11)
+
+Chương 11 là một trong những chương văn học thi ca xúc động và thâm sâu nhất trong toàn bộ Kinh Thánh. Chúa thay đổi hình ảnh ẩn dụ: từ một *Người Chồng bị phản bội* sang một **Người Cha đầy lòng trắc ẩn**:
+
+> 'Khi Y-sơ-ra-ên còn thơ ấu, Ta đã yêu nó; và Ta đã gọi con Ta ra khỏi Ai Cập...  
+> Chính Ta đã dạy Ép-ra-im bước đi, Ta đã nâng đỡ nó trên hai cánh tay Ta; nhưng chúng không nhận biết rằng chính Ta đã chữa lành chúng!  
+> **Ta đã kéo chúng bằng những sợi dây nhân từ, bằng các mối dây yêu thương; Ta đã như người gỡ ách khỏi hàm chúng, và Ta đã cúi xuống đút cho chúng ăn!**' — Ô-sê 11:1, 3–4[^4]
+
+
+
+### Cơn giằng xé nội tâm của Đấng Tạo Hóa:
+Khi đứa con mà Ngài chăm bẵm từ tấm bé quay lưng đi thờ tà thần Ba-anh, công lý đòi hỏi Y-sơ-ra-ên phải bị hủy diệt như thành Sô-đôm và A-đơ-ma. Nhưng tình yêu thương giao ước đã chiến thắng:
+
+> 'Làm sao Ta có thể từ bỏ con được, hỡi Ép-ra-im? Làm sao Ta có thể phó nộp con được, hỡi Y-sơ-ra-ên?...  
+> **Tâm can Ta quặn thắt trong Ta; lòng thương xót của Ta bừng cháy!**  
+> Ta sẽ không thi hành cơn giận hừng của Ta; Ta sẽ không quay lại tiêu diệt Ép-ra-im!  
+> **Vì Ta là Đức Chúa Trời chứ không phải loài người, là Đấng Thánh ở giữa các con!**' — Ô-sê 11:8–9[^4]
+
+---
+
+## 6. Lời Mời Gọi Trở Về và Lời Hứa Chữa Lành Tươi Mới (Chương 12–14)
+
+Sách Ô-sê khép lại không phải bằng tiếng gầm của sự hủy diệt, mà bằng **lời kêu gọi ăn năn tha thiết và lời hứa phục hồi tràn ngập ân điển**:
+
+> 'Hỡi Y-sơ-ra-ên, hãy trở về cùng CHÚA, Đức Chúa Trời ngươi, vì ngươi đã vấp ngã do sự gian ác của mình!  
+> **Hãy mang những lời ăn năn trở về cùng CHÚA; hãy thưa với Ngài rằng:  
+> “Xin tha thứ mọi sự gian ác, và nhậm lấy điều tốt lành, để chúng con dâng lời ca tụng của môi miệng mình làm của lễ!”**' — Ô-sê 14:1–2[^4]
+
+Chúa dạy họ xưng tội cụ thể: từ bỏ cậy nhờ quân sự A-si-ri, không nương tựa ngựa chiến, và không bao giờ gọi các pho tượng do tay mình làm ra là "Đức Chúa Trời chúng tôi" nữa.
+
+
+
+### Bức tranh phục hồi như vườn cây đâm chồi nảy lộc:
+
+> **'Ta sẽ chữa lành sự bội nghịch của chúng; Ta sẽ yêu thương chúng cách nhưng không, vì cơn giận của Ta đã lìa khỏi chúng!**  
+> **Ta sẽ như sương mai cho Y-sơ-ra-ên; nó sẽ nở hoa như hoa huệ, và đâm rễ sâu như cây rừng Li-ban!**  
+> Cành nhánh nó sẽ lan rộng; vẻ đẹp nó sẽ như cây ô-liu, và hương thơm nó sẽ như rừng Li-ban!' — Ô-sê 14:4–6[^4]
+
+### Lời đúc kết khôn ngoan (14:9):
+Cuốn sách kết thúc bằng một câu châm ngôn sâu sắc dành cho mọi thế hệ người đọc:
+
+> 'Ai là người khôn ngoan? Hãy hiểu biết những điều này!  
+> Ai là người thông sáng? Hãy nhận thức chúng!  
+> **Vì các đường lối của CHÚA là ngay thẳng; người công chính sẽ bước đi trong đó, còn kẻ phạm nghịch sẽ vấp ngã nơi ấy!**' — Ô-sê 14:9[^4]
+
+---
+
+## 7. Sách Ô-sê trong bức tranh cứu chuộc và hình bóng Đấng Christ
+
+1. **Chúa Giê-xu — Chàng Rể Thiên Thượng Chuộc Mua Cô Dâu Tội Lỗi**:
+   - Ô-sê bỏ tiền chuộc Gô-me khỏi chợ nô lệ $\rightarrow$ Chúa Giê-xu đã đổ chính huyết báu vô tội của Ngài trên Thập Tự Giá để chuộc mua Hội Thánh — một cô dâu vốn ô uế vì tội lỗi — ra khỏi ách nô lệ của Sa-tan và sự chết (1 Phi-e-rơ 1:18–19; Ê-phê-sô 5:25–27).
+   - Chúa Giê-xu tự xưng Ngài là "Chàng Rể" (Ma-thi-ơ 9:15; Giăng 3:29).
+
+2. **Sự Ứng Nghiệm "Gọi Con Ta Ra Khỏi Ai Cập" (Ô-sê 11:1)**:
+   - Phúc Âm Ma-thi-ơ trích dẫn trực tiếp Ô-sê 11:1 khi Hài Nhi Giê-xu được đem trốn sang Ai Cập rồi trở về xứ Y-sơ-ra-ên (Ma-thi-ơ 2:15). Chúa Giê-xu chính là Người Y-sơ-ra-ên Chân Chính, Con Độc Sanh Toàn Hảo của Đức Chúa Cha — Đấng đã vâng phục trọn vẹn tại nơi mà tuyển dân Y-sơ-ra-ên xưa kia đã thất bại.
+
+3. **Chiến Thắng Sự Chết và Sự Sống Lại Ngày Thứ Ba**:
+   - Ô-sê 6:2 chép: *"Sau hai ngày Ngài sẽ khiến chúng ta sống lại; ngày thứ ba Ngài sẽ dựng chúng ta dậy!"* $\rightarrow$ Dự phóng sự phục sinh khải hoàn vào ngày thứ ba của Chúa Giê-xu Christ.
+   - Ô-sê 13:14 chép: *"Hỡi sự chết, tai họa của mầy ở đâu? Hỡi âm phủ, sự hủy diệt của mầy ở đâu?"* $\rightarrow$ Sứ đồ Phao-lô trích dẫn nguyên văn câu này trong 1 Cô-rinh-tô 15:55 để ca vang khúc khải hoàn ca về sự đắc thắng sự chết của Đấng Phục Sinh!
+
+4. **Trọng Tâm Của Phúc Âm: Lòng Nhân Từ Hơn Của Lễ (Ô-sê 6:6)**:
+   - Chúa Giê-xu hai lần trích dẫn Ô-sê 6:6 để quở trách thói tự công chính của người Pha-ri-si và khẳng định sứ mạng cứu rỗi tội nhân của Ngài: *"Hãy đi học cho hiểu điều này nghĩa là gì: ‘Ta muốn lòng nhân từ chứ không muốn sinh tế.’ Vì Ta đến không phải để kêu gọi người công chính, nhưng kêu gọi kẻ có tội ăn năn!"* (Ma-thi-ơ 9:13; 12:7).
+
+---
+
+## 8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay
+
+- **Nhận diện bản chất thật của tội lỗi: Ngoại tình thuộc linh**: Tội lỗi trong mắt Chúa không chỉ là việc phạm luật pháp, mà là sự phản bội tình yêu hôn ước thiêng liêng. Bất cứ khi nào chúng ta yêu mến tiền bạc, danh vọng, thú vui trần tục hay cậy nhờ sức riêng hơn Chúa, chúng ta đang phạm tội ngoại tình thuộc linh như Gô-me.
+- **Tìm kiếm sự "Nhận Biết Chúa" (*Da'at Elohim*) đích thực**: Đừng biến đức tin thành những nghi thức tôn giáo vô hồn, đi nhà thờ theo thói quen hay dâng hiến để "mua chuộc" sự bình an. Chúa khao khát một mối tương giao yêu thương, gắn bó mật thiết và một đời sống vâng phục Lẽ Thật từ tận đáy lòng.
+- **Chạy đến với Tình Yêu Giao Ước (*Chesed*) khi vấp ngã**: Đừng bao giờ để sự mặc cảm tội lỗi khiến bạn xa lánh Chúa. Hãy "mang những lời ăn năn trở về cùng Ngài". Tâm can Chúa luôn quặn thắt thương xót và Ngài hứa *"sẽ chữa lành sự bội nghịch và yêu thương chúng ta cách nhưng không"*.
+- **Bài học về sự tha thứ và chung thủy trong hôn nhân**: Qua tấm gương của Ô-sê, Chúa dạy chúng ta về giá trị thánh khiết của hôn nhân và năng quyền của sự tha thứ. Tình yêu thật không dựa trên sự xứng đáng của đối phương, mà bắt nguồn từ ân điển cứu chuộc nhưng không mà chính chúng ta đã nhận lãnh từ nơi Chúa.
+
+---
+
+[^1]: Douglas Stuart (1987). *Hosea–Jonah* (Word Biblical Commentary - WBC). Thomas Nelson.
+[^2]: David Allan Hubbard (1989). *Hosea: An Introduction and Commentary* (Tyndale Old Testament Commentaries - TOTC). InterVarsity Press.
+[^3]: BibleProject. *Hosea Overview: God's Relentless Love for Unfaithful Israel*. https://bibleproject.com/explore/video/hosea/
+[^4]: Mọi trích dẫn Kinh Thánh trong bài viết được trích từ **Kinh Thánh Bản Dịch Mới (NVB)**, Vietnamese Bible, Inc.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tóm lược Kinh Thánh sách thứ 28: Ô-sê","date":"$D2026-09-11T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["Sách Tiên Tri Ô-sê (tiếng Hê-bơ-rơ là ",["$","em","em-0",{"children":"Hoshea"}]," - הוֹשֵׁעַ, nghĩa là \"Sự Cứu Rỗi\" hay \"Đấng Cứu Giúp\" — cùng gốc từ với tên của Giô-suê và Giê-xu) là cuốn sách thứ hai mươi tám trong Kinh Thánh, đứng đầu nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / ",["$","em","em-1",{"children":"Trei Asar"}],") của Cựu Ước. Tác giả là Tiên tri Ô-sê, con trai Bê-ê-ri, thi hành chức vụ suốt hơn bốn mươi năm (khoảng 755–715 TCN) chủ yếu tại Vương quốc phía Bắc (Y-sơ-ra-ên / Ép-ra-im / Sa-ma-ri)."]}],"\n",["$","p","p-1",{"children":"Ô-sê phục vụ trong giai đoạn lịch sử đầy biến động và đen tối: bắt đầu từ những năm cuối hưng thịnh nhưng suy đồi dưới triều vua Giê-rô-bô-am II, trải qua sáu triều vua kế tiếp chìm trong bạo lực, phản loạn, ám sát cướp ngôi, cho đến khi thủ đô Sa-ma-ri bị đế quốc A-si-ri san phẳng vào năm 722 TCN và toàn bộ mười chi phái phía Bắc bị xóa sổ, lưu đày vĩnh viễn."}],"\n",["$","p","p-2",{"children":["Khác với những bài giảng thuần túy bằng lời nói, Đức Chúa Trời đã truyền lệnh cho Ô-sê biến chính đời sống hôn nhân và gia đình ông thành một ",["$","strong","strong-0",{"children":"vở kịch tiên tri sống động đầy đau đớn"}],": cưới một người vợ làm gái điếm, chịu đựng sự phản bội nhục nhã, rồi chuộc nàng về từ chợ nô lệ để minh họa cho tình yêu giao ước của Ngài."]}],"\n",["$","p","p-3",{"children":["Mạch chính xuyên suốt toàn bộ sách là: ",["$","strong","strong-0",{"children":["Tình yêu giao ước kiên định, mãnh liệt và không bao giờ từ bỏ của Đức Chúa Trời (",["$","em","em-0",{"children":"Chesed"}],") đối nghịch với sự bất trung, ngoại tình thuộc linh của tuyển dân; sự phán xét nghiêm minh không thể tránh khỏi đối với tội thờ ngẫu tượng; và đỉnh cao là sự chuộc mua, tha thứ và chữa lành kỳ diệu của Đấng Tạo Hóa dành cho người vợ bội phản."]}]]}],"\n",["$","p","p-4",{"children":["Bài viết dưới đây tóm lược toàn diện 14 chương sách Ô-sê, giải mã bi kịch gia đình tiên tri, vạch trần vụ kiện giao ước, hé mở tấm lòng quặn thắt của Đức Chúa Cha, liên hệ với sự thành toàn nơi Đấng Christ và rút ra những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-bi-k-ch-h-n-nh-n-ti-n-tri-v-ba-a-con-nh-m-nh-ch-ng-1-2","children":"1. Bi Kịch Hôn Nhân Tiên Tri và Ba Đứa Con Định Mệnh (Chương 1–2)"}],"\n",["$","p","p-5",{"children":"Ngay từ chương mở đầu, Đức Chúa Trời đã đưa ra một mệnh lệnh gây rúng động lương tâm và phá vỡ mọi quy chuẩn xã hội thời bấy giờ:"}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'CHÚA phán cùng Ô-sê: “Hãy đi, lấy một người đàn bà làm nghề đĩ điếm và sinh những đứa con ngoại tình; vì xứ này đã phạm tội gian dâm nặng nề khi lìa bỏ CHÚA!”' — Ô-sê 1:2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n",["$","p","p-6",{"children":["Ô-sê đã vâng lời và cưới ",["$","strong","strong-0",{"children":"Gô-me"}],", con gái Đíp-la-im. Cuộc đời ông trở thành tấm gương phản chiếu chính xác mối quan hệ tan vỡ giữa Đức Chúa Trời (Người Chồng chung thủy) và dân Y-sơ-ra-ên (Người Vợ bội bạc, ngoại tình thuộc linh khi chạy theo thần Ba-anh)."]}],"\n",["$","h3","h3-0",{"id":"ngh-a-ti-n-tri-qua-t-n-c-a-ba-ng-i-con","children":"Ý nghĩa tiên tri qua tên của ba người con:"}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44"]}]
+6:["$","$L45",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên","date":"Sep 12, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-12-tom-luoc-gio-en","excerpt":"Sách Tiên Tri Giô-ên (tiếng Hê-bơ-rơ là Yoel - יוֹאֵל, nghĩa là \"CHÚA là Đức Chúa Trời\" hay \"Yahweh là...","image":"/assets/post-covers/joel.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 29: Giô-ên cover image","primaryTag":"christianity","dateIso":"2026-09-11"},"nextPost":{"title":"Tóm lược Kinh Thánh sách thứ 27: Đa-ni-ên","date":"Sep 10, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-10-tom-luoc-da-ni-en","excerpt":"Sách Tiên Tri Đa-ni-ên (tiếng Hê-bơ-rơ là Daniyyel - דָּנִיֵּאל, nghĩa là \"Đức Chúa Trời là Đấng Phán Xét tôi\"...","image":"/assets/post-covers/daniel.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 27: Đa-ni-ên cover image","primaryTag":"christianity","dateIso":"2026-09-09"},"hrefBase":"/blog"}]
+7:["$","$L46",null,{"headings":[{"text":"1. Bi Kịch Hôn Nhân Tiên Tri và Ba Đứa Con Định Mệnh (Chương 1–2)","id":"1-bi-k-ch-h-n-nh-n-ti-n-tri-v-ba-a-con-nh-m-nh-ch-ng-1-2","level":2},{"text":"Ý nghĩa tiên tri qua tên của ba người con:","id":"ngh-a-ti-n-tri-qua-t-n-c-a-ba-ng-i-con","level":3},{"text":"Ân điển đảo ngược tuyệt mỹ ngay giữa phán xét","id":"n-i-n-o-ng-c-tuy-t-m-ngay-gi-a-ph-n-x-t","level":3},{"text":"2. Cuộc Chuộc Mua Phi Thường Nơi Chợ Nô Lệ (Chương 2–3)","id":"2-cu-c-chu-c-mua-phi-th-ng-n-i-ch-n-l-ch-ng-2-3","level":2},{"text":"Đưa vào đồng vắng để bày tỏ tình yêu (2:14–23)","id":"a-v-o-ng-v-ng-b-y-t-t-nh-y-u-2-14-23","level":3},{"text":"Đỉnh cao ân điển: Chuộc lại người vợ phản bội (Chương 3)","id":"nh-cao-n-i-n-chu-c-l-i-ng-i-v-ph-n-b-i-ch-ng-3","level":3},{"text":"3. Vụ Kiện Thuộc Linh: \"Dân Ta Bị Diệt Vì Thiếu Sự Hiểu Biết\" (Chương 4–7)","id":"3-v-ki-n-thu-c-linh-d-n-ta-b-di-t-v-thi-u-s-hi-u-bi-t-ch-ng-4-7","level":2},{"text":"Tội ác của giới lãnh đạo và Căn nguyên của sự suy đồi (Chương 4–5)","id":"t-i-c-c-a-gi-i-l-nh-o-v-c-n-nguy-n-c-a-s-suy-i-ch-ng-4-5","level":3},{"text":"Ảo tưởng về các liên minh chính trị (Chương 7)","id":"o-t-ng-v-c-c-li-n-minh-ch-nh-tr-ch-ng-7","level":3},{"text":"4. Tôn Giáo Hình Thức và Cơn Thịnh Nộ Như Sư Tử (Chương 8–10)","id":"4-t-n-gi-o-h-nh-th-c-v-c-n-th-nh-n-nh-s-t-ch-ng-8-10","level":2},{"text":"Gieo gió gặt bão lốc","id":"gieo-gi-g-t-b-o-l-c","level":3},{"text":"5. Trái Tim Người Cha Quặn Thắt (Chương 11)","id":"5-tr-i-tim-ng-i-cha-qu-n-th-t-ch-ng-11","level":2},{"text":"Cơn giằng xé nội tâm của Đấng Tạo Hóa:","id":"c-n-gi-ng-x-n-i-t-m-c-a-ng-t-o-h-a","level":3},{"text":"6. Lời Mời Gọi Trở Về và Lời Hứa Chữa Lành Tươi Mới (Chương 12–14)","id":"6-l-i-m-i-g-i-tr-v-v-l-i-h-a-ch-a-l-nh-t-i-m-i-ch-ng-12-14","level":2},{"text":"Bức tranh phục hồi như vườn cây đâm chồi nảy lộc:","id":"b-c-tranh-ph-c-h-i-nh-v-n-c-y-m-ch-i-n-y-l-c","level":3},{"text":"Lời đúc kết khôn ngoan (14:9):","id":"l-i-c-k-t-kh-n-ngoan-14-9","level":3},{"text":"7. Sách Ô-sê trong bức tranh cứu chuộc và hình bóng Đấng Christ","id":"7-s-ch-s-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","level":2},{"text":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay","id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L47",null,{"children":["$","$48",null,{"name":"Next.MetadataOutlet","children":"$@49"}]}]
+b:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Giê-xơ-rê-ên"}]," (Con trai đầu lòng - nghĩa là \"Đức Chúa Trời gieo rắc\" hoặc gợi nhớ thung lũng Giê-xơ-rê-ên): Chúa sẽ trừng phạt dòng dõi vua Giê-hu vì cuộc thảm sát đẫm máu tại Giê-xơ-rê-ên và bẻ gãy cung tên của Y-sơ-ra-ên (1:4–5)."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Lô-Ru-ha-ma"}]," (Con gái thứ hai - nghĩa là \"Không được thương xót\"): Chúa tuyên bố Ngài sẽ không còn thương xót hay tha thứ cho vương quốc phía Bắc nữa (1:6)."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Lô-Am-mi"}]," (Con trai thứ ba - nghĩa là \"Không phải dân Ta\"): Đỉnh điểm của sự phán xét — mối quan hệ giao ước Si-na-i (",["$","em","em-0",{"children":"\"Các ngươi sẽ làm dân Ta, Ta sẽ làm Đức Chúa Trời các ngươi\""}],") chính thức bị đảo ngược: ",["$","em","em-1",{"children":"\"Vì các ngươi không phải là dân Ta, và Ta không phải là Đức Chúa Trời của các ngươi!\""}]," (1:9)."]}],"\n"]}]
+c:["$","h3","h3-1",{"id":"n-i-n-o-ng-c-tuy-t-m-ngay-gi-a-ph-n-x-t","children":"Ân điển đảo ngược tuyệt mỹ ngay giữa phán xét"}]
+d:["$","p","p-7",{"children":"Ngay khi bản án đoạn tuyệt vừa được tuyên bố, tia sáng hy vọng rực rỡ lập tức bừng lên:"}]
+e:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":["'Dầu vậy, số con cái Y-sơ-ra-ên sẽ đông như cát biển, không thể lường, không thể đếm được; và tại chính nơi đã bảo chúng: “Các ngươi không phải là dân Ta!” thì người ta sẽ gọi chúng là: ",["$","strong","strong-0",{"children":"“Con cái của Đức Chúa Trời hằng sống!”"}],"' — Ô-sê 1:10",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-2","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+f:["$","p","p-8",{"children":["Chúa hứa sẽ đổi tên ",["$","em","em-0",{"children":"Lô-Am-mi"}]," thành ",["$","strong","strong-0",{"children":"Am-mi"}]," (\"Dân Ta\"), và ",["$","em","em-1",{"children":"Lô-Ru-ha-ma"}]," thành ",["$","strong","strong-1",{"children":"Ru-ha-ma"}]," (\"Người được thương xót\") (2:1, 23)."]}]
+10:["$","hr","hr-1",{}]
+11:["$","h2","h2-1",{"id":"2-cu-c-chu-c-mua-phi-th-ng-n-i-ch-n-l-ch-ng-2-3","children":"2. Cuộc Chuộc Mua Phi Thường Nơi Chợ Nô Lệ (Chương 2–3)"}]
+12:["$","p","p-9",{"children":["Sau khi sinh con, bản chất của Gô-me lại trỗi dậy: nàng bỏ rơi người chồng yêu thương mình để chạy theo những kẻ tình nhân ngoại bang. Nàng mù quáng tin rằng lúa mì, rượu mới, dầu thơm, vải gai và bạc vàng là do các thần Ba-anh ban tặng, mà không hề nhận biết rằng ",["$","strong","strong-0",{"children":"chính Chúa là Đấng đã ban cho nàng mọi điều ấy"}]," (2:5, 8)."]}]
+13:["$","h3","h3-2",{"id":"a-v-o-ng-v-ng-b-y-t-t-nh-y-u-2-14-23","children":"Đưa vào đồng vắng để bày tỏ tình yêu (2:14–23)"}]
+14:["$","p","p-10",{"children":"Đức Chúa Trời không tiêu diệt người vợ phản bội ngay lập tức. Ngài rào đường nàng bằng gai góc để nàng không tìm thấy lối đi, tước bỏ sự phồn vinh giả tạo để nàng nhận ra sự bế tắc của tội lỗi, rồi Ngài chủ động quyến dụ nàng:"}]
+15:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["'Vì vậy, kìa, Ta sẽ quyến dụ nàng, đem nàng vào đồng vắng, và ",["$","strong","strong-0",{"children":"nói lời êm ái với lòng nàng"}],"...",["$","br","br-0",{}],"\n","Tại đó, Ta sẽ ban các vườn nho cho nàng, và biến ",["$","strong","strong-1",{"children":"Thung Lũng A-cô (Khốn Khổ) thành Cửa Hy Vọng"}],"...",["$","br","br-1",{}],"\n","Trong ngày đó, CHÚA phán: Ngươi sẽ gọi Ta là: ",["$","strong","strong-2",{"children":["“Chồng tôi” (",["$","em","em-0",{"children":"Ishi"}],")"]}],", và không còn gọi Ta là: “Chủ tôi” (",["$","em","em-0",{"children":"Baali"}],") nữa!' — Ô-sê 2:14–16",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-3","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+16:["$","p","p-11",{"children":["Chúa hứa lập một hôn ước vĩnh cửu mới: ",["$","em","em-0",{"children":["\"Ta sẽ đính hôn với ngươi đời đời; Ta sẽ đính hôn với ngươi trong sự công chính, công lý, lòng nhân từ (",["$","em","em-0",{"children":"Chesed"}],") và lòng thương xót!\""]}]," (2:19)."]}]
+17:["$","h3","h3-3",{"id":"nh-cao-n-i-n-chu-c-l-i-ng-i-v-ph-n-b-i-ch-ng-3","children":"Đỉnh cao ân điển: Chuộc lại người vợ phản bội (Chương 3)"}]
+18:["$","p","p-12",{"children":["Gô-me cuối cùng bị những kẻ tình nhân ruồng bỏ, rơi vào bước đường cùng và bị bán làm nô lệ tình dục nơi chợ người. Chúa phán cùng Ô-sê: ",["$","em","em-0",{"children":"\"Hãy đi một lần nữa, yêu một người đàn bà đang được tình nhân yêu và là kẻ ngoại tình, y như CHÚA yêu con cái Y-sơ-ra-ên dù chúng hướng về các thần khác!\""}]," (3:1)."]}]
+19:["$","p","p-13",{"children":["Ô-sê đã không dùng sự cay đắng để trả thù. Ông mang ",["$","strong","strong-0",{"children":"mười lăm siếc-lơ bạc và một hôme rưỡi lúa mạch"}]," (giá trị của một nô lệ hèn mọn) đến tận chợ nô lệ để ",["$","strong","strong-1",{"children":"chuộc mua lại chính người vợ đã phản bội mình"}],", đưa nàng về nhà và bảo nàng: ",["$","em","em-0",{"children":"\"Ngươi hãy ở với ta nhiều ngày; đừng làm nghề đĩ điếm nữa... và ta cũng sẽ đối đãi với ngươi như vậy!\""}]," (3:2–3). Đây là một trong những bức tranh cảm động và vĩ đại nhất về ân điển cứu chuộc trong toàn bộ Kinh Thánh."]}]
+1a:["$","hr","hr-2",{}]
+1b:["$","h2","h2-2",{"id":"3-v-ki-n-thu-c-linh-d-n-ta-b-di-t-v-thi-u-s-hi-u-bi-t-ch-ng-4-7","children":"3. Vụ Kiện Thuộc Linh: \"Dân Ta Bị Diệt Vì Thiếu Sự Hiểu Biết\" (Chương 4–7)"}]
+1c:["$","p","p-14",{"children":["Từ chương 4 đến chương 10, sách chuyển từ câu chuyện gia đình sang các bài giảng tiên tri đanh thép. Đức Chúa Trời mở một ",["$","strong","strong-0",{"children":["vụ kiện giao ước (",["$","em","em-0",{"children":"Rib"}],")"]}]," đối với toàn thể xứ sở:"]}]
+1d:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["'Hãy nghe lời CHÚA, hỡi con cái Y-sơ-ra-ên! Vì CHÚA có vụ kiện với cư dân trong xứ:",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":["Vì trong xứ không có sự chân thật, không có lòng nhân từ (",["$","em","em-0",{"children":"Chesed"}],"), và không có sự nhận biết Đức Chúa Trời (",["$","em","em-1",{"children":"Da'at Elohim"}],")!"]}],["$","br","br-1",{}],"\n","Chỉ có thề dối, thất tín, giết người, trộm cắp và tà dâm; chúng vượt mọi giới hạn, và máu chồng chất trên máu!' — Ô-sê 4:1–2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+1e:["$","h3","h3-4",{"id":"t-i-c-c-a-gi-i-l-nh-o-v-c-n-nguy-n-c-a-s-suy-i-ch-ng-4-5","children":"Tội ác của giới lãnh đạo và Căn nguyên của sự suy đồi (Chương 4–5)"}]
+1f:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Các thầy tế lễ bị cáo buộc nặng nề nhất"}],": Họ nuôi mình bằng tội lỗi của dân sự, vui mừng khi dân phạm tội để thu lợi từ các của lễ chuộc tội. Vì thế, Chúa tuyên bố bản án bất hủ:"]}],"\n"]}]
+20:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Dân Ta bị diệt mất vì thiếu sự hiểu biết!",["$","br","br-0",{}],"\n","Vì ngươi đã khước từ sự hiểu biết, nên Ta cũng khước từ ngươi làm thầy tế lễ cho Ta;",["$","br","br-1",{}],"\n","Vì ngươi đã quên Luật Pháp của Đức Chúa Trời ngươi, nên Ta cũng sẽ quên con cái ngươi!'"]}]," — Ô-sê 4:6",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-5","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+21:["$","p","p-15",{"children":[["$","em","em-0",{"children":"\"Sự hiểu biết Đức Chúa Trời\""}]," (",["$","em","em-1",{"children":"Da'at Elohim"}],") trong tiếng Hê-bơ-rơ không phải là việc thu thập thông tin giáo lý trên đầu óc, mà là ",["$","strong","strong-0",{"children":"mối tương giao sống động, mật thiết, trung tín và vâng phục Lời Chúa trong đời sống hằng ngày"}],"."]}]
+22:["$","h3","h3-5",{"id":"o-t-ng-v-c-c-li-n-minh-ch-nh-tr-ch-ng-7","children":"Ảo tưởng về các liên minh chính trị (Chương 7)"}]
+23:["$","p","p-16",{"children":"Thay vì ăn năn quay về cùng Chúa, vương quốc Ép-ra-im lại tìm kiếm sự giải cứu nơi các đế quốc ngoại bang tà giáo:"}]
+24:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Ép-ra-im giống như ",["$","em","em-0",{"children":"\"chiếc bánh chưa lật\""}]," (cháy đen một mặt nhưng sống sượng mặt kia — một đời sống thỏa hiệp nửa vời, vô dụng) (7:8)."]}],"\n",["$","li","li-1",{"children":["Ép-ra-im giống như ",["$","em","em-0",{"children":"\"con bồ câu ngây thơ không có trí khôn\""}]," — khi thì kêu cầu Ai Cập, lúc lại chạy sang quỵ lụy A-si-ri (7:11)."]}],"\n"]}]
+25:["$","hr","hr-3",{}]
+26:["$","h2","h2-3",{"id":"4-t-n-gi-o-h-nh-th-c-v-c-n-th-nh-n-nh-s-t-ch-ng-8-10","children":"4. Tôn Giáo Hình Thức và Cơn Thịnh Nộ Như Sư Tử (Chương 8–10)"}]
+27:["$","p","p-17",{"children":"Y-sơ-ra-ên vẫn duy trì các đền thờ nguy nga tại Bê-tên và Đan, vẫn tấp nập dâng hàng ngàn sinh tế mỗi ngày, nhưng Đức Chúa Trời gớm ghiếc sự giả hình ấy:"}]
+28:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Vì Ta muốn lòng nhân từ (",["$","em","em-0",{"children":"Chesed"}],") chứ không muốn sinh tế;",["$","br","br-0",{}],"\n","Ta muốn sự nhận biết Đức Chúa Trời hơn là các của lễ thiêu!'"]}]," — Ô-sê 6:6",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-6","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+29:["$","h3","h3-6",{"id":"gieo-gi-g-t-b-o-l-c","children":"Gieo gió gặt bão lốc"}]
+2a:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Họ dựng vua chúa mà không hỏi ý Chúa, lập quan tướng mà Ngài không hề biết (8:4)."}],"\n",["$","li","li-1",{"children":["Họ đúc con bò con bằng vàng tại Bê-tên để thờ lạy. Ô-sê mỉa mai gọi Bê-tên (\"Nhà của Đức Chúa Trời\") thành ",["$","strong","strong-0",{"children":"Bết-A-ven"}]," (\"Nhà của sự gian ác / Thần tượng hư không\")."]}],"\n",["$","li","li-2",{"children":"Lời cảnh báo bất hủ về luật nhân quả thuộc linh:"}],"\n"]}]
+2b:["$","blockquote","blockquote-6",{"children":["\n",["$","p","p-0",{"children":["'Vì chúng đã gieo gió, nên chúng sẽ gặt bão lốc!... Y-sơ-ra-ên đã nuốt chửng; nay chúng ở giữa các dân tộc như một món đồ vô dụng!' — Ô-sê 8:7–8",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-7","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+2c:["$","hr","hr-4",{}]
+2d:["$","h2","h2-4",{"id":"5-tr-i-tim-ng-i-cha-qu-n-th-t-ch-ng-11","children":"5. Trái Tim Người Cha Quặn Thắt (Chương 11)"}]
+2e:["$","p","p-18",{"children":["Chương 11 là một trong những chương văn học thi ca xúc động và thâm sâu nhất trong toàn bộ Kinh Thánh. Chúa thay đổi hình ảnh ẩn dụ: từ một ",["$","em","em-0",{"children":"Người Chồng bị phản bội"}]," sang một ",["$","strong","strong-0",{"children":"Người Cha đầy lòng trắc ẩn"}],":"]}]
+2f:["$","blockquote","blockquote-7",{"children":["\n",["$","p","p-0",{"children":["'Khi Y-sơ-ra-ên còn thơ ấu, Ta đã yêu nó; và Ta đã gọi con Ta ra khỏi Ai Cập...",["$","br","br-0",{}],"\n","Chính Ta đã dạy Ép-ra-im bước đi, Ta đã nâng đỡ nó trên hai cánh tay Ta; nhưng chúng không nhận biết rằng chính Ta đã chữa lành chúng!",["$","br","br-1",{}],"\n",["$","strong","strong-0",{"children":"Ta đã kéo chúng bằng những sợi dây nhân từ, bằng các mối dây yêu thương; Ta đã như người gỡ ách khỏi hàm chúng, và Ta đã cúi xuống đút cho chúng ăn!"}],"' — Ô-sê 11:1, 3–4",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-8","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+30:["$","h3","h3-7",{"id":"c-n-gi-ng-x-n-i-t-m-c-a-ng-t-o-h-a","children":"Cơn giằng xé nội tâm của Đấng Tạo Hóa:"}]
+31:["$","p","p-19",{"children":"Khi đứa con mà Ngài chăm bẵm từ tấm bé quay lưng đi thờ tà thần Ba-anh, công lý đòi hỏi Y-sơ-ra-ên phải bị hủy diệt như thành Sô-đôm và A-đơ-ma. Nhưng tình yêu thương giao ước đã chiến thắng:"}]
+32:["$","blockquote","blockquote-8",{"children":["\n",["$","p","p-0",{"children":["'Làm sao Ta có thể từ bỏ con được, hỡi Ép-ra-im? Làm sao Ta có thể phó nộp con được, hỡi Y-sơ-ra-ên?...",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":"Tâm can Ta quặn thắt trong Ta; lòng thương xót của Ta bừng cháy!"}],["$","br","br-1",{}],"\n","Ta sẽ không thi hành cơn giận hừng của Ta; Ta sẽ không quay lại tiêu diệt Ép-ra-im!",["$","br","br-2",{}],"\n",["$","strong","strong-1",{"children":"Vì Ta là Đức Chúa Trời chứ không phải loài người, là Đấng Thánh ở giữa các con!"}],"' — Ô-sê 11:8–9",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-9","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+33:["$","hr","hr-5",{}]
+34:["$","h2","h2-5",{"id":"6-l-i-m-i-g-i-tr-v-v-l-i-h-a-ch-a-l-nh-t-i-m-i-ch-ng-12-14","children":"6. Lời Mời Gọi Trở Về và Lời Hứa Chữa Lành Tươi Mới (Chương 12–14)"}]
+35:["$","p","p-20",{"children":["Sách Ô-sê khép lại không phải bằng tiếng gầm của sự hủy diệt, mà bằng ",["$","strong","strong-0",{"children":"lời kêu gọi ăn năn tha thiết và lời hứa phục hồi tràn ngập ân điển"}],":"]}]
+36:["$","blockquote","blockquote-9",{"children":["\n",["$","p","p-0",{"children":["'Hỡi Y-sơ-ra-ên, hãy trở về cùng CHÚA, Đức Chúa Trời ngươi, vì ngươi đã vấp ngã do sự gian ác của mình!",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":["Hãy mang những lời ăn năn trở về cùng CHÚA; hãy thưa với Ngài rằng:",["$","br","br-0",{}],"\n","“Xin tha thứ mọi sự gian ác, và nhậm lấy điều tốt lành, để chúng con dâng lời ca tụng của môi miệng mình làm của lễ!”"]}],"' — Ô-sê 14:1–2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-10","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+37:["$","p","p-21",{"children":"Chúa dạy họ xưng tội cụ thể: từ bỏ cậy nhờ quân sự A-si-ri, không nương tựa ngựa chiến, và không bao giờ gọi các pho tượng do tay mình làm ra là \"Đức Chúa Trời chúng tôi\" nữa."}]
+38:["$","h3","h3-8",{"id":"b-c-tranh-ph-c-h-i-nh-v-n-c-y-m-ch-i-n-y-l-c","children":"Bức tranh phục hồi như vườn cây đâm chồi nảy lộc:"}]
+39:["$","blockquote","blockquote-10",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"'Ta sẽ chữa lành sự bội nghịch của chúng; Ta sẽ yêu thương chúng cách nhưng không, vì cơn giận của Ta đã lìa khỏi chúng!"}],["$","br","br-0",{}],"\n",["$","strong","strong-1",{"children":"Ta sẽ như sương mai cho Y-sơ-ra-ên; nó sẽ nở hoa như hoa huệ, và đâm rễ sâu như cây rừng Li-ban!"}],["$","br","br-1",{}],"\n","Cành nhánh nó sẽ lan rộng; vẻ đẹp nó sẽ như cây ô-liu, và hương thơm nó sẽ như rừng Li-ban!' — Ô-sê 14:4–6",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-11","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+3a:["$","h3","h3-9",{"id":"l-i-c-k-t-kh-n-ngoan-14-9","children":"Lời đúc kết khôn ngoan (14:9):"}]
+3b:["$","p","p-22",{"children":"Cuốn sách kết thúc bằng một câu châm ngôn sâu sắc dành cho mọi thế hệ người đọc:"}]
+3c:["$","blockquote","blockquote-11",{"children":["\n",["$","p","p-0",{"children":["'Ai là người khôn ngoan? Hãy hiểu biết những điều này!",["$","br","br-0",{}],"\n","Ai là người thông sáng? Hãy nhận thức chúng!",["$","br","br-1",{}],"\n",["$","strong","strong-0",{"children":"Vì các đường lối của CHÚA là ngay thẳng; người công chính sẽ bước đi trong đó, còn kẻ phạm nghịch sẽ vấp ngã nơi ấy!"}],"' — Ô-sê 14:9",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-12","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+3d:["$","hr","hr-6",{}]
+3e:["$","h2","h2-6",{"id":"7-s-ch-s-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","children":"7. Sách Ô-sê trong bức tranh cứu chuộc và hình bóng Đấng Christ"}]
+3f:["$","ol","ol-1",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — Chàng Rể Thiên Thượng Chuộc Mua Cô Dâu Tội Lỗi"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Ô-sê bỏ tiền chuộc Gô-me khỏi chợ nô lệ ",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," Chúa Giê-xu đã đổ chính huyết báu vô tội của Ngài trên Thập Tự Giá để chuộc mua Hội Thánh — một cô dâu vốn ô uế vì tội lỗi — ra khỏi ách nô lệ của Sa-tan và sự chết (1 Phi-e-rơ 1:18–19; Ê-phê-sô 5:25–27)."]}],"\n",["$","li","li-1",{"children":"Chúa Giê-xu tự xưng Ngài là \"Chàng Rể\" (Ma-thi-ơ 9:15; Giăng 3:29)."}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Sự Ứng Nghiệm \"Gọi Con Ta Ra Khỏi Ai Cập\" (Ô-sê 11:1)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Phúc Âm Ma-thi-ơ trích dẫn trực tiếp Ô-sê 11:1 khi Hài Nhi Giê-xu được đem trốn sang Ai Cập rồi trở về xứ Y-sơ-ra-ên (Ma-thi-ơ 2:15). Chúa Giê-xu chính là Người Y-sơ-ra-ên Chân Chính, Con Độc Sanh Toàn Hảo của Đức Chúa Cha — Đấng đã vâng phục trọn vẹn tại nơi mà tuyển dân Y-sơ-ra-ên xưa kia đã thất bại."}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chiến Thắng Sự Chết và Sự Sống Lại Ngày Thứ Ba"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Ô-sê 6:2 chép: ",["$","em","em-0",{"children":"\"Sau hai ngày Ngài sẽ khiến chúng ta sống lại; ngày thứ ba Ngài sẽ dựng chúng ta dậy!\""}]," ",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," Dự phóng sự phục sinh khải hoàn vào ngày thứ ba của Chúa Giê-xu Christ."]}],"\n",["$","li","li-1",{"children":["Ô-sê 13:14 chép: ",["$","em","em-0",{"children":"\"Hỡi sự chết, tai họa của mầy ở đâu? Hỡi âm phủ, sự hủy diệt của mầy ở đâu?\""}]," ",["$","span","span-0",{"className":"katex","children":[["$","span","span-0",{"className":"katex-mathml","children":["$","math","math-0",{"xmlns":"http://www.w3.org/1998/Math/MathML","children":["$","semantics","semantics-0",{"children":[["$","mrow","mrow-0",{"children":["$","mo","mo-0",{"children":"→"}]}],["$","annotation","annotation-0",{"encoding":"application/x-tex","children":"\\rightarrow"}]]}]}]}],["$","span","span-1",{"className":"katex-html","aria-hidden":"true","children":["$","span","span-0",{"className":"base","children":[["$","span","span-0",{"className":"strut","style":{"height":"0.3669em"}}],["$","span","span-1",{"className":"mrel","children":"→"}]]}]}]]}]," Sứ đồ Phao-lô trích dẫn nguyên văn câu này trong 1 Cô-rinh-tô 15:55 để ca vang khúc khải hoàn ca về sự đắc thắng sự chết của Đấng Phục Sinh!"]}],"\n"]}],"\n"]}],"\n",["$","li","li-3",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Trọng Tâm Của Phúc Âm: Lòng Nhân Từ Hơn Của Lễ (Ô-sê 6:6)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Chúa Giê-xu hai lần trích dẫn Ô-sê 6:6 để quở trách thói tự công chính của người Pha-ri-si và khẳng định sứ mạng cứu rỗi tội nhân của Ngài: ","$L4a"," (Ma-thi-ơ 9:13; 12:7)."]}],"\n"]}],"\n"]}],"\n"]}]
+40:["$","hr","hr-7",{}]
+41:["$","h2","h2-7",{"id":"8-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","children":"8. Bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay"}]
+42:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Nhận diện bản chất thật của tội lỗi: Ngoại tình thuộc linh"}],": Tội lỗi trong mắt Chúa không chỉ là việc phạm luật pháp, mà là sự phản bội tình yêu hôn ước thiêng liêng. Bất cứ khi nào chúng ta yêu mến tiền bạc, danh vọng, thú vui trần tục hay cậy nhờ sức riêng hơn Chúa, chúng ta đang phạm tội ngoại tình thuộc linh như Gô-me."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":["Tìm kiếm sự \"Nhận Biết Chúa\" (",["$","em","em-0",{"children":"Da'at Elohim"}],") đích thực"]}],": Đừng biến đức tin thành những nghi thức tôn giáo vô hồn, đi nhà thờ theo thói quen hay dâng hiến để \"mua chuộc\" sự bình an. Chúa khao khát một mối tương giao yêu thương, gắn bó mật thiết và một đời sống vâng phục Lẽ Thật từ tận đáy lòng."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":["Chạy đến với Tình Yêu Giao Ước (",["$","em","em-0",{"children":"Chesed"}],") khi vấp ngã"]}],": Đừng bao giờ để sự mặc cảm tội lỗi khiến bạn xa lánh Chúa. Hãy \"mang những lời ăn năn trở về cùng Ngài\". Tâm can Chúa luôn quặn thắt thương xót và Ngài hứa ",["$","em","em-0",{"children":"\"sẽ chữa lành sự bội nghịch và yêu thương chúng ta cách nhưng không\""}],"."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Bài học về sự tha thứ và chung thủy trong hôn nhân"}],": Qua tấm gương của Ô-sê, Chúa dạy chúng ta về giá trị thánh khiết của hôn nhân và năng quyền của sự tha thứ. Tình yêu thật không dựa trên sự xứng đáng của đối phương, mà bắt nguồn từ ân điển cứu chuộc nhưng không mà chính chúng ta đã nhận lãnh từ nơi Chúa."]}],"\n"]}]
+43:["$","hr","hr-8",{}]
+44:["$","section","section-0",{"data-footnotes":true,"className":"footnotes","children":[["$","h2","h2-0",{"id":"footnotes","children":"Footnotes"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"id":"user-content-fn-4","children":["\n",["$","p","p-0",{"children":["Mọi trích dẫn Kinh Thánh trong bài viết được trích từ ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],", Vietnamese Bible, Inc. ",["$","a","a-0",{"href":"#user-content-fnref-4","data-footnote-backref":"","aria-label":"Back to reference 1","className":"data-footnote-backref","children":"↩"}]," ",["$","a","a-1",{"href":"#user-content-fnref-4-2","data-footnote-backref":"","aria-label":"Back to reference 1-2","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"2"}]]}]," ",["$","a","a-2",{"href":"#user-content-fnref-4-3","data-footnote-backref":"","aria-label":"Back to reference 1-3","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"3"}]]}]," ",["$","a","a-3",{"href":"#user-content-fnref-4-4","data-footnote-backref":"","aria-label":"Back to reference 1-4","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"4"}]]}]," ",["$","a","a-4",{"href":"#user-content-fnref-4-5","data-footnote-backref":"","aria-label":"Back to reference 1-5","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"5"}]]}]," ",["$","a","a-5",{"href":"#user-content-fnref-4-6","data-footnote-backref":"","aria-label":"Back to reference 1-6","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"6"}]]}]," ",["$","a","a-6",{"href":"#user-content-fnref-4-7","data-footnote-backref":"","aria-label":"Back to reference 1-7","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"7"}]]}]," ",["$","a","a-7",{"href":"#user-content-fnref-4-8","data-footnote-backref":"","aria-label":"Back to reference 1-8","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"8"}]]}]," ",["$","a","a-8",{"href":"#user-content-fnref-4-9","data-footnote-backref":"","aria-label":"Back to reference 1-9","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"9"}]]}]," ",["$","a","a-9",{"href":"#user-content-fnref-4-10","data-footnote-backref":"","aria-label":"Back to reference 1-10","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"10"}]]}]," ",["$","a","a-10",{"href":"#user-content-fnref-4-11","data-footnote-backref":"","aria-label":"Back to reference 1-11","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"11"}]]}]," ",["$","a","a-11",{"href":"#user-content-fnref-4-12","data-footnote-backref":"","aria-label":"Back to reference 1-12","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"12"}]]}]]}],"\n"]}],"\n"]}],"\n"]}]
+49:null
+4a:["$","em","em-0",{"children":"\"Hãy đi học cho hiểu điều này nghĩa là gì: ‘Ta muốn lòng nhân từ chứ không muốn sinh tế.’ Vì Ta đến không phải để kêu gọi người công chính, nhưng kêu gọi kẻ có tội ăn năn!\""}]

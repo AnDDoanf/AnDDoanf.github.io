@@ -1,0 +1,133 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+1f:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+20:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+21:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+22:"$Sreact.suspense"
+4:T10f5,
+## 1. Vì sao con người mắc bẫy?
+
+Có sự khác biệt rõ ràng về nhu cầu, mong muốn, khát vọng và sở thích, mỗi khái niệm trả lời cho chúng ta một câu hỏi:
+
+* Điều gì là cần thiết?
+* Điều gì tôi thích?
+* Điều gì tôi đang nhắm tới?
+* Tôi thích lựa chọn nào hơn?
+
+Nhưng tất cả đều là những trạng thái hướng con người đến những điều được cho là có lợi, có giá trị hoặc thỏa mãn. Các trạng thái này vô hình chung làm mờ ranh giới của lí trí và cảm xúc, tạo vùng xám trong quyết định của chúng ta, nơi mà kẻ xấu có thể lợi dụng để giăng BẪY.
+
+Trong Art Of Deception, tác giả đã mở đầu quyển sách rằng "Yếu tố con người thực sự là mắt xích yếu nhất trong an ninh", và điều này đúng trong mọi hệ thống, mọi tổ chức, mọi gia đình. Một khoản tổn thất nặng nề có thể xảy ra bởi một quyết định thiếu suy nghĩ của một người trong một khoản thời gian rất nhỏ.
+
+Bên cạnh đó, nhờ hàng nghìn năm kinh nghiệm, thực nghiệm của loài người về nghệ thuật đàm phán, đã có hàng hà sa số những chiến thuật thao túng được đúc kết và áp dụng rộng rãi trên nhiều lĩnh vực, đặc biệt trong lĩnh vực tài chính và thương mại. Trong bài viết này, tôi sẽ đi qua một số mô hình phổ biến:
+
+## Các mô hình thuyết phục (thao túng) phổ biến
+
+Các tác giả của Influence: The Psychology of Persuasion đã nêu ra 7 mô hình phổ biến:
+
+**1. Có đi có lại** (Tôi đã đưa anh X, giờ anh đang nợ tôi)
+
+**2. Cam kết và Tính nhất quán** (Anh đã đồng ý rồi)
+
+**3. Bằng chứng xã hội** (Mọi người đều đang làm thế)
+
+**4. Uy tín** (Các chuyên gia bảo vậy)
+
+**5. Sự yêu thích** (Mọi người mua hàng từ người họ thích)
+
+**6. Sự khan hiếm** (Món hàng này chỉ có trong thời gian này thôi)
+
+**7. Sự đoàn kết** (Chúng ta là một)
+
+---
+
+## 2. Điều hấp dẫn không phải lúc nào cũng là điều tốt
+
+* Có những điều tốt tự thân nhưng bị theo đuổi sai cách hoặc đặt sai vị trí.
+* Tiền bạc, tình yêu, danh tiếng, thành công và quyền lực đều có thể trở thành thần tượng.
+
+Câu hỏi cần đặt ra:
+
+* Điều này tốt thật hay chỉ tốt đối với tôi?
+* Tôi đang sử dụng nó hay đang lệ thuộc vào nó?
+* Nếu mất nó, tôi có đánh mất sự bình an không?
+
+---
+
+## 3. Cái giá thường bị che khuất
+
+* Mọi cám dỗ đều nhấn mạnh lợi ích trước mắt.
+* Hậu quả thường xuất hiện chậm hơn phần thưởng.
+* Vì vậy con người dễ đánh đổi tương lai lấy sự thỏa mãn hiện tại.
+
+Ví dụ:
+
+* Nợ nần xuất phát từ mong muốn hưởng thụ trước khả năng chi trả.
+* Tội lỗi hứa hẹn khoái lạc nhưng để lại sự nô lệ.
+* Quyền lực đem lại cảm giác kiểm soát nhưng dễ sinh kiêu ngạo.
+
+> Gia-cơ 1:14-15
+
+---
+
+## 4. Vấn đề sâu xa nằm ở lòng ham muốn
+
+* Không phải mọi ham muốn đều xấu.
+* Nhưng ham muốn quá lớn có thể làm suy yếu sự phán đoán.
+* Điều chúng ta yêu nhất sẽ định hình quyết định của chúng ta.
+
+> Ma-thi-ơ 6:21
+
+---
+
+## 5. Phúc âm không chỉ thay đổi hành vi mà thay đổi đối tượng của tình yêu
+
+* Cơ Đốc giáo không chỉ dạy con người tránh bẫy.
+* Phúc âm nhắm đến việc thay đổi điều mà con người xem là kho báu.
+* Khi Đức Chúa Trời trở thành điều quý giá nhất, những thứ khác trở lại đúng vị trí của chúng.
+
+> Thi Thiên 16:11
+
+---
+
+## Kết luận
+
+Mỗi chiếc bẫy đều hứa hẹn một kho báu.
+
+Câu hỏi quan trọng không phải là:
+
+"Chiếc bẫy nằm ở đâu?"
+
+Mà là:
+
+"Tôi đang xem điều gì là kho báu lớn nhất của mình?"
+
+## Dẫn nguồn 
+1. https://www.docuclipper.com/blog/human-error-statistics/0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Bẫy","date":"$D2026-06-21T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-v-sao-con-ng-i-m-c-b-y","children":"1. Vì sao con người mắc bẫy?"}],"\n",["$","p","p-0",{"children":"Có sự khác biệt rõ ràng về nhu cầu, mong muốn, khát vọng và sở thích, mỗi khái niệm trả lời cho chúng ta một câu hỏi:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Điều gì là cần thiết?"}],"\n",["$","li","li-1",{"children":"Điều gì tôi thích?"}],"\n",["$","li","li-2",{"children":"Điều gì tôi đang nhắm tới?"}],"\n",["$","li","li-3",{"children":"Tôi thích lựa chọn nào hơn?"}],"\n"]}],"\n",["$","p","p-1",{"children":"Nhưng tất cả đều là những trạng thái hướng con người đến những điều được cho là có lợi, có giá trị hoặc thỏa mãn. Các trạng thái này vô hình chung làm mờ ranh giới của lí trí và cảm xúc, tạo vùng xám trong quyết định của chúng ta, nơi mà kẻ xấu có thể lợi dụng để giăng BẪY."}],"\n",["$","p","p-2",{"children":"Trong Art Of Deception, tác giả đã mở đầu quyển sách rằng \"Yếu tố con người thực sự là mắt xích yếu nhất trong an ninh\", và điều này đúng trong mọi hệ thống, mọi tổ chức, mọi gia đình. Một khoản tổn thất nặng nề có thể xảy ra bởi một quyết định thiếu suy nghĩ của một người trong một khoản thời gian rất nhỏ."}],"\n",["$","p","p-3",{"children":"Bên cạnh đó, nhờ hàng nghìn năm kinh nghiệm, thực nghiệm của loài người về nghệ thuật đàm phán, đã có hàng hà sa số những chiến thuật thao túng được đúc kết và áp dụng rộng rãi trên nhiều lĩnh vực, đặc biệt trong lĩnh vực tài chính và thương mại. Trong bài viết này, tôi sẽ đi qua một số mô hình phổ biến:"}],"\n",["$","h2","h2-1",{"id":"c-c-m-h-nh-thuy-t-ph-c-thao-t-ng-ph-bi-n","children":"Các mô hình thuyết phục (thao túng) phổ biến"}],"\n",["$","p","p-4",{"children":"Các tác giả của Influence: The Psychology of Persuasion đã nêu ra 7 mô hình phổ biến:"}],"\n",["$","p","p-5",{"children":[["$","strong","strong-0",{"children":"1. Có đi có lại"}]," (Tôi đã đưa anh X, giờ anh đang nợ tôi)"]}],"\n",["$","p","p-6",{"children":[["$","strong","strong-0",{"children":"2. Cam kết và Tính nhất quán"}]," (Anh đã đồng ý rồi)"]}],"\n",["$","p","p-7",{"children":[["$","strong","strong-0",{"children":"3. Bằng chứng xã hội"}]," (Mọi người đều đang làm thế)"]}],"\n",["$","p","p-8",{"children":[["$","strong","strong-0",{"children":"4. Uy tín"}]," (Các chuyên gia bảo vậy)"]}],"\n",["$","p","p-9",{"children":[["$","strong","strong-0",{"children":"5. Sự yêu thích"}]," (Mọi người mua hàng từ người họ thích)"]}],"\n",["$","p","p-10",{"children":[["$","strong","strong-0",{"children":"6. Sự khan hiếm"}]," (Món hàng này chỉ có trong thời gian này thôi)"]}],"\n",["$","p","p-11",{"children":[["$","strong","strong-0",{"children":"7. Sự đoàn kết"}]," (Chúng ta là một)"]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-2",{"id":"2-i-u-h-p-d-n-kh-ng-ph-i-l-c-n-o-c-ng-l-i-u-t-t","children":"2. Điều hấp dẫn không phải lúc nào cũng là điều tốt"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Có những điều tốt tự thân nhưng bị theo đuổi sai cách hoặc đặt sai vị trí."}],"\n",["$","li","li-1",{"children":"Tiền bạc, tình yêu, danh tiếng, thành công và quyền lực đều có thể trở thành thần tượng."}],"\n"]}],"\n",["$","p","p-12",{"children":"Câu hỏi cần đặt ra:"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":"Điều này tốt thật hay chỉ tốt đối với tôi?"}],"\n",["$","li","li-1",{"children":"Tôi đang sử dụng nó hay đang lệ thuộc vào nó?"}],"\n",["$","li","li-2",{"children":"Nếu mất nó, tôi có đánh mất sự bình an không?"}],"\n"]}],"\n",["$","hr","hr-1",{}],"\n",["$","h2","h2-3",{"id":"3-c-i-gi-th-ng-b-che-khu-t","children":"3. Cái giá thường bị che khuất"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Mọi cám dỗ đều nhấn mạnh lợi ích trước mắt."}],"\n",["$","li","li-1",{"children":"Hậu quả thường xuất hiện chậm hơn phần thưởng."}],"\n",["$","li","li-2",{"children":"Vì vậy con người dễ đánh đổi tương lai lấy sự thỏa mãn hiện tại."}],"\n"]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e"]}]
+6:["$","$L1f",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 1: Sáng Thế Ký","date":"Aug 15, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-08-15-tom-luoc-sang-the-ky","excerpt":"Sáng Thế ký là một trong 5 sách Ngũ Kinh, nguồn gốc của mọi tôn giáo Abrahamic, là Lời của...","image":"/assets/post-covers/genesis.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 1: Sáng Thế Ký cover image","primaryTag":"christianity","dateIso":"2026-08-14"},"nextPost":{"title":"Người Cha Theo Kinh Thánh","date":"May 24, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-05-24-nguoi-cha-theo-kinh-thanh","excerpt":"Ghi chép từ bài giảng Be A Man - Biblical Manhood Explained trong lúc tìm kiếm về Biblical Manhood.","image":"/assets/post-covers/biblical-fatherhood.jpg","imageAlt":"Người Cha Theo Kinh Thánh cover image","primaryTag":"christianity","dateIso":"2026-05-23"},"hrefBase":"/blog"}]
+7:["$","$L20",null,{"headings":[{"text":"1. Vì sao con người mắc bẫy?","id":"1-v-sao-con-ng-i-m-c-b-y","level":2},{"text":"Các mô hình thuyết phục (thao túng) phổ biến","id":"c-c-m-h-nh-thuy-t-ph-c-thao-t-ng-ph-bi-n","level":2},{"text":"2. Điều hấp dẫn không phải lúc nào cũng là điều tốt","id":"2-i-u-h-p-d-n-kh-ng-ph-i-l-c-n-o-c-ng-l-i-u-t-t","level":2},{"text":"3. Cái giá thường bị che khuất","id":"3-c-i-gi-th-ng-b-che-khu-t","level":2},{"text":"4. Vấn đề sâu xa nằm ở lòng ham muốn","id":"4-v-n-s-u-xa-n-m-l-ng-ham-mu-n","level":2},{"text":"5. Phúc âm không chỉ thay đổi hành vi mà thay đổi đối tượng của tình yêu","id":"5-ph-c-m-kh-ng-ch-thay-i-h-nh-vi-m-thay-i-i-t-ng-c-a-t-nh-y-u","level":2},{"text":"Kết luận","id":"k-t-lu-n","level":2},{"text":"Dẫn nguồn","id":"d-n-ngu-n","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L21",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+b:["$","p","p-13",{"children":"Ví dụ:"}]
+c:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Nợ nần xuất phát từ mong muốn hưởng thụ trước khả năng chi trả."}],"\n",["$","li","li-1",{"children":"Tội lỗi hứa hẹn khoái lạc nhưng để lại sự nô lệ."}],"\n",["$","li","li-2",{"children":"Quyền lực đem lại cảm giác kiểm soát nhưng dễ sinh kiêu ngạo."}],"\n"]}]
+d:["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"Gia-cơ 1:14-15"}],"\n"]}]
+e:["$","hr","hr-2",{}]
+f:["$","h2","h2-4",{"id":"4-v-n-s-u-xa-n-m-l-ng-ham-mu-n","children":"4. Vấn đề sâu xa nằm ở lòng ham muốn"}]
+10:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":"Không phải mọi ham muốn đều xấu."}],"\n",["$","li","li-1",{"children":"Nhưng ham muốn quá lớn có thể làm suy yếu sự phán đoán."}],"\n",["$","li","li-2",{"children":"Điều chúng ta yêu nhất sẽ định hình quyết định của chúng ta."}],"\n"]}]
+11:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":"Ma-thi-ơ 6:21"}],"\n"]}]
+12:["$","hr","hr-3",{}]
+13:["$","h2","h2-5",{"id":"5-ph-c-m-kh-ng-ch-thay-i-h-nh-vi-m-thay-i-i-t-ng-c-a-t-nh-y-u","children":"5. Phúc âm không chỉ thay đổi hành vi mà thay đổi đối tượng của tình yêu"}]
+14:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":"Cơ Đốc giáo không chỉ dạy con người tránh bẫy."}],"\n",["$","li","li-1",{"children":"Phúc âm nhắm đến việc thay đổi điều mà con người xem là kho báu."}],"\n",["$","li","li-2",{"children":"Khi Đức Chúa Trời trở thành điều quý giá nhất, những thứ khác trở lại đúng vị trí của chúng."}],"\n"]}]
+15:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":"Thi Thiên 16:11"}],"\n"]}]
+16:["$","hr","hr-4",{}]
+17:["$","h2","h2-6",{"id":"k-t-lu-n","children":"Kết luận"}]
+18:["$","p","p-14",{"children":"Mỗi chiếc bẫy đều hứa hẹn một kho báu."}]
+19:["$","p","p-15",{"children":"Câu hỏi quan trọng không phải là:"}]
+1a:["$","p","p-16",{"children":"\"Chiếc bẫy nằm ở đâu?\""}]
+1b:["$","p","p-17",{"children":"Mà là:"}]
+1c:["$","p","p-18",{"children":"\"Tôi đang xem điều gì là kho báu lớn nhất của mình?\""}]
+1d:["$","h2","h2-7",{"id":"d-n-ngu-n","children":"Dẫn nguồn"}]
+1e:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":["$","a","a-0",{"href":"https://www.docuclipper.com/blog/human-error-statistics/","children":"https://www.docuclipper.com/blog/human-error-statistics/"}]}],"\n"]}]
+23:null

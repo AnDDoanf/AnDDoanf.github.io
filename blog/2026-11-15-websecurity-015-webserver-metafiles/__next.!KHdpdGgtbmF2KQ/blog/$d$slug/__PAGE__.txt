@@ -1,0 +1,270 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+45:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+46:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+47:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+48:"$Sreact.suspense"
+4:T37ed,
+## 1. Introduction
+
+Webserver metafiles describe parts of a website for crawlers, clients, or security researchers. They are useful operational interfaces and can reveal paths or organizational details beyond the main navigation.
+
+This article maps to **WSTG-v42-INFO-03**. Review each file according to its purpose: some information should be public, while sensitive resources need independent access controls.
+
+## 2. Fundamentals
+
+### robots.txt gives crawler instructions
+
+The root `/robots.txt` file describes paths a compliant crawler should avoid. The [Robots Exclusion Protocol](https://www.rfc-editor.org/rfc/rfc9309) does not authorize or prevent direct resource access. Anyone can request a listed path, and noncompliant clients can ignore the instructions.
+
+Listing an administrative path can disclose its name. Removing that line may reduce a clue, but the interface still needs authentication, authorization, and appropriate network exposure controls.
+
+### Sitemaps advertise intended discovery
+
+An XML sitemap lists URLs and may include update metadata. It helps discovery without deciding which callers can retrieve a page. A generated sitemap may accidentally include an obsolete hostname, staging URL, or private path.
+
+Presence in a sitemap is not inherently a leak. Compare entries with the intended public inventory and assess the sensitivity of the exposed information.
+
+### security.txt provides a reporting route
+
+[RFC 9116](https://www.rfc-editor.org/rfc/rfc9116) defines `/.well-known/security.txt` for vulnerability-disclosure contact information. It requires Contact and Expires fields and specifies secure retrieval. Optional fields can point to a disclosure policy or other useful information.
+
+A contact file helps someone report a problem. It does not itself authorize testing, guarantee a response time, or expand the scope of a published testing policy.
+
+### Read robots rules without inventing an access policy
+
+Consider this illustrative file:
+
+```text
+User-agent: *
+Disallow: /internal-demo/
+Allow: /internal-demo/public-guide
+Sitemap: https://projects.example/sitemap.xml
+```
+
+The first directive applies the group to relevant crawlers, while the path rules guide permitted crawling within that group. Matching and precedence belong to the robots protocol and crawler behavior. None of these lines modifies the application's authentication middleware or storage permissions.
+
+Robots files can also become stale when routes move or new hosts are introduced. Review the file at the correct origin and root path. A crawler rule on one hostname is not automatically a rule for every sibling subdomain or different service port.
+
+### Validate sitemap content as publication data
+
+A sitemap should be well-formed UTF-8 XML with the proper namespace and intended absolute URLs. Text values need XML escaping: a URL containing `&` in a query string must represent that character appropriately in XML. Parse the document rather than relying on a text search for `<loc>` alone.
+
+For a public application, generate entries from the public content inventory. Do not enumerate every route from the router and assume it belongs in the sitemap. Account pages, internal diagnostics, private exports, and temporary signed download links have different purposes. A signed URL can itself be a bearer capability, so publishing it may disclose more than a path name.
+
+Large sites may use sitemap indexes pointing to other sitemap documents. Review those references as part of the same publication process, including obsolete hosts and redirects. A homepage sitemap that looks clean does not establish that every referenced child document is correct.
+
+### Treat the security contact as a maintained service
+
+A reporting address needs an owner, monitoring, and a process for handling incoming reports. Publishing a mailbox that nobody reads gives a technically present file very little operational value. Include the contact route in ownership changes and expiry monitoring.
+
+Use an appropriate future Expires value and renew it deliberately. A sample date will eventually become stale. A production file should be retrieved securely, use the required format, and avoid redirecting reporters to an unrelated or untrusted location.
+
+## 3. Vulnerability
+
+Problems include relying on robots exclusions to protect private pages, publishing signed private URLs in a sitemap, leaving internal hostnames in generated metadata, or allowing security contact information to expire unnoticed.
+
+Similarly, `noindex` does not create confidentiality. Indexing directives govern cooperating search engines; restricted data must remain protected against direct requests and other discovery methods.
+
+### Decide whether the problem is access, indexing, or operations
+
+For a private export, the desired rule is "only an authorized subject can retrieve the file." For a public page intentionally excluded from search, the desired rule is "any visitor can read it, but cooperating search engines should not index it." For a security contact, the desired rule is "a researcher can find a current, usable reporting route." These are three different acceptance criteria.
+
+A public unindexed page can use an appropriate robots meta directive or `X-Robots-Tag: noindex`, while allowing a crawler to fetch the directive. If crawling is blocked, the crawler may not see the instruction to remove the page from its index. Resolve the intended crawler behavior rather than piling on incompatible directives and assuming more restrictions always work better.
+
+A private page instead requires actual access control. Returning 200 with a login screen does not mean the private resource was disclosed, and a suggestive URL in a sitemap does not prove its content is accessible. Test the returned representation and identity context separately from the metadata listing.
+
+The reporting route needs an operational check. A working HTTPS file with an expired contact, abandoned mailbox, or inaccessible policy page can still fail the person trying to report an issue. Prefer a maintained team route over an individual's address when that better fits the organization's staffing and continuity needs.
+
+When recording a finding, state the failed criterion and its owner. Route disclosure might need a metadata cleanup, public private-file access needs an application or storage fix, and missed security reports need a contact-process fix. Combining them into a vague "robots vulnerability" hides the actual remediation and makes retesting ambiguous.
+
+## 4. Attack scenario
+
+A team publishes `Disallow: /exports/` to keep customer exports out of search results. The export directory remains public. Someone reads the metafile and requests a known export path without signing in.
+
+The serious weakness is public access to restricted files. Changing crawler rules alone does not fix it. The team must enforce access, remove unintended public copies, and review previous exposure.
+
+## 5. Technical demonstration
+
+Start the [local lab](/assets/websecurity/websecurity-lab.mjs) with `node websecurity-lab.mjs` and inspect its synthetic metadata:
+
+```sh
+curl.exe -i http://127.0.0.1:8080/robots.txt
+curl.exe -i http://127.0.0.1:8080/sitemap.xml
+curl.exe -i http://127.0.0.1:8080/.well-known/security.txt
+curl.exe -i http://127.0.0.1:8080/internal-demo/
+```
+
+Use `curl` where `curl.exe` is unavailable. The robots file disallows `/internal-demo/`, but the final request returns 200 with harmless fixture text. The server does not interpret that exclusion as an access rule.
+
+The sitemap lists the lab homepage. The security contact uses `example.invalid`, and the fixture is served over local HTTP. It is demonstration text, not a deployable disclosure policy or an RFC-compliant production deployment.
+
+For a real deployment, retrieve the contact file over HTTPS, confirm required fields and future expiry, and verify that the contact route is monitored. Review sitemap generation using a public-URL allowlist so internal endpoints and temporary signed URLs stay out.
+
+### Parse the sitemap in the browser
+
+On the lab homepage, run this in the Console:
+
+```js
+const xml = await fetch("/sitemap.xml").then((response) => response.text());
+const documentXml = new DOMParser().parseFromString(xml, "application/xml");
+if (documentXml.querySelector("parsererror")) {
+  throw new Error("Invalid sitemap XML");
+}
+
+const namespace = "http://www.sitemaps.org/schemas/sitemap/0.9";
+const locations = [...documentXml.getElementsByTagNameNS(namespace, "loc")]
+  .map((element) => element.textContent.trim());
+
+const publicPaths = new Set(["/"]);
+console.table(locations.map((locationText) => {
+  const url = new URL(locationText);
+  return {
+    url: url.href,
+    expectedPublicEntry: url.origin === location.origin
+      && publicPaths.has(url.pathname)
+      && url.search === "",
+  };
+}));
+```
+
+Expect the homepage entry to pass the lab's deliberately narrow publication rule. This is a policy check for one fixture, not a complete sitemap validator. Real sites may intentionally include query parameters or approved additional hosts under their supported sitemap submission arrangements. Express those rules explicitly rather than accepting every parseable URL.
+
+To observe malformed XML safely, copy the returned string into a local variable, remove its closing tag, and run the parser again. The parse error is different from a policy failure: a valid document can still advertise a private URL, and an invalid document can still disclose the raw text of a sensitive link.
+
+### Compare a contact template with the live retrieval
+
+An illustrative production-shaped file could contain:
+
+```text
+Contact: mailto:security@example.com
+Expires: 2027-06-01T00:00:00Z
+Canonical: https://projects.example/.well-known/security.txt
+Policy: https://projects.example/security-policy
+Preferred-Languages: en, vi
+```
+
+These are reserved example names and a sample expiry, not working contact details. The sample date is in the future when this article is written and must be replaced as the file is maintained. Retrieve the real file from the organization's HTTPS origin and verify its canonical location, contact functionality, and applicable policy.
+
+If a legacy root `/security.txt` also exists, make the relationship with `/.well-known/security.txt` deliberate rather than maintaining conflicting copies. Check redirects and cache lifetimes so an updated contact is not hidden behind stale edge content.
+
+### Assess the robots fixture correctly
+
+The lab's public `/internal-demo/` response is not a real confidential-data finding because its content is explicitly synthetic and public. Its purpose is to prove that the crawler rule is not authorization. In an actual finding, include separate evidence of restricted intent and current unauthorized retrieval; a suggestive path name alone does not establish sensitivity.
+
+## 6. Impact
+
+Metadata can reveal routes, deployment names, or publication mistakes. Impact increases when those clues lead to accessible private resources. Broken contact information can delay reporting and incident triage even when no data is directly exposed.
+
+## 7. Prevention
+
+Authorize private pages and files directly. Generate sitemaps from intended public content, exclude private URLs and secrets, and assign an owner for contact updates. Review redirects and legacy copies so different hosts do not publish inconsistent policies.
+
+### Put metadata generation into the release process
+
+Generate public metadata from approved source data, validate it before publishing, and give its ownership the same clarity as application routes. If documentation builds can read private files, ensure only approved public outputs reach the publish directory. Do not depend on a robots rule to compensate for an overly broad file-copy step.
+
+For security contact changes, verify the receiving route without sending a false vulnerability report. A team-approved operational check can confirm mailbox delivery or form routing. Track expiry in advance, and include redirects, CDN caching, and translated policy pages in the update plan.
+
+## 8. Detection and testing
+
+Inspect metadata on relevant owned hostnames and compare it with the inventory. Validate resource access separately from crawler instructions. Check XML validity, canonical URLs, contact fields, HTTPS retrieval, expiry, and the operational reporting route.
+
+| Check | Expected evidence | Common misleading conclusion |
+| --- | --- | --- |
+| Robots retrieval | Correct root file and intended crawler rules | "Disallow makes the directory private" |
+| Restricted-resource request | Independent authentication and authorization result | "It is absent from the sitemap, so it is protected" |
+| Sitemap parsing | Valid XML and intended URL inventory | "XML is valid, so every entry is appropriate" |
+| Contact retrieval | HTTPS, current fields, usable reporting route | "A file exists, so reports reach the team" |
+| Metadata change rollout | Intended content on relevant hosts and caches | "The source file changed, so the edge is current" |
+
+Record these checks separately. This prevents a successful syntactic validation from hiding a publication-policy problem and prevents an operational reporting failure from being mistaken for a data-access flaw.
+
+## 9. Checklist
+
+- [ ] Treat robots rules as crawler guidance.
+- [ ] Authorize restricted resources directly.
+- [ ] Include only intended public URLs in sitemaps.
+- [ ] Exclude internal names, secrets, and signed private links.
+- [ ] Maintain a valid HTTPS security contact file.
+- [ ] Verify that the reporting route reaches an owner.
+
+## 10. References
+
+- [WSTG 4.2: Review Webserver Metafiles](https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/03-Review_Webserver_Metafiles_for_Information_Leakage/) — metadata review objectives.
+- [RFC 9309: Robots Exclusion Protocol](https://www.rfc-editor.org/rfc/rfc9309) — crawler rules and limitations.
+- [Sitemaps protocol](https://www.sitemaps.org/protocol.html) — XML sitemap structure.
+- [RFC 9116: security.txt](https://www.rfc-editor.org/rfc/rfc9116) — security contact format.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#014: Web Server Fingerprinting](/blog/2026-11-10-websecurity-014-web-server-fingerprinting)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#015: Webserver Metafiles: robots.txt, sitemap.xml, and Security Disclosures","date":"$D2026-11-15T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"Webserver metafiles describe parts of a website for crawlers, clients, or security researchers. They are useful operational interfaces and can reveal paths or organizational details beyond the main navigation."}],"\n",["$","p","p-1",{"children":["This article maps to ",["$","strong","strong-0",{"children":"WSTG-v42-INFO-03"}],". Review each file according to its purpose: some information should be public, while sensitive resources need independent access controls."]}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","h3","h3-0",{"id":"robots-txt-gives-crawler-instructions","children":"robots.txt gives crawler instructions"}],"\n",["$","p","p-2",{"children":["The root ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/robots.txt","position":{"start":{"line":12,"column":10,"offset":486},"end":{"line":12,"column":23,"offset":499}}}],"position":{"start":{"line":12,"column":10,"offset":486},"end":{"line":12,"column":23,"offset":499}}},"children":"/robots.txt"}]," file describes paths a compliant crawler should avoid. The ",["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc9309","children":"Robots Exclusion Protocol"}]," does not authorize or prevent direct resource access. Anyone can request a listed path, and noncompliant clients can ignore the instructions."]}],"\n",["$","p","p-3",{"children":"Listing an administrative path can disclose its name. Removing that line may reduce a clue, but the interface still needs authentication, authorization, and appropriate network exposure controls."}],"\n",["$","h3","h3-1",{"id":"sitemaps-advertise-intended-discovery","children":"Sitemaps advertise intended discovery"}],"\n",["$","p","p-4",{"children":"An XML sitemap lists URLs and may include update metadata. It helps discovery without deciding which callers can retrieve a page. A generated sitemap may accidentally include an obsolete hostname, staging URL, or private path."}],"\n",["$","p","p-5",{"children":"Presence in a sitemap is not inherently a leak. Compare entries with the intended public inventory and assess the sensitivity of the exposed information."}],"\n",["$","h3","h3-2",{"id":"security-txt-provides-a-reporting-route","children":"security.txt provides a reporting route"}],"\n",["$","p","p-6",{"children":[["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc9116","children":"RFC 9116"}]," defines ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/.well-known/security.txt","position":{"start":{"line":24,"column":60,"offset":1497},"end":{"line":24,"column":87,"offset":1524}}}],"position":{"start":{"line":24,"column":60,"offset":1497},"end":{"line":24,"column":87,"offset":1524}}},"children":"/.well-known/security.txt"}]," for vulnerability-disclosure contact information. It requires Contact and Expires fields and specifies secure retrieval. Optional fields can point to a disclosure policy or other useful information."]}],"\n",["$","p","p-7",{"children":"A contact file helps someone report a problem. It does not itself authorize testing, guarantee a response time, or expand the scope of a published testing policy."}],"\n",["$","h3","h3-3",{"id":"read-robots-rules-without-inventing-an-access-policy","children":"Read robots rules without inventing an access policy"}],"\n",["$","p","p-8",{"children":"Consider this illustrative file:"}],"\n",["$","$Lb","pre-0,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"User-agent: *\nDisallow: /internal-demo/\nAllow: /internal-demo/public-guide\nSitemap: https://projects.example/sitemap.xml\n"}],"position":{"start":{"line":32,"column":1,"offset":1981},"end":{"line":37,"column":4,"offset":2113}}},"children":"User-agent: *\nDisallow: /internal-demo/\nAllow: /internal-demo/public-guide\nSitemap: https://projects.example/sitemap.xml\n"}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44"]}]
+6:["$","$L45",null,{"previousPost":null,"nextPost":{"title":"WebSecurity#014: Web Server Fingerprinting","date":"Nov 14, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-14-websecurity-014-web-server-fingerprinting","excerpt":"Collect server clues, distinguish edge infrastructure from origin software, and verify technology claims before assigning risk.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#014: Web Server Fingerprinting cover image","primaryTag":"programming","dateIso":"2026-11-13"},"hrefBase":"/blog"}]
+7:["$","$L46",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"robots.txt gives crawler instructions","id":"robots-txt-gives-crawler-instructions","level":3},{"text":"Sitemaps advertise intended discovery","id":"sitemaps-advertise-intended-discovery","level":3},{"text":"security.txt provides a reporting route","id":"security-txt-provides-a-reporting-route","level":3},{"text":"Read robots rules without inventing an access policy","id":"read-robots-rules-without-inventing-an-access-policy","level":3},{"text":"Validate sitemap content as publication data","id":"validate-sitemap-content-as-publication-data","level":3},{"text":"Treat the security contact as a maintained service","id":"treat-the-security-contact-as-a-maintained-service","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"Decide whether the problem is access, indexing, or operations","id":"decide-whether-the-problem-is-access-indexing-or-operations","level":3},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Parse the sitemap in the browser","id":"parse-the-sitemap-in-the-browser","level":3},{"text":"Compare a contact template with the live retrieval","id":"compare-a-contact-template-with-the-live-retrieval","level":3},{"text":"Assess the robots fixture correctly","id":"assess-the-robots-fixture-correctly","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"Put metadata generation into the release process","id":"put-metadata-generation-into-the-release-process","level":3},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L47",null,{"children":["$","$48",null,{"name":"Next.MetadataOutlet","children":"$@49"}]}]
+c:["$","p","p-9",{"children":"The first directive applies the group to relevant crawlers, while the path rules guide permitted crawling within that group. Matching and precedence belong to the robots protocol and crawler behavior. None of these lines modifies the application's authentication middleware or storage permissions."}]
+d:["$","p","p-10",{"children":"Robots files can also become stale when routes move or new hosts are introduced. Review the file at the correct origin and root path. A crawler rule on one hostname is not automatically a rule for every sibling subdomain or different service port."}]
+e:["$","h3","h3-4",{"id":"validate-sitemap-content-as-publication-data","children":"Validate sitemap content as publication data"}]
+f:["$","p","p-11",{"children":["A sitemap should be well-formed UTF-8 XML with the proper namespace and intended absolute URLs. Text values need XML escaping: a URL containing ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"&","position":{"start":{"line":45,"column":145,"offset":2857},"end":{"line":45,"column":148,"offset":2860}}}],"position":{"start":{"line":45,"column":145,"offset":2857},"end":{"line":45,"column":148,"offset":2860}}},"children":"&"}]," in a query string must represent that character appropriately in XML. Parse the document rather than relying on a text search for ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"<loc>","position":{"start":{"line":45,"column":279,"offset":2991},"end":{"line":45,"column":286,"offset":2998}}}],"position":{"start":{"line":45,"column":279,"offset":2991},"end":{"line":45,"column":286,"offset":2998}}},"children":"<loc>"}]," alone."]}]
+10:["$","p","p-12",{"children":"For a public application, generate entries from the public content inventory. Do not enumerate every route from the router and assume it belongs in the sitemap. Account pages, internal diagnostics, private exports, and temporary signed download links have different purposes. A signed URL can itself be a bearer capability, so publishing it may disclose more than a path name."}]
+11:["$","p","p-13",{"children":"Large sites may use sitemap indexes pointing to other sitemap documents. Review those references as part of the same publication process, including obsolete hosts and redirects. A homepage sitemap that looks clean does not establish that every referenced child document is correct."}]
+12:["$","h3","h3-5",{"id":"treat-the-security-contact-as-a-maintained-service","children":"Treat the security contact as a maintained service"}]
+13:["$","p","p-14",{"children":"A reporting address needs an owner, monitoring, and a process for handling incoming reports. Publishing a mailbox that nobody reads gives a technically present file very little operational value. Include the contact route in ownership changes and expiry monitoring."}]
+14:["$","p","p-15",{"children":"Use an appropriate future Expires value and renew it deliberately. A sample date will eventually become stale. A production file should be retrieved securely, use the required format, and avoid redirecting reporters to an unrelated or untrusted location."}]
+15:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+16:["$","p","p-16",{"children":"Problems include relying on robots exclusions to protect private pages, publishing signed private URLs in a sitemap, leaving internal hostnames in generated metadata, or allowing security contact information to expire unnoticed."}]
+17:["$","p","p-17",{"children":["Similarly, ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"noindex","position":{"start":{"line":61,"column":12,"offset":4509},"end":{"line":61,"column":21,"offset":4518}}}],"position":{"start":{"line":61,"column":12,"offset":4509},"end":{"line":61,"column":21,"offset":4518}}},"children":"noindex"}]," does not create confidentiality. Indexing directives govern cooperating search engines; restricted data must remain protected against direct requests and other discovery methods."]}]
+18:["$","h3","h3-6",{"id":"decide-whether-the-problem-is-access-indexing-or-operations","children":"Decide whether the problem is access, indexing, or operations"}]
+19:["$","p","p-18",{"children":"For a private export, the desired rule is \"only an authorized subject can retrieve the file.\" For a public page intentionally excluded from search, the desired rule is \"any visitor can read it, but cooperating search engines should not index it.\" For a security contact, the desired rule is \"a researcher can find a current, usable reporting route.\" These are three different acceptance criteria."}]
+1a:["$","p","p-19",{"children":["A public unindexed page can use an appropriate robots meta directive or ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"X-Robots-Tag: noindex","position":{"start":{"line":67,"column":73,"offset":5236},"end":{"line":67,"column":96,"offset":5259}}}],"position":{"start":{"line":67,"column":73,"offset":5236},"end":{"line":67,"column":96,"offset":5259}}},"children":"X-Robots-Tag: noindex"}],", while allowing a crawler to fetch the directive. If crawling is blocked, the crawler may not see the instruction to remove the page from its index. Resolve the intended crawler behavior rather than piling on incompatible directives and assuming more restrictions always work better."]}]
+1b:["$","p","p-20",{"children":"A private page instead requires actual access control. Returning 200 with a login screen does not mean the private resource was disclosed, and a suggestive URL in a sitemap does not prove its content is accessible. Test the returned representation and identity context separately from the metadata listing."}]
+1c:["$","p","p-21",{"children":"The reporting route needs an operational check. A working HTTPS file with an expired contact, abandoned mailbox, or inaccessible policy page can still fail the person trying to report an issue. Prefer a maintained team route over an individual's address when that better fits the organization's staffing and continuity needs."}]
+1d:["$","p","p-22",{"children":"When recording a finding, state the failed criterion and its owner. Route disclosure might need a metadata cleanup, public private-file access needs an application or storage fix, and missed security reports need a contact-process fix. Combining them into a vague \"robots vulnerability\" hides the actual remediation and makes retesting ambiguous."}]
+1e:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+1f:["$","p","p-23",{"children":["A team publishes ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Disallow: /exports/","position":{"start":{"line":77,"column":18,"offset":6568},"end":{"line":77,"column":39,"offset":6589}}}],"position":{"start":{"line":77,"column":18,"offset":6568},"end":{"line":77,"column":39,"offset":6589}}},"children":"Disallow: /exports/"}]," to keep customer exports out of search results. The export directory remains public. Someone reads the metafile and requests a known export path without signing in."]}]
+20:["$","p","p-24",{"children":"The serious weakness is public access to restricted files. Changing crawler rules alone does not fix it. The team must enforce access, remove unintended public copies, and review previous exposure."}]
+21:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+22:["$","p","p-25",{"children":["Start the ",["$","a","a-0",{"href":"/assets/websecurity/websecurity-lab.mjs","children":"local lab"}]," with ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"node websecurity-lab.mjs","position":{"start":{"line":83,"column":69,"offset":7054},"end":{"line":83,"column":95,"offset":7080}}}],"position":{"start":{"line":83,"column":69,"offset":7054},"end":{"line":83,"column":95,"offset":7080}}},"children":"node websecurity-lab.mjs"}]," and inspect its synthetic metadata:"]}]
+23:["$","$Lb","pre-1,code-0",{"className":"language-sh","node":{"type":"element","tagName":"code","properties":{"className":["language-sh"]},"children":[{"type":"text","value":"curl.exe -i http://127.0.0.1:8080/robots.txt\ncurl.exe -i http://127.0.0.1:8080/sitemap.xml\ncurl.exe -i http://127.0.0.1:8080/.well-known/security.txt\ncurl.exe -i http://127.0.0.1:8080/internal-demo/\n"}],"position":{"start":{"line":85,"column":1,"offset":7118},"end":{"line":90,"column":4,"offset":7326}}},"children":"curl.exe -i http://127.0.0.1:8080/robots.txt\ncurl.exe -i http://127.0.0.1:8080/sitemap.xml\ncurl.exe -i http://127.0.0.1:8080/.well-known/security.txt\ncurl.exe -i http://127.0.0.1:8080/internal-demo/\n"}]
+24:["$","p","p-26",{"children":["Use ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"curl","position":{"start":{"line":92,"column":5,"offset":7332},"end":{"line":92,"column":11,"offset":7338}}}],"position":{"start":{"line":92,"column":5,"offset":7332},"end":{"line":92,"column":11,"offset":7338}}},"children":"curl"}]," where ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"curl.exe","position":{"start":{"line":92,"column":18,"offset":7345},"end":{"line":92,"column":28,"offset":7355}}}],"position":{"start":{"line":92,"column":18,"offset":7345},"end":{"line":92,"column":28,"offset":7355}}},"children":"curl.exe"}]," is unavailable. The robots file disallows ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/internal-demo/","position":{"start":{"line":92,"column":71,"offset":7398},"end":{"line":92,"column":88,"offset":7415}}}],"position":{"start":{"line":92,"column":71,"offset":7398},"end":{"line":92,"column":88,"offset":7415}}},"children":"/internal-demo/"}],", but the final request returns 200 with harmless fixture text. The server does not interpret that exclusion as an access rule."]}]
+25:["$","p","p-27",{"children":["The sitemap lists the lab homepage. The security contact uses ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"example.invalid","position":{"start":{"line":94,"column":63,"offset":7606},"end":{"line":94,"column":80,"offset":7623}}}],"position":{"start":{"line":94,"column":63,"offset":7606},"end":{"line":94,"column":80,"offset":7623}}},"children":"example.invalid"}],", and the fixture is served over local HTTP. It is demonstration text, not a deployable disclosure policy or an RFC-compliant production deployment."]}]
+26:["$","p","p-28",{"children":"For a real deployment, retrieve the contact file over HTTPS, confirm required fields and future expiry, and verify that the contact route is monitored. Review sitemap generation using a public-URL allowlist so internal endpoints and temporary signed URLs stay out."}]
+27:["$","h3","h3-7",{"id":"parse-the-sitemap-in-the-browser","children":"Parse the sitemap in the browser"}]
+28:["$","p","p-29",{"children":"On the lab homepage, run this in the Console:"}]
+29:["$","$Lb","pre-2,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const xml = await fetch(\"/sitemap.xml\").then((response) => response.text());\nconst documentXml = new DOMParser().parseFromString(xml, \"application/xml\");\nif (documentXml.querySelector(\"parsererror\")) {\n  throw new Error(\"Invalid sitemap XML\");\n}\n\nconst namespace = \"http://www.sitemaps.org/schemas/sitemap/0.9\";\nconst locations = [...documentXml.getElementsByTagNameNS(namespace, \"loc\")]\n  .map((element) => element.textContent.trim());\n\nconst publicPaths = new Set([\"/\"]);\nconsole.table(locations.map((locationText) => {\n  const url = new URL(locationText);\n  return {\n    url: url.href,\n    expectedPublicEntry: url.origin === location.origin\n      && publicPaths.has(url.pathname)\n      && url.search === \"\",\n  };\n}));\n"}],"position":{"start":{"line":102,"column":1,"offset":8124},"end":{"line":123,"column":4,"offset":8855}}},"children":"const xml = await fetch(\"/sitemap.xml\").then((response) => response.text());\nconst documentXml = new DOMParser().parseFromString(xml, \"application/xml\");\nif (documentXml.querySelector(\"parsererror\")) {\n  throw new Error(\"Invalid sitemap XML\");\n}\n\nconst namespace = \"http://www.sitemaps.org/schemas/sitemap/0.9\";\nconst locations = [...documentXml.getElementsByTagNameNS(namespace, \"loc\")]\n  .map((element) => element.textContent.trim());\n\nconst publicPaths = new Set([\"/\"]);\nconsole.table(locations.map((locationText) => {\n  const url = new URL(locationText);\n  return {\n    url: url.href,\n    expectedPublicEntry: url.origin === location.origin\n      && publicPaths.has(url.pathname)\n      && url.search === \"\",\n  };\n}));\n"}]
+2a:["$","p","p-30",{"children":"Expect the homepage entry to pass the lab's deliberately narrow publication rule. This is a policy check for one fixture, not a complete sitemap validator. Real sites may intentionally include query parameters or approved additional hosts under their supported sitemap submission arrangements. Express those rules explicitly rather than accepting every parseable URL."}]
+2b:["$","p","p-31",{"children":"To observe malformed XML safely, copy the returned string into a local variable, remove its closing tag, and run the parser again. The parse error is different from a policy failure: a valid document can still advertise a private URL, and an invalid document can still disclose the raw text of a sensitive link."}]
+2c:["$","h3","h3-8",{"id":"compare-a-contact-template-with-the-live-retrieval","children":"Compare a contact template with the live retrieval"}]
+2d:["$","p","p-32",{"children":"An illustrative production-shaped file could contain:"}]
+2e:["$","$Lb","pre-3,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Contact: mailto:security@example.com\nExpires: 2027-06-01T00:00:00Z\nCanonical: https://projects.example/.well-known/security.txt\nPolicy: https://projects.example/security-policy\nPreferred-Languages: en, vi\n"}],"position":{"start":{"line":133,"column":1,"offset":9650},"end":{"line":139,"column":4,"offset":9866}}},"children":"Contact: mailto:security@example.com\nExpires: 2027-06-01T00:00:00Z\nCanonical: https://projects.example/.well-known/security.txt\nPolicy: https://projects.example/security-policy\nPreferred-Languages: en, vi\n"}]
+2f:["$","p","p-33",{"children":"These are reserved example names and a sample expiry, not working contact details. The sample date is in the future when this article is written and must be replaced as the file is maintained. Retrieve the real file from the organization's HTTPS origin and verify its canonical location, contact functionality, and applicable policy."}]
+30:["$","p","p-34",{"children":["If a legacy root ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/security.txt","position":{"start":{"line":143,"column":18,"offset":10220},"end":{"line":143,"column":33,"offset":10235}}}],"position":{"start":{"line":143,"column":18,"offset":10220},"end":{"line":143,"column":33,"offset":10235}}},"children":"/security.txt"}]," also exists, make the relationship with ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/.well-known/security.txt","position":{"start":{"line":143,"column":74,"offset":10276},"end":{"line":143,"column":101,"offset":10303}}}],"position":{"start":{"line":143,"column":74,"offset":10276},"end":{"line":143,"column":101,"offset":10303}}},"children":"/.well-known/security.txt"}]," deliberate rather than maintaining conflicting copies. Check redirects and cache lifetimes so an updated contact is not hidden behind stale edge content."]}]
+31:["$","h3","h3-9",{"id":"assess-the-robots-fixture-correctly","children":"Assess the robots fixture correctly"}]
+32:["$","p","p-35",{"children":["The lab's public ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"/internal-demo/","position":{"start":{"line":147,"column":18,"offset":10517},"end":{"line":147,"column":35,"offset":10534}}}],"position":{"start":{"line":147,"column":18,"offset":10517},"end":{"line":147,"column":35,"offset":10534}}},"children":"/internal-demo/"}]," response is not a real confidential-data finding because its content is explicitly synthetic and public. Its purpose is to prove that the crawler rule is not authorization. In an actual finding, include separate evidence of restricted intent and current unauthorized retrieval; a suggestive path name alone does not establish sensitivity."]}]
+33:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+34:["$","p","p-36",{"children":"Metadata can reveal routes, deployment names, or publication mistakes. Impact increases when those clues lead to accessible private resources. Broken contact information can delay reporting and incident triage even when no data is directly exposed."}]
+35:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+36:["$","p","p-37",{"children":"Authorize private pages and files directly. Generate sitemaps from intended public content, exclude private URLs and secrets, and assign an owner for contact updates. Review redirects and legacy copies so different hosts do not publish inconsistent policies."}]
+37:["$","h3","h3-10",{"id":"put-metadata-generation-into-the-release-process","children":"Put metadata generation into the release process"}]
+38:["$","p","p-38",{"children":"Generate public metadata from approved source data, validate it before publishing, and give its ownership the same clarity as application routes. If documentation builds can read private files, ensure only approved public outputs reach the publish directory. Do not depend on a robots rule to compensate for an overly broad file-copy step."}]
+39:["$","p","p-39",{"children":"For security contact changes, verify the receiving route without sending a false vulnerability report. A team-approved operational check can confirm mailbox delivery or form routing. Track expiry in advance, and include redirects, CDN caching, and translated policy pages in the update plan."}]
+3a:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+3b:["$","p","p-40",{"children":"Inspect metadata on relevant owned hostnames and compare it with the inventory. Validate resource access separately from crawler instructions. Check XML validity, canonical URLs, contact fields, HTTPS retrieval, expiry, and the operational reporting route."}]
+3c:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Check"}],["$","th","th-1",{"children":"Expected evidence"}],["$","th","th-2",{"children":"Common misleading conclusion"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Robots retrieval"}],["$","td","td-1",{"children":"Correct root file and intended crawler rules"}],["$","td","td-2",{"children":"\"Disallow makes the directory private\""}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Restricted-resource request"}],["$","td","td-1",{"children":"Independent authentication and authorization result"}],["$","td","td-2",{"children":"\"It is absent from the sitemap, so it is protected\""}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Sitemap parsing"}],["$","td","td-1",{"children":"Valid XML and intended URL inventory"}],["$","td","td-2",{"children":"\"XML is valid, so every entry is appropriate\""}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Contact retrieval"}],["$","td","td-1",{"children":"HTTPS, current fields, usable reporting route"}],["$","td","td-2",{"children":"\"A file exists, so reports reach the team\""}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Metadata change rollout"}],["$","td","td-1",{"children":"Intended content on relevant hosts and caches"}],["$","td","td-2",{"children":"\"The source file changed, so the edge is current\""}]]}]]}]]}]
+3d:["$","p","p-41",{"children":"Record these checks separately. This prevents a successful syntactic validation from hiding a publication-policy problem and prevents an operational reporting failure from being mistaken for a data-access flaw."}]
+3e:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+3f:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Treat robots rules as crawler guidance."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Authorize restricted resources directly."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Include only intended public URLs in sitemaps."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Exclude internal names, secrets, and signed private links."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Maintain a valid HTTPS security contact file."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Verify that the reporting route reaches an owner."]}],"\n"]}]
+40:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+41:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/03-Review_Webserver_Metafiles_for_Information_Leakage/","children":"WSTG 4.2: Review Webserver Metafiles"}]," — metadata review objectives."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc9309","children":"RFC 9309: Robots Exclusion Protocol"}]," — crawler rules and limitations."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://www.sitemaps.org/protocol.html","children":"Sitemaps protocol"}]," — XML sitemap structure."]}],"\n",["$","li","li-3",{"children":[["$","a","a-0",{"href":"https://www.rfc-editor.org/rfc/rfc9116","children":"RFC 9116: security.txt"}]," — security contact format."]}],"\n"]}]
+42:["$","hr","hr-0",{}]
+43:["$","p","p-42",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+44:["$","p","p-43",{"children":["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-014-web-server-fingerprinting","children":"Previous: WebSecurity#014: Web Server Fingerprinting"}]}]
+49:null

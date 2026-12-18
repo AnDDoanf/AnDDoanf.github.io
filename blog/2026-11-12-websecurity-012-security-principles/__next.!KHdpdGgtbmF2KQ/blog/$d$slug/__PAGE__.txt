@@ -1,0 +1,283 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+40:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+41:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+42:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+43:"$Sreact.suspense"
+45:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4:T39d3,
+## 1. Introduction
+
+Security principles help make design decisions before a specific vulnerability appears. They are most useful when translated into concrete behavior: which account can read a table, which request requires a policy decision, and what happens when that decision cannot be made.
+
+Least privilege, defense in depth, zero trust, and fail-safe defaults reinforce each other. None removes the need to understand the application's purpose and operational constraints.
+
+## 2. Fundamentals
+
+### Least privilege
+
+Give an identity only the capabilities it needs for its current work. A report worker may need read access to selected records without permission to change membership or administer the database. Scope permissions across actions, resources, environments, and time where practical.
+
+### Defense in depth
+
+Use complementary safeguards so a single failure does not expose every asset. For file processing, this might combine size limits, parser hardening, isolated execution, restricted network access, and a narrowly privileged storage identity. Repeating the same flawed check in two places does not provide much independent protection.
+
+### Zero trust
+
+[NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) describes an architecture that does not grant implicit trust solely because of network location or ownership. For a web application, authenticate service identities and authorize access to resources even when traffic comes from an internal network.
+
+The principle requires policy and evidence. Adding a gateway or using the phrase "zero trust" does not establish appropriate authorization across services.
+
+### Fail-safe defaults
+
+When permission has not been established, the default should deny the protected operation. A missing policy response should not become administrative access. This does not mean every operational dependency failure must stop every feature; classify operations and design safe degraded modes deliberately.
+
+### Apply least privilege at several layers
+
+An application role, database role, cloud identity, filesystem account, and network policy each govern different capabilities. Restricting one does not automatically restrict the others. A report worker with read-only database access might still upload every document to an arbitrary external server if its egress is unrestricted and it holds unnecessary cloud credentials.
+
+Start from duties rather than inherited administrator grants. List the records read, fields returned, writes performed, external services called, and operational tasks required. Separate routine workload identities from migration or emergency-maintenance identities. Temporary privileged access should have an owner, purpose, and expiry instead of becoming a permanent default.
+
+Review indirect privileges as well. A process allowed to enqueue arbitrary jobs for a highly privileged worker may effectively gain access to that worker's capabilities. A storage write that controls an executable configuration file can be more powerful than it first appears.
+
+### Design independent layers around a file parser
+
+| Layer | Example protection | Failure it helps contain |
+| --- | --- | --- |
+| API boundary | Authenticated upload, size and quota limits | Unbounded or unauthorized job submission |
+| Storage | Private objects and controlled object keys | Public file disclosure and overwrite |
+| Worker execution | Isolated runtime and bounded resources | Parser crash or resource exhaustion |
+| Service identity | Narrow document permissions | Unrelated account or billing modification |
+| Network | Restrict destinations and metadata access | Unnecessary outbound reach and credential discovery |
+| Monitoring | Job failures and unusual access patterns | Delayed discovery of a compromised worker |
+
+These layers do not make the parser invulnerable. They reduce the paths from a parser failure to broader harm. Give each control its own verification; a runtime isolation setting cannot prove the worker's database permissions are minimal.
+
+### Translate zero trust into a request decision
+
+For a service call, identify the calling workload, authenticate that identity, authorize the requested action and resource, and record enough context to investigate the decision. Mutual TLS can establish a workload identity on a connection, but the receiving service still needs to decide what that identity may do.
+
+If the caller acts for a user, preserve the relevant delegation context through a deliberate design. Do not replace a restricted user's request with an unrestricted internal service identity and then assume the original user's policy has been enforced everywhere. This is a common way for internal trust assumptions to bypass object or tenant boundaries.
+
+### Define safe degradation operation by operation
+
+If authorization cannot be established, a private project write should not proceed. A public status page might still be served from a known public cache during the same outage. These behaviors are compatible because their security requirements differ.
+
+Decide whether cached permissions are permitted, for how long, and with what revocation guarantees. An outage fallback that accepts every stale administrator claim indefinitely is a fail-open policy even if it is described as improving availability. Put bounded exceptions in the design rather than hiding them in error handling.
+
+## 3. Vulnerability
+
+Broad service accounts turn a small input-handling failure into a much larger compromise. Implicit internal trust allows one workload to impersonate another. Fail-open exception handling can bypass a correct policy service precisely when that service is unavailable.
+
+These risks often hide in convenience choices made during development: shared administrator credentials, wildcard permissions, or code that returns `true` when a remote check throws an exception.
+
+### Separate the control plane from ordinary application duties
+
+Routine workloads should not automatically possess the credentials used to create roles, change network policies, or deploy new code. Those administrative capabilities can expand a compromise beyond the records the application normally handles. Use separate identities and controlled workflows for migrations, releases, and emergency maintenance.
+
+Short-lived credentials can reduce the useful lifetime of a copied secret, but they do not repair an overly broad permission grant. A workload continuously able to mint fresh administrator credentials remains highly privileged. Review both credential lifetime and the authority behind issuance.
+
+The same applies to encrypted connections. A compromised service can make a correctly authenticated TLS call under its legitimate identity. The receiving service must still restrict operations and resources. Defense in depth should assume some trusted components can fail or be compromised rather than treating authentication as the end of the analysis.
+
+Finally, document who can change the policies themselves. A perfect runtime permission check offers limited protection if an ordinary application account can rewrite its policy data. Protect administrative changes, audit them, and verify that rollback and emergency-access procedures do not become permanent bypass paths.
+
+## 4. Attack scenario
+
+A document worker processes member uploads using the same database administrator credentials as a maintenance tool. A parser flaw gives an attacker influence over the worker. The worker's broad identity then permits changes to account and billing tables unrelated to document processing.
+
+Parser patching addresses the entry flaw. Narrow service permissions, isolation, and restricted egress reduce what the compromised process could do if another flaw appears.
+
+## 5. Technical demonstration
+
+Save this synthetic policy exercise as `policy-demo.mjs`:
+
+```js
+const grants = new Map([
+  ["document-worker", new Set(["document:read", "document:write"])],
+  ["report-worker", new Set(["document:read"])],
+]);
+
+function allowed(identity, action) {
+  return grants.get(identity)?.has(action) === true;
+}
+
+console.log(allowed("report-worker", "document:read"));   // true
+console.log(allowed("report-worker", "billing:write"));   // false
+console.log(allowed("unknown-worker", "document:read")); // false
+```
+
+Run `node policy-demo.mjs`. Then consider the failure behavior around an asynchronous policy service:
+
+```js
+async function authorized(policy, request) {
+  try {
+    return (await policy.decide(request)) === "allow";
+  } catch {
+    return false;
+  }
+}
+```
+
+This illustrates a deny default for a protected action. Production code should also apply timeouts, log appropriate diagnostic context, and distinguish policy unavailability from an ordinary permission denial in its operational response. Never log credentials while diagnosing the failure.
+
+### Make least privilege observable in a database exercise
+
+The following PostgreSQL exercise is for a disposable database where you are allowed to create a demonstration role. It requires an appropriately privileged database administrator for setup. The role is deliberately NOLOGIN so it is used through an explicit test role switch, not a reusable application credential.
+
+```sql
+CREATE TABLE lab_documents (
+  id bigint PRIMARY KEY,
+  public_title text NOT NULL,
+  private_body text NOT NULL
+);
+
+INSERT INTO lab_documents VALUES
+  (1, 'Synthetic project title', 'Synthetic private body');
+
+CREATE ROLE lab_report NOLOGIN;
+GRANT USAGE ON SCHEMA public TO lab_report;
+GRANT SELECT (id, public_title) ON lab_documents TO lab_report;
+
+SET ROLE lab_report;
+SELECT id, public_title FROM lab_documents;
+SELECT private_body FROM lab_documents;
+RESET ROLE;
+```
+
+The first SELECT should succeed and the second should fail with a permission error. Run statements interactively so the expected failure is visible and the role can be reset afterward. This is column-level privilege demonstration, not complete tenant isolation. A production report service may additionally need row restrictions, separate schemas, carefully scoped views, or other policies.
+
+Check effective permissions rather than only the latest GRANT statement. Memberships, ownership, default privileges, and grants to PUBLIC can provide authority through other paths. An application using an owner or superuser connection can bypass the limited-role design entirely.
+
+### Exercise the policy-service outage case
+
+The earlier `authorized` function returns false when its dependency throws. A real remote decision also needs a bounded wait. This example uses Fetch and an abort signal:
+
+```js
+async function remoteAllows(policyUrl, context) {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 500);
+  try {
+    const response = await fetch(policyUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(context),
+      signal: controller.signal,
+    });
+    if (!response.ok) return false;
+    const decision = await response.json();
+    return decision !== null
+      && typeof decision === "object"
+      && decision.allowed === true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+```
+
+The URL must come from trusted server configuration, and the context must contain validated subject and resource information. Service authentication, response schema validation, response-size bounds, and decision binding need implementation for the chosen policy service. The important property shown here is that an error, non-success response, malformed JSON, missing allow flag, or timeout does not authorize the protected operation.
+
+Do not start the business mutation before awaiting the decision. Returning a denial after an already initiated payment or deletion does not undo the side effect. Aborting a policy request also does not prove a separate backend operation was rolled back.
+
+## 6. Impact
+
+These design choices determine how far an initial compromise can spread and whether a partial outage becomes an access-control bypass. The goal is to reduce reachable capabilities and preserve important invariants when individual controls fail.
+
+## 7. Prevention
+
+Use separate service identities with explicit scopes, review permission changes, and remove unused grants. Layer independent protections around high-impact processing. Authenticate service connections and authorize specific resource actions. Document safe outage behavior for every critical policy dependency.
+
+## 8. Detection and testing
+
+Compare effective permissions with each service's actual duties. Exercise unknown identities, removed grants, missing context, timeouts, and malformed policy responses in a controlled environment. Confirm that a denied write produces no partial business-state change.
+
+### Verify the layers under controlled failures
+
+Remove a service grant and confirm that only the intended action stops. Return an unknown or malformed policy result and confirm no protected mutation occurs. Simulate an unavailable policy service and check both the user-facing failure and the operational alert. Confirm logs identify the request without storing credentials or full private payloads.
+
+For the parser design, review what a synthetic worker identity can actually read, write, and contact. A configuration file claiming "read-only" is weaker evidence than denied attempts to update an unrelated table in an approved disposable environment. Keep fault injection away from shared production data unless the operation is separately planned and authorized.
+
+## 9. Checklist
+
+- [ ] Give each service an identifiable, limited role.
+- [ ] Remove permissions unrelated to current duties.
+- [ ] Combine controls that address different failure paths.
+- [ ] Authenticate internal service calls and authorize resources.
+- [ ] Deny protected operations when permission is unestablished.
+- [ ] Verify outage behavior and absence of partial updates.
+
+## 10. References
+
+- [NIST SP 800-207: Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) — zero trust concepts.
+- [OWASP: Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) — least privilege and deny defaults.
+- [OWASP: Security Design Principles](https://owasp.org/www-community/Principles_of_Security) — design guidance.
+- [PostgreSQL: GRANT](https://www.postgresql.org/docs/current/sql-grant.html) — table and column privileges used in the database exercise.
+
+---
+
+**Continue the WebSecurity series:**
+
+[Previous: WebSecurity#011: CVE, CVSS, and Vulnerability Severity](/blog/2026-11-10-websecurity-011-cve-cvss-vulnerability-severity) | [Next: WebSecurity#013: Search Engine Reconnaissance and Information Leakage](/blog/2026-11-10-websecurity-013-search-engine-reconnaissance)
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"WebSecurity#012: Least Privilege, Defense in Depth, Zero Trust, and Fail-Safe Defaults","date":"$D2026-11-12T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","h2","h2-0",{"id":"1-introduction","children":"1. Introduction"}],"\n",["$","p","p-0",{"children":"Security principles help make design decisions before a specific vulnerability appears. They are most useful when translated into concrete behavior: which account can read a table, which request requires a policy decision, and what happens when that decision cannot be made."}],"\n",["$","p","p-1",{"children":"Least privilege, defense in depth, zero trust, and fail-safe defaults reinforce each other. None removes the need to understand the application's purpose and operational constraints."}],"\n",["$","h2","h2-1",{"id":"2-fundamentals","children":"2. Fundamentals"}],"\n",["$","h3","h3-0",{"id":"least-privilege","children":"Least privilege"}],"\n",["$","p","p-2",{"children":"Give an identity only the capabilities it needs for its current work. A report worker may need read access to selected records without permission to change membership or administer the database. Scope permissions across actions, resources, environments, and time where practical."}],"\n",["$","h3","h3-1",{"id":"defense-in-depth","children":"Defense in depth"}],"\n",["$","p","p-3",{"children":"Use complementary safeguards so a single failure does not expose every asset. For file processing, this might combine size limits, parser hardening, isolated execution, restricted network access, and a narrowly privileged storage identity. Repeating the same flawed check in two places does not provide much independent protection."}],"\n",["$","h3","h3-2",{"id":"zero-trust","children":"Zero trust"}],"\n",["$","p","p-4",{"children":[["$","a","a-0",{"href":"https://csrc.nist.gov/pubs/sp/800/207/final","children":"NIST SP 800-207"}]," describes an architecture that does not grant implicit trust solely because of network location or ownership. For a web application, authenticate service identities and authorize access to resources even when traffic comes from an internal network."]}],"\n",["$","p","p-5",{"children":"The principle requires policy and evidence. Adding a gateway or using the phrase \"zero trust\" does not establish appropriate authorization across services."}],"\n",["$","h3","h3-3",{"id":"fail-safe-defaults","children":"Fail-safe defaults"}],"\n",["$","p","p-6",{"children":"When permission has not been established, the default should deny the protected operation. A missing policy response should not become administrative access. This does not mean every operational dependency failure must stop every feature; classify operations and design safe degraded modes deliberately."}],"\n",["$","h3","h3-4",{"id":"apply-least-privilege-at-several-layers","children":"Apply least privilege at several layers"}],"\n",["$","p","p-7",{"children":"An application role, database role, cloud identity, filesystem account, and network policy each govern different capabilities. Restricting one does not automatically restrict the others. A report worker with read-only database access might still upload every document to an arbitrary external server if its egress is unrestricted and it holds unnecessary cloud credentials."}],"\n",["$","p","p-8",{"children":"Start from duties rather than inherited administrator grants. List the records read, fields returned, writes performed, external services called, and operational tasks required. Separate routine workload identities from migration or emergency-maintenance identities. Temporary privileged access should have an owner, purpose, and expiry instead of becoming a permanent default."}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f"]}]
+6:["$","$L40",null,{"previousPost":{"title":"WebSecurity#013: Search Engine Reconnaissance and Information Leakage","date":"Nov 13, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-13-websecurity-013-search-engine-reconnaissance","excerpt":"Review indexed content for unintended disclosure, validate current exposure, and fix publication controls at the source.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#013: Search Engine Reconnaissance and Information Leakage cover image","primaryTag":"programming","dateIso":"2026-11-12"},"nextPost":{"title":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity","date":"Nov 11, 2026","category":"journal","categories":[],"tags":["programming","cybersecurity","WebSecurity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-11-11-websecurity-011-cve-cvss-vulnerability-severity","excerpt":"Distinguish vulnerability identifiers, technical severity scores, and deployment-specific remediation priorities.","image":"/assets/post-covers/placeholder-engineering.svg","imageAlt":"WebSecurity#011: CVE, CVSS, and Vulnerability Severity cover image","primaryTag":"programming","dateIso":"2026-11-10"},"hrefBase":"/blog"}]
+7:["$","$L41",null,{"headings":[{"text":"1. Introduction","id":"1-introduction","level":2},{"text":"2. Fundamentals","id":"2-fundamentals","level":2},{"text":"Least privilege","id":"least-privilege","level":3},{"text":"Defense in depth","id":"defense-in-depth","level":3},{"text":"Zero trust","id":"zero-trust","level":3},{"text":"Fail-safe defaults","id":"fail-safe-defaults","level":3},{"text":"Apply least privilege at several layers","id":"apply-least-privilege-at-several-layers","level":3},{"text":"Design independent layers around a file parser","id":"design-independent-layers-around-a-file-parser","level":3},{"text":"Translate zero trust into a request decision","id":"translate-zero-trust-into-a-request-decision","level":3},{"text":"Define safe degradation operation by operation","id":"define-safe-degradation-operation-by-operation","level":3},{"text":"3. Vulnerability","id":"3-vulnerability","level":2},{"text":"Separate the control plane from ordinary application duties","id":"separate-the-control-plane-from-ordinary-application-duties","level":3},{"text":"4. Attack scenario","id":"4-attack-scenario","level":2},{"text":"5. Technical demonstration","id":"5-technical-demonstration","level":2},{"text":"Make least privilege observable in a database exercise","id":"make-least-privilege-observable-in-a-database-exercise","level":3},{"text":"Exercise the policy-service outage case","id":"exercise-the-policy-service-outage-case","level":3},{"text":"6. Impact","id":"6-impact","level":2},{"text":"7. Prevention","id":"7-prevention","level":2},{"text":"8. Detection and testing","id":"8-detection-and-testing","level":2},{"text":"Verify the layers under controlled failures","id":"verify-the-layers-under-controlled-failures","level":3},{"text":"9. Checklist","id":"9-checklist","level":2},{"text":"10. References","id":"10-references","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L42",null,{"children":["$","$43",null,{"name":"Next.MetadataOutlet","children":"$@44"}]}]
+b:["$","p","p-9",{"children":"Review indirect privileges as well. A process allowed to enqueue arbitrary jobs for a highly privileged worker may effectively gain access to that worker's capabilities. A storage write that controls an executable configuration file can be more powerful than it first appears."}]
+c:["$","h3","h3-5",{"id":"design-independent-layers-around-a-file-parser","children":"Design independent layers around a file parser"}]
+d:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Layer"}],["$","th","th-1",{"children":"Example protection"}],["$","th","th-2",{"children":"Failure it helps contain"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"API boundary"}],["$","td","td-1",{"children":"Authenticated upload, size and quota limits"}],["$","td","td-2",{"children":"Unbounded or unauthorized job submission"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Storage"}],["$","td","td-1",{"children":"Private objects and controlled object keys"}],["$","td","td-2",{"children":"Public file disclosure and overwrite"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Worker execution"}],["$","td","td-1",{"children":"Isolated runtime and bounded resources"}],["$","td","td-2",{"children":"Parser crash or resource exhaustion"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Service identity"}],["$","td","td-1",{"children":"Narrow document permissions"}],["$","td","td-2",{"children":"Unrelated account or billing modification"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Network"}],["$","td","td-1",{"children":"Restrict destinations and metadata access"}],["$","td","td-2",{"children":"Unnecessary outbound reach and credential discovery"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Monitoring"}],["$","td","td-1",{"children":"Job failures and unusual access patterns"}],["$","td","td-2",{"children":"Delayed discovery of a compromised worker"}]]}]]}]]}]
+e:["$","p","p-10",{"children":"These layers do not make the parser invulnerable. They reduce the paths from a parser failure to broader harm. Give each control its own verification; a runtime isolation setting cannot prove the worker's database permissions are minimal."}]
+f:["$","h3","h3-6",{"id":"translate-zero-trust-into-a-request-decision","children":"Translate zero trust into a request decision"}]
+10:["$","p","p-11",{"children":"For a service call, identify the calling workload, authenticate that identity, authorize the requested action and resource, and record enough context to investigate the decision. Mutual TLS can establish a workload identity on a connection, but the receiving service still needs to decide what that identity may do."}]
+11:["$","p","p-12",{"children":"If the caller acts for a user, preserve the relevant delegation context through a deliberate design. Do not replace a restricted user's request with an unrestricted internal service identity and then assume the original user's policy has been enforced everywhere. This is a common way for internal trust assumptions to bypass object or tenant boundaries."}]
+12:["$","h3","h3-7",{"id":"define-safe-degradation-operation-by-operation","children":"Define safe degradation operation by operation"}]
+13:["$","p","p-13",{"children":"If authorization cannot be established, a private project write should not proceed. A public status page might still be served from a known public cache during the same outage. These behaviors are compatible because their security requirements differ."}]
+14:["$","p","p-14",{"children":"Decide whether cached permissions are permitted, for how long, and with what revocation guarantees. An outage fallback that accepts every stale administrator claim indefinitely is a fail-open policy even if it is described as improving availability. Put bounded exceptions in the design rather than hiding them in error handling."}]
+15:["$","h2","h2-2",{"id":"3-vulnerability","children":"3. Vulnerability"}]
+16:["$","p","p-15",{"children":"Broad service accounts turn a small input-handling failure into a much larger compromise. Implicit internal trust allows one workload to impersonate another. Fail-open exception handling can bypass a correct policy service precisely when that service is unavailable."}]
+17:["$","p","p-16",{"children":["These risks often hide in convenience choices made during development: shared administrator credentials, wildcard permissions, or code that returns ",["$","$L45","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"true","position":{"start":{"line":65,"column":149,"offset":5826},"end":{"line":65,"column":155,"offset":5832}}}],"position":{"start":{"line":65,"column":149,"offset":5826},"end":{"line":65,"column":155,"offset":5832}}},"children":"true"}]," when a remote check throws an exception."]}]
+18:["$","h3","h3-8",{"id":"separate-the-control-plane-from-ordinary-application-duties","children":"Separate the control plane from ordinary application duties"}]
+19:["$","p","p-17",{"children":"Routine workloads should not automatically possess the credentials used to create roles, change network policies, or deploy new code. Those administrative capabilities can expand a compromise beyond the records the application normally handles. Use separate identities and controlled workflows for migrations, releases, and emergency maintenance."}]
+1a:["$","p","p-18",{"children":"Short-lived credentials can reduce the useful lifetime of a copied secret, but they do not repair an overly broad permission grant. A workload continuously able to mint fresh administrator credentials remains highly privileged. Review both credential lifetime and the authority behind issuance."}]
+1b:["$","p","p-19",{"children":"The same applies to encrypted connections. A compromised service can make a correctly authenticated TLS call under its legitimate identity. The receiving service must still restrict operations and resources. Defense in depth should assume some trusted components can fail or be compromised rather than treating authentication as the end of the analysis."}]
+1c:["$","p","p-20",{"children":"Finally, document who can change the policies themselves. A perfect runtime permission check offers limited protection if an ordinary application account can rewrite its policy data. Protect administrative changes, audit them, and verify that rollback and emergency-access procedures do not become permanent bypass paths."}]
+1d:["$","h2","h2-3",{"id":"4-attack-scenario","children":"4. Attack scenario"}]
+1e:["$","p","p-21",{"children":"A document worker processes member uploads using the same database administrator credentials as a maintenance tool. A parser flaw gives an attacker influence over the worker. The worker's broad identity then permits changes to account and billing tables unrelated to document processing."}]
+1f:["$","p","p-22",{"children":"Parser patching addresses the entry flaw. Narrow service permissions, isolation, and restricted egress reduce what the compromised process could do if another flaw appears."}]
+20:["$","h2","h2-4",{"id":"5-technical-demonstration","children":"5. Technical demonstration"}]
+21:["$","p","p-23",{"children":["Save this synthetic policy exercise as ",["$","$L45","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"policy-demo.mjs","position":{"start":{"line":85,"column":40,"offset":7818},"end":{"line":85,"column":57,"offset":7835}}}],"position":{"start":{"line":85,"column":40,"offset":7818},"end":{"line":85,"column":57,"offset":7835}}},"children":"policy-demo.mjs"}],":"]}]
+22:["$","$L45","pre-0,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"const grants = new Map([\n  [\"document-worker\", new Set([\"document:read\", \"document:write\"])],\n  [\"report-worker\", new Set([\"document:read\"])],\n]);\n\nfunction allowed(identity, action) {\n  return grants.get(identity)?.has(action) === true;\n}\n\nconsole.log(allowed(\"report-worker\", \"document:read\"));   // true\nconsole.log(allowed(\"report-worker\", \"billing:write\"));   // false\nconsole.log(allowed(\"unknown-worker\", \"document:read\")); // false\n"}],"position":{"start":{"line":87,"column":1,"offset":7838},"end":{"line":100,"column":4,"offset":8287}}},"children":"const grants = new Map([\n  [\"document-worker\", new Set([\"document:read\", \"document:write\"])],\n  [\"report-worker\", new Set([\"document:read\"])],\n]);\n\nfunction allowed(identity, action) {\n  return grants.get(identity)?.has(action) === true;\n}\n\nconsole.log(allowed(\"report-worker\", \"document:read\"));   // true\nconsole.log(allowed(\"report-worker\", \"billing:write\"));   // false\nconsole.log(allowed(\"unknown-worker\", \"document:read\")); // false\n"}]
+23:["$","p","p-24",{"children":["Run ",["$","$L45","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"node policy-demo.mjs","position":{"start":{"line":102,"column":5,"offset":8293},"end":{"line":102,"column":27,"offset":8315}}}],"position":{"start":{"line":102,"column":5,"offset":8293},"end":{"line":102,"column":27,"offset":8315}}},"children":"node policy-demo.mjs"}],". Then consider the failure behavior around an asynchronous policy service:"]}]
+24:["$","$L45","pre-1,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"async function authorized(policy, request) {\n  try {\n    return (await policy.decide(request)) === \"allow\";\n  } catch {\n    return false;\n  }\n}\n"}],"position":{"start":{"line":104,"column":1,"offset":8392},"end":{"line":112,"column":4,"offset":8545}}},"children":"async function authorized(policy, request) {\n  try {\n    return (await policy.decide(request)) === \"allow\";\n  } catch {\n    return false;\n  }\n}\n"}]
+25:["$","p","p-25",{"children":"This illustrates a deny default for a protected action. Production code should also apply timeouts, log appropriate diagnostic context, and distinguish policy unavailability from an ordinary permission denial in its operational response. Never log credentials while diagnosing the failure."}]
+26:["$","h3","h3-9",{"id":"make-least-privilege-observable-in-a-database-exercise","children":"Make least privilege observable in a database exercise"}]
+27:["$","p","p-26",{"children":"The following PostgreSQL exercise is for a disposable database where you are allowed to create a demonstration role. It requires an appropriately privileged database administrator for setup. The role is deliberately NOLOGIN so it is used through an explicit test role switch, not a reusable application credential."}]
+28:["$","$L45","pre-2,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"CREATE TABLE lab_documents (\n  id bigint PRIMARY KEY,\n  public_title text NOT NULL,\n  private_body text NOT NULL\n);\n\nINSERT INTO lab_documents VALUES\n  (1, 'Synthetic project title', 'Synthetic private body');\n\nCREATE ROLE lab_report NOLOGIN;\nGRANT USAGE ON SCHEMA public TO lab_report;\nGRANT SELECT (id, public_title) ON lab_documents TO lab_report;\n\nSET ROLE lab_report;\nSELECT id, public_title FROM lab_documents;\nSELECT private_body FROM lab_documents;\nRESET ROLE;\n"}],"position":{"start":{"line":120,"column":1,"offset":9214},"end":{"line":138,"column":4,"offset":9693}}},"children":"CREATE TABLE lab_documents (\n  id bigint PRIMARY KEY,\n  public_title text NOT NULL,\n  private_body text NOT NULL\n);\n\nINSERT INTO lab_documents VALUES\n  (1, 'Synthetic project title', 'Synthetic private body');\n\nCREATE ROLE lab_report NOLOGIN;\nGRANT USAGE ON SCHEMA public TO lab_report;\nGRANT SELECT (id, public_title) ON lab_documents TO lab_report;\n\nSET ROLE lab_report;\nSELECT id, public_title FROM lab_documents;\nSELECT private_body FROM lab_documents;\nRESET ROLE;\n"}]
+29:["$","p","p-27",{"children":"The first SELECT should succeed and the second should fail with a permission error. Run statements interactively so the expected failure is visible and the role can be reset afterward. This is column-level privilege demonstration, not complete tenant isolation. A production report service may additionally need row restrictions, separate schemas, carefully scoped views, or other policies."}]
+2a:["$","p","p-28",{"children":"Check effective permissions rather than only the latest GRANT statement. Memberships, ownership, default privileges, and grants to PUBLIC can provide authority through other paths. An application using an owner or superuser connection can bypass the limited-role design entirely."}]
+2b:["$","h3","h3-10",{"id":"exercise-the-policy-service-outage-case","children":"Exercise the policy-service outage case"}]
+2c:["$","p","p-29",{"children":["The earlier ",["$","$L45","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"authorized","position":{"start":{"line":146,"column":13,"offset":10425},"end":{"line":146,"column":25,"offset":10437}}}],"position":{"start":{"line":146,"column":13,"offset":10425},"end":{"line":146,"column":25,"offset":10437}}},"children":"authorized"}]," function returns false when its dependency throws. A real remote decision also needs a bounded wait. This example uses Fetch and an abort signal:"]}]
+2d:["$","$L45","pre-3,code-0",{"className":"language-js","node":{"type":"element","tagName":"code","properties":{"className":["language-js"]},"children":[{"type":"text","value":"async function remoteAllows(policyUrl, context) {\n  const controller = new AbortController();\n  const timeout = setTimeout(() => controller.abort(), 500);\n  try {\n    const response = await fetch(policyUrl, {\n      method: \"POST\",\n      headers: { \"Content-Type\": \"application/json\" },\n      body: JSON.stringify(context),\n      signal: controller.signal,\n    });\n    if (!response.ok) return false;\n    const decision = await response.json();\n    return decision !== null\n      && typeof decision === \"object\"\n      && decision.allowed === true;\n  } catch {\n    return false;\n  } finally {\n    clearTimeout(timeout);\n  }\n}\n"}],"position":{"start":{"line":148,"column":1,"offset":10585},"end":{"line":170,"column":4,"offset":11218}}},"children":"async function remoteAllows(policyUrl, context) {\n  const controller = new AbortController();\n  const timeout = setTimeout(() => controller.abort(), 500);\n  try {\n    const response = await fetch(policyUrl, {\n      method: \"POST\",\n      headers: { \"Content-Type\": \"application/json\" },\n      body: JSON.stringify(context),\n      signal: controller.signal,\n    });\n    if (!response.ok) return false;\n    const decision = await response.json();\n    return decision !== null\n      && typeof decision === \"object\"\n      && decision.allowed === true;\n  } catch {\n    return false;\n  } finally {\n    clearTimeout(timeout);\n  }\n}\n"}]
+2e:["$","p","p-30",{"children":"The URL must come from trusted server configuration, and the context must contain validated subject and resource information. Service authentication, response schema validation, response-size bounds, and decision binding need implementation for the chosen policy service. The important property shown here is that an error, non-success response, malformed JSON, missing allow flag, or timeout does not authorize the protected operation."}]
+2f:["$","p","p-31",{"children":"Do not start the business mutation before awaiting the decision. Returning a denial after an already initiated payment or deletion does not undo the side effect. Aborting a policy request also does not prove a separate backend operation was rolled back."}]
+30:["$","h2","h2-5",{"id":"6-impact","children":"6. Impact"}]
+31:["$","p","p-32",{"children":"These design choices determine how far an initial compromise can spread and whether a partial outage becomes an access-control bypass. The goal is to reduce reachable capabilities and preserve important invariants when individual controls fail."}]
+32:["$","h2","h2-6",{"id":"7-prevention","children":"7. Prevention"}]
+33:["$","p","p-33",{"children":"Use separate service identities with explicit scopes, review permission changes, and remove unused grants. Layer independent protections around high-impact processing. Authenticate service connections and authorize specific resource actions. Document safe outage behavior for every critical policy dependency."}]
+34:["$","h2","h2-7",{"id":"8-detection-and-testing","children":"8. Detection and testing"}]
+35:["$","p","p-34",{"children":"Compare effective permissions with each service's actual duties. Exercise unknown identities, removed grants, missing context, timeouts, and malformed policy responses in a controlled environment. Confirm that a denied write produces no partial business-state change."}]
+36:["$","h3","h3-11",{"id":"verify-the-layers-under-controlled-failures","children":"Verify the layers under controlled failures"}]
+37:["$","p","p-35",{"children":"Remove a service grant and confirm that only the intended action stops. Return an unknown or malformed policy result and confirm no protected mutation occurs. Simulate an unavailable policy service and check both the user-facing failure and the operational alert. Confirm logs identify the request without storing credentials or full private payloads."}]
+38:["$","p","p-36",{"children":"For the parser design, review what a synthetic worker identity can actually read, write, and contact. A configuration file claiming \"read-only\" is weaker evidence than denied attempts to update an unrelated table in an approved disposable environment. Keep fault injection away from shared production data unless the operation is separately planned and authorized."}]
+39:["$","h2","h2-8",{"id":"9-checklist","children":"9. Checklist"}]
+3a:["$","ul","ul-0",{"className":"contains-task-list","children":["\n",["$","li","li-0",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Give each service an identifiable, limited role."]}],"\n",["$","li","li-1",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Remove permissions unrelated to current duties."]}],"\n",["$","li","li-2",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Combine controls that address different failure paths."]}],"\n",["$","li","li-3",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Authenticate internal service calls and authorize resources."]}],"\n",["$","li","li-4",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Deny protected operations when permission is unestablished."]}],"\n",["$","li","li-5",{"className":"task-list-item","children":[["$","input","input-0",{"type":"checkbox","checked":false,"disabled":true}]," ","Verify outage behavior and absence of partial updates."]}],"\n"]}]
+3b:["$","h2","h2-9",{"id":"10-references","children":"10. References"}]
+3c:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","a","a-0",{"href":"https://csrc.nist.gov/pubs/sp/800/207/final","children":"NIST SP 800-207: Zero Trust Architecture"}]," — zero trust concepts."]}],"\n",["$","li","li-1",{"children":[["$","a","a-0",{"href":"https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html","children":"OWASP: Authorization"}]," — least privilege and deny defaults."]}],"\n",["$","li","li-2",{"children":[["$","a","a-0",{"href":"https://owasp.org/www-community/Principles_of_Security","children":"OWASP: Security Design Principles"}]," — design guidance."]}],"\n",["$","li","li-3",{"children":[["$","a","a-0",{"href":"https://www.postgresql.org/docs/current/sql-grant.html","children":"PostgreSQL: GRANT"}]," — table and column privileges used in the database exercise."]}],"\n"]}]
+3d:["$","hr","hr-0",{}]
+3e:["$","p","p-37",{"children":["$","strong","strong-0",{"children":"Continue the WebSecurity series:"}]}]
+3f:["$","p","p-38",{"children":[["$","a","a-0",{"href":"/blog/2026-11-10-websecurity-011-cve-cvss-vulnerability-severity","children":"Previous: WebSecurity#011: CVE, CVSS, and Vulnerability Severity"}]," | ",["$","a","a-1",{"href":"/blog/2026-11-10-websecurity-013-search-engine-reconnaissance","children":"Next: WebSecurity#013: Search Engine Reconnaissance and Information Leakage"}]]}]
+44:null

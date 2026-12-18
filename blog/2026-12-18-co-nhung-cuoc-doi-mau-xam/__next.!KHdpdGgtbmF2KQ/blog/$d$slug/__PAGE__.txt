@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+e:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+f:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+10:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+11:"$Sreact.suspense"
+4:Tabc,
+"Nếu một đứa trẻ ra đời là một điều kỳ diệu, thì một đứa trẻ tật nguyền ra đời lại là một điều kỳ diệu ngược lại."
+Đây là lời của tác giả Jean-Louis Fournier trong tự truyện ông dành hai người con trai của mình.
+
+Thomas và Matthew, hai cái tên được cảm hứng từ Thánh Kinh, thai nghén trong niềm vui và hy vọng lại là bắt nguồn của chuỗi ngày tranh đấu nội tâm không ngừng của ông, một người cha. "Nếu như" và "có lẽ" lặp đi lặp lại như một sự tự dằn vặt bản thân. Ông muốn cùng các con mình trải qua những ngày bình an, ông muốn cùng chúng bước đi trên con đường mà chúng chọn, ông muốn là một phần của cuộc đời chúng nó. Nhưng tiếc thay, cuộc đời chúng chẳng thể nào rời khỏi đôi vòng tay ông.
+
+Câu chuyện của Jean-Louis thật sự khiến cho tôi phải suy ngẫm. Đó là câu chuyện của sự giận dữ, thất vọng và bực dọc kể dưới giọng văn mỉa mai, ông mỉa mai chính cái số phận mình phải chịu, ông mỉa mai sự tật nguyền của các con mình và ông mỉa mai chính ông "Các con tôi không giống ai. Tôi, vốn luôn muốn mình không làm như những người khác, hằn tôi phải hài lòng."
+
+Đọc qua câu chuyện, tôi lại thấy điều đáng để chú tâm hơn cả hẳn là sự biết ơn, bởi Tạo Hóa đã không nặng tay với tôi.
+
+Ở ngoài kia có biết bao nhiêu cảnh đời màu xám: một người cha sinh ra hai đứa con trai đều bị tật nguyền; một người lính cứu hỏa có một gia đình mà tất cả đều chết cháy trong cái nhà mà chính mình đã vô tình đóng khóa; một người mẹ phải đến dự tang lễ của 9 đứa con mình đã chăm bẵm;... Nhưng như vậy nó mới là đời.
+
+Nếu chẳng có những ngày mưa thì làm sao chúng ta có thể biết ơn những ngày nắng. Nếu mọi sự đều là tốt đẹp, thì ai có thể hiểu tốt đẹp ra làm sao. Vậy nên, tôi thấy rằng xám hay đen đều là màu sắc như bao màu sắc khác, nhưng thương thay cho những mảnh đời phía bên kia của dải màu, vì họ vẫn phải sống trên thế gian này.
+
+Vì như có lời chép rằng "cả thế gian đều nằm trong sự kiểm soát của ma quỷ." (1 Giăng 5:19) nhưng cũng có lời của Chúa Giê-xu rằng "Kẻ trộm chỉ đến để cướp, giết và hủy diệt; còn Ta đã đến để chiên được sống và sống sung mãn." (Giăng 10:10).
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Có những cuộc đời màu xám","date":"$D2026-12-18T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":"\"Nếu một đứa trẻ ra đời là một điều kỳ diệu, thì một đứa trẻ tật nguyền ra đời lại là một điều kỳ diệu ngược lại.\"\r\nĐây là lời của tác giả Jean-Louis Fournier trong tự truyện ông dành hai người con trai của mình."}],"\n",["$","p","p-1",{"children":"Thomas và Matthew, hai cái tên được cảm hứng từ Thánh Kinh, thai nghén trong niềm vui và hy vọng lại là bắt nguồn của chuỗi ngày tranh đấu nội tâm không ngừng của ông, một người cha. \"Nếu như\" và \"có lẽ\" lặp đi lặp lại như một sự tự dằn vặt bản thân. Ông muốn cùng các con mình trải qua những ngày bình an, ông muốn cùng chúng bước đi trên con đường mà chúng chọn, ông muốn là một phần của cuộc đời chúng nó. Nhưng tiếc thay, cuộc đời chúng chẳng thể nào rời khỏi đôi vòng tay ông."}],"\n",["$","p","p-2",{"children":"Câu chuyện của Jean-Louis thật sự khiến cho tôi phải suy ngẫm. Đó là câu chuyện của sự giận dữ, thất vọng và bực dọc kể dưới giọng văn mỉa mai, ông mỉa mai chính cái số phận mình phải chịu, ông mỉa mai sự tật nguyền của các con mình và ông mỉa mai chính ông \"Các con tôi không giống ai. Tôi, vốn luôn muốn mình không làm như những người khác, hằn tôi phải hài lòng.\""}],"\n","$L5","\n","$L6","\n","$L7","\n","$L8"]}],"$L9"]}],"$La"]}],["$Lb","$Lc"],"$Ld"]}],"loading":null,"isPartial":false}
+5:["$","p","p-3",{"children":"Đọc qua câu chuyện, tôi lại thấy điều đáng để chú tâm hơn cả hẳn là sự biết ơn, bởi Tạo Hóa đã không nặng tay với tôi."}]
+6:["$","p","p-4",{"children":"Ở ngoài kia có biết bao nhiêu cảnh đời màu xám: một người cha sinh ra hai đứa con trai đều bị tật nguyền; một người lính cứu hỏa có một gia đình mà tất cả đều chết cháy trong cái nhà mà chính mình đã vô tình đóng khóa; một người mẹ phải đến dự tang lễ của 9 đứa con mình đã chăm bẵm;... Nhưng như vậy nó mới là đời."}]
+7:["$","p","p-5",{"children":"Nếu chẳng có những ngày mưa thì làm sao chúng ta có thể biết ơn những ngày nắng. Nếu mọi sự đều là tốt đẹp, thì ai có thể hiểu tốt đẹp ra làm sao. Vậy nên, tôi thấy rằng xám hay đen đều là màu sắc như bao màu sắc khác, nhưng thương thay cho những mảnh đời phía bên kia của dải màu, vì họ vẫn phải sống trên thế gian này."}]
+8:["$","p","p-6",{"children":"Vì như có lời chép rằng \"cả thế gian đều nằm trong sự kiểm soát của ma quỷ.\" (1 Giăng 5:19) nhưng cũng có lời của Chúa Giê-xu rằng \"Kẻ trộm chỉ đến để cướp, giết và hủy diệt; còn Ta đã đến để chiên được sống và sống sung mãn.\" (Giăng 10:10)."}]
+9:["$","$Le",null,{"previousPost":null,"nextPost":{"title":"Mơ, ước, biết ơn","date":"Sep 22, 2026","category":"life","categories":[],"tags":["reflection","journey"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-22-mo-uoc-biet-on","excerpt":"Có người nói người ta thường mơ về những điều sâu kín nhất trong cuộc đời họ. Họ mơ về...","image":"/assets/post-covers/dream.jpg","imageAlt":"Mơ, ước, biết ơn cover image","primaryTag":"reflection","dateIso":"2026-09-21"},"hrefBase":"/blog"}]
+a:["$","$Lf",null,{"headings":[]}]
+b:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+c:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+d:["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]
+12:null

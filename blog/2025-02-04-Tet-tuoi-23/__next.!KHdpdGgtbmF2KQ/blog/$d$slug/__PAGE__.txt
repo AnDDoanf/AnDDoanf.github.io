@@ -1,0 +1,62 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+12:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+13:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+14:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+4:T153d,Xuân 2025 thật là xuân đáng nhớ, nó bắt đầu với cảm giác chẳng màng đến về nhà vì nỗi thất vọng dành cho bản thân trong năm vừa qua nhưng lại kểt thúc bằng một lời hứa "năm sau con sẽ về". Tôi cũng là tôi, nhưng sau Tết này, tôi là tôi có trí hiểu.
+
+### 1. Tôi hiểu rằng tôi có một mái ấm
+
+Đó là nơi tôi sinh ra và lớn lên, là nhà của tôi. Đó là nơi tôi được bước những bước đầu tiên, nói nhưng tiếng lọt lòng, học những điều mà trường lớp chẳng hề dạy. Đó cũng là nơi tôi trở về, bến bờ thương mến cho tôi.
+
+Thuyền tôi ra khơi xa, nay cũng đã ngót nghét 10 năm trời. Tại miền trời thủ đô tổ quốc, tôi được chạy nhảy, học hỏi, thử nghiệm nhiều điều hay, vài điều dở. Tôi kết được nhiều bạn mới có cùng chí hướng phát triển giống tôi. Tôi có được Đức tin của mình và một tình yêu nho nhỏ. Tôi chạy nhiều cuộc đua và thua một số chúng.
+
+Đã biết "thất bại là mẹ thành công" nhưng những bàn thua nhỏ đấy không "nhỏ" như tôi tưởng, nó chì chiết cái tôi của tôi, khiến tôi nghĩ rằng "mình đã thất bại, ba sẽ buồn", "mình đã làm phí công ba chăm sóc" và tôi quên mái ấm của chính mình, bị chết trong đống đổ nát của sự tự ái của bản thân.
+
+Và ba tôi nói "Ba là ba của con... chỉ cần con sống và hạnh phúc là ba vui rồi". Đó là khi tôi hiểu:
+
+- Phước đối với ba là khi thấy tôi trưởng thành và hạnh phúc bước đi trên con đường mình chọn, còn nếu tôi có tâm tư hiếu thảo cùng ba thì đó là điều phước hơn vì .tôi cùng các con tôi sẽ hưởng kết quả của lòng hiếu thảo đó.
+- Cái tôi của tôi không thể lớn hơn tình yêu thương của gia đình mình. Gia đình tôi sẽ vẫn yêu tôi dù tôi có vấp ngã bao nhiêu lần đi chăng nữa. Và nếu chỉ còn vài người trên thế giới này yêu thương tôi, thì đó là gia đinh.
+- Ba tôi đã già và tôi cũng đã đến tuổi cần phải vững vàng gánh vác cuộc sống mình, gia đình mình. Tôi đang trong cuộc đua với sức khỏe của ba.
+- Cùng với ba, tôi, mẹ kế tôi và các em tôi là một mái ấm.
+
+### 2. Chuyện tiền nong
+
+Tôi đã cùng với ba tôi nói nhiều về việc quản trị tài chính cá nhân và gia đình. Thú thật rằng trước giờ tôi chẳng hề nghĩ nhiều về vấn đề này, vì dù nguồn thu tôi ít nhưng nhu cầu không có nên chẳng mấy khi chi cho điều gì vì vậy net luôn dương.
+
+Ba kể cho tôi những ngày tuổi 30 của ba. Khi tôi còn bé, ba đã nuốt nước mắt vào trong vì áp lực tài chính khi nuôi dưỡng cho thân thể yếu ớt của tôi. Nghe kể, ngày đó 1 tháng lương ba chỉ đủ cho hai hộp sữa cho tôi vì tôi bị chứng biếng ăn.
+
+Ba không trách trời, trách người nhưng tôi hiểu ba trách bản thân vì đã không đủ chuẩn bị cho cuộc sống gia đình mình. Tôi hiểu rằng mình cần gắng sức chuẩn bị cho gia đình mình từ bây giờ.
+
+Khi nhỏ, tôi cũng thường nhìn thấy ông, bà nội, ba, mẹ tôi chẳng hề tiếc công sức, thời gian, tiền bạc, đất cát mà chăm lo cho gia đình, họ hàng xa gần của mình chẳng cần một sự báo đáp. Tôi đã từng không hiểu "sao lại phải lãng phí như vậy" cho đến khi ba tâm sự cùng tôi.
+
+Ba luôn canh cánh trong lòng về đời sống của anh em mình. Như ba vẫn hay nói "Nếu con dư dật về tài chính nhưng người thân, họ hàng, hàng xóm láng giềng con đói kém, con ăn cơm liệu có ngon?". Tôi hiểu rằng tài chính mình cần phải vững vàng để tôi đủ sức làm điều lương tâm tôi muốn.
+
+Tôi đã hiểu những người tôi cần quan tâm nhất chính là gia đình của tôi.
+
+### 3. Chuyện người ta
+
+Như tôi đã nói nhà là ngôi trường đầu tiên và còn mãi đối với tôi. Nhưng không chỉ như thế, nhà còn là ngôi trường mà ở đó, mọi thứ miễn phí cho tôi; không như ở đời.
+
+Ở đời này, người ta chỉ tốt với mình khi mình chưa ảnh hưởng đến quyền lợilợi của họ. Thật vì như chỉ có ông Trời, Đấng Tạo Hóa mới dễ dàng hào phóng ban cho mọi người mọi thứ. Con người không bao giờ thoát khỏi được cái cửa lợi ích cá nhân.
+
+Ở đời này, người quan tâm thật lòng với tôi chỉ có thể là gia đình. Nhiều người chỉ quan tâm tôi bởi điều đó khiến cho lòng họ được thỏa mãn khi họ ban cho, chứ chẳng mấy mà lo cho tôi. Nhiều người khác, họ được trả tiền để quan tâm tôi. Nhiều lời hỏi thăm chỉ đến rồi đi, xã giao, vô cảm, vô nghĩa. Người coi tôi là gia đình lại quan tâm tôi đến mức tôi "chán ngấy" họ...
+
+Phước cho tôi, vì tôi là kẻ đã mù nhưng nay được thấy.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tết tuổi 23","date":"$D2025-02-04T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":"Xuân 2025 thật là xuân đáng nhớ, nó bắt đầu với cảm giác chẳng màng đến về nhà vì nỗi thất vọng dành cho bản thân trong năm vừa qua nhưng lại kểt thúc bằng một lời hứa \"năm sau con sẽ về\". Tôi cũng là tôi, nhưng sau Tết này, tôi là tôi có trí hiểu."}],"\n",["$","h3","h3-0",{"id":"1-t-i-hi-u-r-ng-t-i-c-m-t-m-i-m","children":"1. Tôi hiểu rằng tôi có một mái ấm"}],"\n",["$","p","p-1",{"children":"Đó là nơi tôi sinh ra và lớn lên, là nhà của tôi. Đó là nơi tôi được bước những bước đầu tiên, nói nhưng tiếng lọt lòng, học những điều mà trường lớp chẳng hề dạy. Đó cũng là nơi tôi trở về, bến bờ thương mến cho tôi."}],"\n",["$","p","p-2",{"children":"Thuyền tôi ra khơi xa, nay cũng đã ngót nghét 10 năm trời. Tại miền trời thủ đô tổ quốc, tôi được chạy nhảy, học hỏi, thử nghiệm nhiều điều hay, vài điều dở. Tôi kết được nhiều bạn mới có cùng chí hướng phát triển giống tôi. Tôi có được Đức tin của mình và một tình yêu nho nhỏ. Tôi chạy nhiều cuộc đua và thua một số chúng."}],"\n",["$","p","p-3",{"children":"Đã biết \"thất bại là mẹ thành công\" nhưng những bàn thua nhỏ đấy không \"nhỏ\" như tôi tưởng, nó chì chiết cái tôi của tôi, khiến tôi nghĩ rằng \"mình đã thất bại, ba sẽ buồn\", \"mình đã làm phí công ba chăm sóc\" và tôi quên mái ấm của chính mình, bị chết trong đống đổ nát của sự tự ái của bản thân."}],"\n",["$","p","p-4",{"children":"Và ba tôi nói \"Ba là ba của con... chỉ cần con sống và hạnh phúc là ba vui rồi\". Đó là khi tôi hiểu:"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Phước đối với ba là khi thấy tôi trưởng thành và hạnh phúc bước đi trên con đường mình chọn, còn nếu tôi có tâm tư hiếu thảo cùng ba thì đó là điều phước hơn vì .tôi cùng các con tôi sẽ hưởng kết quả của lòng hiếu thảo đó."}],"\n",["$","li","li-1",{"children":"Cái tôi của tôi không thể lớn hơn tình yêu thương của gia đình mình. Gia đình tôi sẽ vẫn yêu tôi dù tôi có vấp ngã bao nhiêu lần đi chăng nữa. Và nếu chỉ còn vài người trên thế giới này yêu thương tôi, thì đó là gia đinh."}],"\n",["$","li","li-2",{"children":"Ba tôi đã già và tôi cũng đã đến tuổi cần phải vững vàng gánh vác cuộc sống mình, gia đình mình. Tôi đang trong cuộc đua với sức khỏe của ba."}],"\n",["$","li","li-3",{"children":"Cùng với ba, tôi, mẹ kế tôi và các em tôi là một mái ấm."}],"\n"]}],"\n",["$","h3","h3-1",{"id":"2-chuy-n-ti-n-nong","children":"2. Chuyện tiền nong"}],"\n",["$","p","p-5",{"children":"Tôi đã cùng với ba tôi nói nhiều về việc quản trị tài chính cá nhân và gia đình. Thú thật rằng trước giờ tôi chẳng hề nghĩ nhiều về vấn đề này, vì dù nguồn thu tôi ít nhưng nhu cầu không có nên chẳng mấy khi chi cho điều gì vì vậy net luôn dương."}],"\n",["$","p","p-6",{"children":"Ba kể cho tôi những ngày tuổi 30 của ba. Khi tôi còn bé, ba đã nuốt nước mắt vào trong vì áp lực tài chính khi nuôi dưỡng cho thân thể yếu ớt của tôi. Nghe kể, ngày đó 1 tháng lương ba chỉ đủ cho hai hộp sữa cho tôi vì tôi bị chứng biếng ăn."}],"\n",["$","p","p-7",{"children":"Ba không trách trời, trách người nhưng tôi hiểu ba trách bản thân vì đã không đủ chuẩn bị cho cuộc sống gia đình mình. Tôi hiểu rằng mình cần gắng sức chuẩn bị cho gia đình mình từ bây giờ."}],"\n",["$","p","p-8",{"children":"Khi nhỏ, tôi cũng thường nhìn thấy ông, bà nội, ba, mẹ tôi chẳng hề tiếc công sức, thời gian, tiền bạc, đất cát mà chăm lo cho gia đình, họ hàng xa gần của mình chẳng cần một sự báo đáp. Tôi đã từng không hiểu \"sao lại phải lãng phí như vậy\" cho đến khi ba tâm sự cùng tôi."}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11"]}]
+6:["$","$L12",null,{"previousPost":{"title":"Xứng đáng bên em","date":"May 1, 2025","category":"life","categories":[],"tags":["life","reflection"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2025-05-01-xung-dang-ben-em","excerpt":"\"Nếu số phận đã định tình yêu chúng ta không sẽ có kết quả, vậy tất cả những điều đang...","image":"/assets/post-covers/love1.jpg","imageAlt":"Xứng đáng bên em cover image","primaryTag":"life","dateIso":"2025-04-30"},"nextPost":{"title":"Hun đúc, nuôi dưỡng chí khí độc lập ra sao?","date":"Nov 26, 2024","category":"life","categories":[],"tags":["learning"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2024-11-26-hun-duc-nuoi-duong-chi-khi-doc-lap-ra-sao","excerpt":"Phần Ba trong chuỗi bài học rút ra từ sách \"Khuyến học\" của tác giả Fukuzawa Yukichi.","image":"/assets/post-covers/khuyen-hoc.jpg","imageAlt":"Hun đúc, nuôi dưỡng chí khí độc lập ra sao? cover image","primaryTag":"learning","dateIso":"2024-11-25"},"hrefBase":"/blog"}]
+7:["$","$L13",null,{"headings":[{"text":"1. Tôi hiểu rằng tôi có một mái ấm","id":"1-t-i-hi-u-r-ng-t-i-c-m-t-m-i-m","level":3},{"text":"2. Chuyện tiền nong","id":"2-chuy-n-ti-n-nong","level":3},{"text":"3. Chuyện người ta","id":"3-chuy-n-ng-i-ta","level":3}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","p","p-9",{"children":"Ba luôn canh cánh trong lòng về đời sống của anh em mình. Như ba vẫn hay nói \"Nếu con dư dật về tài chính nhưng người thân, họ hàng, hàng xóm láng giềng con đói kém, con ăn cơm liệu có ngon?\". Tôi hiểu rằng tài chính mình cần phải vững vàng để tôi đủ sức làm điều lương tâm tôi muốn."}]
+c:["$","p","p-10",{"children":"Tôi đã hiểu những người tôi cần quan tâm nhất chính là gia đình của tôi."}]
+d:["$","h3","h3-2",{"id":"3-chuy-n-ng-i-ta","children":"3. Chuyện người ta"}]
+e:["$","p","p-11",{"children":"Như tôi đã nói nhà là ngôi trường đầu tiên và còn mãi đối với tôi. Nhưng không chỉ như thế, nhà còn là ngôi trường mà ở đó, mọi thứ miễn phí cho tôi; không như ở đời."}]
+f:["$","p","p-12",{"children":"Ở đời này, người ta chỉ tốt với mình khi mình chưa ảnh hưởng đến quyền lợilợi của họ. Thật vì như chỉ có ông Trời, Đấng Tạo Hóa mới dễ dàng hào phóng ban cho mọi người mọi thứ. Con người không bao giờ thoát khỏi được cái cửa lợi ích cá nhân."}]
+10:["$","p","p-13",{"children":"Ở đời này, người quan tâm thật lòng với tôi chỉ có thể là gia đình. Nhiều người chỉ quan tâm tôi bởi điều đó khiến cho lòng họ được thỏa mãn khi họ ban cho, chứ chẳng mấy mà lo cho tôi. Nhiều người khác, họ được trả tiền để quan tâm tôi. Nhiều lời hỏi thăm chỉ đến rồi đi, xã giao, vô cảm, vô nghĩa. Người coi tôi là gia đình lại quan tâm tôi đến mức tôi \"chán ngấy\" họ..."}]
+11:["$","p","p-14",{"children":"Phước cho tôi, vì tôi là kẻ đã mù nhưng nay được thấy."}]
+16:null

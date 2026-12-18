@@ -1,0 +1,468 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+63:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+64:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+65:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+66:"$Sreact.suspense"
+4:T6251,
+CQRS stands for **Command Query Responsibility Segregation**. It is an architectural pattern that separates operations that change system state from operations that only read data. In simple terms, **commands write and queries read**. A traditional CRUD application often uses the same service layer, domain model, and database schema for both responsibilities, while CQRS allows the write path and read path to be designed independently.
+
+A conventional application may look like this:
+
+```text
+Client → API → Service → Database
+```
+
+The same database may need to handle order creation, payment updates, inventory changes, order history, search, reports, and dashboards. CQRS separates those concerns:
+
+```text
+Client
+  ├── Command → Command Handler → Write Model → Write Database
+  └── Query   → Query Handler   → Read Model  → Read Database
+                                              ↑
+                                  Events → Projection
+```
+
+The key point is that **CQRS is not automatically faster**. Its performance benefits come from allowing reads and writes to use different models, schemas, databases, scaling strategies, and optimization techniques.
+
+## Commands vs Queries
+
+A command expresses an intention to change state, while a query asks the system for information without changing domain state.
+
+| Aspect          | Command                                                    | Query                                                          |
+| --------------- | ---------------------------------------------------------- | -------------------------------------------------------------- |
+| Purpose         | Change system state                                        | Retrieve information                                           |
+| Examples        | `CreateUser`, `PlaceOrder`, `TransferMoney`, `CancelOrder` | `GetUser`, `SearchProducts`, `GetOrderHistory`, `GetDashboard` |
+| Typical logic   | Validation, business rules, authorization, persistence     | Filtering, searching, aggregation, formatting                  |
+| Main concern    | Correctness and consistency                                | Speed and presentation                                         |
+| Usually returns | Success, failure, identifier, status                       | Data                                                           |
+
+A typical command flow is `Command → Validation → Domain Logic → Write Database`, while a query flow is usually `Query → Read Model → Result`.
+
+## Why CQRS Can Make Reads Faster
+
+Consider an ecommerce system where an order-history page needs to show order number, product names, total price, payment status, shipment status, seller information, and creation date. In a normalized relational database, this data may be spread across `orders`, `order_items`, `products`, `payments`, `shipments`, and `sellers`.
+
+A conventional query might look like this:
+
+```sql
+SELECT
+    o.id,
+    o.created_at,
+    p.name,
+    oi.quantity,
+    pay.status,
+    s.status AS shipping_status,
+    seller.name
+FROM orders o
+JOIN order_items oi ON oi.order_id = o.id
+JOIN products p ON p.id = oi.product_id
+JOIN payments pay ON pay.order_id = o.id
+JOIN shipments s ON s.order_id = o.id
+JOIN sellers seller ON seller.id = p.seller_id
+WHERE o.customer_id = ?
+ORDER BY o.created_at DESC;
+```
+
+This is perfectly reasonable for a small application. The problem appears when the same complex query is executed thousands of times per second. CQRS allows the system to maintain a separate read projection that already contains the data in the shape required by the UI.
+
+For example:
+
+```text
+customer_order_view
+
+order_id
+customer_id
+product_names
+total
+payment_status
+shipping_status
+seller_name
+created_at
+```
+
+The query can then become:
+
+```sql
+SELECT *
+FROM customer_order_view
+WHERE customer_id = ?
+ORDER BY created_at DESC
+LIMIT 20;
+```
+
+The main difference is where computation happens.
+
+| Traditional Model                           | CQRS Read Projection                       |
+| ------------------------------------------- | ------------------------------------------ |
+| Join and aggregate every time a user reads  | Compute the projection when data changes   |
+| Read cost is paid repeatedly                | Projection cost is paid mainly on writes   |
+| Schema optimized for normalized persistence | Schema optimized for how the UI reads data |
+| Complex query path                          | Simple lookup path                         |
+| Usually one general-purpose database model  | Potentially many specialized read models   |
+
+The important optimization is therefore not simply "CQRS is faster." It is better described as **moving expensive work from every read to the moments when relevant data changes**.
+
+## Does CQRS Make Writes Faster?
+
+Not necessarily. A command can actually involve more work than a traditional CRUD update because it may include validation, domain rules, transactions, event publication, and projection processing.
+
+For example:
+
+```text
+PlaceOrder → Validate → Apply Business Rules → Commit Transaction → Publish Event → Update Projections
+```
+
+However, CQRS can improve write performance indirectly by isolating the transactional database from heavy read traffic. Suppose one PostgreSQL instance receives 500 writes per second and 20,000 complex reads per second. Those workloads compete for CPU, memory, connections, cache, locks, and disk I/O. If the read workload is moved elsewhere, the write database can focus on transactional work.
+
+| Single-Database Architecture                                | CQRS-Oriented Architecture                                  |
+| ----------------------------------------------------------- | ----------------------------------------------------------- |
+| Reads and writes compete for the same resources             | Reads and writes can use separate infrastructure            |
+| Scaling read traffic may require scaling the whole database | Read infrastructure can scale independently                 |
+| Reporting queries can affect transaction latency            | Reporting can run on separate read stores                   |
+| Same database technology for all workloads                  | Different technologies can serve different workloads        |
+| Write latency may degrade under heavy query load            | Write database can stay focused on transactional operations |
+
+A common production setup may use PostgreSQL for writes, Redis for cached views, Elasticsearch for search, and ClickHouse for analytics. CQRS makes this separation natural because the read side does not need to use the same storage technology as the write side.
+
+## Real-Life Example 1: Ecommerce Marketplace
+
+An Amazon-like marketplace has very different requirements for writes and reads. On the write side, the system must handle actions such as placing an order, reserving inventory, capturing payment, canceling orders, processing refunds, and updating shipment status. These operations care about business rules and correctness: inventory must not become negative, payment must not be captured twice, and an invalid order must not be accepted.
+
+The read side is very different. Customers need product search, recommendations, order history, and shipment tracking, while sellers and administrators need dashboards, revenue reports, inventory views, and analytics. These operations care more about fast lookup, filtering, sorting, aggregation, and search quality.
+
+| Ecommerce Write Side           | Ecommerce Read Side                                        |
+| ------------------------------ | ---------------------------------------------------------- |
+| Place order                    | Search products                                            |
+| Reserve inventory              | View order history                                         |
+| Capture payment                | View seller dashboard                                      |
+| Cancel order                   | View revenue dashboard                                     |
+| Refund payment                 | Track shipment                                             |
+| Update shipment                | Generate analytics                                         |
+| Requires strict business rules | Requires fast filtering and aggregation                    |
+| Typically transactional SQL    | May use Elasticsearch, Redis, ClickHouse, or read replicas |
+
+A possible architecture is:
+
+```text
+Commands → Order Service → PostgreSQL → Events
+                                      ├── Elasticsearch Projection
+                                      ├── Customer Order Projection
+                                      ├── Seller Dashboard Projection
+                                      └── Analytics Projection
+```
+
+An `OrderPlaced` event can update several read models at once. The customer order history can be updated for the buyer, the seller dashboard can increment order metrics, an analytics store can update revenue statistics, and inventory views can refresh availability. This is a strong use case for CQRS because the data is the same but the required read representations are completely different.
+
+## Real-Life Example 2: Banking Transaction System
+
+A banking system is another useful example because write-side correctness is significantly more important than read-side convenience. A `TransferMoney` command may need to verify that both accounts exist, the sender has sufficient funds, neither account is frozen, transfer limits are respected, and fraud checks pass before money is moved.
+
+The read side may need to display current balance, transaction history, monthly spending, spending by category, statements, operational reports, and fraud dashboards. These are analytically different from the transaction itself.
+
+| Banking Write Side          | Banking Read Side                      |
+| --------------------------- | -------------------------------------- |
+| Transfer money              | View balance                           |
+| Deposit funds               | View transaction history               |
+| Withdraw funds              | Monthly spending summary               |
+| Freeze account              | Spending by category                   |
+| Settle payment              | Generate statements                    |
+| Enforce account rules       | Fraud dashboard                        |
+| Strong consistency required | Fast historical and analytical queries |
+| Transaction-oriented schema | Aggregated or denormalized schema      |
+
+Suppose an account has millions of transactions and a dashboard needs to calculate monthly spending by category. Repeatedly scanning raw transactions is expensive. A CQRS system can maintain a projection such as:
+
+```text
+monthly_spending_summary
+
+account_id
+year
+month
+category
+total_amount
+transaction_count
+```
+
+Then the dashboard only needs:
+
+```sql
+SELECT category, total_amount
+FROM monthly_spending_summary
+WHERE account_id = ?
+AND year = ?
+AND month = ?;
+```
+
+The transactional system remains optimized for safe transfers, while the reporting side is optimized for analytics.
+
+## The Main Trade-Off: Eventual Consistency
+
+Advanced CQRS architectures often update read projections asynchronously. For example, a user may update their name from `An` to `Doan An`, the write database commits immediately, an event is published, and the read projection updates 100 milliseconds later. During that short period, the write database contains the new value while the read database still contains the old value.
+
+This is called **eventual consistency**.
+
+| Advantage                                 | Cost                                                         |
+| ----------------------------------------- | ------------------------------------------------------------ |
+| Read models can be updated asynchronously | Read data may temporarily be stale                           |
+| Write transactions stay focused and small | `POST` followed immediately by `GET` may return an old value |
+| Read systems can fail independently       | Projection recovery logic is required                        |
+| Read workloads can scale separately       | UI and API design must account for delay                     |
+
+Systems often manage this using optimistic UI updates, version numbers, event sequence numbers, read-your-own-write strategies, synchronous projections for critical data, or temporary reads from the write model.
+
+## How Frequently Should the Read Database Be Updated?
+
+In most CQRS systems, the read database should **not** be updated by a fixed scheduled job unless the use case is intentionally batch-oriented. For operational data, the preferred pattern is usually event-driven: as soon as a write transaction commits, an event is published and a consumer updates the relevant read projection.
+
+```text
+Write Transaction → Commit → Event → Consumer → Read Projection
+```
+
+The important design question is therefore not "How often should the job run?" but **"How stale is this read model allowed to be?"**. Different projections can have completely different freshness requirements.
+
+| Read Model             | Typical Strategy               |            Typical Acceptable Lag |
+| ---------------------- | ------------------------------ | --------------------------------: |
+| Order status           | Event-driven                   |                        < 1 second |
+| Inventory availability | Event-driven                   |          Tens of ms to < 1 second |
+| User profile           | Event-driven                   |                        < 1 second |
+| Seller dashboard       | Event-driven or micro-batch    |                      1–10 seconds |
+| Revenue dashboard      | Micro-batch                    |               10 seconds–1 minute |
+| Analytics dashboard    | Micro-batch or scheduled batch |                       1–5 minutes |
+| BI/reporting           | Scheduled batch                |                  5 minutes–1 hour |
+| Daily reports          | Scheduled batch                |                             Hours |
+| Search index           | Event-driven                   | Hundreds of ms to several seconds |
+
+For example, an order-status projection should usually be updated immediately after `OrderPlaced`, `PaymentCompleted`, or `OrderShipped` events because users expect those changes to appear quickly. A monthly sales report, however, may only need to refresh every few minutes because exact sub-second freshness adds infrastructure cost without much business value.
+
+A common production pattern is to separate **continuous projection updates** from **periodic reconciliation**.
+
+| Mechanism             | Purpose                                                          |
+| --------------------- | ---------------------------------------------------------------- |
+| Event consumer        | Keeps the read model up to date continuously                     |
+| Micro-batch processor | Groups many updates for efficiency when slight lag is acceptable |
+| Reconciliation job    | Detects and repairs missing or inconsistent projections          |
+| Full rebuild job      | Recreates projections after schema or projection-logic changes   |
+
+For example:
+
+```text
+Primary path:
+Write DB → Outbox → Message Broker → Projection Consumer → Read DB
+
+Safety path:
+Reconciliation Job → Compare Source of Truth → Repair Read DB
+```
+
+The reconciliation process should generally not be the main synchronization mechanism. Its purpose is to recover from missed events, consumer failures, bugs, or data drift. Depending on the business criticality, a reconciliation job might run every 5–30 minutes, hourly, or less frequently.
+
+The practical rule is simple: **user-facing operational data should normally be event-driven, dashboards can tolerate micro-batching, and analytical/reporting projections can use scheduled batches when freshness requirements are relaxed**.
+
+## CQRS Does Not Require Multiple Databases
+
+CQRS is fundamentally about separating responsibilities, not necessarily infrastructure. A small system can use command handlers and query handlers while still sharing a single PostgreSQL database.
+
+```text
+CreateOrderCommandHandler ─┐
+                           ├── PostgreSQL
+GetOrdersQueryHandler ─────┘
+```
+
+This is still CQRS because the application code treats writes and reads as separate models. If scale later becomes a problem, the architecture can evolve gradually.
+
+| CQRS Level            | Architecture                                                                               |
+| --------------------- | ------------------------------------------------------------------------------------------ |
+| Logical CQRS          | Separate command and query handlers, same database                                         |
+| Read replica CQRS     | Write database plus read replicas                                                          |
+| Projection-based CQRS | Write database plus dedicated read models                                                  |
+| Specialized CQRS      | PostgreSQL for writes, Elasticsearch for search, Redis for cache, ClickHouse for analytics |
+
+This incremental approach is often better than introducing multiple databases and message brokers from day one.
+
+## CQRS vs Event Sourcing
+
+CQRS and Event Sourcing are frequently mentioned together, but they are different patterns.
+
+| CQRS                                      | Event Sourcing                                      |
+| ----------------------------------------- | --------------------------------------------------- |
+| Separates write and read responsibilities | Stores state changes as a sequence of events        |
+| Can use normal relational persistence     | Often persists events instead of only current state |
+| Main concern is model separation          | Main concern is historical state reconstruction     |
+| Can exist without events                  | Naturally produces events                           |
+| Often useful with read projections        | Often combined with CQRS                            |
+
+For example, traditional persistence might store `balance = 800`, while Event Sourcing might store `Deposit +1000`, `Withdraw -100`, and `Withdraw -100`. The current balance is reconstructed from those events. You can use CQRS without Event Sourcing, and in many systems that is the simpler choice.
+
+## When CQRS Is a Good Fit
+
+CQRS becomes attractive when reads and writes have significantly different requirements.
+
+| Situation                             | Why CQRS Helps                                                |
+| ------------------------------------- | ------------------------------------------------------------- |
+| Read-heavy system                     | Read infrastructure can scale independently                   |
+| Complex dashboards                    | Aggregations can be precomputed                               |
+| Search-heavy application              | Search can use Elasticsearch or another specialized engine    |
+| Complex business rules                | Command handlers can represent meaningful domain actions      |
+| Many different views of the same data | Separate projections can serve different consumers            |
+| Analytics-heavy platform              | Analytical stores can be separated from transactional storage |
+| Event-driven architecture             | Events naturally update read projections                      |
+| Different read/write scaling patterns | Infrastructure can be sized independently                     |
+
+Typical examples include marketplaces, financial systems, logistics platforms, booking systems, high-traffic dashboards, IoT systems, and large event-driven applications.
+
+## When CQRS Is Usually a Bad Fit
+
+CQRS should not be added simply because a project needs "better architecture." It adds real operational and development complexity.
+
+| Situation                                        | Why CQRS Is Probably Unnecessary                           |
+| ------------------------------------------------ | ---------------------------------------------------------- |
+| Simple CRUD application                          | One service and one database may already solve the problem |
+| Low traffic                                      | Performance benefit may be negligible                      |
+| Straightforward SQL queries                      | Indexing may solve the problem more cheaply                |
+| Strong consistency required on nearly every read | Async projections become inconvenient                      |
+| Small engineering team                           | Operational complexity may outweigh benefits               |
+| Early-stage MVP                                  | Architecture can slow development before scale exists      |
+| One read model is sufficient                     | Separate projections add little value                      |
+| Database is not currently a bottleneck           | CQRS solves a problem that does not exist yet              |
+
+Before adopting CQRS for performance reasons, it is usually worth trying indexes, query optimization, pagination, caching, materialized views, database partitioning, and read replicas first.
+
+## CRUD vs CQRS
+
+The broad architectural difference can be summarized as follows.
+
+| Area                   | Traditional CRUD                | CQRS                            |
+| ---------------------- | ------------------------------- | ------------------------------- |
+| Read/write model       | Shared                          | Separate                        |
+| Database schema        | Usually one schema              | Can use separate schemas        |
+| Infrastructure         | Usually simpler                 | Potentially more complex        |
+| Read optimization      | Limited by write-oriented model | Can use dedicated projections   |
+| Write optimization     | Shares resources with reads     | Can be isolated from reads      |
+| Scaling                | Often scale together            | Can scale independently         |
+| Consistency            | Usually immediate               | Often eventual on read side     |
+| Data duplication       | Low                             | Common and intentional          |
+| Specialized databases  | Less common                     | Natural fit                     |
+| Operational complexity | Lower                           | Higher                          |
+| Best suited for        | CRUD and moderate workloads     | Complex or asymmetric workloads |
+
+## The Performance Model Behind CQRS
+
+The most useful way to understand CQRS performance is to think in terms of where computation is paid. In a traditional system, total work is approximately `writes × write_cost + reads × query_cost`. With CQRS, some read computation is shifted into projection updates, so total work becomes approximately `writes × (write_cost + projection_cost) + reads × simple_read_cost`.
+
+If the application has very few reads, this may provide little benefit. If the application has 100 writes per second and 100,000 reads per second, paying a small extra projection cost on each write can significantly reduce total read computation.
+
+| Metric                      |                            Traditional |                             CQRS Projection |
+| --------------------------- | -------------------------------------: | ------------------------------------------: |
+| Writes/sec                  |                                    100 |                                         100 |
+| Reads/sec                   |                                100,000 |                                     100,000 |
+| Average read cost           |                                  50 ms |                                        2 ms |
+| Read computation per second |                           5,000,000 ms |                                  200,000 ms |
+| Trade-off                   | Cheap writes, expensive repeated reads | Slightly heavier writes, much cheaper reads |
+
+This is the main performance principle behind CQRS: **do slightly more work when data changes so that you do much less work every time the data is read**.
+
+## Final Rule of Thumb
+
+Use CQRS when the read side and write side are genuinely different problems. It is especially useful when the write model must prioritize business correctness while the read model must prioritize search, aggregation, low latency, dashboards, or large read volumes.
+
+Do not use CQRS simply because it is considered scalable. A simple `API → Service → PostgreSQL` architecture is often the better solution until the application has clear evidence that read/write separation is valuable.
+
+The real benefit of CQRS is not that it magically makes databases faster. Its value is that it allows you to stop forcing one data model, one schema, and one infrastructure stack to solve two fundamentally different concerns: **changing state correctly and retrieving information efficiently**.
+
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#019: Command Query Responsibility Segregation","date":"$D2026-09-08T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["CQRS stands for ",["$","strong","strong-0",{"children":"Command Query Responsibility Segregation"}],". It is an architectural pattern that separates operations that change system state from operations that only read data. In simple terms, ",["$","strong","strong-1",{"children":"commands write and queries read"}],". A traditional CRUD application often uses the same service layer, domain model, and database schema for both responsibilities, while CQRS allows the write path and read path to be designed independently."]}],"\n",["$","p","p-1",{"children":"A conventional application may look like this:"}],"\n",["$","$Lb","pre-0,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Client → API → Service → Database\n"}],"position":{"start":{"line":6,"column":1,"offset":489},"end":{"line":8,"column":4,"offset":534}}},"children":"Client → API → Service → Database\n"}],"\n",["$","p","p-2",{"children":"The same database may need to handle order creation, payment updates, inventory changes, order history, search, reports, and dashboards. CQRS separates those concerns:"}],"\n",["$","$Lb","pre-1,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Client\n  ├── Command → Command Handler → Write Model → Write Database\n  └── Query   → Query Handler   → Read Model  → Read Database\n                                              ↑\n                                  Events → Projection\n"}],"position":{"start":{"line":12,"column":1,"offset":705},"end":{"line":18,"column":4,"offset":950}}},"children":"Client\n  ├── Command → Command Handler → Write Model → Write Database\n  └── Query   → Query Handler   → Read Model  → Read Database\n                                              ↑\n                                  Events → Projection\n"}],"\n",["$","p","p-3",{"children":["The key point is that ",["$","strong","strong-0",{"children":"CQRS is not automatically faster"}],". Its performance benefits come from allowing reads and writes to use different models, schemas, databases, scaling strategies, and optimization techniques."]}],"\n",["$","h2","h2-0",{"id":"commands-vs-queries","children":"Commands vs Queries"}],"\n",["$","p","p-4",{"children":"A command expresses an intention to change state, while a query asks the system for information without changing domain state."}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Aspect"}],["$","th","th-1",{"children":"Command"}],["$","th","th-2",{"children":"Query"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Purpose"}],["$","td","td-1",{"children":"Change system state"}],["$","td","td-2",{"children":"Retrieve information"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Examples"}],["$","td","td-1",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"CreateUser","position":{"start":{"line":29,"column":21,"offset":1778},"end":{"line":29,"column":33,"offset":1790}}}],"position":{"start":{"line":29,"column":21,"offset":1778},"end":{"line":29,"column":33,"offset":1790}}},"children":"CreateUser"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"PlaceOrder","position":{"start":{"line":29,"column":35,"offset":1792},"end":{"line":29,"column":47,"offset":1804}}}],"position":{"start":{"line":29,"column":35,"offset":1792},"end":{"line":29,"column":47,"offset":1804}}},"children":"PlaceOrder"}],", ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"TransferMoney","position":{"start":{"line":29,"column":49,"offset":1806},"end":{"line":29,"column":64,"offset":1821}}}],"position":{"start":{"line":29,"column":49,"offset":1806},"end":{"line":29,"column":64,"offset":1821}}},"children":"TransferMoney"}],", ",["$","$Lb","code-3",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"CancelOrder","position":{"start":{"line":29,"column":66,"offset":1823},"end":{"line":29,"column":79,"offset":1836}}}],"position":{"start":{"line":29,"column":66,"offset":1823},"end":{"line":29,"column":79,"offset":1836}}},"children":"CancelOrder"}]]}],"$Lc"]}],"$Ld","$Le","$Lf"]}]]}],"\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62"]}]
+6:["$","$L63",null,{"previousPost":{"title":"DumbPhobia#020: The Evolution of Reinforcement Learning","date":"Sep 15, 2026","category":"journal","categories":[],"tags":["system-design"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-15-dumbphobia-20-rl-techniques","excerpt":"Reinforcement Learning has evolved from relatively simple tabular algorithms into systems that combine deep neural networks, generative models, large offline...","image":"/assets/post-covers/rl.png","imageAlt":"DumbPhobia#020: The Evolution of Reinforcement Learning cover image","primaryTag":"system-design","dateIso":"2026-09-14"},"nextPost":{"title":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2","date":"Sep 7, 2026","category":"journal","categories":[],"tags":["system-design"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-07-dumbphobia-18-wcag-2-dot-2","excerpt":"WCAG — Web Content Accessibility Guidelines is the W3C standard for making websites and web applications accessible to users with...","image":"/assets/post-covers/wcag.png","imageAlt":"DumbPhobia#018: Web Content Accessibility Guidelines 2.2 cover image","primaryTag":"system-design","dateIso":"2026-09-06"},"hrefBase":"/blog"}]
+7:["$","$L64",null,{"headings":[{"text":"Commands vs Queries","id":"commands-vs-queries","level":2},{"text":"Why CQRS Can Make Reads Faster","id":"why-cqrs-can-make-reads-faster","level":2},{"text":"Does CQRS Make Writes Faster?","id":"does-cqrs-make-writes-faster","level":2},{"text":"Real-Life Example 1: Ecommerce Marketplace","id":"real-life-example-1-ecommerce-marketplace","level":2},{"text":"Real-Life Example 2: Banking Transaction System","id":"real-life-example-2-banking-transaction-system","level":2},{"text":"The Main Trade-Off: Eventual Consistency","id":"the-main-trade-off-eventual-consistency","level":2},{"text":"How Frequently Should the Read Database Be Updated?","id":"how-frequently-should-the-read-database-be-updated","level":2},{"text":"CQRS Does Not Require Multiple Databases","id":"cqrs-does-not-require-multiple-databases","level":2},{"text":"CQRS vs Event Sourcing","id":"cqrs-vs-event-sourcing","level":2},{"text":"When CQRS Is a Good Fit","id":"when-cqrs-is-a-good-fit","level":2},{"text":"When CQRS Is Usually a Bad Fit","id":"when-cqrs-is-usually-a-bad-fit","level":2},{"text":"CRUD vs CQRS","id":"crud-vs-cqrs","level":2},{"text":"The Performance Model Behind CQRS","id":"the-performance-model-behind-cqrs","level":2},{"text":"Final Rule of Thumb","id":"final-rule-of-thumb","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L65",null,{"children":["$","$66",null,{"name":"Next.MetadataOutlet","children":"$@67"}]}]
+c:["$","td","td-2",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GetUser","position":{"start":{"line":29,"column":82,"offset":1839},"end":{"line":29,"column":91,"offset":1848}}}],"position":{"start":{"line":29,"column":82,"offset":1839},"end":{"line":29,"column":91,"offset":1848}}},"children":"GetUser"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"SearchProducts","position":{"start":{"line":29,"column":93,"offset":1850},"end":{"line":29,"column":109,"offset":1866}}}],"position":{"start":{"line":29,"column":93,"offset":1850},"end":{"line":29,"column":109,"offset":1866}}},"children":"SearchProducts"}],", ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GetOrderHistory","position":{"start":{"line":29,"column":111,"offset":1868},"end":{"line":29,"column":128,"offset":1885}}}],"position":{"start":{"line":29,"column":111,"offset":1868},"end":{"line":29,"column":128,"offset":1885}}},"children":"GetOrderHistory"}],", ",["$","$Lb","code-3",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GetDashboard","position":{"start":{"line":29,"column":130,"offset":1887},"end":{"line":29,"column":144,"offset":1901}}}],"position":{"start":{"line":29,"column":130,"offset":1887},"end":{"line":29,"column":144,"offset":1901}}},"children":"GetDashboard"}]]}]
+d:["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Typical logic"}],["$","td","td-1",{"children":"Validation, business rules, authorization, persistence"}],["$","td","td-2",{"children":"Filtering, searching, aggregation, formatting"}]]}]
+e:["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Main concern"}],["$","td","td-1",{"children":"Correctness and consistency"}],["$","td","td-2",{"children":"Speed and presentation"}]]}]
+f:["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Usually returns"}],["$","td","td-1",{"children":"Success, failure, identifier, status"}],["$","td","td-2",{"children":"Data"}]]}]
+10:["$","p","p-5",{"children":["A typical command flow is ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Command → Validation → Domain Logic → Write Database","position":{"start":{"line":34,"column":27,"offset":2369},"end":{"line":34,"column":81,"offset":2423}}}],"position":{"start":{"line":34,"column":27,"offset":2369},"end":{"line":34,"column":81,"offset":2423}}},"children":"Command → Validation → Domain Logic → Write Database"}],", while a query flow is usually ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Query → Read Model → Result","position":{"start":{"line":34,"column":113,"offset":2455},"end":{"line":34,"column":142,"offset":2484}}}],"position":{"start":{"line":34,"column":113,"offset":2455},"end":{"line":34,"column":142,"offset":2484}}},"children":"Query → Read Model → Result"}],"."]}]
+11:["$","h2","h2-1",{"id":"why-cqrs-can-make-reads-faster","children":"Why CQRS Can Make Reads Faster"}]
+12:["$","p","p-6",{"children":["Consider an ecommerce system where an order-history page needs to show order number, product names, total price, payment status, shipment status, seller information, and creation date. In a normalized relational database, this data may be spread across ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"orders","position":{"start":{"line":38,"column":254,"offset":2775},"end":{"line":38,"column":262,"offset":2783}}}],"position":{"start":{"line":38,"column":254,"offset":2775},"end":{"line":38,"column":262,"offset":2783}}},"children":"orders"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"order_items","position":{"start":{"line":38,"column":264,"offset":2785},"end":{"line":38,"column":277,"offset":2798}}}],"position":{"start":{"line":38,"column":264,"offset":2785},"end":{"line":38,"column":277,"offset":2798}}},"children":"order_items"}],", ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"products","position":{"start":{"line":38,"column":279,"offset":2800},"end":{"line":38,"column":289,"offset":2810}}}],"position":{"start":{"line":38,"column":279,"offset":2800},"end":{"line":38,"column":289,"offset":2810}}},"children":"products"}],", ",["$","$Lb","code-3",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"payments","position":{"start":{"line":38,"column":291,"offset":2812},"end":{"line":38,"column":301,"offset":2822}}}],"position":{"start":{"line":38,"column":291,"offset":2812},"end":{"line":38,"column":301,"offset":2822}}},"children":"payments"}],", ",["$","$Lb","code-4",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"shipments","position":{"start":{"line":38,"column":303,"offset":2824},"end":{"line":38,"column":314,"offset":2835}}}],"position":{"start":{"line":38,"column":303,"offset":2824},"end":{"line":38,"column":314,"offset":2835}}},"children":"shipments"}],", and ",["$","$Lb","code-5",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"sellers","position":{"start":{"line":38,"column":320,"offset":2841},"end":{"line":38,"column":329,"offset":2850}}}],"position":{"start":{"line":38,"column":320,"offset":2841},"end":{"line":38,"column":329,"offset":2850}}},"children":"sellers"}],"."]}]
+13:["$","p","p-7",{"children":"A conventional query might look like this:"}]
+14:["$","$Lb","pre-2,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"SELECT\n    o.id,\n    o.created_at,\n    p.name,\n    oi.quantity,\n    pay.status,\n    s.status AS shipping_status,\n    seller.name\nFROM orders o\nJOIN order_items oi ON oi.order_id = o.id\nJOIN products p ON p.id = oi.product_id\nJOIN payments pay ON pay.order_id = o.id\nJOIN shipments s ON s.order_id = o.id\nJOIN sellers seller ON seller.id = p.seller_id\nWHERE o.customer_id = ?\nORDER BY o.created_at DESC;\n"}],"position":{"start":{"line":42,"column":1,"offset":2897},"end":{"line":59,"column":4,"offset":3310}}},"children":"SELECT\n    o.id,\n    o.created_at,\n    p.name,\n    oi.quantity,\n    pay.status,\n    s.status AS shipping_status,\n    seller.name\nFROM orders o\nJOIN order_items oi ON oi.order_id = o.id\nJOIN products p ON p.id = oi.product_id\nJOIN payments pay ON pay.order_id = o.id\nJOIN shipments s ON s.order_id = o.id\nJOIN sellers seller ON seller.id = p.seller_id\nWHERE o.customer_id = ?\nORDER BY o.created_at DESC;\n"}]
+15:["$","p","p-8",{"children":"This is perfectly reasonable for a small application. The problem appears when the same complex query is executed thousands of times per second. CQRS allows the system to maintain a separate read projection that already contains the data in the shape required by the UI."}]
+16:["$","p","p-9",{"children":"For example:"}]
+17:["$","$Lb","pre-3,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"customer_order_view\n\norder_id\ncustomer_id\nproduct_names\ntotal\npayment_status\nshipping_status\nseller_name\ncreated_at\n"}],"position":{"start":{"line":65,"column":1,"offset":3598},"end":{"line":76,"column":4,"offset":3725}}},"children":"customer_order_view\n\norder_id\ncustomer_id\nproduct_names\ntotal\npayment_status\nshipping_status\nseller_name\ncreated_at\n"}]
+18:["$","p","p-10",{"children":"The query can then become:"}]
+19:["$","$Lb","pre-4,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"SELECT *\nFROM customer_order_view\nWHERE customer_id = ?\nORDER BY created_at DESC\nLIMIT 20;\n"}],"position":{"start":{"line":80,"column":1,"offset":3755},"end":{"line":86,"column":4,"offset":3856}}},"children":"SELECT *\nFROM customer_order_view\nWHERE customer_id = ?\nORDER BY created_at DESC\nLIMIT 20;\n"}]
+1a:["$","p","p-11",{"children":"The main difference is where computation happens."}]
+1b:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Traditional Model"}],["$","th","th-1",{"children":"CQRS Read Projection"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Join and aggregate every time a user reads"}],["$","td","td-1",{"children":"Compute the projection when data changes"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Read cost is paid repeatedly"}],["$","td","td-1",{"children":"Projection cost is paid mainly on writes"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Schema optimized for normalized persistence"}],["$","td","td-1",{"children":"Schema optimized for how the UI reads data"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Complex query path"}],["$","td","td-1",{"children":"Simple lookup path"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Usually one general-purpose database model"}],["$","td","td-1",{"children":"Potentially many specialized read models"}]]}]]}]]}]
+1c:["$","p","p-12",{"children":["The important optimization is therefore not simply \"CQRS is faster.\" It is better described as ",["$","strong","strong-0",{"children":"moving expensive work from every read to the moments when relevant data changes"}],"."]}]
+1d:["$","h2","h2-2",{"id":"does-cqrs-make-writes-faster","children":"Does CQRS Make Writes Faster?"}]
+1e:["$","p","p-13",{"children":"Not necessarily. A command can actually involve more work than a traditional CRUD update because it may include validation, domain rules, transactions, event publication, and projection processing."}]
+1f:["$","p","p-14",{"children":"For example:"}]
+20:["$","$Lb","pre-5,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"PlaceOrder → Validate → Apply Business Rules → Commit Transaction → Publish Event → Update Projections\n"}],"position":{"start":{"line":106,"column":1,"offset":4989},"end":{"line":108,"column":4,"offset":5103}}},"children":"PlaceOrder → Validate → Apply Business Rules → Commit Transaction → Publish Event → Update Projections\n"}]
+21:["$","p","p-15",{"children":"However, CQRS can improve write performance indirectly by isolating the transactional database from heavy read traffic. Suppose one PostgreSQL instance receives 500 writes per second and 20,000 complex reads per second. Those workloads compete for CPU, memory, connections, cache, locks, and disk I/O. If the read workload is moved elsewhere, the write database can focus on transactional work."}]
+22:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Single-Database Architecture"}],["$","th","th-1",{"children":"CQRS-Oriented Architecture"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Reads and writes compete for the same resources"}],["$","td","td-1",{"children":"Reads and writes can use separate infrastructure"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Scaling read traffic may require scaling the whole database"}],["$","td","td-1",{"children":"Read infrastructure can scale independently"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Reporting queries can affect transaction latency"}],["$","td","td-1",{"children":"Reporting can run on separate read stores"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Same database technology for all workloads"}],["$","td","td-1",{"children":"Different technologies can serve different workloads"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Write latency may degrade under heavy query load"}],["$","td","td-1",{"children":"Write database can stay focused on transactional operations"}]]}]]}]]}]
+23:["$","p","p-16",{"children":"A common production setup may use PostgreSQL for writes, Redis for cached views, Elasticsearch for search, and ClickHouse for analytics. CQRS makes this separation natural because the read side does not need to use the same storage technology as the write side."}]
+24:["$","h2","h2-3",{"id":"real-life-example-1-ecommerce-marketplace","children":"Real-Life Example 1: Ecommerce Marketplace"}]
+25:["$","p","p-17",{"children":"An Amazon-like marketplace has very different requirements for writes and reads. On the write side, the system must handle actions such as placing an order, reserving inventory, capturing payment, canceling orders, processing refunds, and updating shipment status. These operations care about business rules and correctness: inventory must not become negative, payment must not be captured twice, and an invalid order must not be accepted."}]
+26:["$","p","p-18",{"children":"The read side is very different. Customers need product search, recommendations, order history, and shipment tracking, while sellers and administrators need dashboards, revenue reports, inventory views, and analytics. These operations care more about fast lookup, filtering, sorting, aggregation, and search quality."}]
+27:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Ecommerce Write Side"}],["$","th","th-1",{"children":"Ecommerce Read Side"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Place order"}],["$","td","td-1",{"children":"Search products"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Reserve inventory"}],["$","td","td-1",{"children":"View order history"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Capture payment"}],["$","td","td-1",{"children":"View seller dashboard"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Cancel order"}],["$","td","td-1",{"children":"View revenue dashboard"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Refund payment"}],["$","td","td-1",{"children":"Track shipment"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Update shipment"}],["$","td","td-1",{"children":"Generate analytics"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Requires strict business rules"}],["$","td","td-1",{"children":"Requires fast filtering and aggregation"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Typically transactional SQL"}],["$","td","td-1",{"children":"May use Elasticsearch, Redis, ClickHouse, or read replicas"}]]}]]}]]}]
+28:["$","p","p-19",{"children":"A possible architecture is:"}]
+29:["$","$Lb","pre-6,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Commands → Order Service → PostgreSQL → Events\n                                      ├── Elasticsearch Projection\n                                      ├── Customer Order Projection\n                                      ├── Seller Dashboard Projection\n                                      └── Analytics Projection\n"}],"position":{"start":{"line":141,"column":1,"offset":8443},"end":{"line":147,"column":4,"offset":8769}}},"children":"Commands → Order Service → PostgreSQL → Events\n                                      ├── Elasticsearch Projection\n                                      ├── Customer Order Projection\n                                      ├── Seller Dashboard Projection\n                                      └── Analytics Projection\n"}]
+2a:["$","p","p-20",{"children":["An ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"OrderPlaced","position":{"start":{"line":149,"column":4,"offset":8774},"end":{"line":149,"column":17,"offset":8787}}}],"position":{"start":{"line":149,"column":4,"offset":8774},"end":{"line":149,"column":17,"offset":8787}}},"children":"OrderPlaced"}]," event can update several read models at once. The customer order history can be updated for the buyer, the seller dashboard can increment order metrics, an analytics store can update revenue statistics, and inventory views can refresh availability. This is a strong use case for CQRS because the data is the same but the required read representations are completely different."]}]
+2b:["$","h2","h2-4",{"id":"real-life-example-2-banking-transaction-system","children":"Real-Life Example 2: Banking Transaction System"}]
+2c:["$","p","p-21",{"children":["A banking system is another useful example because write-side correctness is significantly more important than read-side convenience. A ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"TransferMoney","position":{"start":{"line":153,"column":137,"offset":9354},"end":{"line":153,"column":152,"offset":9369}}}],"position":{"start":{"line":153,"column":137,"offset":9354},"end":{"line":153,"column":152,"offset":9369}}},"children":"TransferMoney"}]," command may need to verify that both accounts exist, the sender has sufficient funds, neither account is frozen, transfer limits are respected, and fraud checks pass before money is moved."]}]
+2d:["$","p","p-22",{"children":"The read side may need to display current balance, transaction history, monthly spending, spending by category, statements, operational reports, and fraud dashboards. These are analytically different from the transaction itself."}]
+2e:["$","table","table-4",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Banking Write Side"}],["$","th","th-1",{"children":"Banking Read Side"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Transfer money"}],["$","td","td-1",{"children":"View balance"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Deposit funds"}],["$","td","td-1",{"children":"View transaction history"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Withdraw funds"}],["$","td","td-1",{"children":"Monthly spending summary"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Freeze account"}],["$","td","td-1",{"children":"Spending by category"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Settle payment"}],["$","td","td-1",{"children":"Generate statements"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Enforce account rules"}],["$","td","td-1",{"children":"Fraud dashboard"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Strong consistency required"}],["$","td","td-1",{"children":"Fast historical and analytical queries"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Transaction-oriented schema"}],["$","td","td-1",{"children":"Aggregated or denormalized schema"}]]}]]}]]}]
+2f:["$","p","p-23",{"children":"Suppose an account has millions of transactions and a dashboard needs to calculate monthly spending by category. Repeatedly scanning raw transactions is expensive. A CQRS system can maintain a projection such as:"}]
+30:["$","$Lb","pre-7,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"monthly_spending_summary\n\naccount_id\nyear\nmonth\ncategory\ntotal_amount\ntransaction_count\n"}],"position":{"start":{"line":170,"column":1,"offset":10735},"end":{"line":179,"column":4,"offset":10834}}},"children":"monthly_spending_summary\n\naccount_id\nyear\nmonth\ncategory\ntotal_amount\ntransaction_count\n"}]
+31:["$","p","p-24",{"children":"Then the dashboard only needs:"}]
+32:["$","$Lb","pre-8,code-0",{"className":"language-sql","node":{"type":"element","tagName":"code","properties":{"className":["language-sql"]},"children":[{"type":"text","value":"SELECT category, total_amount\nFROM monthly_spending_summary\nWHERE account_id = ?\nAND year = ?\nAND month = ?;\n"}],"position":{"start":{"line":183,"column":1,"offset":10868},"end":{"line":189,"column":4,"offset":10987}}},"children":"SELECT category, total_amount\nFROM monthly_spending_summary\nWHERE account_id = ?\nAND year = ?\nAND month = ?;\n"}]
+33:["$","p","p-25",{"children":"The transactional system remains optimized for safe transfers, while the reporting side is optimized for analytics."}]
+34:["$","h2","h2-5",{"id":"the-main-trade-off-eventual-consistency","children":"The Main Trade-Off: Eventual Consistency"}]
+35:["$","p","p-26",{"children":["Advanced CQRS architectures often update read projections asynchronously. For example, a user may update their name from ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"An","position":{"start":{"line":195,"column":122,"offset":11272},"end":{"line":195,"column":126,"offset":11276}}}],"position":{"start":{"line":195,"column":122,"offset":11272},"end":{"line":195,"column":126,"offset":11276}}},"children":"An"}]," to ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Doan An","position":{"start":{"line":195,"column":130,"offset":11280},"end":{"line":195,"column":139,"offset":11289}}}],"position":{"start":{"line":195,"column":130,"offset":11280},"end":{"line":195,"column":139,"offset":11289}}},"children":"Doan An"}],", the write database commits immediately, an event is published, and the read projection updates 100 milliseconds later. During that short period, the write database contains the new value while the read database still contains the old value."]}]
+36:["$","p","p-27",{"children":["This is called ",["$","strong","strong-0",{"children":"eventual consistency"}],"."]}]
+37:["$","table","table-5",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Advantage"}],["$","th","th-1",{"children":"Cost"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Read models can be updated asynchronously"}],["$","td","td-1",{"children":"Read data may temporarily be stale"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Write transactions stay focused and small"}],["$","td","td-1",{"children":[["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"POST","position":{"start":{"line":202,"column":47,"offset":11948},"end":{"line":202,"column":53,"offset":11954}}}],"position":{"start":{"line":202,"column":47,"offset":11948},"end":{"line":202,"column":53,"offset":11954}}},"children":"POST"}]," followed immediately by ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"GET","position":{"start":{"line":202,"column":78,"offset":11979},"end":{"line":202,"column":83,"offset":11984}}}],"position":{"start":{"line":202,"column":78,"offset":11979},"end":{"line":202,"column":83,"offset":11984}}},"children":"GET"}]," may return an old value"]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Read systems can fail independently"}],["$","td","td-1",{"children":"Projection recovery logic is required"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Read workloads can scale separately"}],["$","td","td-1",{"children":"UI and API design must account for delay"}]]}]]}]]}]
+38:["$","p","p-28",{"children":"Systems often manage this using optimistic UI updates, version numbers, event sequence numbers, read-your-own-write strategies, synchronous projections for critical data, or temporary reads from the write model."}]
+39:["$","h2","h2-6",{"id":"how-frequently-should-the-read-database-be-updated","children":"How Frequently Should the Read Database Be Updated?"}]
+3a:["$","p","p-29",{"children":["In most CQRS systems, the read database should ",["$","strong","strong-0",{"children":"not"}]," be updated by a fixed scheduled job unless the use case is intentionally batch-oriented. For operational data, the preferred pattern is usually event-driven: as soon as a write transaction commits, an event is published and a consumer updates the relevant read projection."]}]
+3b:["$","$Lb","pre-9,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Write Transaction → Commit → Event → Consumer → Read Projection\n"}],"position":{"start":{"line":212,"column":1,"offset":12828},"end":{"line":214,"column":4,"offset":12903}}},"children":"Write Transaction → Commit → Event → Consumer → Read Projection\n"}]
+3c:["$","p","p-30",{"children":["The important design question is therefore not \"How often should the job run?\" but ",["$","strong","strong-0",{"children":"\"How stale is this read model allowed to be?\""}],". Different projections can have completely different freshness requirements."]}]
+3d:["$","table","table-6",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Read Model"}],["$","th","th-1",{"children":"Typical Strategy"}],["$","th","th-2",{"style":{"textAlign":"right"},"children":"Typical Acceptable Lag"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Order status"}],["$","td","td-1",{"children":"Event-driven"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"< 1 second"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Inventory availability"}],["$","td","td-1",{"children":"Event-driven"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"Tens of ms to < 1 second"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"User profile"}],["$","td","td-1",{"children":"Event-driven"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"< 1 second"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Seller dashboard"}],["$","td","td-1",{"children":"Event-driven or micro-batch"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"1–10 seconds"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Revenue dashboard"}],["$","td","td-1",{"children":"Micro-batch"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"10 seconds–1 minute"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Analytics dashboard"}],["$","td","td-1",{"children":"Micro-batch or scheduled batch"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"1–5 minutes"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"BI/reporting"}],["$","td","td-1",{"children":"Scheduled batch"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"5 minutes–1 hour"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Daily reports"}],["$","td","td-1",{"children":"Scheduled batch"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"Hours"}]]}],["$","tr","tr-8",{"children":[["$","td","td-0",{"children":"Search index"}],["$","td","td-1",{"children":"Event-driven"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"Hundreds of ms to several seconds"}]]}]]}]]}]
+3e:["$","p","p-31",{"children":["For example, an order-status projection should usually be updated immediately after ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"OrderPlaced","position":{"start":{"line":230,"column":85,"offset":14257},"end":{"line":230,"column":98,"offset":14270}}}],"position":{"start":{"line":230,"column":85,"offset":14257},"end":{"line":230,"column":98,"offset":14270}}},"children":"OrderPlaced"}],", ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"PaymentCompleted","position":{"start":{"line":230,"column":100,"offset":14272},"end":{"line":230,"column":118,"offset":14290}}}],"position":{"start":{"line":230,"column":100,"offset":14272},"end":{"line":230,"column":118,"offset":14290}}},"children":"PaymentCompleted"}],", or ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"OrderShipped","position":{"start":{"line":230,"column":123,"offset":14295},"end":{"line":230,"column":137,"offset":14309}}}],"position":{"start":{"line":230,"column":123,"offset":14295},"end":{"line":230,"column":137,"offset":14309}}},"children":"OrderShipped"}]," events because users expect those changes to appear quickly. A monthly sales report, however, may only need to refresh every few minutes because exact sub-second freshness adds infrastructure cost without much business value."]}]
+3f:["$","p","p-32",{"children":["A common production pattern is to separate ",["$","strong","strong-0",{"children":"continuous projection updates"}]," from ",["$","strong","strong-1",{"children":"periodic reconciliation"}],"."]}]
+40:["$","table","table-7",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Mechanism"}],["$","th","th-1",{"children":"Purpose"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Event consumer"}],["$","td","td-1",{"children":"Keeps the read model up to date continuously"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Micro-batch processor"}],["$","td","td-1",{"children":"Groups many updates for efficiency when slight lag is acceptable"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Reconciliation job"}],["$","td","td-1",{"children":"Detects and repairs missing or inconsistent projections"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Full rebuild job"}],["$","td","td-1",{"children":"Recreates projections after schema or projection-logic changes"}]]}]]}]]}]
+41:["$","p","p-33",{"children":"For example:"}]
+42:["$","$Lb","pre-10,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"Primary path:\nWrite DB → Outbox → Message Broker → Projection Consumer → Read DB\n\nSafety path:\nReconciliation Job → Compare Source of Truth → Repair Read DB\n"}],"position":{"start":{"line":243,"column":1,"offset":15222},"end":{"line":249,"column":4,"offset":15390}}},"children":"Primary path:\nWrite DB → Outbox → Message Broker → Projection Consumer → Read DB\n\nSafety path:\nReconciliation Job → Compare Source of Truth → Repair Read DB\n"}]
+43:["$","p","p-34",{"children":"The reconciliation process should generally not be the main synchronization mechanism. Its purpose is to recover from missed events, consumer failures, bugs, or data drift. Depending on the business criticality, a reconciliation job might run every 5–30 minutes, hourly, or less frequently."}]
+44:["$","p","p-35",{"children":["The practical rule is simple: ",["$","strong","strong-0",{"children":"user-facing operational data should normally be event-driven, dashboards can tolerate micro-batching, and analytical/reporting projections can use scheduled batches when freshness requirements are relaxed"}],"."]}]
+45:["$","h2","h2-7",{"id":"cqrs-does-not-require-multiple-databases","children":"CQRS Does Not Require Multiple Databases"}]
+46:["$","p","p-36",{"children":"CQRS is fundamentally about separating responsibilities, not necessarily infrastructure. A small system can use command handlers and query handlers while still sharing a single PostgreSQL database."}]
+47:["$","$Lb","pre-11,code-0",{"className":"language-text","node":{"type":"element","tagName":"code","properties":{"className":["language-text"]},"children":[{"type":"text","value":"CreateOrderCommandHandler ─┐\n                           ├── PostgreSQL\nGetOrdersQueryHandler ─────┘\n"}],"position":{"start":{"line":259,"column":1,"offset":16169},"end":{"line":263,"column":4,"offset":16280}}},"children":"CreateOrderCommandHandler ─┐\n                           ├── PostgreSQL\nGetOrdersQueryHandler ─────┘\n"}]
+48:["$","p","p-37",{"children":"This is still CQRS because the application code treats writes and reads as separate models. If scale later becomes a problem, the architecture can evolve gradually."}]
+49:["$","table","table-8",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"CQRS Level"}],["$","th","th-1",{"children":"Architecture"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Logical CQRS"}],["$","td","td-1",{"children":"Separate command and query handlers, same database"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Read replica CQRS"}],["$","td","td-1",{"children":"Write database plus read replicas"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Projection-based CQRS"}],["$","td","td-1",{"children":"Write database plus dedicated read models"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Specialized CQRS"}],["$","td","td-1",{"children":"PostgreSQL for writes, Elasticsearch for search, Redis for cache, ClickHouse for analytics"}]]}]]}]]}]
+4a:["$","p","p-38",{"children":"This incremental approach is often better than introducing multiple databases and message brokers from day one."}]
+4b:["$","h2","h2-8",{"id":"cqrs-vs-event-sourcing","children":"CQRS vs Event Sourcing"}]
+4c:["$","p","p-39",{"children":"CQRS and Event Sourcing are frequently mentioned together, but they are different patterns."}]
+4d:["$","table","table-9",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"CQRS"}],["$","th","th-1",{"children":"Event Sourcing"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Separates write and read responsibilities"}],["$","td","td-1",{"children":"Stores state changes as a sequence of events"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Can use normal relational persistence"}],["$","td","td-1",{"children":"Often persists events instead of only current state"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Main concern is model separation"}],["$","td","td-1",{"children":"Main concern is historical state reconstruction"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Can exist without events"}],["$","td","td-1",{"children":"Naturally produces events"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Often useful with read projections"}],["$","td","td-1",{"children":"Often combined with CQRS"}]]}]]}]]}]
+4e:["$","p","p-40",{"children":["For example, traditional persistence might store ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"balance = 800","position":{"start":{"line":288,"column":50,"offset":18146},"end":{"line":288,"column":65,"offset":18161}}}],"position":{"start":{"line":288,"column":50,"offset":18146},"end":{"line":288,"column":65,"offset":18161}}},"children":"balance = 800"}],", while Event Sourcing might store ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Deposit +1000","position":{"start":{"line":288,"column":100,"offset":18196},"end":{"line":288,"column":115,"offset":18211}}}],"position":{"start":{"line":288,"column":100,"offset":18196},"end":{"line":288,"column":115,"offset":18211}}},"children":"Deposit +1000"}],", ",["$","$Lb","code-2",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Withdraw -100","position":{"start":{"line":288,"column":117,"offset":18213},"end":{"line":288,"column":132,"offset":18228}}}],"position":{"start":{"line":288,"column":117,"offset":18213},"end":{"line":288,"column":132,"offset":18228}}},"children":"Withdraw -100"}],", and ",["$","$Lb","code-3",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Withdraw -100","position":{"start":{"line":288,"column":138,"offset":18234},"end":{"line":288,"column":153,"offset":18249}}}],"position":{"start":{"line":288,"column":138,"offset":18234},"end":{"line":288,"column":153,"offset":18249}}},"children":"Withdraw -100"}],". The current balance is reconstructed from those events. You can use CQRS without Event Sourcing, and in many systems that is the simpler choice."]}]
+4f:["$","h2","h2-9",{"id":"when-cqrs-is-a-good-fit","children":"When CQRS Is a Good Fit"}]
+50:["$","p","p-41",{"children":"CQRS becomes attractive when reads and writes have significantly different requirements."}]
+51:["$","table","table-10",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Situation"}],["$","th","th-1",{"children":"Why CQRS Helps"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Read-heavy system"}],["$","td","td-1",{"children":"Read infrastructure can scale independently"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Complex dashboards"}],["$","td","td-1",{"children":"Aggregations can be precomputed"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Search-heavy application"}],["$","td","td-1",{"children":"Search can use Elasticsearch or another specialized engine"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Complex business rules"}],["$","td","td-1",{"children":"Command handlers can represent meaningful domain actions"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Many different views of the same data"}],["$","td","td-1",{"children":"Separate projections can serve different consumers"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Analytics-heavy platform"}],["$","td","td-1",{"children":"Analytical stores can be separated from transactional storage"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Event-driven architecture"}],["$","td","td-1",{"children":"Events naturally update read projections"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Different read/write scaling patterns"}],["$","td","td-1",{"children":"Infrastructure can be sized independently"}]]}]]}]]}]
+52:["$","p","p-42",{"children":"Typical examples include marketplaces, financial systems, logistics platforms, booking systems, high-traffic dashboards, IoT systems, and large event-driven applications."}]
+53:["$","h2","h2-10",{"id":"when-cqrs-is-usually-a-bad-fit","children":"When CQRS Is Usually a Bad Fit"}]
+54:["$","p","p-43",{"children":"CQRS should not be added simply because a project needs \"better architecture.\" It adds real operational and development complexity."}]
+55:["$","table","table-11",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Situation"}],["$","th","th-1",{"children":"Why CQRS Is Probably Unnecessary"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Simple CRUD application"}],["$","td","td-1",{"children":"One service and one database may already solve the problem"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Low traffic"}],["$","td","td-1",{"children":"Performance benefit may be negligible"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Straightforward SQL queries"}],["$","td","td-1",{"children":"Indexing may solve the problem more cheaply"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Strong consistency required on nearly every read"}],["$","td","td-1",{"children":"Async projections become inconvenient"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Small engineering team"}],["$","td","td-1",{"children":"Operational complexity may outweigh benefits"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Early-stage MVP"}],["$","td","td-1",{"children":"Architecture can slow development before scale exists"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"One read model is sufficient"}],["$","td","td-1",{"children":"Separate projections add little value"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Database is not currently a bottleneck"}],["$","td","td-1",{"children":"CQRS solves a problem that does not exist yet"}]]}]]}]]}]
+56:["$","p","p-44",{"children":"Before adopting CQRS for performance reasons, it is usually worth trying indexes, query optimization, pagination, caching, materialized views, database partitioning, and read replicas first."}]
+57:["$","h2","h2-11",{"id":"crud-vs-cqrs","children":"CRUD vs CQRS"}]
+58:["$","p","p-45",{"children":"The broad architectural difference can be summarized as follows."}]
+59:["$","table","table-12",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Area"}],["$","th","th-1",{"children":"Traditional CRUD"}],["$","th","th-2",{"children":"CQRS"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Read/write model"}],["$","td","td-1",{"children":"Shared"}],["$","td","td-2",{"children":"Separate"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Database schema"}],["$","td","td-1",{"children":"Usually one schema"}],["$","td","td-2",{"children":"Can use separate schemas"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Infrastructure"}],["$","td","td-1",{"children":"Usually simpler"}],["$","td","td-2",{"children":"Potentially more complex"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Read optimization"}],["$","td","td-1",{"children":"Limited by write-oriented model"}],["$","td","td-2",{"children":"Can use dedicated projections"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Write optimization"}],["$","td","td-1",{"children":"Shares resources with reads"}],["$","td","td-2",{"children":"Can be isolated from reads"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":"Scaling"}],["$","td","td-1",{"children":"Often scale together"}],["$","td","td-2",{"children":"Can scale independently"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":"Consistency"}],["$","td","td-1",{"children":"Usually immediate"}],["$","td","td-2",{"children":"Often eventual on read side"}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":"Data duplication"}],["$","td","td-1",{"children":"Low"}],["$","td","td-2",{"children":"Common and intentional"}]]}],["$","tr","tr-8",{"children":[["$","td","td-0",{"children":"Specialized databases"}],["$","td","td-1",{"children":"Less common"}],["$","td","td-2",{"children":"Natural fit"}]]}],["$","tr","tr-9",{"children":[["$","td","td-0",{"children":"Operational complexity"}],["$","td","td-1",{"children":"Lower"}],["$","td","td-2",{"children":"Higher"}]]}],["$","tr","tr-10",{"children":[["$","td","td-0",{"children":"Best suited for"}],["$","td","td-1",{"children":"CRUD and moderate workloads"}],["$","td","td-2",{"children":"Complex or asymmetric workloads"}]]}]]}]]}]
+5a:["$","h2","h2-12",{"id":"the-performance-model-behind-cqrs","children":"The Performance Model Behind CQRS"}]
+5b:["$","p","p-46",{"children":["The most useful way to understand CQRS performance is to think in terms of where computation is paid. In a traditional system, total work is approximately ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"writes × write_cost + reads × query_cost","position":{"start":{"line":344,"column":156,"offset":22761},"end":{"line":344,"column":198,"offset":22803}}}],"position":{"start":{"line":344,"column":156,"offset":22761},"end":{"line":344,"column":198,"offset":22803}}},"children":"writes × write_cost + reads × query_cost"}],". With CQRS, some read computation is shifted into projection updates, so total work becomes approximately ",["$","$Lb","code-1",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"writes × (write_cost + projection_cost) + reads × simple_read_cost","position":{"start":{"line":344,"column":305,"offset":22910},"end":{"line":344,"column":373,"offset":22978}}}],"position":{"start":{"line":344,"column":305,"offset":22910},"end":{"line":344,"column":373,"offset":22978}}},"children":"writes × (write_cost + projection_cost) + reads × simple_read_cost"}],"."]}]
+5c:["$","p","p-47",{"children":"If the application has very few reads, this may provide little benefit. If the application has 100 writes per second and 100,000 reads per second, paying a small extra projection cost on each write can significantly reduce total read computation."}]
+5d:["$","table","table-13",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Metric"}],["$","th","th-1",{"style":{"textAlign":"right"},"children":"Traditional"}],["$","th","th-2",{"style":{"textAlign":"right"},"children":"CQRS Projection"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Writes/sec"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"100"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"100"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Reads/sec"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"100,000"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"100,000"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Average read cost"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"50 ms"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"2 ms"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Read computation per second"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"5,000,000 ms"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"200,000 ms"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":"Trade-off"}],["$","td","td-1",{"style":{"textAlign":"right"},"children":"Cheap writes, expensive repeated reads"}],["$","td","td-2",{"style":{"textAlign":"right"},"children":"Slightly heavier writes, much cheaper reads"}]]}]]}]]}]
+5e:["$","p","p-48",{"children":["This is the main performance principle behind CQRS: ",["$","strong","strong-0",{"children":"do slightly more work when data changes so that you do much less work every time the data is read"}],"."]}]
+5f:["$","h2","h2-13",{"id":"final-rule-of-thumb","children":"Final Rule of Thumb"}]
+60:["$","p","p-49",{"children":"Use CQRS when the read side and write side are genuinely different problems. It is especially useful when the write model must prioritize business correctness while the read model must prioritize search, aggregation, low latency, dashboards, or large read volumes."}]
+61:["$","p","p-50",{"children":["Do not use CQRS simply because it is considered scalable. A simple ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"API → Service → PostgreSQL","position":{"start":{"line":362,"column":68,"offset":24576},"end":{"line":362,"column":96,"offset":24604}}}],"position":{"start":{"line":362,"column":68,"offset":24576},"end":{"line":362,"column":96,"offset":24604}}},"children":"API → Service → PostgreSQL"}]," architecture is often the better solution until the application has clear evidence that read/write separation is valuable."]}]
+62:["$","p","p-51",{"children":["The real benefit of CQRS is not that it magically makes databases faster. Its value is that it allows you to stop forcing one data model, one schema, and one infrastructure stack to solve two fundamentally different concerns: ",["$","strong","strong-0",{"children":"changing state correctly and retrieving information efficiently"}],"."]}]
+67:null

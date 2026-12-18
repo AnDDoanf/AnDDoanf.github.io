@@ -1,0 +1,222 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3a:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3b:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3c:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+3d:"$Sreact.suspense"
+4:T4452,
+Sách Tiên Tri A-ghê (tiếng Hê-bơ-rơ là *Chaggai* - חַגַּי, nghĩa là "Lễ Hội" hoặc "Đầy Niềm Vui Lễ Hội", có lẽ vì ông được sinh ra vào một trong các ngày đại lễ lớn của người Do Thái) là cuốn sách thứ ba mươi bảy trong Kinh Thánh, đứng thứ mười trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / *Trei Asar*) của Cựu Ước. A-ghê là vị tiên tri đầu tiên được Đức Chúa Trời dấy lên trong **thời kỳ Hậu Lưu Đày** (thuộc nhóm ba tiên tri sau lưu đày: A-ghê, Xa-cha-ri và Ma-la-chi).
+
+Năm 538 TCN, sau khi tiêu diệt đế quốc Ba-by-lôn, vua Si-ru Đại Đế của Ba Tư đã ban hành chiếu chỉ lịch sử cho phép người Do Thái lưu đày được hồi hương về lại xứ Giu-đa để tái thiết Đền Thờ Giê-ru-sa-lem (E-xơ-ra 1). Khoảng 50.000 kiều dân dưới sự dẫn dắt của Tổng trấn Xô-rô-ba-bên (dòng dõi hoàng gia Đa-vít) và Thầy Tế Lễ Thượng Phẩm Giê-hô-sua (con trai Giô-xa-đác) đã trở về và đặt nền móng Đền Thờ vào năm 536 TCN trong niềm vui mừng và nước mắt (E-xơ-ra 3).
+
+Tuy nhiên, trước sự chống đối gay gắt, vu cáo chính trị của người Sa-ma-ri và các dân lân bang, cộng với những khó khăn kinh tế của buổi đầu hồi hương, **công cuộc tái thiết Đền Thờ đã bị đình trệ suốt 16 năm ròng rã (536–520 TCN)**. Dân chúng dần rơi vào trạng thái nguội lạnh thuộc linh, dồn mọi nguồn lực và tâm trí để xây dựng những ngôi nhà riêng sang trọng ("nhà ốp ván thơm"), lo vun vén của cải cá nhân và tự biện hộ bằng lý do: *"Chưa đến thời điểm tái xây dựng Nhà CHÚA!"*
+
+Đến năm 520 TCN (năm thứ hai triều vua Đa-ri-út I của Ba Tư), Đức Chúa Trời đã sai Tiên tri A-ghê đến công bố **bốn sứ điệp sắc bén, súc tích trong vòng vỏn vẹn chưa đầy bốn tháng** (từ tháng 8 đến tháng 12 năm 520 TCN) nhằm thức tỉnh toàn dân, tái lập thứ tự ưu tiên và khích lệ họ hoàn thành công trình thánh.
+
+Mạch chính xuyên suốt toàn bộ sách là: **Lời quở trách thói ích kỷ, đảo lộn thứ tự ưu tiên thuộc linh; mệnh lệnh khẩn thiết "Hãy xem xét đường lối mình"; lời hứa bảo chứng "Ta ở cùng các con"; khải tượng về vinh quang của Đền Thờ sau này sẽ vượt trội vinh quang trước; nguyên lý về sự thánh sạch đích thực; và chiếc nhẫn ấn hoàng gia trao cho Xô-rô-ba-bên — nối liền dòng dõi Đấng Mê-si-a đời đời.**
+
+Bài viết dưới đây tóm lược toàn diện 2 chương sách A-ghê qua bốn sứ điệp mang tính bước ngoặt lịch sử, giải mã hình bóng Đấng Christ và đúc kết những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo **Kinh Thánh Bản Dịch Mới (NVB)**.
+
+---
+
+## 1. Sứ Điệp 1: Tiếng Chuông Thức Tỉnh & Cái Bẫy "Túi Thủng" (Chương 1)
+
+*Thời điểm công bố: Ngày 1 tháng 6 năm thứ hai vua Đa-ri-út (ngày lễ Trăng Mới — 29/08/520 TCN)*
+
+A-ghê chuyển giao lời Chúa nhắm thẳng vào Tổng trấn Xô-rô-ba-bên và Thầy Tế Lễ Thượng Phẩm Giê-hô-sua, vạch trần cái cớ trì hoãn của toàn dân:
+
+> 'CHÚA Vạn Quân phán như vầy: “Dân này nói: ‘Thời điểm chưa đến, tức là thời điểm xây cất Nhà CHÚA!’”' — A-ghê 1:2[^4]
+
+
+
+Đức Chúa Trời bóc trần sự giả hình bằng một câu hỏi chất vấn sâu cay:
+
+> **'Có phải thời điểm để chính các ngươi sống trong những ngôi nhà ốp ván sang trọng, trong khi Nhà này vẫn còn hoang tàn sao?'** — A-ghê 1:4[^4]
+
+### Điệp khúc thức tỉnh: "Hãy xem xét đường lối mình!" (1:5, 7)
+Chúa kêu gọi dân chúng dừng lại để nhìn thẳng vào mối liên hệ mật thiết giữa **sự nguội lạnh thuộc linh** và **sự khủng hoảng kinh tế** mà họ đang gánh chịu:
+
+> **'BÂY GIỜ, CHÚA VẠN QUÂN PHÁN NHƯ VẦY:  
+> “HÃY XEM XÉT ĐƯỜNG LỐI CÁC NGƯƠI! (*Simu levavkhem 'al-darkhekhem*)  
+> Các ngươi gieo nhiều, nhưng gặt ít;  
+> Các ngươi ăn, nhưng không no;  
+> Các ngươi uống, nhưng không đã khát;  
+> Các ngươi mặc áo, nhưng không đủ ấm;  
+> VÀ KẺ LÀM THUÊ ĐỂ TIỀN CÔNG MÌNH VÀO MỘT CÁI TÚI BỊ THỦNG!”'** — A-ghê 1:5–6[^4]
+
+
+
+Chúa giải thích căn nguyên: Khi họ mong đợi nhiều, thì được ít; khi họ đem hoa lợi về nhà, chính Chúa đã thổi bay đi! Tại sao? Vì Nhà Chúa vẫn hoang tàn trong khi mỗi người đều hối hả lo cho nhà riêng mình. Hạn hán trên núi non, ngũ cốc, rượu mới, dầu và sức lao động của loài người chính là sự cảnh cáo đầy ân điển của Chúa để kéo lòng họ quay trở lại.
+
+### Mệnh lệnh hành động và Phản ứng mau lẹ (1:8, 12–15)
+- **Mệnh lệnh**: *"Hãy đi lên núi, đem gỗ về và xây cất Nhà này; Ta sẽ hài lòng về nó và Ta sẽ được tôn vinh!"* (1:8).
+- **Sự vâng phục tuyệt vời**: Khác với các thế hệ trước lưu đày vốn cứng lòng chống lại các tiên tri, lần này Xô-rô-ba-bên, Giê-hô-sua và toàn thể dân sót đã **lắng nghe tiếng Chúa và kính sợ Ngài** (1:12).
+- **Lời bảo chứng vô giá**: Đức Chúa Trời sai A-ghê mang đến một lời hứa ngắn gọn nhưng thay đổi tất cả: **"TA Ở CÙNG CÁC CON!"** (1:13).
+- Chúa khuấy động tâm linh của các nhà lãnh đạo và toàn dân; chỉ sau **23 ngày** kể từ khi nghe sứ điệp đầu tiên, công cuộc tái thiết Đền Thờ đã chính thức được khởi công rầm rộ vào ngày 24 tháng 6!
+
+---
+
+## 2. Sứ Điệp 2: Đừng Nản Lòng & Vinh Quang Hậu Lai Vượt Bậc (Chương 2:1–9)
+
+*Thời điểm công bố: Ngày 21 tháng 7 năm thứ hai vua Đa-ri-út (ngày thứ bảy và là đỉnh cao của Lễ Lều Tạm — 17/10/520 TCN)*
+
+Gần một tháng sau khi khởi công, một làn sóng thất vọng và nản lòng mới len lỏi vào cộng đồng. Những người già cả từng tận mắt chứng kiến Đền Thờ Sa-lô-môn nguy nga tráng lệ trước năm 586 TCN nhìn thấy ngôi đền mới xây bằng đá thô, thiếu vàng bạc, không có Hòm Giao Ước và cảm thấy nó quá nhỏ bé, tầm thường:
+
+> 'Trong các ngươi, ai là người còn sống đã thấy Nhà này trong vinh quang trước đây của nó?  
+> Và bây giờ các ngươi thấy nó thế nào? **Há chẳng phải trong mắt các ngươi, nó như không có gì sao?**' — A-ghê 2:3[^4]
+
+
+
+### Ba Lời Khích Lệ Cương Quyết: "Hãy Vững Lòng!" (2:4–5)
+Đức Chúa Trời không muốn con dân Ngài bị tê liệt bởi những hoài niệm vàng son của quá khứ. Ngài kêu gọi:
+1. *"Hãy vững lòng, hỡi Xô-rô-ba-bên!"*
+2. *"Hãy vững lòng, hỡi Giê-hô-sua!"*
+3. *"Hãy vững lòng, hỡi toàn thể dân sự của đất, và HÃY LÀM VIỆC; VÌ TA Ở CÙNG CÁC CON!"*
+- Lý do vững vàng: Giao ước mà Chúa đã lập khi dân ra khỏi Ai Cập vẫn còn nguyên vẹn, và **"Thần Ta vẫn ở giữa các con; ĐỪNG SỢ HÃI!"** (2:5). Sự vĩ đại của Đền Thờ không nằm ở khối lượng vàng bạc dát trên tường, mà ở **Sự Hiện Diện Sống Động của Thánh Linh Đức Chúa Trời**!
+
+### Lời Tiên Tri Vũ Trụ và Sự Đảo Ngược Vinh Quang (2:6–9):
+
+> 'Vì CHÚA Vạn Quân phán như vầy: “Còn một lần nữa, trong ít lâu nữa, **Ta sẽ làm rung chuyển các tầng trời và đất, biển và đất khô; Ta sẽ làm rung chuyển muôn dân, và điều ao ước của muôn dân sẽ đến; Ta sẽ làm cho Nhà này đầy dẫy vinh quang!**...  
+> Bạc là của Ta, vàng là của Ta, CHÚA Vạn Quân phán vậy.  
+> **VINH QUANG SAU NÀY CỦA NHÀ NÀY SẼ LỚN HƠN VINH QUANG TRƯỚC, CHÚA VẠN QUÂN PHÁN VẬY;  
+> VÀ TẠI NƠI NÀY TA SẼ BAN SỰ BÌNH AN!**”' — A-ghê 2:6–9[^4]
+
+Lời hứa này vượt qua bức tường vật chất của Đền Thờ thứ hai: Vinh quang thật sẽ xuất hiện khi chính Con Đức Chúa Trời bước vào Đền Thờ này, mang lại sự bình an (*Shalom*) vĩnh cửu cho nhân loại.
+
+---
+
+## 3. Sứ Điệp 3: Quy Luật Ô Uế & Lời Hứa Ban Phước Kịp Thời (Chương 2:10–19)
+
+*Thời điểm công bố: Ngày 24 tháng 9 năm thứ hai vua Đa-ri-út (khoảng 18/12/520 TCN — ba tháng sau khi xây dựng)*
+
+A-ghê đưa ra một tình huống pháp lý giao ước để vấn đáp cùng các thầy tế lễ theo Luật Pháp Môi-se:
+
+
+
+### Bài học thuộc linh sâu sắc:
+- **Sự thánh khiết không tự động lây lan**: Việc dân chúng trở về Đất Hứa hay việc xây Đền Thờ không tự động biến một đời sống tội lỗi thành thánh thiện.
+- **Sự ô uế lây lan rất nhanh và làm hỏng mọi của lễ**: Một tấm lòng ô uế, vị kỷ và bất tuân sẽ làm ô uế tất cả những của lễ và công việc tay họ dâng lên Chúa (2:14).
+
+
+
+### Lời Hứa Ban Phước Bất Ngờ (2:18–19):
+Vào tháng 9 (mùa đông Do Thái), vụ mùa cũ đã hết, mùa vụ mới chưa gieo trồng, trên các cành nho, cây vả, cây lựu, ô-liu hoàn toàn chưa có một trái nào; các kho thóc đều trống rỗng. Dưới mắt thường, chẳng có bất kỳ dấu hiệu tự nhiên nào của sự sung túc. 
+Thế nhưng, chính vào thời điểm đức tin ấy, khi dân Chúa đã dốc lòng vâng phục đặt nền móng Nhà Ngài, Đức Chúa Trời long trọng công bố:
+
+> **'HÃY XEM XÉT TỪ NGÀY NÀY TRỞ ĐI, TỪ NGÀY HAI MƯƠI BỐN THÁNG CHÍN...  
+> TỪ NGÀY NÀY, TA SẼ BAN PHƯỚC CHO CÁC CON!'** — A-ghê 2:18–19[^4]
+
+Phước hạnh của Chúa không phụ thuộc vào chu kỳ kinh tế trần gian, nhưng tuôn đổ ngay khoảnh khắc con người thật lòng thuận phục Ngài!
+
+---
+
+## 4. Sứ Điệp 4: Chiếc Nhẫn Ấn Hoàng Gia Cho Xô-rô-ba-bên (Chương 2:20–23)
+
+*Thời điểm công bố: Cùng ngày 24 tháng 9 năm thứ hai vua Đa-ri-út (18/12/520 TCN)*
+
+Sứ điệp cuối cùng được gửi riêng cho Tổng trấn Xô-rô-ba-bên, mang ý nghĩa tiên tri Mê-si-a vô cùng trọng đại:
+
+
+
+1. **Sự sụp đổ của các vương quốc thế gian**: Chúa sẽ làm rung chuyển trời đất, lật đổ ngai vàng của các vương quốc, phá tan sức mạnh quân sự của các dân ngoại, chiến xa và kỵ binh sẽ ngã quỵ bởi gươm của anh em mình (2:21–22).
+2. **Chiếc Nhẫn Ấn Hoàng Gia (*Chotam*)**: 
+
+> **'CHÚA Vạn Quân phán: “Trong ngày ấy, Ta sẽ lấy ngươi, hỡi Xô-rô-ba-bên, con trai Sa-la-thi-ên, đầy tớ Ta,  
+> VÀ TA SẼ ĐẶT NGƯƠI NHƯ MỘT CHIẾC NHẪN ẤN; VÌ TA ĐÃ CHỌN NGƯƠI!”  
+> CHÚA Vạn Quân phán vậy.'** — A-ghê 2:23[^4]
+
+**Ý nghĩa thần học lịch sử tuyệt đỉnh**:
+- Trong thế giới cổ đại, **nhẫn ấn (*signet ring*)** là biểu tượng tối cao của quyền lực, danh dự và quyền quyết định của một vị vua; vật gì được đóng dấu bằng nhẫn ấn của vua đều có giá trị pháp lý tuyệt đối không thể thay đổi.
+- Trước thời kỳ lưu đày, vì tội ác của vua Giê-hô-gia-kin (Côn-gia), Chúa đã phán lời rủa sả nghiêm khắc trong Giê-rê-mi 22:24: *"Dù Côn-gia là chiếc nhẫn ấn trên tay hữu Ta, Ta cũng sẽ giật ngươi ra khỏi đó!"*
+- Giờ đây, qua Xô-rô-ba-bên (cháu nội của Côn-gia), **Đức Chúa Trời đảo ngược lời rủa sả và tái lập giao ước Đa-vít!** Dù Xô-rô-ba-bên bấy giờ chỉ là một tổng trấn nhỏ bé dưới quyền hoàng đế Ba Tư, nhưng qua ông, dòng dõi Đấng Mê-si-a được bảo tồn trọn vẹn để dẫn đến sự ra đời của Vua muôn vua — Đức Chúa Jêsus Christ.
+
+---
+
+## 5. Sách A-ghê trong Bức Tranh Cứu Chuộc và Hình Bóng Đấng Christ
+
+1. **Chúa Giê-xu — Sự Ứng Nghiệm Trọn Vẹn Của "Vinh Quang Đền Thờ Sau" (A-ghê 2:9)**:
+   - Đền Thờ do Xô-rô-ba-bên xây dựng (về sau được vua Hê-rốt trùng tu mở rộng) thiếu vắng những hiện vật linh thiêng của Đền Thờ Sa-lô-môn: không có Hòm Giao Ước, không có bảng đá Mười Điều Răn, không có bình ma-na, không có cây gậy trổ hoa của A-rôn, và không có đám mây vinh quang Shekinah hữu hình.
+   - Nhưng **vinh quang của nó lại vượt trội hơn bội phần**, vì chính **Ngôi Lời đã trở nên xác thịt và cư ngụ giữa nhân loại** (Giăng 1:14). Chúa Giê-xu đã bước đi trong chính Đền Thờ này, giảng dạy lẽ thật, chữa lành người bệnh và công bố: *"Tại đây có Đấng cao trọng hơn Đền Thờ!"* (Ma-thi-ơ 12:6).
+   - Thân thể phục sinh của Chúa Giê-xu chính là Đền Thờ Đích Thực và Tối Hậu của Đức Chúa Trời (Giăng 2:19–21).
+
+2. **Chúa Giê-xu — Chiếc Nhẫn Ấn Đời Đời Của Đức Chúa Cha**:
+   - Tên của Xô-rô-ba-bên xuất hiện trang trọng trong cả hai gia phả của Chúa Giê-xu trong Tân Ước: qua dòng dõi pháp lý của Giô-sép (Ma-thi-ơ 1:12) và qua dòng dõi huyết thống của Ma-ri (Lu-ca 3:27).
+   - Chúa Giê-xu chính là Đấng mang trọn vẹn thẩm quyền của Đức Chúa Cha: *"Đức Chúa Trời đã ban ấn chứng của Ngài trên Con Người"* (Giăng 6:27), Đấng nắm giữ chìa khóa Đa-vít đời đời.
+
+3. **Vương Quốc Không Thể Rúng Chuyển (Hê-bơ-rơ 12:26–28)**:
+   - Tác giả thư Hê-bơ-rơ trích dẫn trực tiếp **A-ghê 2:6** để khích lệ Hội Thánh:
+   > 'Tiếng Ngài lúc bấy giờ làm rúng động đất, nhưng nay Ngài đã hứa rằng: **“Còn một lần nữa, Ta sẽ làm rúng động chẳng những đất mà thôi, nhưng cả trời nữa!”**...  
+   > Vì thế, **vì chúng ta nhận được một Vương Quốc không thể rúng chuyển, nên hãy biết ơn và lấy lòng kính sợ, tôn kính mà phục vụ Đức Chúa Trời một cách đẹp lòng Ngài!**' — Hê-bơ-rơ 12:26, 28[^4]
+
+---
+
+## 6. Bài Học Thực Tiễn Cho Đời Sống Cơ Đốc Nhân Hôm Nay
+
+- **Tái lập thứ tự ưu tiên: Nước Đức Chúa Trời trước hết (Ma-thi-ơ 6:33)**: Đừng rơi vào cái bẫy của thế gian: dành mọi thời gian, tâm sức và tài chính để xây "nhà ốp ván" tiện nghi cho bản thân trong khi việc gây dựng Hội Thánh, thân thể Đấng Christ và công tác truyền giáo bị bỏ bê. Khi bạn đặt Chúa lên vị trí ưu tiên hàng đầu, Ngài sẽ chăm lo và bảo đảm mọi nhu cầu vật chất cho bạn.
+- **Thoát khỏi cái bẫy của "Chiếc Túi Thủng"**: Làm việc cật lực thâu đêm suốt sáng nhưng gạt Chúa ra khỏi đời sống chỉ đem lại sự hao mòn, bất an và trống rỗng (gieo nhiều gặt ít, ăn không no, tiền vào túi thủng). Phước hạnh bền vững đích thực chỉ đến từ sự ban phước chủ động của Đấng Tạo Hóa.
+- **Đừng khinh dể những khởi đầu nhỏ bé**: Đừng để sự so sánh tiêu cực với thành công của người khác hay những hoài niệm về quá khứ làm tê liệt tinh thần phục vụ của bạn. Dù ân tứ hay công việc bạn làm hôm nay có vẻ nhỏ bé như "không có gì", hãy nhớ rằng: **Chúa ở cùng bạn**, và Ngài có thể làm cho vinh quang sau này vượt trội hơn vinh quang trước!
+- **Hành động vâng lời ngay lập tức**: Cộng đồng thời A-ghê đã đáp ứng Lời Chúa chỉ sau 23 ngày. Đừng bao giờ trì hoãn sự vâng phục với lý do "chưa đến thời điểm". Hãy bắt tay vào hành động theo tiếng gọi của Thánh Linh ngay hôm nay!
+
+---
+
+[^1]: Joyce G. Baldwin (1972). *Haggai, Zechariah and Malachi: An Introduction and Commentary* (Tyndale Old Testament Commentaries - TOTC). InterVarsity Press.
+[^2]: Richard A. Taylor & E. Ray Clendenen (2004). *Haggai, Malachi* (The New American Commentary - NAC, Vol. 21A). Broadman & Holman Publishers.
+[^3]: Mark J. Boda (2004). *Haggai, Zechariah* (The NIV Application Commentary). Zondervan.
+[^4]: Mọi trích dẫn Kinh Thánh trong bài viết được trích từ **Kinh Thánh Bản Dịch Mới (NVB)**, Vietnamese Bible, Inc.
+
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tóm lược Kinh Thánh sách thứ 37: A-ghê","date":"$D2026-09-20T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["Sách Tiên Tri A-ghê (tiếng Hê-bơ-rơ là ",["$","em","em-0",{"children":"Chaggai"}]," - חַגַּי, nghĩa là \"Lễ Hội\" hoặc \"Đầy Niềm Vui Lễ Hội\", có lẽ vì ông được sinh ra vào một trong các ngày đại lễ lớn của người Do Thái) là cuốn sách thứ ba mươi bảy trong Kinh Thánh, đứng thứ mười trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / ",["$","em","em-1",{"children":"Trei Asar"}],") của Cựu Ước. A-ghê là vị tiên tri đầu tiên được Đức Chúa Trời dấy lên trong ",["$","strong","strong-0",{"children":"thời kỳ Hậu Lưu Đày"}]," (thuộc nhóm ba tiên tri sau lưu đày: A-ghê, Xa-cha-ri và Ma-la-chi)."]}],"\n",["$","p","p-1",{"children":"Năm 538 TCN, sau khi tiêu diệt đế quốc Ba-by-lôn, vua Si-ru Đại Đế của Ba Tư đã ban hành chiếu chỉ lịch sử cho phép người Do Thái lưu đày được hồi hương về lại xứ Giu-đa để tái thiết Đền Thờ Giê-ru-sa-lem (E-xơ-ra 1). Khoảng 50.000 kiều dân dưới sự dẫn dắt của Tổng trấn Xô-rô-ba-bên (dòng dõi hoàng gia Đa-vít) và Thầy Tế Lễ Thượng Phẩm Giê-hô-sua (con trai Giô-xa-đác) đã trở về và đặt nền móng Đền Thờ vào năm 536 TCN trong niềm vui mừng và nước mắt (E-xơ-ra 3)."}],"\n",["$","p","p-2",{"children":["Tuy nhiên, trước sự chống đối gay gắt, vu cáo chính trị của người Sa-ma-ri và các dân lân bang, cộng với những khó khăn kinh tế của buổi đầu hồi hương, ",["$","strong","strong-0",{"children":"công cuộc tái thiết Đền Thờ đã bị đình trệ suốt 16 năm ròng rã (536–520 TCN)"}],". Dân chúng dần rơi vào trạng thái nguội lạnh thuộc linh, dồn mọi nguồn lực và tâm trí để xây dựng những ngôi nhà riêng sang trọng (\"nhà ốp ván thơm\"), lo vun vén của cải cá nhân và tự biện hộ bằng lý do: ",["$","em","em-0",{"children":"\"Chưa đến thời điểm tái xây dựng Nhà CHÚA!\""}]]}],"\n",["$","p","p-3",{"children":["Đến năm 520 TCN (năm thứ hai triều vua Đa-ri-út I của Ba Tư), Đức Chúa Trời đã sai Tiên tri A-ghê đến công bố ",["$","strong","strong-0",{"children":"bốn sứ điệp sắc bén, súc tích trong vòng vỏn vẹn chưa đầy bốn tháng"}]," (từ tháng 8 đến tháng 12 năm 520 TCN) nhằm thức tỉnh toàn dân, tái lập thứ tự ưu tiên và khích lệ họ hoàn thành công trình thánh."]}],"\n",["$","p","p-4",{"children":["Mạch chính xuyên suốt toàn bộ sách là: ",["$","strong","strong-0",{"children":"Lời quở trách thói ích kỷ, đảo lộn thứ tự ưu tiên thuộc linh; mệnh lệnh khẩn thiết \"Hãy xem xét đường lối mình\"; lời hứa bảo chứng \"Ta ở cùng các con\"; khải tượng về vinh quang của Đền Thờ sau này sẽ vượt trội vinh quang trước; nguyên lý về sự thánh sạch đích thực; và chiếc nhẫn ấn hoàng gia trao cho Xô-rô-ba-bên — nối liền dòng dõi Đấng Mê-si-a đời đời."}]]}],"\n",["$","p","p-5",{"children":["Bài viết dưới đây tóm lược toàn diện 2 chương sách A-ghê qua bốn sứ điệp mang tính bước ngoặt lịch sử, giải mã hình bóng Đấng Christ và đúc kết những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-s-i-p-1-ti-ng-chu-ng-th-c-t-nh-c-i-b-y-t-i-th-ng-ch-ng-1","children":"1. Sứ Điệp 1: Tiếng Chuông Thức Tỉnh & Cái Bẫy \"Túi Thủng\" (Chương 1)"}],"\n",["$","p","p-6",{"children":["$","em","em-0",{"children":"Thời điểm công bố: Ngày 1 tháng 6 năm thứ hai vua Đa-ri-út (ngày lễ Trăng Mới — 29/08/520 TCN)"}]}],"\n",["$","p","p-7",{"children":"A-ghê chuyển giao lời Chúa nhắm thẳng vào Tổng trấn Xô-rô-ba-bên và Thầy Tế Lễ Thượng Phẩm Giê-hô-sua, vạch trần cái cớ trì hoãn của toàn dân:"}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39"]}]
+6:["$","$L3a",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 38: Xa-cha-ri","date":"Sep 21, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-21-tom-luoc-xa-cha-ri","excerpt":"Xa-cha-ri là sách thứ 38 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","image":"/assets/post-covers/zechariah.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 38: Xa-cha-ri cover image","primaryTag":"christianity","dateIso":"2026-09-20"},"nextPost":{"title":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni","date":"Sep 19, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-19-tom-luoc-so-pho-ni","excerpt":"Sô-phô-ni là sách thứ 36 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","image":"/assets/post-covers/zephaniah.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni cover image","primaryTag":"christianity","dateIso":"2026-09-18"},"hrefBase":"/blog"}]
+7:["$","$L3b",null,{"headings":[{"text":"1. Sứ Điệp 1: Tiếng Chuông Thức Tỉnh & Cái Bẫy \"Túi Thủng\" (Chương 1)","id":"1-s-i-p-1-ti-ng-chu-ng-th-c-t-nh-c-i-b-y-t-i-th-ng-ch-ng-1","level":2},{"text":"Điệp khúc thức tỉnh: \"Hãy xem xét đường lối mình!\" (1:5, 7)","id":"i-p-kh-c-th-c-t-nh-h-y-xem-x-t-ng-l-i-m-nh-1-5-7","level":3},{"text":"Mệnh lệnh hành động và Phản ứng mau lẹ (1:8, 12–15)","id":"m-nh-l-nh-h-nh-ng-v-ph-n-ng-mau-l-1-8-12-15","level":3},{"text":"2. Sứ Điệp 2: Đừng Nản Lòng & Vinh Quang Hậu Lai Vượt Bậc (Chương 2:1–9)","id":"2-s-i-p-2-ng-n-n-l-ng-vinh-quang-h-u-lai-v-t-b-c-ch-ng-2-1-9","level":2},{"text":"Ba Lời Khích Lệ Cương Quyết: \"Hãy Vững Lòng!\" (2:4–5)","id":"ba-l-i-kh-ch-l-c-ng-quy-t-h-y-v-ng-l-ng-2-4-5","level":3},{"text":"Lời Tiên Tri Vũ Trụ và Sự Đảo Ngược Vinh Quang (2:6–9):","id":"l-i-ti-n-tri-v-tr-v-s-o-ng-c-vinh-quang-2-6-9","level":3},{"text":"3. Sứ Điệp 3: Quy Luật Ô Uế & Lời Hứa Ban Phước Kịp Thời (Chương 2:10–19)","id":"3-s-i-p-3-quy-lu-t-u-l-i-h-a-ban-ph-c-k-p-th-i-ch-ng-2-10-19","level":2},{"text":"Bài học thuộc linh sâu sắc:","id":"b-i-h-c-thu-c-linh-s-u-s-c","level":3},{"text":"Lời Hứa Ban Phước Bất Ngờ (2:18–19):","id":"l-i-h-a-ban-ph-c-b-t-ng-2-18-19","level":3},{"text":"4. Sứ Điệp 4: Chiếc Nhẫn Ấn Hoàng Gia Cho Xô-rô-ba-bên (Chương 2:20–23)","id":"4-s-i-p-4-chi-c-nh-n-n-ho-ng-gia-cho-x-r-ba-b-n-ch-ng-2-20-23","level":2},{"text":"5. Sách A-ghê trong Bức Tranh Cứu Chuộc và Hình Bóng Đấng Christ","id":"5-s-ch-a-gh-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","level":2},{"text":"6. Bài Học Thực Tiễn Cho Đời Sống Cơ Đốc Nhân Hôm Nay","id":"6-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L3c",null,{"children":["$","$3d",null,{"name":"Next.MetadataOutlet","children":"$@3e"}]}]
+b:["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'CHÚA Vạn Quân phán như vầy: “Dân này nói: ‘Thời điểm chưa đến, tức là thời điểm xây cất Nhà CHÚA!’”' — A-ghê 1:2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+c:["$","p","p-8",{"children":"Đức Chúa Trời bóc trần sự giả hình bằng một câu hỏi chất vấn sâu cay:"}]
+d:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"'Có phải thời điểm để chính các ngươi sống trong những ngôi nhà ốp ván sang trọng, trong khi Nhà này vẫn còn hoang tàn sao?'"}]," — A-ghê 1:4",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-2","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+e:["$","h3","h3-0",{"id":"i-p-kh-c-th-c-t-nh-h-y-xem-x-t-ng-l-i-m-nh-1-5-7","children":"Điệp khúc thức tỉnh: \"Hãy xem xét đường lối mình!\" (1:5, 7)"}]
+f:["$","p","p-9",{"children":["Chúa kêu gọi dân chúng dừng lại để nhìn thẳng vào mối liên hệ mật thiết giữa ",["$","strong","strong-0",{"children":"sự nguội lạnh thuộc linh"}]," và ",["$","strong","strong-1",{"children":"sự khủng hoảng kinh tế"}]," mà họ đang gánh chịu:"]}]
+10:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'BÂY GIỜ, CHÚA VẠN QUÂN PHÁN NHƯ VẦY:",["$","br","br-0",{}],"\n","“HÃY XEM XÉT ĐƯỜNG LỐI CÁC NGƯƠI! (",["$","em","em-0",{"children":"Simu levavkhem 'al-darkhekhem"}],")",["$","br","br-1",{}],"\n","Các ngươi gieo nhiều, nhưng gặt ít;",["$","br","br-2",{}],"\n","Các ngươi ăn, nhưng không no;",["$","br","br-3",{}],"\n","Các ngươi uống, nhưng không đã khát;",["$","br","br-4",{}],"\n","Các ngươi mặc áo, nhưng không đủ ấm;",["$","br","br-5",{}],"\n","VÀ KẺ LÀM THUÊ ĐỂ TIỀN CÔNG MÌNH VÀO MỘT CÁI TÚI BỊ THỦNG!”'"]}]," — A-ghê 1:5–6",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-3","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+11:["$","p","p-10",{"children":"Chúa giải thích căn nguyên: Khi họ mong đợi nhiều, thì được ít; khi họ đem hoa lợi về nhà, chính Chúa đã thổi bay đi! Tại sao? Vì Nhà Chúa vẫn hoang tàn trong khi mỗi người đều hối hả lo cho nhà riêng mình. Hạn hán trên núi non, ngũ cốc, rượu mới, dầu và sức lao động của loài người chính là sự cảnh cáo đầy ân điển của Chúa để kéo lòng họ quay trở lại."}]
+12:["$","h3","h3-1",{"id":"m-nh-l-nh-h-nh-ng-v-ph-n-ng-mau-l-1-8-12-15","children":"Mệnh lệnh hành động và Phản ứng mau lẹ (1:8, 12–15)"}]
+13:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Mệnh lệnh"}],": ",["$","em","em-0",{"children":"\"Hãy đi lên núi, đem gỗ về và xây cất Nhà này; Ta sẽ hài lòng về nó và Ta sẽ được tôn vinh!\""}]," (1:8)."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Sự vâng phục tuyệt vời"}],": Khác với các thế hệ trước lưu đày vốn cứng lòng chống lại các tiên tri, lần này Xô-rô-ba-bên, Giê-hô-sua và toàn thể dân sót đã ",["$","strong","strong-1",{"children":"lắng nghe tiếng Chúa và kính sợ Ngài"}]," (1:12)."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Lời bảo chứng vô giá"}],": Đức Chúa Trời sai A-ghê mang đến một lời hứa ngắn gọn nhưng thay đổi tất cả: ",["$","strong","strong-1",{"children":"\"TA Ở CÙNG CÁC CON!\""}]," (1:13)."]}],"\n",["$","li","li-3",{"children":["Chúa khuấy động tâm linh của các nhà lãnh đạo và toàn dân; chỉ sau ",["$","strong","strong-0",{"children":"23 ngày"}]," kể từ khi nghe sứ điệp đầu tiên, công cuộc tái thiết Đền Thờ đã chính thức được khởi công rầm rộ vào ngày 24 tháng 6!"]}],"\n"]}]
+14:["$","hr","hr-1",{}]
+15:["$","h2","h2-1",{"id":"2-s-i-p-2-ng-n-n-l-ng-vinh-quang-h-u-lai-v-t-b-c-ch-ng-2-1-9","children":"2. Sứ Điệp 2: Đừng Nản Lòng & Vinh Quang Hậu Lai Vượt Bậc (Chương 2:1–9)"}]
+16:["$","p","p-11",{"children":["$","em","em-0",{"children":"Thời điểm công bố: Ngày 21 tháng 7 năm thứ hai vua Đa-ri-út (ngày thứ bảy và là đỉnh cao của Lễ Lều Tạm — 17/10/520 TCN)"}]}]
+17:["$","p","p-12",{"children":"Gần một tháng sau khi khởi công, một làn sóng thất vọng và nản lòng mới len lỏi vào cộng đồng. Những người già cả từng tận mắt chứng kiến Đền Thờ Sa-lô-môn nguy nga tráng lệ trước năm 586 TCN nhìn thấy ngôi đền mới xây bằng đá thô, thiếu vàng bạc, không có Hòm Giao Ước và cảm thấy nó quá nhỏ bé, tầm thường:"}]
+18:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["'Trong các ngươi, ai là người còn sống đã thấy Nhà này trong vinh quang trước đây của nó?",["$","br","br-0",{}],"\n","Và bây giờ các ngươi thấy nó thế nào? ",["$","strong","strong-0",{"children":"Há chẳng phải trong mắt các ngươi, nó như không có gì sao?"}],"' — A-ghê 2:3",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+19:["$","h3","h3-2",{"id":"ba-l-i-kh-ch-l-c-ng-quy-t-h-y-v-ng-l-ng-2-4-5","children":"Ba Lời Khích Lệ Cương Quyết: \"Hãy Vững Lòng!\" (2:4–5)"}]
+1a:["$","p","p-13",{"children":"Đức Chúa Trời không muốn con dân Ngài bị tê liệt bởi những hoài niệm vàng son của quá khứ. Ngài kêu gọi:"}]
+1b:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":["$","em","em-0",{"children":"\"Hãy vững lòng, hỡi Xô-rô-ba-bên!\""}]}],"\n",["$","li","li-1",{"children":["$","em","em-0",{"children":"\"Hãy vững lòng, hỡi Giê-hô-sua!\""}]}],"\n",["$","li","li-2",{"children":["$","em","em-0",{"children":"\"Hãy vững lòng, hỡi toàn thể dân sự của đất, và HÃY LÀM VIỆC; VÌ TA Ở CÙNG CÁC CON!\""}]}],"\n"]}]
+1c:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Lý do vững vàng: Giao ước mà Chúa đã lập khi dân ra khỏi Ai Cập vẫn còn nguyên vẹn, và ",["$","strong","strong-0",{"children":"\"Thần Ta vẫn ở giữa các con; ĐỪNG SỢ HÃI!\""}]," (2:5). Sự vĩ đại của Đền Thờ không nằm ở khối lượng vàng bạc dát trên tường, mà ở ",["$","strong","strong-1",{"children":"Sự Hiện Diện Sống Động của Thánh Linh Đức Chúa Trời"}],"!"]}],"\n"]}]
+1d:["$","h3","h3-3",{"id":"l-i-ti-n-tri-v-tr-v-s-o-ng-c-vinh-quang-2-6-9","children":"Lời Tiên Tri Vũ Trụ và Sự Đảo Ngược Vinh Quang (2:6–9):"}]
+1e:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":["'Vì CHÚA Vạn Quân phán như vầy: “Còn một lần nữa, trong ít lâu nữa, ",["$","strong","strong-0",{"children":"Ta sẽ làm rung chuyển các tầng trời và đất, biển và đất khô; Ta sẽ làm rung chuyển muôn dân, và điều ao ước của muôn dân sẽ đến; Ta sẽ làm cho Nhà này đầy dẫy vinh quang!"}],"...",["$","br","br-0",{}],"\n","Bạc là của Ta, vàng là của Ta, CHÚA Vạn Quân phán vậy.",["$","br","br-1",{}],"\n",["$","strong","strong-1",{"children":["VINH QUANG SAU NÀY CỦA NHÀ NÀY SẼ LỚN HƠN VINH QUANG TRƯỚC, CHÚA VẠN QUÂN PHÁN VẬY;",["$","br","br-0",{}],"\n","VÀ TẠI NƠI NÀY TA SẼ BAN SỰ BÌNH AN!"]}],"”' — A-ghê 2:6–9",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-5","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+1f:["$","p","p-14",{"children":["Lời hứa này vượt qua bức tường vật chất của Đền Thờ thứ hai: Vinh quang thật sẽ xuất hiện khi chính Con Đức Chúa Trời bước vào Đền Thờ này, mang lại sự bình an (",["$","em","em-0",{"children":"Shalom"}],") vĩnh cửu cho nhân loại."]}]
+20:["$","hr","hr-2",{}]
+21:["$","h2","h2-2",{"id":"3-s-i-p-3-quy-lu-t-u-l-i-h-a-ban-ph-c-k-p-th-i-ch-ng-2-10-19","children":"3. Sứ Điệp 3: Quy Luật Ô Uế & Lời Hứa Ban Phước Kịp Thời (Chương 2:10–19)"}]
+22:["$","p","p-15",{"children":["$","em","em-0",{"children":"Thời điểm công bố: Ngày 24 tháng 9 năm thứ hai vua Đa-ri-út (khoảng 18/12/520 TCN — ba tháng sau khi xây dựng)"}]}]
+23:["$","p","p-16",{"children":"A-ghê đưa ra một tình huống pháp lý giao ước để vấn đáp cùng các thầy tế lễ theo Luật Pháp Môi-se:"}]
+24:["$","h3","h3-4",{"id":"b-i-h-c-thu-c-linh-s-u-s-c","children":"Bài học thuộc linh sâu sắc:"}]
+25:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Sự thánh khiết không tự động lây lan"}],": Việc dân chúng trở về Đất Hứa hay việc xây Đền Thờ không tự động biến một đời sống tội lỗi thành thánh thiện."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Sự ô uế lây lan rất nhanh và làm hỏng mọi của lễ"}],": Một tấm lòng ô uế, vị kỷ và bất tuân sẽ làm ô uế tất cả những của lễ và công việc tay họ dâng lên Chúa (2:14)."]}],"\n"]}]
+26:["$","h3","h3-5",{"id":"l-i-h-a-ban-ph-c-b-t-ng-2-18-19","children":"Lời Hứa Ban Phước Bất Ngờ (2:18–19):"}]
+27:["$","p","p-17",{"children":"Vào tháng 9 (mùa đông Do Thái), vụ mùa cũ đã hết, mùa vụ mới chưa gieo trồng, trên các cành nho, cây vả, cây lựu, ô-liu hoàn toàn chưa có một trái nào; các kho thóc đều trống rỗng. Dưới mắt thường, chẳng có bất kỳ dấu hiệu tự nhiên nào của sự sung túc.\r\nThế nhưng, chính vào thời điểm đức tin ấy, khi dân Chúa đã dốc lòng vâng phục đặt nền móng Nhà Ngài, Đức Chúa Trời long trọng công bố:"}]
+28:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'HÃY XEM XÉT TỪ NGÀY NÀY TRỞ ĐI, TỪ NGÀY HAI MƯƠI BỐN THÁNG CHÍN...",["$","br","br-0",{}],"\n","TỪ NGÀY NÀY, TA SẼ BAN PHƯỚC CHO CÁC CON!'"]}]," — A-ghê 2:18–19",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-6","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+29:["$","p","p-18",{"children":"Phước hạnh của Chúa không phụ thuộc vào chu kỳ kinh tế trần gian, nhưng tuôn đổ ngay khoảnh khắc con người thật lòng thuận phục Ngài!"}]
+2a:["$","hr","hr-3",{}]
+2b:["$","h2","h2-3",{"id":"4-s-i-p-4-chi-c-nh-n-n-ho-ng-gia-cho-x-r-ba-b-n-ch-ng-2-20-23","children":"4. Sứ Điệp 4: Chiếc Nhẫn Ấn Hoàng Gia Cho Xô-rô-ba-bên (Chương 2:20–23)"}]
+2c:["$","p","p-19",{"children":["$","em","em-0",{"children":"Thời điểm công bố: Cùng ngày 24 tháng 9 năm thứ hai vua Đa-ri-út (18/12/520 TCN)"}]}]
+2d:["$","p","p-20",{"children":"Sứ điệp cuối cùng được gửi riêng cho Tổng trấn Xô-rô-ba-bên, mang ý nghĩa tiên tri Mê-si-a vô cùng trọng đại:"}]
+2e:["$","ol","ol-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Sự sụp đổ của các vương quốc thế gian"}],": Chúa sẽ làm rung chuyển trời đất, lật đổ ngai vàng của các vương quốc, phá tan sức mạnh quân sự của các dân ngoại, chiến xa và kỵ binh sẽ ngã quỵ bởi gươm của anh em mình (2:21–22)."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":["Chiếc Nhẫn Ấn Hoàng Gia (",["$","em","em-0",{"children":"Chotam"}],")"]}],":"]}],"\n"]}]
+2f:["$","blockquote","blockquote-6",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'CHÚA Vạn Quân phán: “Trong ngày ấy, Ta sẽ lấy ngươi, hỡi Xô-rô-ba-bên, con trai Sa-la-thi-ên, đầy tớ Ta,",["$","br","br-0",{}],"\n","VÀ TA SẼ ĐẶT NGƯƠI NHƯ MỘT CHIẾC NHẪN ẤN; VÌ TA ĐÃ CHỌN NGƯƠI!”",["$","br","br-1",{}],"\n","CHÚA Vạn Quân phán vậy.'"]}]," — A-ghê 2:23",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-7","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+30:["$","p","p-21",{"children":[["$","strong","strong-0",{"children":"Ý nghĩa thần học lịch sử tuyệt đỉnh"}],":"]}]
+31:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":["Trong thế giới cổ đại, ",["$","strong","strong-0",{"children":["nhẫn ấn (",["$","em","em-0",{"children":"signet ring"}],")"]}]," là biểu tượng tối cao của quyền lực, danh dự và quyền quyết định của một vị vua; vật gì được đóng dấu bằng nhẫn ấn của vua đều có giá trị pháp lý tuyệt đối không thể thay đổi."]}],"\n",["$","li","li-1",{"children":["Trước thời kỳ lưu đày, vì tội ác của vua Giê-hô-gia-kin (Côn-gia), Chúa đã phán lời rủa sả nghiêm khắc trong Giê-rê-mi 22:24: ",["$","em","em-0",{"children":"\"Dù Côn-gia là chiếc nhẫn ấn trên tay hữu Ta, Ta cũng sẽ giật ngươi ra khỏi đó!\""}]]}],"\n",["$","li","li-2",{"children":["Giờ đây, qua Xô-rô-ba-bên (cháu nội của Côn-gia), ",["$","strong","strong-0",{"children":"Đức Chúa Trời đảo ngược lời rủa sả và tái lập giao ước Đa-vít!"}]," Dù Xô-rô-ba-bên bấy giờ chỉ là một tổng trấn nhỏ bé dưới quyền hoàng đế Ba Tư, nhưng qua ông, dòng dõi Đấng Mê-si-a được bảo tồn trọn vẹn để dẫn đến sự ra đời của Vua muôn vua — Đức Chúa Jêsus Christ."]}],"\n"]}]
+32:["$","hr","hr-4",{}]
+33:["$","h2","h2-4",{"id":"5-s-ch-a-gh-trong-b-c-tranh-c-u-chu-c-v-h-nh-b-ng-ng-christ","children":"5. Sách A-ghê trong Bức Tranh Cứu Chuộc và Hình Bóng Đấng Christ"}]
+34:["$","ol","ol-2",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — Sự Ứng Nghiệm Trọn Vẹn Của \"Vinh Quang Đền Thờ Sau\" (A-ghê 2:9)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Đền Thờ do Xô-rô-ba-bên xây dựng (về sau được vua Hê-rốt trùng tu mở rộng) thiếu vắng những hiện vật linh thiêng của Đền Thờ Sa-lô-môn: không có Hòm Giao Ước, không có bảng đá Mười Điều Răn, không có bình ma-na, không có cây gậy trổ hoa của A-rôn, và không có đám mây vinh quang Shekinah hữu hình."}],"\n",["$","li","li-1",{"children":["Nhưng ",["$","strong","strong-0",{"children":"vinh quang của nó lại vượt trội hơn bội phần"}],", vì chính ",["$","strong","strong-1",{"children":"Ngôi Lời đã trở nên xác thịt và cư ngụ giữa nhân loại"}]," (Giăng 1:14). Chúa Giê-xu đã bước đi trong chính Đền Thờ này, giảng dạy lẽ thật, chữa lành người bệnh và công bố: ",["$","em","em-0",{"children":"\"Tại đây có Đấng cao trọng hơn Đền Thờ!\""}]," (Ma-thi-ơ 12:6)."]}],"\n",["$","li","li-2",{"children":"Thân thể phục sinh của Chúa Giê-xu chính là Đền Thờ Đích Thực và Tối Hậu của Đức Chúa Trời (Giăng 2:19–21)."}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — Chiếc Nhẫn Ấn Đời Đời Của Đức Chúa Cha"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Tên của Xô-rô-ba-bên xuất hiện trang trọng trong cả hai gia phả của Chúa Giê-xu trong Tân Ước: qua dòng dõi pháp lý của Giô-sép (Ma-thi-ơ 1:12) và qua dòng dõi huyết thống của Ma-ri (Lu-ca 3:27)."}],"\n",["$","li","li-1",{"children":["Chúa Giê-xu chính là Đấng mang trọn vẹn thẩm quyền của Đức Chúa Cha: ",["$","em","em-0",{"children":"\"Đức Chúa Trời đã ban ấn chứng của Ngài trên Con Người\""}]," (Giăng 6:27), Đấng nắm giữ chìa khóa Đa-vít đời đời."]}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Vương Quốc Không Thể Rúng Chuyển (Hê-bơ-rơ 12:26–28)"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Tác giả thư Hê-bơ-rơ trích dẫn trực tiếp ",["$","strong","strong-0",{"children":"A-ghê 2:6"}]," để khích lệ Hội Thánh:"]}],"\n"]}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":["'Tiếng Ngài lúc bấy giờ làm rúng động đất, nhưng nay Ngài đã hứa rằng: ",["$","strong","strong-0",{"children":"“Còn một lần nữa, Ta sẽ làm rúng động chẳng những đất mà thôi, nhưng cả trời nữa!”"}],"...",["$","br","br-0",{}],"\n","Vì thế, ",["$","strong","strong-1",{"children":"vì chúng ta nhận được một Vương Quốc không thể rúng chuyển, nên hãy biết ơn và lấy lòng kính sợ, tôn kính mà phục vụ Đức Chúa Trời một cách đẹp lòng Ngài!"}],"' — Hê-bơ-rơ 12:26, 28",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-8","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}],"\n"]}],"\n"]}]
+35:["$","hr","hr-5",{}]
+36:["$","h2","h2-5",{"id":"6-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","children":"6. Bài Học Thực Tiễn Cho Đời Sống Cơ Đốc Nhân Hôm Nay"}]
+37:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Tái lập thứ tự ưu tiên: Nước Đức Chúa Trời trước hết (Ma-thi-ơ 6:33)"}],": Đừng rơi vào cái bẫy của thế gian: dành mọi thời gian, tâm sức và tài chính để xây \"nhà ốp ván\" tiện nghi cho bản thân trong khi việc gây dựng Hội Thánh, thân thể Đấng Christ và công tác truyền giáo bị bỏ bê. Khi bạn đặt Chúa lên vị trí ưu tiên hàng đầu, Ngài sẽ chăm lo và bảo đảm mọi nhu cầu vật chất cho bạn."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Thoát khỏi cái bẫy của \"Chiếc Túi Thủng\""}],": Làm việc cật lực thâu đêm suốt sáng nhưng gạt Chúa ra khỏi đời sống chỉ đem lại sự hao mòn, bất an và trống rỗng (gieo nhiều gặt ít, ăn không no, tiền vào túi thủng). Phước hạnh bền vững đích thực chỉ đến từ sự ban phước chủ động của Đấng Tạo Hóa."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Đừng khinh dể những khởi đầu nhỏ bé"}],": Đừng để sự so sánh tiêu cực với thành công của người khác hay những hoài niệm về quá khứ làm tê liệt tinh thần phục vụ của bạn. Dù ân tứ hay công việc bạn làm hôm nay có vẻ nhỏ bé như \"không có gì\", hãy nhớ rằng: ",["$","strong","strong-1",{"children":"Chúa ở cùng bạn"}],", và Ngài có thể làm cho vinh quang sau này vượt trội hơn vinh quang trước!"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Hành động vâng lời ngay lập tức"}],": Cộng đồng thời A-ghê đã đáp ứng Lời Chúa chỉ sau 23 ngày. Đừng bao giờ trì hoãn sự vâng phục với lý do \"chưa đến thời điểm\". Hãy bắt tay vào hành động theo tiếng gọi của Thánh Linh ngay hôm nay!"]}],"\n"]}]
+38:["$","hr","hr-6",{}]
+39:["$","section","section-0",{"data-footnotes":true,"className":"footnotes","children":[["$","h2","h2-0",{"id":"footnotes","children":"Footnotes"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"id":"user-content-fn-4","children":["\n",["$","p","p-0",{"children":["Mọi trích dẫn Kinh Thánh trong bài viết được trích từ ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],", Vietnamese Bible, Inc. ",["$","a","a-0",{"href":"#user-content-fnref-4","data-footnote-backref":"","aria-label":"Back to reference 1","className":"data-footnote-backref","children":"↩"}]," ",["$","a","a-1",{"href":"#user-content-fnref-4-2","data-footnote-backref":"","aria-label":"Back to reference 1-2","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"2"}]]}]," ",["$","a","a-2",{"href":"#user-content-fnref-4-3","data-footnote-backref":"","aria-label":"Back to reference 1-3","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"3"}]]}]," ",["$","a","a-3",{"href":"#user-content-fnref-4-4","data-footnote-backref":"","aria-label":"Back to reference 1-4","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"4"}]]}]," ",["$","a","a-4",{"href":"#user-content-fnref-4-5","data-footnote-backref":"","aria-label":"Back to reference 1-5","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"5"}]]}]," ",["$","a","a-5",{"href":"#user-content-fnref-4-6","data-footnote-backref":"","aria-label":"Back to reference 1-6","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"6"}]]}]," ",["$","a","a-6",{"href":"#user-content-fnref-4-7","data-footnote-backref":"","aria-label":"Back to reference 1-7","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"7"}]]}]," ",["$","a","a-7",{"href":"#user-content-fnref-4-8","data-footnote-backref":"","aria-label":"Back to reference 1-8","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"8"}]]}]]}],"\n"]}],"\n"]}],"\n"]}]
+3e:null

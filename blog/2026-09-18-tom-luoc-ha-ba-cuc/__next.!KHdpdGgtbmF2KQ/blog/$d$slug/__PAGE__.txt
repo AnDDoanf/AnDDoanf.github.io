@@ -1,0 +1,272 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4b:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4c:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+4d:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+4e:"$Sreact.suspense"
+4:T4b7c,
+Sách Tiên Tri Ha-ba-cúc (tiếng Hê-bơ-rơ là *Chavaqquq* - חֲבַקּוּק, có gốc từ động từ *chabaq* nghĩa là "Ôm Ấp", "Bám Chặt" hoặc "Vật Lộn") là cuốn sách thứ ba mươi lăm trong Kinh Thánh, đứng thứ tám trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / *Trei Asar*) của Cựu Ước. Tác giả là Tiên tri Ha-ba-cúc, một học giả thuộc hàng ngũ Lê-vi thi hành chức vụ âm nhạc và phụng vụ trong Đền Thờ tại Giê-ru-sa-lem (thể hiện qua các thuật ngữ âm nhạc như *Shigionoth*, *Selah* và lời đề tặng cho trưởng ban nhạc ở cuối chương 3).
+
+Sách Ha-ba-cúc được trước tác vào khoảng những năm 605–597 TCN, dưới triều đại thoái hóa, bất công của vua Giê-hô-gia-kim tại vương quốc Giu-đa. Đây là giai đoạn lịch sử đầy biến động khi đế quốc Tân Ba-by-lôn (người Canh-đê) trỗi dậy thần tốc, vừa đè bẹp Ai Cập trong trận chiến Cạt-kê-mít lịch sử (605 TCN) và chuẩn bị tiến quân nghiền nát kinh thành Giê-ru-sa-lem.
+
+Khác biệt hoàn toàn với tất cả các sách tiên tri khác (vốn ghi lại lời Chúa phán cho dân chúng qua tiên tri), sách Ha-ba-cúc ghi lại **một cuộc đối thoại tâm linh kịch tính và sâu sắc giữa chính Tiên Tri và Đức Chúa Trời**. Trước sự hoành hành của bạo lực và cái ác, Ha-ba-cúc không giảng giải cho dân chúng mà quay sang chất vấn Đấng Tạo Hóa; từ những dằn vặt, trăn trở và nghi ngờ tột độ, ông được Chúa dẫn dắt lên đỉnh cao của đức tin kiên định và khúc ca ngợi khen bất hủ.
+
+Mạch chính xuyên suốt toàn bộ sách là: **Lời than thở trung thực trước sự im lặng dường như của Chúa; sự bàng hoàng khi biết Đức Chúa Trời dùng một đế quốc hung tàn hơn để xét xử dân Ngài; bản tuyên ngôn nền tảng của toàn bộ đức tin Kinh Thánh: "Kẻ kiêu ngạo thì lòng không ngay thẳng, nhưng NGƯỜI CÔNG CHÍNH SẼ SỐNG BỞI ĐỨC TIN"; năm lời nguyền rủa vạch trần số phận của mọi kẻ áp bức; và đỉnh cao là bài ca khải hoàn tuyên xưng niềm vui tuyệt đối nơi Chúa ngay cả khi mọi nguồn sống trần gian đều cạn kiệt.**
+
+Bài viết dưới đây tóm lược toàn diện 3 chương sách Ha-ba-cúc, giải mã nguyên lý "Công chính bởi đức tin" trong Tân Ước và đúc kết những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo **Kinh Thánh Bản Dịch Mới (NVB)**.
+
+---
+
+## 1. Nỗi Dằn Vặt Của Tiên Tri và Câu Trả Lời Gây Sốc Của Chúa (Chương 1:1–11)
+
+Sách mở đầu không phải bằng một sứ điệp giảng đạo, mà bằng tiếng kêu la thống thiết xé lòng của tiên tri hướng về Đấng Tối Cao:
+
+### Câu hỏi thứ nhất của Ha-ba-cúc: "Cho đến bao giờ, lạy Chúa?" (1:1–4)
+
+> **'Lạy CHÚA, con phải kêu cứu cho đến bao giờ mà Ngài không đoái nghe?  
+> Con phải kêu van cùng Ngài: “Bạo lực!” cho đến bao giờ mà Ngài không cứu rỗi?**  
+> Sao Ngài khiến con thấy sự gian ác và bắt con nhìn xem cảnh bạo tàn?  
+> Sự cướp phá và bạo lực ở ngay trước mặt con; sự tranh chấp nảy sinh và sự cãi lẫy dấy lên!  
+> **Vì thế, luật pháp bị tê liệt, và công lý chẳng bao giờ được thực thi; vì kẻ ác bao vây người công chính, nên công lý bị bóp méo!'** — Ha-ba-cúc 1:2–4[^4]
+
+Xã hội Giu-đa bấy giờ chìm ngập trong suy đồi: giới quyền quý bóc lột dân nghèo, các quan tòa bẻ cong công lý, luật pháp giao ước bị xem như rác rưởi. Ha-ba-cúc không chọn lối sống đạo đức giả hay thỏa hiệp; ông đem trọn vẹn nỗi bất bình, đau đớn và câu hỏi chân thành đến trình dâng nơi bàn chân Chúa.
+
+
+
+### Câu trả lời bất ngờ của Đức Chúa Trời: Ta dấy lên người Canh-đê! (1:5–11)
+Chúa không bảo vệ sự im lặng của Ngài, nhưng tiết lộ một kế hoạch lịch sử chấn động vượt ngoài mọi sự tưởng tượng của con người:
+
+> 'Hãy nhìn xem giữa các dân tộc và chú ý! Hãy kinh ngạc và sững sờ!  
+> **Vì Ta sắp làm một công việc trong thời đại các ngươi, một việc mà dẫu có ai thuật lại, các ngươi cũng chẳng tin!**  
+> Kìa, Ta đang dấy lên **người Canh-đê**, một dân tộc hung bạo và liều lĩnh, chúng rảo khắp đất rộng lớn để chiếm đoạt những nơi cư trú không thuộc về mình!' — Ha-ba-cúc 1:5–6[^4]
+
+Đức Chúa Trời miêu tả sức mạnh quân sự khủng khiếp của đế quốc Tân Ba-by-lôn:
+- Chúng là dân tộc đáng sợ và kinh hãi, tự lập ra luật pháp và quyền uy cho chính mình (1:7).
+- Ngựa của chúng nhanh hơn loài báo gấm, hung dữ hơn muông sói săn mồi ban đêm; kỵ binh phi như bay từ xa tới, lao vút như chim đại bàng sà xuống nuốt mồi (1:8).
+- Chúng coi khinh các vua chúa, xem các đồn lũy kiên cố như trò cười, đắp đất thành lũy rồi đánh chiếm dễ dàng (1:10).
+- Tội lỗi lớn nhất của chúng: **chúng xem chính sức mạnh bạo tàn của mình là thần linh của mình!** (1:11).
+
+---
+
+## 2. Thắc Mắc Lớn Hơn: Đấng Thánh Khiết và Kẻ Gian Ác (Chương 1:12 – 2:1)
+
+Câu trả lời thứ nhất của Chúa không dập tắt thắc mắc của Ha-ba-cúc, mà trái lại, đẩy ông vào một cuộc khủng hoảng thần học sâu sắc hơn: Làm sao Đấng Thánh Khiết lại có thể dùng một dân tộc gian ác gấp bội để trừng phạt dân của Ngài?
+
+### Câu hỏi thứ hai của Ha-ba-cúc: Mắt Ngài quá thánh sạch! (1:12–17)
+
+> 'Lạy CHÚA, Đức Chúa Trời của con, Đấng Thánh của con, há chẳng phải Ngài có từ đời đời sao?...  
+> **MẮT NGÀI QUÁ THÁNH KHIẾT CHẲNG THỂ NHÌN ĐIỀU ÁC, VÀ NGÀI KHÔNG THỂ DUNG THỨ SỰ GIAN TÀ!  
+> CỚ SAO NGÀI LẠI LẶNG NHÌN NHỮNG KẺ DỐI TRÁ?  
+> SAO NGÀI NÍN LẶNG KHI KẺ ÁC NUỐT CHỬNG NGƯỜI CÔNG CHÍNH HƠN NÓ?**' — Ha-ba-cúc 1:12a, 13[^4]
+
+
+
+Tiên tri dùng ẩn dụ người đánh cá tàn nhẫn: Kẻ xâm lược thả lưới vét sạch nhân loại như cá dưới biển, rồi quỳ lạy dâng hương tế lễ cho chính tấm lưới đánh cá của mình (1:14–16). Chẳng lẽ Chúa cứ để chúng vung gươm tàn sát các dân tộc không dứt mãi sao?
+
+### Quyết định kiên trì đứng nơi vọng đài canh gác (2:1):
+
+> 'Tôi sẽ đứng nơi vọng canh của tôi, đặt mình trên tháp lũy;  
+> **Tôi sẽ rình xem Ngài sẽ phán điều gì với tôi, và tôi sẽ trả lời thế nào về lời phàn nàn của tôi!**' — Ha-ba-cúc 2:1[^4]
+
+Ha-ba-cúc không bỏ đi trong giận dữ, cũng không rơi vào chủ nghĩa hoài nghi vô thần. Ông leo lên vọng đài cao, tĩnh lặng chờ đợi lời giải đáp từ Nhan Thánh Chúa.
+
+---
+
+## 3. Khải Tượng Bất Hủ: Người Công Chính Sống Bởi Đức Tin (Chương 2:2–5)
+
+Đức Chúa Trời đáp lời kiên nhẫn của người tôi tớ Ngài bằng một mệnh lệnh và một bản tuyên ngôn chân lý làm rung chuyển dòng chảy lịch sử cứu chuộc:
+
+> 'CHÚA đáp lời tôi rằng:  
+> **“Hãy viết khải tượng này ra, khắc thật rõ ràng trên các bảng đá, để người đang chạy cũng có thể đọc được!  
+> Vì khải tượng còn phải chờ đến kỳ hạn đã định; nó đang vội vã tiến về ngày cuối cùng và sẽ không hề lừa dối đâu!  
+> Dầu nó dường như chậm trễ, HÃY CHỜ ĐỢI NÓ; VÌ CHẮC CHẮN NÓ SẼ ĐẾN, SẼ KHÔNG CHẬM TRỄ ĐÂU!”**' — Ha-ba-cúc 2:2–3[^4]
+
+
+
+### Bản Tuyên Ngôn Trọng Tâm Của Toàn Bộ Kinh Thánh:
+
+> **'KÌA, KẺ KIÊU NGẠO THÌ TÂM HỒN NÓ KHÔNG NGAY THẲNG TRONG NÓ;  
+> NHƯNG NGƯỜI CÔNG CHÍNH SẼ SỐNG BỞI ĐỨC TIN (SỰ TRUNG TÍN — *Emunah*) CỦA MÌNH!'** — Ha-ba-cúc 2:4[^4]
+
+Từ ngữ Hê-bơ-rơ ***'Emunah*** hàm ý sự trung tín kiên trì, đức tin vững chắc, sự bám chặt vào giao ước của Đức Chúa Trời ngay cả khi đôi mắt trần gian không thể nhìn thấy lối thoát. Đây chính là kim chỉ nam cho người thuộc về Chúa qua mọi thời đại: **Giữa một thế giới hỗn loạn và khó hiểu, con người không sống bằng sự hiểu biết trọn vẹn mọi kế hoạch của Chúa, nhưng sống bằng sự tin cậy tuyệt đối nơi Đấng Công Chính cầm giữ tương lai!**
+
+---
+
+## 4. Năm Lời Khốn Cảnh Cáo Số Phận Kẻ Ác (Chương 2:6–20)
+
+Chúa khẳng định Ngài không hề làm ngơ trước tội ác của Ba-by-lôn. Chúng chỉ là công cụ tạm thời trong tay Ngài và sẽ phải gánh chịu bản án thảm khốc qua **5 lời khốn (*Woes*)**:
+
+
+
+### 1. Khốn cho kẻ tham lam cướp bóc và siết nợ (2:6–8)
+Kẻ gom góp của cải không thuộc về mình như chất đầy đồ cầm cố siết nợ; bất thình lình, những chủ nợ sẽ thức dậy và cắn nuốt, biến nó thành mồi ngon cho muôn dân.
+
+### 2. Khốn cho kẻ kiếm lợi bất chính để xây tổ trên cao (2:9–11)
+Kẻ dùng tiền của phi pháp để xây dựng cung điện nguy nga nhằm thoát khỏi tai họa:
+> *'Vì đá trong vách tường sẽ kêu la, và rui mè bằng gỗ từ mái nhà sẽ đáp lại!'* (2:11) — Tội ác ngấm vào từng viên gạch, thớ gỗ sẽ tố cáo kẻ thủ ác.
+
+### 3. Khốn cho kẻ xây dựng thành phố bằng máu và bất công (2:12–14)
+Mọi công trình của kẻ độc tài chỉ là mồi cho lửa thiêu rụi vô ích. Giữa sự đổ nát của các đế chế trần gian, vinh quang của Chúa sẽ ngự trị:
+> **'VÌ ĐẤT SẼ ĐẦY DÃY SỰ HIỂU BIẾT VỀ VINH QUANG CỦA CHÚA,  
+> NHƯ NƯỚC CHE LẤP BIỂN!'** — Ha-ba-cúc 2:14[^4]
+
+### 4. Khốn cho kẻ chuốc rượu làm nhục người lân cận (2:15–17)
+Kẻ chuốc say các nước láng giềng để nhìn xem sự trần truồng nhục nhã của họ; chén thịnh nộ từ tay hữu của CHÚA sẽ quay lại trên chính nó, sự sỉ nhục ô danh sẽ bao phủ vinh quang kiêu hãnh của nó.
+
+### 5. Khốn cho kẻ tôn thờ tượng chạm và thần tượng câm điếc (2:18–19)
+Khốn cho kẻ bảo khúc gỗ: *"Hãy thức dậy!"*, bảo hòn đá câm: *"Hãy trỗi dậy!"* Chúng được bọc vàng bạc lộng lẫy nhưng bên trong chẳng có chút sinh khí nào.
+
+### Đỉnh cao của sự tôn nghiêm thiên thượng:
+
+> **'NHƯNG CHÚA NGỰ TRONG ĐỀN THÁNH CỦA NGÀI;  
+> TOÀN THỂ TRÁI ĐẤT HÃY NÍN LẶNG TRƯỚC MẶT NGÀI!'** — Ha-ba-cúc 2:20[^4]
+
+Trước uy quyền tuyệt đối của Đấng Tối Cao đang cai trị vũ trụ, mọi sự kiêu ngạo, tranh cãi và ồn ào của loài người đều phải cúi đầu nín lặng trong sự kính sợ.
+
+---
+
+## 5. Khúc Ca Khải Hoàn: Đức Tin Vượt Trên Hoàn Cảnh (Chương 3)
+
+Chương 3 là bài cầu nguyện đồng thời là bài thánh ca phụng vụ theo điệu *Shigionoth* (nhịp điệu dồn dập, tha thiết và hào hùng):
+
+> 'Lạy CHÚA, con đã nghe danh tiếng Ngài và con kính sợ;  
+> **Lạy CHÚA, xin phục hưng công việc Ngài giữa các năm;  
+> Giữa các năm xin bày tỏ ra; GIỮA CƠN THỊNH NỘ, XIN NHỚ ĐẾN LÒNG THƯƠNG XÓT!**' — Ha-ba-cúc 3:2[^4]
+
+
+
+### Khải tượng Đức Chúa Trời giáng lâm uy nghiêm (*Theophany*, 3:3–15)
+Ha-ba-cúc hồi tưởng lại những cuộc giải cứu vĩ đại trong lịch sử Xuất Ê-díp-tô:
+- Đức Chúa Trời ngự đến từ Thê-man, Đấng Thánh đến từ núi Pha-ran (*Selah*).
+- Vinh quang Ngài che phủ các tầng trời, tiếng ca ngợi Ngài tràn ngập đất; ánh sáng chói lọi như mặt trời chiếu rọi, các tia sáng phát ra từ tay Ngài (3:3–4).
+- Dịch bệnh đi trước mặt Ngài, ngọn lửa hừng theo sau chân Ngài. Ngài đứng và làm rúng động đất; các ngọn núi cổ đại vỡ vụn, các gò đồi đời đời phải sụp lạy (3:5–6).
+- Ngài cỡi ngựa và chiến xa cứu rỗi vượt qua biển sâu, bẻ gãy đầu thủ lĩnh quân thù để giải cứu dân Ngài và Đấng được xức dầu của Ngài (3:13–15).
+
+### Khúc Tuyên Ngôn Đức Tin Vĩ Đại Nhất Toàn Bộ Cựu Ước (3:17–19):
+Trước viễn cảnh cuộc xâm lược tàn khốc sắp ập đến của Ba-by-lôn, dù ruột gan run rẩy, môi run cầm cập và xương cốt rã rời (3:16), Ha-ba-cúc cất lên khúc ca đức tin bất hủ:
+
+> **'DÙ CHO CÂY VẢ SẼ KHÔNG NỨT LỘC,  
+> VÀ TRÊN CÁC CÂY NHO KHÔNG CÓ TRÁI;  
+> DẦU HOA LỢI CÂY Ô-LIU BỊ MẤT MÙA,  
+> VÀ CÁC THỬA RUỘNG KHÔNG SINH RA LƯƠNG THỰC;  
+> BẦY CHIEN BỊ DỨT KHỎI CHUỒNG,  
+> VÀ CHẲNG CÒN BÒ TRONG CÁC CHUỒNG NỮA;**  
+>  
+> **NHƯNG TÔI SẼ VUI MỪNG TRONG CHÚA,  
+> TÔI SẼ HỚN HỞ TRONG ĐỨC CHÚA TRỜI CỦA SỰ CỨU RỖI TÔI!**  
+>  
+> **CHÚA LÀ CHÚA LÀ SỨC MẠNH CỦA TÔI;  
+> NGÀI LÀM CHO CHÂN TÔI LẸ NHƯ CHÂN HƯƠU,  
+> VÀ DẪN TÔI BƯỚC ĐI TRÊN CÁC NƠI CAO!'** — Ha-ba-cúc 3:17–19[^4]
+
+Đây là đỉnh cao của sự trưởng thành tâm linh: Niềm vui của người tin kính không còn bị trói buộc hay phụ thuộc vào sự thịnh vượng vật chất (cây vả, cây nho, ô-liu, đàn súc vật), mà **neo chặt tuyệt đối vào chính Bản Thể Đấng Tự Hữu Hằng Hữu**.
+
+---
+
+## 6. Sách Ha-ba-cúc trong Bức Tranh Cứu Chuộc và Tân Ước
+
+Nguyên lý **"Người công chính sống bởi đức tin" (Ha-ba-cúc 2:4)** là một trong những mạch nguồn thần học quan trọng nhất kết nối Cựu Ước và Tân Ước, được trích dẫn ở ba vị trí the chốt:
+
+
+
+1. **Rô-ma 1:17 — Trọng tâm của Phúc Âm Ân Điển**:
+   - Sứ đồ Phao-lô dùng câu này làm nền tảng tuyên xưng: *"Vì trong Tin Lành này, sự công chính của Đức Chúa Trời được bày tỏ từ đức tin đến đức tin, như có chép rằng: ‘Người công chính sẽ sống bởi đức tin!’"* (Rô-ma 1:17). Đây cũng chính là câu Kinh Thánh đã làm bùng cháy tâm linh nhà cải chánh **Martin Luther**, khai sinh phong trào Cải Chánh Kháng Cách với giáo lý cốt lõi *Sola Fide* (Duy Đức Tin).
+
+2. **Ga-la-ti 3:11 — Sự Tự Do Khỏi Ách Luật Pháp**:
+   - Phao-lô khẳng định không một ai có thể tự cứu mình bằng công đức cá nhân hay sự tuân giữ Luật Pháp bề ngoài: *"Rõ ràng là chẳng có ai được xưng công chính trước mặt Đức Chúa Trời bởi luật pháp, vì ‘Người công chính sẽ sống bởi đức tin!’"*
+
+3. **Hê-bơ-rơ 10:37–38 — Sự Kiên Trì Của Người Đi Theo Chúa**:
+   - Tác giả sách Hê-bơ-rơ khích lệ các tín hữu đang chịu bắt bớ hãy giữ vững đức tin nơi Đấng Christ: *"Còn một ít lâu nữa, Đấng phải đến sẽ đến, Ngài không chậm trễ đâu. Nhưng người công chính của Ta sẽ sống bởi đức tin; nếu người ấy lui đi, linh hồn Ta chẳng đẹp lòng về người!"*
+
+4. **Chúa Giê-xu — Sự Vâng Phục Trọn Hảo Tại Vườn Ghết-sê-ma-nê**:
+   - Hình ảnh Ha-ba-cúc run rẩy trước chén phán xét nhưng trọn vẹn vâng phục tôn vinh Chúa dự phóng trực tiếp về **Đức Chúa Jêsus Christ trong đêm tại vườn Ghết-sê-ma-nê**: Ngài đã đổ mồ hôi như những giọt máu lớn, đối diện với chén đắng của tội lỗi nhân loại, nhưng tuyên xưng đức tin tuyệt đối: *"Xin đừng theo ý Con, nhưng xin theo ý Cha!"* (Lu-ca 22:42).
+
+---
+
+## 7. Bài Học Thực Tiễn Cho Đời Sống Cơ Đốc Nhân Hôm Nay
+
+- **Đem mọi thắc mắc và hoang mang đến với Chúa**: Đừng trốn tránh hay che giấu những nghi ngờ, nỗi đau bằng sự giả hình tôn giáo. Hãy học nơi Ha-ba-cúc: can đảm đem những câu hỏi trăn trở nhất về sự bất công, hoạn nạn đến quỳ gối trước Nhan Thánh Chúa trong tinh thần khiêm nhường lắng nghe.
+- **Leo lên "Vọng Đài Tâm Linh" để chờ đợi**: Khi hoàn cảnh xung quanh trở nên khó hiểu và bế tắc, hãy rút lui khỏi những ồn ào của mạng xã hội và định kiến trần gian; hãy leo lên "vọng đài" của Lời Chúa và sự cầu nguyện để lắng nghe tiếng phán êm dịu của Ngài.
+- **Sống bởi Đức Tin, không sống theo Mắt Thấy (2 Cô-rinh-tô 5:7)**: Đừng để lòng tin cậy nơi Chúa bị dao động bởi các biến động chính trị, suy thoái kinh tế hay hoàn cảnh trần thế. Người thuộc về Chúa nhìn thế giới qua lăng kính của Lời Hứa đời đời, chứ không nhìn Lời Chúa qua lăng kính biến động của hoàn cảnh.
+- **Bí quyết của Niềm Vui Đắc Thắng ("Dù cây vả không ra hoa...")**: Hãy tra xét xem nền tảng niềm vui của bạn đang đặt ở đâu: nơi tài khoản ngân hàng, sự nghiệp, sức khỏe, tiện nghi (cây vả, cây nho, ô-liu...) hay đặt nơi chính Cứu Chúa Giê-xu? Khi Đức Chúa Trời là Gia Nghiệp tối thượng của cuộc đời bạn, bạn sẽ có thể cất cao bài ca đắc thắng và nhảy múa như nai rừng trên các đỉnh núi cao ngay giữa đêm tối gian truân nhất!
+
+---
+
+[^1]: F. F. Bruce (1993). *Habakkuk* in Thomas Edward McComiskey (ed.), *The Minor Prophets: An Exegetical and Expository Commentary*. Baker Academic.
+[^2]: Kenneth L. Barker & Waylon Bailey (1999). *Micah, Nahum, Habakkuk, Zephaniah* (The New American Commentary - NAC, Vol. 20). Broadman & Holman Publishers.
+[^3]: David W. Baker (1988). *Nahum, Habakkuk and Zephaniah: An Introduction and Commentary* (Tyndale Old Testament Commentaries - TOTC). InterVarsity Press.
+[^4]: Mọi trích dẫn Kinh Thánh trong bài viết được trích từ **Kinh Thánh Bản Dịch Mới (NVB)**, Vietnamese Bible, Inc.
+
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"Tóm lược Kinh Thánh sách thứ 35: Ha-ba-cúc","date":"$D2026-09-18T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","p","p-0",{"children":["Sách Tiên Tri Ha-ba-cúc (tiếng Hê-bơ-rơ là ",["$","em","em-0",{"children":"Chavaqquq"}]," - חֲבַקּוּק, có gốc từ động từ ",["$","em","em-1",{"children":"chabaq"}]," nghĩa là \"Ôm Ấp\", \"Bám Chặt\" hoặc \"Vật Lộn\") là cuốn sách thứ ba mươi lăm trong Kinh Thánh, đứng thứ tám trong nhóm Mười Hai Tiên Tri Nhỏ (Tiểu Tiên Tri / ",["$","em","em-2",{"children":"Trei Asar"}],") của Cựu Ước. Tác giả là Tiên tri Ha-ba-cúc, một học giả thuộc hàng ngũ Lê-vi thi hành chức vụ âm nhạc và phụng vụ trong Đền Thờ tại Giê-ru-sa-lem (thể hiện qua các thuật ngữ âm nhạc như ",["$","em","em-3",{"children":"Shigionoth"}],", ",["$","em","em-4",{"children":"Selah"}]," và lời đề tặng cho trưởng ban nhạc ở cuối chương 3)."]}],"\n",["$","p","p-1",{"children":"Sách Ha-ba-cúc được trước tác vào khoảng những năm 605–597 TCN, dưới triều đại thoái hóa, bất công của vua Giê-hô-gia-kim tại vương quốc Giu-đa. Đây là giai đoạn lịch sử đầy biến động khi đế quốc Tân Ba-by-lôn (người Canh-đê) trỗi dậy thần tốc, vừa đè bẹp Ai Cập trong trận chiến Cạt-kê-mít lịch sử (605 TCN) và chuẩn bị tiến quân nghiền nát kinh thành Giê-ru-sa-lem."}],"\n",["$","p","p-2",{"children":["Khác biệt hoàn toàn với tất cả các sách tiên tri khác (vốn ghi lại lời Chúa phán cho dân chúng qua tiên tri), sách Ha-ba-cúc ghi lại ",["$","strong","strong-0",{"children":"một cuộc đối thoại tâm linh kịch tính và sâu sắc giữa chính Tiên Tri và Đức Chúa Trời"}],". Trước sự hoành hành của bạo lực và cái ác, Ha-ba-cúc không giảng giải cho dân chúng mà quay sang chất vấn Đấng Tạo Hóa; từ những dằn vặt, trăn trở và nghi ngờ tột độ, ông được Chúa dẫn dắt lên đỉnh cao của đức tin kiên định và khúc ca ngợi khen bất hủ."]}],"\n",["$","p","p-3",{"children":["Mạch chính xuyên suốt toàn bộ sách là: ",["$","strong","strong-0",{"children":"Lời than thở trung thực trước sự im lặng dường như của Chúa; sự bàng hoàng khi biết Đức Chúa Trời dùng một đế quốc hung tàn hơn để xét xử dân Ngài; bản tuyên ngôn nền tảng của toàn bộ đức tin Kinh Thánh: \"Kẻ kiêu ngạo thì lòng không ngay thẳng, nhưng NGƯỜI CÔNG CHÍNH SẼ SỐNG BỞI ĐỨC TIN\"; năm lời nguyền rủa vạch trần số phận của mọi kẻ áp bức; và đỉnh cao là bài ca khải hoàn tuyên xưng niềm vui tuyệt đối nơi Chúa ngay cả khi mọi nguồn sống trần gian đều cạn kiệt."}]]}],"\n",["$","p","p-4",{"children":["Bài viết dưới đây tóm lược toàn diện 3 chương sách Ha-ba-cúc, giải mã nguyên lý \"Công chính bởi đức tin\" trong Tân Ước và đúc kết những bài học thực tiễn cho đời sống Cơ Đốc nhân hôm nay, với các phân đoạn Kinh Thánh được trích dẫn theo ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],"."]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-0",{"id":"1-n-i-d-n-v-t-c-a-ti-n-tri-v-c-u-tr-l-i-g-y-s-c-c-a-ch-a-ch-ng-1-1-11","children":"1. Nỗi Dằn Vặt Của Tiên Tri và Câu Trả Lời Gây Sốc Của Chúa (Chương 1:1–11)"}],"\n",["$","p","p-5",{"children":"Sách mở đầu không phải bằng một sứ điệp giảng đạo, mà bằng tiếng kêu la thống thiết xé lòng của tiên tri hướng về Đấng Tối Cao:"}],"\n",["$","h3","h3-0",{"id":"c-u-h-i-th-nh-t-c-a-ha-ba-c-c-cho-n-bao-gi-l-y-ch-a-1-1-4","children":"Câu hỏi thứ nhất của Ha-ba-cúc: \"Cho đến bao giờ, lạy Chúa?\" (1:1–4)"}],"\n",["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'Lạy CHÚA, con phải kêu cứu cho đến bao giờ mà Ngài không đoái nghe?",["$","br","br-0",{}],"\n","Con phải kêu van cùng Ngài: “Bạo lực!” cho đến bao giờ mà Ngài không cứu rỗi?"]}],["$","br","br-0",{}],"\n","Sao Ngài khiến con thấy sự gian ác và bắt con nhìn xem cảnh bạo tàn?","$Lb","\n","Sự cướp phá và bạo lực ở ngay trước mặt con; sự tranh chấp nảy sinh và sự cãi lẫy dấy lên!","$Lc","\n","$Ld"," — Ha-ba-cúc 1:2–4","$Le"]}],"\n"]}],"\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a"]}]
+6:["$","$L4b",null,{"previousPost":{"title":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni","date":"Sep 19, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-19-tom-luoc-so-pho-ni","excerpt":"Sô-phô-ni là sách thứ 36 trong Kinh Thánh và thuộc Cựu Ước. Mạch chính của sách có thể tóm lại...","image":"/assets/post-covers/zephaniah.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 36: Sô-phô-ni cover image","primaryTag":"christianity","dateIso":"2026-09-18"},"nextPost":{"title":"Tóm lược Kinh Thánh sách thứ 34: Na-hum","date":"Sep 17, 2026","category":"faith","categories":[],"tags":["christianity"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-09-17-tom-luoc-na-hum","excerpt":"Sách Tiên Tri Na-hum (tiếng Hê-bơ-rơ là Nachum - נַחוּם, nghĩa là \"Sự An Ủi\" hay \"Đấng An Ủi\") là...","image":"/assets/post-covers/nahum.jpg","imageAlt":"Tóm lược Kinh Thánh sách thứ 34: Na-hum cover image","primaryTag":"christianity","dateIso":"2026-09-16"},"hrefBase":"/blog"}]
+7:["$","$L4c",null,{"headings":[{"text":"1. Nỗi Dằn Vặt Của Tiên Tri và Câu Trả Lời Gây Sốc Của Chúa (Chương 1:1–11)","id":"1-n-i-d-n-v-t-c-a-ti-n-tri-v-c-u-tr-l-i-g-y-s-c-c-a-ch-a-ch-ng-1-1-11","level":2},{"text":"Câu hỏi thứ nhất của Ha-ba-cúc: \"Cho đến bao giờ, lạy Chúa?\" (1:1–4)","id":"c-u-h-i-th-nh-t-c-a-ha-ba-c-c-cho-n-bao-gi-l-y-ch-a-1-1-4","level":3},{"text":"Câu trả lời bất ngờ của Đức Chúa Trời: Ta dấy lên người Canh-đê! (1:5–11)","id":"c-u-tr-l-i-b-t-ng-c-a-c-ch-a-tr-i-ta-d-y-l-n-ng-i-canh-1-5-11","level":3},{"text":"2. Thắc Mắc Lớn Hơn: Đấng Thánh Khiết và Kẻ Gian Ác (Chương 1:12 – 2:1)","id":"2-th-c-m-c-l-n-h-n-ng-th-nh-khi-t-v-k-gian-c-ch-ng-1-12-2-1","level":2},{"text":"Câu hỏi thứ hai của Ha-ba-cúc: Mắt Ngài quá thánh sạch! (1:12–17)","id":"c-u-h-i-th-hai-c-a-ha-ba-c-c-m-t-ng-i-qu-th-nh-s-ch-1-12-17","level":3},{"text":"Quyết định kiên trì đứng nơi vọng đài canh gác (2:1):","id":"quy-t-nh-ki-n-tr-ng-n-i-v-ng-i-canh-g-c-2-1","level":3},{"text":"3. Khải Tượng Bất Hủ: Người Công Chính Sống Bởi Đức Tin (Chương 2:2–5)","id":"3-kh-i-t-ng-b-t-h-ng-i-c-ng-ch-nh-s-ng-b-i-c-tin-ch-ng-2-2-5","level":2},{"text":"Bản Tuyên Ngôn Trọng Tâm Của Toàn Bộ Kinh Thánh:","id":"b-n-tuy-n-ng-n-tr-ng-t-m-c-a-to-n-b-kinh-th-nh","level":3},{"text":"4. Năm Lời Khốn Cảnh Cáo Số Phận Kẻ Ác (Chương 2:6–20)","id":"4-n-m-l-i-kh-n-c-nh-c-o-s-ph-n-k-c-ch-ng-2-6-20","level":2},{"text":"1. Khốn cho kẻ tham lam cướp bóc và siết nợ (2:6–8)","id":"1-kh-n-cho-k-tham-lam-c-p-b-c-v-si-t-n-2-6-8","level":3},{"text":"2. Khốn cho kẻ kiếm lợi bất chính để xây tổ trên cao (2:9–11)","id":"2-kh-n-cho-k-ki-m-l-i-b-t-ch-nh-x-y-t-tr-n-cao-2-9-11","level":3},{"text":"3. Khốn cho kẻ xây dựng thành phố bằng máu và bất công (2:12–14)","id":"3-kh-n-cho-k-x-y-d-ng-th-nh-ph-b-ng-m-u-v-b-t-c-ng-2-12-14","level":3},{"text":"4. Khốn cho kẻ chuốc rượu làm nhục người lân cận (2:15–17)","id":"4-kh-n-cho-k-chu-c-r-u-l-m-nh-c-ng-i-l-n-c-n-2-15-17","level":3},{"text":"5. Khốn cho kẻ tôn thờ tượng chạm và thần tượng câm điếc (2:18–19)","id":"5-kh-n-cho-k-t-n-th-t-ng-ch-m-v-th-n-t-ng-c-m-i-c-2-18-19","level":3},{"text":"Đỉnh cao của sự tôn nghiêm thiên thượng:","id":"nh-cao-c-a-s-t-n-nghi-m-thi-n-th-ng","level":3},{"text":"5. Khúc Ca Khải Hoàn: Đức Tin Vượt Trên Hoàn Cảnh (Chương 3)","id":"5-kh-c-ca-kh-i-ho-n-c-tin-v-t-tr-n-ho-n-c-nh-ch-ng-3","level":2},{"text":"Khải tượng Đức Chúa Trời giáng lâm uy nghiêm (Theophany, 3:3–15)","id":"kh-i-t-ng-c-ch-a-tr-i-gi-ng-l-m-uy-nghi-m-theophany-3-3-15","level":3},{"text":"Khúc Tuyên Ngôn Đức Tin Vĩ Đại Nhất Toàn Bộ Cựu Ước (3:17–19):","id":"kh-c-tuy-n-ng-n-c-tin-v-i-nh-t-to-n-b-c-u-c-3-17-19","level":3},{"text":"6. Sách Ha-ba-cúc trong Bức Tranh Cứu Chuộc và Tân Ước","id":"6-s-ch-ha-ba-c-c-trong-b-c-tranh-c-u-chu-c-v-t-n-c","level":2},{"text":"7. Bài Học Thực Tiễn Cho Đời Sống Cơ Đốc Nhân Hôm Nay","id":"7-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L4d",null,{"children":["$","$4e",null,{"name":"Next.MetadataOutlet","children":"$@4f"}]}]
+b:["$","br","br-1",{}]
+c:["$","br","br-2",{}]
+d:["$","strong","strong-1",{"children":"Vì thế, luật pháp bị tê liệt, và công lý chẳng bao giờ được thực thi; vì kẻ ác bao vây người công chính, nên công lý bị bóp méo!'"}]
+e:["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]
+f:["$","p","p-6",{"children":"Xã hội Giu-đa bấy giờ chìm ngập trong suy đồi: giới quyền quý bóc lột dân nghèo, các quan tòa bẻ cong công lý, luật pháp giao ước bị xem như rác rưởi. Ha-ba-cúc không chọn lối sống đạo đức giả hay thỏa hiệp; ông đem trọn vẹn nỗi bất bình, đau đớn và câu hỏi chân thành đến trình dâng nơi bàn chân Chúa."}]
+10:["$","h3","h3-1",{"id":"c-u-tr-l-i-b-t-ng-c-a-c-ch-a-tr-i-ta-d-y-l-n-ng-i-canh-1-5-11","children":"Câu trả lời bất ngờ của Đức Chúa Trời: Ta dấy lên người Canh-đê! (1:5–11)"}]
+11:["$","p","p-7",{"children":"Chúa không bảo vệ sự im lặng của Ngài, nhưng tiết lộ một kế hoạch lịch sử chấn động vượt ngoài mọi sự tưởng tượng của con người:"}]
+12:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":["'Hãy nhìn xem giữa các dân tộc và chú ý! Hãy kinh ngạc và sững sờ!",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":"Vì Ta sắp làm một công việc trong thời đại các ngươi, một việc mà dẫu có ai thuật lại, các ngươi cũng chẳng tin!"}],["$","br","br-1",{}],"\n","Kìa, Ta đang dấy lên ",["$","strong","strong-1",{"children":"người Canh-đê"}],", một dân tộc hung bạo và liều lĩnh, chúng rảo khắp đất rộng lớn để chiếm đoạt những nơi cư trú không thuộc về mình!' — Ha-ba-cúc 1:5–6",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-2","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+13:["$","p","p-8",{"children":"Đức Chúa Trời miêu tả sức mạnh quân sự khủng khiếp của đế quốc Tân Ba-by-lôn:"}]
+14:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Chúng là dân tộc đáng sợ và kinh hãi, tự lập ra luật pháp và quyền uy cho chính mình (1:7)."}],"\n",["$","li","li-1",{"children":"Ngựa của chúng nhanh hơn loài báo gấm, hung dữ hơn muông sói săn mồi ban đêm; kỵ binh phi như bay từ xa tới, lao vút như chim đại bàng sà xuống nuốt mồi (1:8)."}],"\n",["$","li","li-2",{"children":"Chúng coi khinh các vua chúa, xem các đồn lũy kiên cố như trò cười, đắp đất thành lũy rồi đánh chiếm dễ dàng (1:10)."}],"\n",["$","li","li-3",{"children":["Tội lỗi lớn nhất của chúng: ",["$","strong","strong-0",{"children":"chúng xem chính sức mạnh bạo tàn của mình là thần linh của mình!"}]," (1:11)."]}],"\n"]}]
+15:["$","hr","hr-1",{}]
+16:["$","h2","h2-1",{"id":"2-th-c-m-c-l-n-h-n-ng-th-nh-khi-t-v-k-gian-c-ch-ng-1-12-2-1","children":"2. Thắc Mắc Lớn Hơn: Đấng Thánh Khiết và Kẻ Gian Ác (Chương 1:12 – 2:1)"}]
+17:["$","p","p-9",{"children":"Câu trả lời thứ nhất của Chúa không dập tắt thắc mắc của Ha-ba-cúc, mà trái lại, đẩy ông vào một cuộc khủng hoảng thần học sâu sắc hơn: Làm sao Đấng Thánh Khiết lại có thể dùng một dân tộc gian ác gấp bội để trừng phạt dân của Ngài?"}]
+18:["$","h3","h3-2",{"id":"c-u-h-i-th-hai-c-a-ha-ba-c-c-m-t-ng-i-qu-th-nh-s-ch-1-12-17","children":"Câu hỏi thứ hai của Ha-ba-cúc: Mắt Ngài quá thánh sạch! (1:12–17)"}]
+19:["$","blockquote","blockquote-2",{"children":["\n",["$","p","p-0",{"children":["'Lạy CHÚA, Đức Chúa Trời của con, Đấng Thánh của con, há chẳng phải Ngài có từ đời đời sao?...",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":["MẮT NGÀI QUÁ THÁNH KHIẾT CHẲNG THỂ NHÌN ĐIỀU ÁC, VÀ NGÀI KHÔNG THỂ DUNG THỨ SỰ GIAN TÀ!",["$","br","br-0",{}],"\n","CỚ SAO NGÀI LẠI LẶNG NHÌN NHỮNG KẺ DỐI TRÁ?",["$","br","br-1",{}],"\n","SAO NGÀI NÍN LẶNG KHI KẺ ÁC NUỐT CHỬNG NGƯỜI CÔNG CHÍNH HƠN NÓ?"]}],"' — Ha-ba-cúc 1:12a, 13",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-3","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+1a:["$","p","p-10",{"children":"Tiên tri dùng ẩn dụ người đánh cá tàn nhẫn: Kẻ xâm lược thả lưới vét sạch nhân loại như cá dưới biển, rồi quỳ lạy dâng hương tế lễ cho chính tấm lưới đánh cá của mình (1:14–16). Chẳng lẽ Chúa cứ để chúng vung gươm tàn sát các dân tộc không dứt mãi sao?"}]
+1b:["$","h3","h3-3",{"id":"quy-t-nh-ki-n-tr-ng-n-i-v-ng-i-canh-g-c-2-1","children":"Quyết định kiên trì đứng nơi vọng đài canh gác (2:1):"}]
+1c:["$","blockquote","blockquote-3",{"children":["\n",["$","p","p-0",{"children":["'Tôi sẽ đứng nơi vọng canh của tôi, đặt mình trên tháp lũy;",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":"Tôi sẽ rình xem Ngài sẽ phán điều gì với tôi, và tôi sẽ trả lời thế nào về lời phàn nàn của tôi!"}],"' — Ha-ba-cúc 2:1",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-4","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+1d:["$","p","p-11",{"children":"Ha-ba-cúc không bỏ đi trong giận dữ, cũng không rơi vào chủ nghĩa hoài nghi vô thần. Ông leo lên vọng đài cao, tĩnh lặng chờ đợi lời giải đáp từ Nhan Thánh Chúa."}]
+1e:["$","hr","hr-2",{}]
+1f:["$","h2","h2-2",{"id":"3-kh-i-t-ng-b-t-h-ng-i-c-ng-ch-nh-s-ng-b-i-c-tin-ch-ng-2-2-5","children":"3. Khải Tượng Bất Hủ: Người Công Chính Sống Bởi Đức Tin (Chương 2:2–5)"}]
+20:["$","p","p-12",{"children":"Đức Chúa Trời đáp lời kiên nhẫn của người tôi tớ Ngài bằng một mệnh lệnh và một bản tuyên ngôn chân lý làm rung chuyển dòng chảy lịch sử cứu chuộc:"}]
+21:["$","blockquote","blockquote-4",{"children":["\n",["$","p","p-0",{"children":["'CHÚA đáp lời tôi rằng:",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":["“Hãy viết khải tượng này ra, khắc thật rõ ràng trên các bảng đá, để người đang chạy cũng có thể đọc được!",["$","br","br-0",{}],"\n","Vì khải tượng còn phải chờ đến kỳ hạn đã định; nó đang vội vã tiến về ngày cuối cùng và sẽ không hề lừa dối đâu!",["$","br","br-1",{}],"\n","Dầu nó dường như chậm trễ, HÃY CHỜ ĐỢI NÓ; VÌ CHẮC CHẮN NÓ SẼ ĐẾN, SẼ KHÔNG CHẬM TRỄ ĐÂU!”"]}],"' — Ha-ba-cúc 2:2–3",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-5","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+22:["$","h3","h3-4",{"id":"b-n-tuy-n-ng-n-tr-ng-t-m-c-a-to-n-b-kinh-th-nh","children":"Bản Tuyên Ngôn Trọng Tâm Của Toàn Bộ Kinh Thánh:"}]
+23:["$","blockquote","blockquote-5",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'KÌA, KẺ KIÊU NGẠO THÌ TÂM HỒN NÓ KHÔNG NGAY THẲNG TRONG NÓ;",["$","br","br-0",{}],"\n","NHƯNG NGƯỜI CÔNG CHÍNH SẼ SỐNG BỞI ĐỨC TIN (SỰ TRUNG TÍN — ",["$","em","em-0",{"children":"Emunah"}],") CỦA MÌNH!'"]}]," — Ha-ba-cúc 2:4",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-6","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+24:["$","p","p-13",{"children":["Từ ngữ Hê-bơ-rơ ",["$","em","em-0",{"children":["$","strong","strong-0",{"children":"'Emunah"}]}]," hàm ý sự trung tín kiên trì, đức tin vững chắc, sự bám chặt vào giao ước của Đức Chúa Trời ngay cả khi đôi mắt trần gian không thể nhìn thấy lối thoát. Đây chính là kim chỉ nam cho người thuộc về Chúa qua mọi thời đại: ",["$","strong","strong-0",{"children":"Giữa một thế giới hỗn loạn và khó hiểu, con người không sống bằng sự hiểu biết trọn vẹn mọi kế hoạch của Chúa, nhưng sống bằng sự tin cậy tuyệt đối nơi Đấng Công Chính cầm giữ tương lai!"}]]}]
+25:["$","hr","hr-3",{}]
+26:["$","h2","h2-3",{"id":"4-n-m-l-i-kh-n-c-nh-c-o-s-ph-n-k-c-ch-ng-2-6-20","children":"4. Năm Lời Khốn Cảnh Cáo Số Phận Kẻ Ác (Chương 2:6–20)"}]
+27:["$","p","p-14",{"children":["Chúa khẳng định Ngài không hề làm ngơ trước tội ác của Ba-by-lôn. Chúng chỉ là công cụ tạm thời trong tay Ngài và sẽ phải gánh chịu bản án thảm khốc qua ",["$","strong","strong-0",{"children":["5 lời khốn (",["$","em","em-0",{"children":"Woes"}],")"]}],":"]}]
+28:["$","h3","h3-5",{"id":"1-kh-n-cho-k-tham-lam-c-p-b-c-v-si-t-n-2-6-8","children":"1. Khốn cho kẻ tham lam cướp bóc và siết nợ (2:6–8)"}]
+29:["$","p","p-15",{"children":"Kẻ gom góp của cải không thuộc về mình như chất đầy đồ cầm cố siết nợ; bất thình lình, những chủ nợ sẽ thức dậy và cắn nuốt, biến nó thành mồi ngon cho muôn dân."}]
+2a:["$","h3","h3-6",{"id":"2-kh-n-cho-k-ki-m-l-i-b-t-ch-nh-x-y-t-tr-n-cao-2-9-11","children":"2. Khốn cho kẻ kiếm lợi bất chính để xây tổ trên cao (2:9–11)"}]
+2b:["$","p","p-16",{"children":"Kẻ dùng tiền của phi pháp để xây dựng cung điện nguy nga nhằm thoát khỏi tai họa:"}]
+2c:["$","blockquote","blockquote-6",{"children":["\n",["$","p","p-0",{"children":[["$","em","em-0",{"children":"'Vì đá trong vách tường sẽ kêu la, và rui mè bằng gỗ từ mái nhà sẽ đáp lại!'"}]," (2:11) — Tội ác ngấm vào từng viên gạch, thớ gỗ sẽ tố cáo kẻ thủ ác."]}],"\n"]}]
+2d:["$","h3","h3-7",{"id":"3-kh-n-cho-k-x-y-d-ng-th-nh-ph-b-ng-m-u-v-b-t-c-ng-2-12-14","children":"3. Khốn cho kẻ xây dựng thành phố bằng máu và bất công (2:12–14)"}]
+2e:["$","p","p-17",{"children":"Mọi công trình của kẻ độc tài chỉ là mồi cho lửa thiêu rụi vô ích. Giữa sự đổ nát của các đế chế trần gian, vinh quang của Chúa sẽ ngự trị:"}]
+2f:["$","blockquote","blockquote-7",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'VÌ ĐẤT SẼ ĐẦY DÃY SỰ HIỂU BIẾT VỀ VINH QUANG CỦA CHÚA,",["$","br","br-0",{}],"\n","NHƯ NƯỚC CHE LẤP BIỂN!'"]}]," — Ha-ba-cúc 2:14",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-7","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+30:["$","h3","h3-8",{"id":"4-kh-n-cho-k-chu-c-r-u-l-m-nh-c-ng-i-l-n-c-n-2-15-17","children":"4. Khốn cho kẻ chuốc rượu làm nhục người lân cận (2:15–17)"}]
+31:["$","p","p-18",{"children":"Kẻ chuốc say các nước láng giềng để nhìn xem sự trần truồng nhục nhã của họ; chén thịnh nộ từ tay hữu của CHÚA sẽ quay lại trên chính nó, sự sỉ nhục ô danh sẽ bao phủ vinh quang kiêu hãnh của nó."}]
+32:["$","h3","h3-9",{"id":"5-kh-n-cho-k-t-n-th-t-ng-ch-m-v-th-n-t-ng-c-m-i-c-2-18-19","children":"5. Khốn cho kẻ tôn thờ tượng chạm và thần tượng câm điếc (2:18–19)"}]
+33:["$","p","p-19",{"children":["Khốn cho kẻ bảo khúc gỗ: ",["$","em","em-0",{"children":"\"Hãy thức dậy!\""}],", bảo hòn đá câm: ",["$","em","em-1",{"children":"\"Hãy trỗi dậy!\""}]," Chúng được bọc vàng bạc lộng lẫy nhưng bên trong chẳng có chút sinh khí nào."]}]
+34:["$","h3","h3-10",{"id":"nh-cao-c-a-s-t-n-nghi-m-thi-n-th-ng","children":"Đỉnh cao của sự tôn nghiêm thiên thượng:"}]
+35:["$","blockquote","blockquote-8",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":["'NHƯNG CHÚA NGỰ TRONG ĐỀN THÁNH CỦA NGÀI;",["$","br","br-0",{}],"\n","TOÀN THỂ TRÁI ĐẤT HÃY NÍN LẶNG TRƯỚC MẶT NGÀI!'"]}]," — Ha-ba-cúc 2:20",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-8","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+36:["$","p","p-20",{"children":"Trước uy quyền tuyệt đối của Đấng Tối Cao đang cai trị vũ trụ, mọi sự kiêu ngạo, tranh cãi và ồn ào của loài người đều phải cúi đầu nín lặng trong sự kính sợ."}]
+37:["$","hr","hr-4",{}]
+38:["$","h2","h2-4",{"id":"5-kh-c-ca-kh-i-ho-n-c-tin-v-t-tr-n-ho-n-c-nh-ch-ng-3","children":"5. Khúc Ca Khải Hoàn: Đức Tin Vượt Trên Hoàn Cảnh (Chương 3)"}]
+39:["$","p","p-21",{"children":["Chương 3 là bài cầu nguyện đồng thời là bài thánh ca phụng vụ theo điệu ",["$","em","em-0",{"children":"Shigionoth"}]," (nhịp điệu dồn dập, tha thiết và hào hùng):"]}]
+3a:["$","blockquote","blockquote-9",{"children":["\n",["$","p","p-0",{"children":["'Lạy CHÚA, con đã nghe danh tiếng Ngài và con kính sợ;",["$","br","br-0",{}],"\n",["$","strong","strong-0",{"children":["Lạy CHÚA, xin phục hưng công việc Ngài giữa các năm;",["$","br","br-0",{}],"\n","Giữa các năm xin bày tỏ ra; GIỮA CƠN THỊNH NỘ, XIN NHỚ ĐẾN LÒNG THƯƠNG XÓT!"]}],"' — Ha-ba-cúc 3:2",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-9","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+3b:["$","h3","h3-11",{"id":"kh-i-t-ng-c-ch-a-tr-i-gi-ng-l-m-uy-nghi-m-theophany-3-3-15","children":["Khải tượng Đức Chúa Trời giáng lâm uy nghiêm (",["$","em","em-0",{"children":"Theophany"}],", 3:3–15)"]}]
+3c:["$","p","p-22",{"children":"Ha-ba-cúc hồi tưởng lại những cuộc giải cứu vĩ đại trong lịch sử Xuất Ê-díp-tô:"}]
+3d:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Đức Chúa Trời ngự đến từ Thê-man, Đấng Thánh đến từ núi Pha-ran (",["$","em","em-0",{"children":"Selah"}],")."]}],"\n",["$","li","li-1",{"children":"Vinh quang Ngài che phủ các tầng trời, tiếng ca ngợi Ngài tràn ngập đất; ánh sáng chói lọi như mặt trời chiếu rọi, các tia sáng phát ra từ tay Ngài (3:3–4)."}],"\n",["$","li","li-2",{"children":"Dịch bệnh đi trước mặt Ngài, ngọn lửa hừng theo sau chân Ngài. Ngài đứng và làm rúng động đất; các ngọn núi cổ đại vỡ vụn, các gò đồi đời đời phải sụp lạy (3:5–6)."}],"\n",["$","li","li-3",{"children":"Ngài cỡi ngựa và chiến xa cứu rỗi vượt qua biển sâu, bẻ gãy đầu thủ lĩnh quân thù để giải cứu dân Ngài và Đấng được xức dầu của Ngài (3:13–15)."}],"\n"]}]
+3e:["$","h3","h3-12",{"id":"kh-c-tuy-n-ng-n-c-tin-v-i-nh-t-to-n-b-c-u-c-3-17-19","children":"Khúc Tuyên Ngôn Đức Tin Vĩ Đại Nhất Toàn Bộ Cựu Ước (3:17–19):"}]
+3f:["$","p","p-23",{"children":"Trước viễn cảnh cuộc xâm lược tàn khốc sắp ập đến của Ba-by-lôn, dù ruột gan run rẩy, môi run cầm cập và xương cốt rã rời (3:16), Ha-ba-cúc cất lên khúc ca đức tin bất hủ:"}]
+40:["$","blockquote","blockquote-10",{"children":["\n",["$","p","p-0",{"children":["$","strong","strong-0",{"children":["'DÙ CHO CÂY VẢ SẼ KHÔNG NỨT LỘC,",["$","br","br-0",{}],"\n","VÀ TRÊN CÁC CÂY NHO KHÔNG CÓ TRÁI;",["$","br","br-1",{}],"\n","DẦU HOA LỢI CÂY Ô-LIU BỊ MẤT MÙA,",["$","br","br-2",{}],"\n","VÀ CÁC THỬA RUỘNG KHÔNG SINH RA LƯƠNG THỰC;",["$","br","br-3",{}],"\n","BẦY CHIEN BỊ DỨT KHỎI CHUỒNG,",["$","br","br-4",{}],"\n","VÀ CHẲNG CÒN BÒ TRONG CÁC CHUỒNG NỮA;"]}]}],"\n",["$","p","p-1",{"children":["$","strong","strong-0",{"children":["NHƯNG TÔI SẼ VUI MỪNG TRONG CHÚA,",["$","br","br-0",{}],"\n","TÔI SẼ HỚN HỞ TRONG ĐỨC CHÚA TRỜI CỦA SỰ CỨU RỖI TÔI!"]}]}],"\n",["$","p","p-2",{"children":[["$","strong","strong-0",{"children":["CHÚA LÀ CHÚA LÀ SỨC MẠNH CỦA TÔI;",["$","br","br-0",{}],"\n","NGÀI LÀM CHO CHÂN TÔI LẸ NHƯ CHÂN HƯƠU,",["$","br","br-1",{}],"\n","VÀ DẪN TÔI BƯỚC ĐI TRÊN CÁC NƠI CAO!'"]}]," — Ha-ba-cúc 3:17–19",["$","sup","sup-0",{"children":["$","a","a-0",{"href":"#user-content-fn-4","id":"user-content-fnref-4-10","data-footnote-ref":true,"aria-describedby":"footnote-label","children":"1"}]}]]}],"\n"]}]
+41:["$","p","p-24",{"children":["Đây là đỉnh cao của sự trưởng thành tâm linh: Niềm vui của người tin kính không còn bị trói buộc hay phụ thuộc vào sự thịnh vượng vật chất (cây vả, cây nho, ô-liu, đàn súc vật), mà ",["$","strong","strong-0",{"children":"neo chặt tuyệt đối vào chính Bản Thể Đấng Tự Hữu Hằng Hữu"}],"."]}]
+42:["$","hr","hr-5",{}]
+43:["$","h2","h2-5",{"id":"6-s-ch-ha-ba-c-c-trong-b-c-tranh-c-u-chu-c-v-t-n-c","children":"6. Sách Ha-ba-cúc trong Bức Tranh Cứu Chuộc và Tân Ước"}]
+44:["$","p","p-25",{"children":["Nguyên lý ",["$","strong","strong-0",{"children":"\"Người công chính sống bởi đức tin\" (Ha-ba-cúc 2:4)"}]," là một trong những mạch nguồn thần học quan trọng nhất kết nối Cựu Ước và Tân Ước, được trích dẫn ở ba vị trí the chốt:"]}]
+45:["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Rô-ma 1:17 — Trọng tâm của Phúc Âm Ân Điển"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Sứ đồ Phao-lô dùng câu này làm nền tảng tuyên xưng: ",["$","em","em-0",{"children":"\"Vì trong Tin Lành này, sự công chính của Đức Chúa Trời được bày tỏ từ đức tin đến đức tin, như có chép rằng: ‘Người công chính sẽ sống bởi đức tin!’\""}]," (Rô-ma 1:17). Đây cũng chính là câu Kinh Thánh đã làm bùng cháy tâm linh nhà cải chánh ",["$","strong","strong-0",{"children":"Martin Luther"}],", khai sinh phong trào Cải Chánh Kháng Cách với giáo lý cốt lõi ",["$","em","em-1",{"children":"Sola Fide"}]," (Duy Đức Tin)."]}],"\n"]}],"\n"]}],"\n",["$","li","li-1",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Ga-la-ti 3:11 — Sự Tự Do Khỏi Ách Luật Pháp"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Phao-lô khẳng định không một ai có thể tự cứu mình bằng công đức cá nhân hay sự tuân giữ Luật Pháp bề ngoài: ",["$","em","em-0",{"children":"\"Rõ ràng là chẳng có ai được xưng công chính trước mặt Đức Chúa Trời bởi luật pháp, vì ‘Người công chính sẽ sống bởi đức tin!’\""}]]}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Hê-bơ-rơ 10:37–38 — Sự Kiên Trì Của Người Đi Theo Chúa"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Tác giả sách Hê-bơ-rơ khích lệ các tín hữu đang chịu bắt bớ hãy giữ vững đức tin nơi Đấng Christ: ",["$","em","em-0",{"children":"\"Còn một ít lâu nữa, Đấng phải đến sẽ đến, Ngài không chậm trễ đâu. Nhưng người công chính của Ta sẽ sống bởi đức tin; nếu người ấy lui đi, linh hồn Ta chẳng đẹp lòng về người!\""}]]}],"\n"]}],"\n"]}],"\n",["$","li","li-3",{"children":["\n",["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"Chúa Giê-xu — Sự Vâng Phục Trọn Hảo Tại Vườn Ghết-sê-ma-nê"}],":"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Hình ảnh Ha-ba-cúc run rẩy trước chén phán xét nhưng trọn vẹn vâng phục tôn vinh Chúa dự phóng trực tiếp về ",["$","strong","strong-0",{"children":"Đức Chúa Jêsus Christ trong đêm tại vườn Ghết-sê-ma-nê"}],": Ngài đã đổ mồ hôi như những giọt máu lớn, đối diện với chén đắng của tội lỗi nhân loại, nhưng tuyên xưng đức tin tuyệt đối: ",["$","em","em-0",{"children":"\"Xin đừng theo ý Con, nhưng xin theo ý Cha!\""}]," (Lu-ca 22:42)."]}],"\n"]}],"\n"]}],"\n"]}]
+46:["$","hr","hr-6",{}]
+47:["$","h2","h2-6",{"id":"7-b-i-h-c-th-c-ti-n-cho-i-s-ng-c-c-nh-n-h-m-nay","children":"7. Bài Học Thực Tiễn Cho Đời Sống Cơ Đốc Nhân Hôm Nay"}]
+48:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Đem mọi thắc mắc và hoang mang đến với Chúa"}],": Đừng trốn tránh hay che giấu những nghi ngờ, nỗi đau bằng sự giả hình tôn giáo. Hãy học nơi Ha-ba-cúc: can đảm đem những câu hỏi trăn trở nhất về sự bất công, hoạn nạn đến quỳ gối trước Nhan Thánh Chúa trong tinh thần khiêm nhường lắng nghe."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Leo lên \"Vọng Đài Tâm Linh\" để chờ đợi"}],": Khi hoàn cảnh xung quanh trở nên khó hiểu và bế tắc, hãy rút lui khỏi những ồn ào của mạng xã hội và định kiến trần gian; hãy leo lên \"vọng đài\" của Lời Chúa và sự cầu nguyện để lắng nghe tiếng phán êm dịu của Ngài."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Sống bởi Đức Tin, không sống theo Mắt Thấy (2 Cô-rinh-tô 5:7)"}],": Đừng để lòng tin cậy nơi Chúa bị dao động bởi các biến động chính trị, suy thoái kinh tế hay hoàn cảnh trần thế. Người thuộc về Chúa nhìn thế giới qua lăng kính của Lời Hứa đời đời, chứ không nhìn Lời Chúa qua lăng kính biến động của hoàn cảnh."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Bí quyết của Niềm Vui Đắc Thắng (\"Dù cây vả không ra hoa...\")"}],": Hãy tra xét xem nền tảng niềm vui của bạn đang đặt ở đâu: nơi tài khoản ngân hàng, sự nghiệp, sức khỏe, tiện nghi (cây vả, cây nho, ô-liu...) hay đặt nơi chính Cứu Chúa Giê-xu? Khi Đức Chúa Trời là Gia Nghiệp tối thượng của cuộc đời bạn, bạn sẽ có thể cất cao bài ca đắc thắng và nhảy múa như nai rừng trên các đỉnh núi cao ngay giữa đêm tối gian truân nhất!"]}],"\n"]}]
+49:["$","hr","hr-7",{}]
+4a:["$","section","section-0",{"data-footnotes":true,"className":"footnotes","children":[["$","h2","h2-0",{"id":"footnotes","children":"Footnotes"}],"\n",["$","ol","ol-0",{"children":["\n",["$","li","li-0",{"id":"user-content-fn-4","children":["\n",["$","p","p-0",{"children":["Mọi trích dẫn Kinh Thánh trong bài viết được trích từ ",["$","strong","strong-0",{"children":"Kinh Thánh Bản Dịch Mới (NVB)"}],", Vietnamese Bible, Inc. ",["$","a","a-0",{"href":"#user-content-fnref-4","data-footnote-backref":"","aria-label":"Back to reference 1","className":"data-footnote-backref","children":"↩"}]," ",["$","a","a-1",{"href":"#user-content-fnref-4-2","data-footnote-backref":"","aria-label":"Back to reference 1-2","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"2"}]]}]," ",["$","a","a-2",{"href":"#user-content-fnref-4-3","data-footnote-backref":"","aria-label":"Back to reference 1-3","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"3"}]]}]," ",["$","a","a-3",{"href":"#user-content-fnref-4-4","data-footnote-backref":"","aria-label":"Back to reference 1-4","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"4"}]]}]," ",["$","a","a-4",{"href":"#user-content-fnref-4-5","data-footnote-backref":"","aria-label":"Back to reference 1-5","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"5"}]]}]," ",["$","a","a-5",{"href":"#user-content-fnref-4-6","data-footnote-backref":"","aria-label":"Back to reference 1-6","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"6"}]]}]," ",["$","a","a-6",{"href":"#user-content-fnref-4-7","data-footnote-backref":"","aria-label":"Back to reference 1-7","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"7"}]]}]," ",["$","a","a-7",{"href":"#user-content-fnref-4-8","data-footnote-backref":"","aria-label":"Back to reference 1-8","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"8"}]]}]," ",["$","a","a-8",{"href":"#user-content-fnref-4-9","data-footnote-backref":"","aria-label":"Back to reference 1-9","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"9"}]]}]," ",["$","a","a-9",{"href":"#user-content-fnref-4-10","data-footnote-backref":"","aria-label":"Back to reference 1-10","className":"data-footnote-backref","children":["↩",["$","sup","sup-0",{"children":"10"}]]}]]}],"\n"]}],"\n"]}],"\n"]}]
+4f:null

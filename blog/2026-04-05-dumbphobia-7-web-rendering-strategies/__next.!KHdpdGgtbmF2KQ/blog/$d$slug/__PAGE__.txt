@@ -1,0 +1,1023 @@
+1:"$Sreact.fragment"
+2:I[31361,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+3:I[86538,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+b:I[8166,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+8a:I[14324,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+8b:I[29234,["/_next/static/chunks/0214696fdd2cd127.js","/_next/static/chunks/2c371ea474e7e952.js","/_next/static/chunks/d4e3c61aba719a0d.js","/_next/static/chunks/442da1eed316cf3b.js"],"default"]
+8c:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bd6498bda341889.js"],"OutletBoundary"]
+8d:"$Sreact.suspense"
+4:T6b1a,
+> Choosing the wrong rendering strategy is one of the most expensive architectural mistakes you can make — it affects performance, SEO, infrastructure cost, and developer experience. Here's everything you need to know to choose the right one.
+
+## What is a Rendering Strategy?
+
+A rendering strategy defines **where and when** your HTML is generated. Every web application has to answer:
+
+- Where does the HTML come from — the server, the client, or a CDN?
+- When is it generated — at build time, at request time, or in the browser?
+
+The answer to those two questions determines your performance characteristics, your infrastructure requirements, and the kinds of content your app can support.
+
+There are five major strategies in modern frontend development:
+
+| Strategy | Full Name | Where | When |
+|---|---|---|---|
+| **SSG** | Static Site Generation | Server (build) | Build time |
+| **ISR** | Incremental Static Regeneration | Server (build + runtime) | Build time + on demand |
+| **SSR** | Server-Side Rendering | Server (runtime) | Each request |
+| **CSR** | Client-Side Rendering | Browser | Runtime |
+| **PPR** | Partial Pre-Rendering | Server + Browser | Build time + Runtime |
+
+---
+
+## The Critical Rendering Path — A Quick Baseline
+
+Before comparing strategies, it helps to understand what the browser is doing. To show a pixel on screen, the browser must:
+
+```
+HTML received → Parse DOM → Fetch CSS/JS → Build CSSOM → Render tree → Paint
+```
+
+Every rendering strategy is essentially an optimization of *when* and *how much* of this work is done ahead of time. The more pre-work done before the user's request, the faster the first paint.
+
+---
+
+## 1. SSG — Static Site Generation
+
+### How it works
+
+The entire application is rendered to HTML **at build time** — before any user requests it. The resulting static HTML files are deployed to a CDN and served instantly to any user anywhere in the world.
+
+```
+Build time:
+  Source code + data → [Build process] → Static HTML/CSS/JS files → CDN
+
+Request time:
+  User requests page → CDN serves pre-built HTML → Browser displays instantly
+```
+
+### Implementation (Next.js)
+
+```typescript
+// Page is generated at build time
+export default function BlogPost({ post }) {
+  return (
+    <article>
+      <h1>{post.title}</h1>
+      <p>{post.content}</p>
+    </article>
+  );
+}
+
+// Tell Next.js which paths to pre-render
+export async function generateStaticParams() {
+  const posts = await getPosts();
+  return posts.map(post => ({ slug: post.slug }));
+}
+
+// Fetch data at build time
+export async function generateMetadata({ params }) {
+  const post = await getPost(params.slug);
+  return { title: post.title };
+}
+```
+
+### Performance profile
+
+```
+First Contentful Paint (FCP)    → Excellent — HTML is pre-built and CDN-cached
+Time to First Byte (TTFB)       → Excellent — served from edge, no server processing
+Largest Contentful Paint (LCP)  → Excellent — content is in the initial HTML
+Interaction to Next Paint (INP) → Depends on client-side JS hydration
+Time to Interactive (TTI)       → Depends on JS bundle size
+```
+
+### Use cases
+
+- Marketing and landing pages
+- Documentation sites (like React docs, MDN)
+- Blogs and editorial content
+- Product listing pages where content changes infrequently
+- Portfolio sites
+
+### Pros
+
+- **Fastest possible load time** — HTML is pre-built and edge-cached
+- **No server required** — can deploy to any static host (Vercel, Netlify, GitHub Pages, S3)
+- **Infinitely scalable** — CDN handles all traffic, no origin server under load
+- **Excellent SEO** — full HTML in the initial response, no JS required for crawlers
+- **Maximum reliability** — no runtime failures, no database timeouts
+
+### Cons
+
+- **Stale content** — data is baked in at build time; changing it requires a rebuild
+- **Long build times** at scale — thousands of pages means a slow build pipeline
+- **Not suitable for personalized content** — everyone gets the same HTML
+- **No access to request-time data** — can't read cookies, headers, or user sessions at render time
+
+### When to use SSG
+
+```
+✓ Content changes rarely (daily or less)
+✓ Content is the same for every user (not personalized)
+✓ Maximum performance and SEO are the top priorities
+✓ You want to minimize infrastructure costs
+✗ Content changes frequently (use ISR or SSR instead)
+✗ Content is user-specific or personalized
+```
+
+---
+
+## 2. ISR — Incremental Static Regeneration
+
+### How it works
+
+ISR extends SSG by adding the ability to **regenerate individual static pages after deploy** without rebuilding the entire site. Pages are still served from a CDN cache, but the cache is invalidated and regenerated on a schedule or on demand.
+
+```
+Build time:
+  Source code + data → Static HTML files → CDN
+
+Request time (cache hit):
+  User requests page → CDN serves cached HTML → (background: check if stale)
+
+Request time (cache miss or stale):
+  User requests page → CDN serves old cached HTML → Server regenerates → CDN updates cache
+```
+
+The key behavior: the first user after expiry still gets the old page (stale-while-revalidate), while the new version is being generated in the background. The next user gets the fresh version.
+
+### Implementation (Next.js)
+
+```typescript
+// Revalidate this page every 60 seconds
+export const revalidate = 60;
+
+export default function ProductPage({ product }) {
+  return (
+    <main>
+      <h1>{product.name}</h1>
+      <p>Price: ${product.price}</p>
+      <p>Stock: {product.stock}</p>
+    </main>
+  );
+}
+
+// On-demand revalidation — trigger from a webhook or CMS
+// app/api/revalidate/route.ts
+import { revalidatePath } from 'next/cache';
+
+export async function POST(request: Request) {
+  const { path, secret } = await request.json();
+  if (secret !== process.env.REVALIDATION_SECRET) {
+    return Response.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+  revalidatePath(path);
+  return Response.json({ revalidated: true });
+}
+```
+
+### Time-based vs. on-demand revalidation
+
+| Mode | How it works | Best for |
+|---|---|---|
+| **Time-based** | Page regenerates after N seconds | Acceptable staleness, no CMS integration |
+| **On-demand** | Webhook triggers regeneration on content change | CMS-driven content, zero acceptable staleness |
+
+### Performance profile
+
+```
+First Contentful Paint (FCP)    → Excellent — still served from CDN cache
+Time to First Byte (TTFB)       → Excellent — CDN edge serving
+Largest Contentful Paint (LCP)  → Excellent
+Data freshness                  → Good — stale-while-revalidate, up to N seconds stale
+```
+
+### Use cases
+
+- E-commerce product pages (prices and stock change, but not per-request)
+- News articles (publish once, rarely edited)
+- CMS-driven content (regenerate on webhook from headless CMS)
+- Event pages and listings
+- Any SSG use case where content changes more than once a day
+
+### Pros
+
+- **Near-SSG performance** — still served from CDN cache
+- **Fresh content without full rebuilds** — update one page without touching others
+- **On-demand revalidation** — CMS webhooks trigger regeneration immediately
+- **Scales like SSG** — CDN absorbs traffic, not your origin server
+
+### Cons
+
+- **Stale-while-revalidate behavior** — first user after expiry gets old content
+- **More complex than SSG** — requires understanding of cache invalidation
+- **Still not suitable for personalized content**
+- **On-demand revalidation requires a server endpoint** — not purely static anymore
+- **Revalidation latency** — there's still a window where content is stale
+
+### When to use ISR
+
+```
+✓ Content changes periodically (hourly, daily) but not per-request
+✓ You want SSG performance but can't afford stale data for long
+✓ You have a headless CMS with webhook support
+✓ E-commerce catalog with frequently changing prices or inventory
+✗ Content must be completely fresh on every request (use SSR)
+✗ Content is personalized per user (use SSR or CSR)
+```
+
+---
+
+## 3. SSR — Server-Side Rendering
+
+### How it works
+
+The HTML is generated **on the server for every incoming request**. The server fetches the latest data, renders the full HTML, and sends it to the client. The client receives a fully-formed page with real, up-to-date content.
+
+```
+Request time (every request):
+  User requests page
+    → Server receives request (reads cookies, headers, session)
+    → Server fetches fresh data from database/API
+    → Server renders HTML with that data
+    → Server sends full HTML to client
+    → Browser displays content
+    → Client-side JS hydrates for interactivity
+```
+
+### Implementation (Next.js)
+
+```typescript
+// This component runs on the server on every request
+export default async function Dashboard({ searchParams }) {
+  // Access request-time data — user session, query params
+  const session = await getSession();
+  if (!session) redirect('/login');
+
+  // Fetch fresh, personalized data
+  const [user, feed, notifications] = await Promise.all([
+    getUser(session.userId),
+    getFeed(session.userId, searchParams.cursor),
+    getNotifications(session.userId),
+  ]);
+
+  return (
+    <main>
+      <h1>Welcome back, {user.displayName}</h1>
+      <NotificationBadge count={notifications.unread} />
+      <NewsFeed posts={feed.posts} nextCursor={feed.nextCursor} />
+    </main>
+  );
+}
+```
+
+### How SSR differs from SSG/ISR
+
+```
+SSG:  Build time  → data fetched once → HTML cached forever
+ISR:  Build time  → data fetched once → HTML cached for N seconds
+SSR:  Request time → data fetched fresh → HTML never cached (or short TTL)
+```
+
+### The hydration step
+
+SSR sends pre-rendered HTML, which the user sees immediately. But the page is initially non-interactive — it's static HTML. React then downloads and runs the JavaScript bundle to **hydrate** the page, attaching event listeners and making it interactive.
+
+```
+User sees content (SSR HTML)   →  JS downloads  →  JS hydrates  →  Interactive
+        |                                                                |
+   ~100-300ms                                                     ~500-2000ms
+   (fast, great FCP)                                          (depends on bundle size)
+```
+
+This gap between visible content and interactivity is called the **hydration gap** — a key SSR challenge.
+
+### Performance profile
+
+```
+First Contentful Paint (FCP)    → Good — full HTML in first response
+Time to First Byte (TTFB)       → Slower — server must process before responding
+Largest Contentful Paint (LCP)  → Good — content in initial HTML
+Time to Interactive (TTI)       → Depends on JS bundle and hydration time
+Server load                     → High — every request hits the server
+```
+
+### Use cases
+
+- Authenticated dashboards and user feeds
+- Personalized pages (recommendations, account settings)
+- Pages that require access to cookies, auth tokens, or session data
+- Real-time or highly dynamic content
+- E-commerce checkout and cart pages
+- Search results pages
+
+### Pros
+
+- **Always fresh data** — fetched on every request, never stale
+- **Access to request context** — cookies, headers, auth tokens, IP address
+- **Full personalization** — every user gets their own rendered HTML
+- **Good SEO** — full HTML in the initial response (unlike CSR)
+- **No client-side data fetching waterfalls** — server fetches in parallel
+
+### Cons
+
+- **Slower TTFB** — server must do work before responding
+- **High server load** — every page view hits the server
+- **Hydration gap** — page is visually ready but not interactive until JS loads
+- **Hydration errors** — server and client render must match exactly
+- **Expensive to scale** — more traffic = more server capacity needed
+- **Not CDN-cacheable by default** — dynamic responses can't be edge-cached
+
+### When to use SSR
+
+```
+✓ Content is personalized per user
+✓ You need access to cookies, auth tokens, or request headers
+✓ Data changes on every request or must be completely fresh
+✓ SEO matters AND content is dynamic
+✗ Content is the same for all users (use SSG/ISR instead)
+✗ Interactivity is more important than initial load (consider CSR)
+✗ You can't afford server infrastructure (use SSG/ISR)
+```
+
+---
+
+## 4. CSR — Client-Side Rendering
+
+### How it works
+
+The server sends a minimal HTML shell — essentially an empty `<div id="root">` — and the browser does all the rendering work. JavaScript downloads, executes, fetches data from APIs, and renders the UI entirely in the browser.
+
+```
+Request time:
+  User requests page
+    → Server sends empty HTML shell + JS bundle links
+    → Browser downloads and parses HTML (sees blank page)
+    → Browser downloads JS bundle
+    → JavaScript executes, React initializes
+    → React fetches data from API
+    → React renders UI with data
+    → User sees content
+```
+
+### Implementation
+
+```tsx
+// The HTML file the server sends
+// <div id="root"></div>  ← this is all the server sends
+
+// React takes over from here
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+// Data fetching happens client-side
+function Dashboard() {
+  const { data, isLoading } = useQuery({
+    queryKey: ['dashboard'],
+    queryFn: () => api.get('/dashboard'),
+  });
+
+  if (isLoading) return <DashboardSkeleton />;
+  return <DashboardLayout data={data} />;
+}
+```
+
+### The CSR loading waterfall
+
+CSR has an inherent sequential loading problem:
+
+```
+1. Request HTML         → receive empty shell
+2. Download JS bundle   → wait for network
+3. Parse and execute JS → CPU work
+4. Fetch data from API  → wait for network again
+5. Render UI            → user finally sees something
+```
+
+Each step blocks the next. On slow connections or low-end devices, this results in a significant delay before the user sees anything — the **white screen of death**.
+
+### Performance profile
+
+```
+First Contentful Paint (FCP)    → Poor — blank screen until JS loads
+Time to First Byte (TTFB)       → Excellent — server sends HTML immediately
+Largest Contentful Paint (LCP)  → Poor — content requires JS execution + API call
+Time to Interactive (TTI)       → Good — once rendered, already interactive
+SEO                             → Poor — crawlers see empty HTML
+Server load                     → Very low — server just serves static files
+```
+
+### Use cases
+
+- Authenticated applications where SEO is not a concern (dashboards, admin tools, SaaS products behind login)
+- Highly interactive, stateful UIs (rich text editors, design tools, data visualization dashboards)
+- Applications with real-time data that updates constantly
+- Internal tools and B2B applications
+- Progressive Web Apps (PWAs)
+
+### Pros
+
+- **Simplest to develop** — no server-client boundary to reason about
+- **Rich interactivity** — full client-side state management without hydration constraints
+- **Minimal server infrastructure** — just a CDN for static files
+- **Instant subsequent navigation** — client-side routing is seamless after initial load
+- **No hydration issues** — rendering only happens once, on the client
+
+### Cons
+
+- **Worst initial load performance** — blank screen until JS executes
+- **Poor SEO** — search crawlers typically see empty HTML
+- **JavaScript-dependent** — broken experience if JS fails or is blocked
+- **Data fetching waterfalls** — serial network requests compound delay
+- **Large bundle sizes** hit users hard on slow connections
+
+### When to use CSR
+
+```
+✓ Application is behind authentication (SEO irrelevant)
+✓ Highly interactive UI where rich client-side state is needed
+✓ Internal tools, dashboards, admin panels
+✓ You want to minimize server infrastructure
+✗ SEO is important (use SSG, ISR, or SSR instead)
+✗ First load performance is critical
+✗ Users are on slow or unreliable networks
+```
+
+---
+
+## 5. PPR — Partial Pre-Rendering
+
+### How it works
+
+PPR is the newest strategy, introduced in Next.js 14+. It combines the best of SSG and SSR on the same page: **static parts are pre-rendered and CDN-cached at build time, while dynamic holes are streamed from the server at request time**.
+
+The browser receives a static HTML shell instantly from the CDN. The dynamic parts are streamed in as they become available — wrapped in `<Suspense>` boundaries.
+
+```
+Build time:
+  Static shell → pre-rendered → CDN cached
+
+Request time:
+  User requests page
+    → CDN serves static shell instantly (fast TTFB)
+    → Server streams dynamic parts as they resolve
+    → Browser progressively renders dynamic content
+    → Full page interactive after hydration
+```
+
+```
+Timeline:
+  0ms    → CDN sends static shell (header, layout, skeleton UI)
+  50ms   → Browser paints static content
+  200ms  → Server resolves user data → streams personalized section
+  400ms  → Server resolves feed data → streams feed content
+  600ms  → All dynamic content loaded → page fully interactive
+```
+
+### Implementation (Next.js 14+)
+
+```typescript
+// Enable PPR for this route
+export const experimental_ppr = true;
+
+import { Suspense } from 'react';
+
+// Static shell — pre-rendered at build time
+export default function Page() {
+  return (
+    <main>
+      {/* Static — pre-rendered, served from CDN instantly */}
+      <Header />
+      <HeroSection />
+      <NavigationBar />
+
+      {/* Dynamic — streamed from server at request time */}
+      <Suspense fallback={<UserGreetingSkeleton />}>
+        <UserGreeting />       {/* reads user session → dynamic */}
+      </Suspense>
+
+      <Suspense fallback={<FeedSkeleton />}>
+        <PersonalizedFeed />   {/* reads user preferences → dynamic */}
+      </Suspense>
+
+      <Suspense fallback={<RecommendationsSkeleton />}>
+        <Recommendations />    {/* ML recommendations → dynamic */}
+      </Suspense>
+
+      {/* Static — pre-rendered */}
+      <Footer />
+    </main>
+  );
+}
+
+// This component runs dynamically on the server per request
+async function UserGreeting() {
+  const user = await getCurrentUser(); // reads cookies
+  return <h2>Welcome back, {user.name}!</h2>;
+}
+
+// This component is pre-rendered at build time
+function HeroSection() {
+  return <div className="hero">Discover something new today</div>;
+}
+```
+
+### How PPR compares to streaming SSR
+
+PPR is often confused with **streaming SSR** — they're related but different:
+
+| | Streaming SSR | PPR |
+|---|---|---|
+| Static shell source | Generated server-side per request | Pre-built, CDN-cached |
+| TTFB | Depends on server | Near-instant (CDN) |
+| Dynamic parts | Streamed from server | Streamed from server |
+| Cacheability | Limited | Static shell is fully cached |
+
+PPR gets the CDN caching benefits of SSG for the static shell, while streaming SSR still generates the shell server-side on each request.
+
+### Performance profile
+
+```
+First Contentful Paint (FCP)    → Excellent — static shell from CDN instantly
+Time to First Byte (TTFB)       → Excellent — CDN serves static shell
+Largest Contentful Paint (LCP)  → Excellent (if LCP element is in static shell)
+Time to Interactive (TTI)       → Good — hydration of streamed parts
+Personalization                 → Full — dynamic holes are per-request
+SEO                             → Excellent — full content eventually rendered
+```
+
+### Use cases
+
+- High-performance e-commerce (static product layout, dynamic price/stock/recommendations)
+- News and media platforms (static article, dynamic comments/reactions)
+- Authenticated home feeds (static shell, dynamic personalized feed)
+- Any page that has a mix of static and personalized content
+- Applications where both maximum performance and personalization are required
+
+### Pros
+
+- **Best of SSG and SSR combined** — static speed + dynamic content
+- **Instant static shell from CDN** — fastest possible perceived load
+- **Progressive rendering** — content streams in as it's ready, no blank screen
+- **Granular control** — decide per `<Suspense>` boundary what's static vs. dynamic
+- **Great SEO** — content is server-rendered, not client-side JS
+
+### Cons
+
+- **Most complex strategy** — requires understanding of Suspense, streaming, and hydration
+- **Framework-dependent** — currently Next.js 14+ only (experimental)
+- **Suspense boundary design** — requires careful component architecture
+- **Harder to test** — static and dynamic parts behave differently in tests
+- **Debugging is harder** — interleaved static/dynamic rendering is non-trivial to trace
+
+### When to use PPR
+
+```
+✓ Page has a clear mix of static layout and dynamic/personalized content
+✓ Both performance (LCP) and personalization are non-negotiable
+✓ You're using Next.js 14+ and willing to use experimental features
+✓ E-commerce, media, or high-traffic authenticated apps
+✗ Entirely static content (use SSG — simpler)
+✗ Entirely dynamic/personalized content (use SSR — simpler)
+✗ You need broad framework support beyond Next.js right now
+```
+
+---
+
+## Comparing All Five Strategies
+
+### Performance comparison
+
+| Metric | SSG | ISR | SSR | CSR | PPR |
+|---|---|---|---|---|---|
+| **TTFB** | ⚡ Excellent | ⚡ Excellent | 🟡 Moderate | ⚡ Excellent | ⚡ Excellent |
+| **FCP** | ⚡ Excellent | ⚡ Excellent | 🟢 Good | 🔴 Poor | ⚡ Excellent |
+| **LCP** | ⚡ Excellent | ⚡ Excellent | 🟢 Good | 🔴 Poor | ⚡ Excellent |
+| **TTI** | 🟡 Moderate | 🟡 Moderate | 🟡 Moderate | 🟢 Good | 🟡 Moderate |
+| **INP** | 🟢 Good | 🟢 Good | 🟢 Good | 🟢 Good | 🟢 Good |
+
+### Feature comparison
+
+| Feature | SSG | ISR | SSR | CSR | PPR |
+|---|---|---|---|---|---|
+| **Fresh data** | ❌ Build time only | 🟡 Periodic / on-demand | ✅ Every request | ✅ Every request | ✅ Dynamic parts |
+| **Personalization** | ❌ | ❌ | ✅ Full | ✅ Full | ✅ Dynamic parts |
+| **SEO** | ✅ | ✅ | ✅ | ❌ | ✅ |
+| **CDN cacheable** | ✅ Full | ✅ Full | ❌ | ✅ Static files | ✅ Static shell |
+| **Server required** | ❌ | 🟡 For revalidation | ✅ | ❌ | ✅ For dynamic parts |
+| **Build time cost** | 🟡 High at scale | 🟢 Low | ✅ None | ✅ None | 🟢 Low |
+| **Complexity** | 🟢 Low | 🟡 Medium | 🟡 Medium | 🟢 Low | 🔴 High |
+
+---
+
+## Decision Framework
+
+Use this flowchart to choose the right strategy for any given page:
+
+```
+Is the content the same for every user?
+│
+├── YES → Does it change frequently?
+│          │
+│          ├── NO (rarely changes)
+│          │    → SSG
+│          │
+│          └── YES (changes hourly/daily)
+│               → ISR (time-based or on-demand)
+│
+└── NO (personalized per user)
+     │
+     ├── Does the page have a significant static layout?
+     │    │
+     │    ├── YES → Use PPR
+     │    │         (static shell from CDN + dynamic parts streamed)
+     │    │
+     │    └── NO (mostly dynamic)
+     │         → SSR
+     │
+     └── Is SEO required?
+          │
+          ├── YES → SSR (or PPR)
+          │
+          └── NO (behind auth, internal tool)
+               → CSR
+```
+
+---
+
+## Mixing Strategies in One Application
+
+Modern frameworks let you choose a strategy **per page or per route** — and you should. A single app might use all five:
+
+```
+Marketing site      /               → SSG
+Blog posts          /blog/:slug     → SSG
+News articles       /news/:slug     → ISR (revalidate every 5 min)
+Search results      /search         → SSR (query-dependent)
+Product pages       /products/:id   → ISR (price/stock changes)
+Checkout            /checkout       → SSR (cart + auth + real-time stock)
+User dashboard      /dashboard      → PPR (static shell + dynamic feed)
+Admin panel         /admin/*        → CSR (authenticated, SEO irrelevant)
+Chat feature        /messages       → CSR (real-time, no SSR needed)
+```
+
+---
+
+## Common Mistakes
+
+**Defaulting to SSR for everything:**
+SSR seems "safe" because it's always fresh, but it's expensive. Static or ISR pages serve faster at lower cost.
+
+**Using CSR for public, SEO-sensitive pages:**
+A public product page rendered entirely in JavaScript will never rank as well as a server-rendered equivalent.
+
+**Ignoring the hydration gap in SSR:**
+SSR gives you fast FCP but not fast TTI. A large JavaScript bundle means users see the page but can't interact with it for several seconds.
+
+**Not using ISR when you should:**
+Teams building with SSG often do full rebuilds when a single page changes. ISR eliminates this — only the affected page regenerates.
+
+**Over-engineering with PPR too early:**
+PPR is powerful but complex. If a page can be handled cleanly by SSR or SSG, use the simpler option.
+
+---
+
+## Quick Reference Card
+
+```
+SSG — Static Site Generation
+  ├─ When:  Build time
+  ├─ Where: CDN (fully cached)
+  ├─ Data:  Fetched at build, baked into HTML
+  ├─ Best:  Marketing, docs, blogs, public catalogs
+  └─ Avoid: Personalized or frequently-changing content
+
+ISR — Incremental Static Regeneration
+  ├─ When:  Build time + background regeneration
+  ├─ Where: CDN (cached with expiry)
+  ├─ Data:  Refreshed periodically or on webhook
+  ├─ Best:  E-commerce, CMS content, news articles
+  └─ Avoid: Data that must be completely fresh per request
+
+SSR — Server-Side Rendering
+  ├─ When:  Every request
+  ├─ Where: Origin server
+  ├─ Data:  Fetched fresh on every request
+  ├─ Best:  Auth pages, personalized dashboards, search
+  └─ Avoid: High-traffic static content (use SSG/ISR)
+
+CSR — Client-Side Rendering
+  ├─ When:  In the browser after JS loads
+  ├─ Where: Browser
+  ├─ Data:  Fetched client-side via API calls
+  ├─ Best:  Authenticated apps, admin tools, SPAs
+  └─ Avoid: Public pages where SEO or FCP matters
+
+PPR — Partial Pre-Rendering
+  ├─ When:  Build time (shell) + request time (dynamic parts)
+  ├─ Where: CDN (shell) + server (dynamic holes)
+  ├─ Data:  Static content pre-baked, dynamic content streamed
+  ├─ Best:  Mixed pages needing both speed and personalization
+  └─ Avoid: Simple pages that fit cleanly into SSG or SSR
+```
+
+---
+
+> No single rendering strategy wins across all dimensions. The best frontend architects don't pick one — they pick the right one for each route, based on the content's freshness requirements, personalization needs, SEO importance, and performance targets. That's the judgment that separates senior engineers from the rest.
+0:{"buildId":"fKW3gV4YsACHyvEIXOn84","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"post-layout","children":[["$","$L2",null,{}],["$","article",null,{"className":"post-content","children":[["$","$L3",null,{"title":"DumbPhobia#007 Web Rendering Strategies","date":"$D2026-04-05T00:00:00.000Z","author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"content":"$4"}],"$L5","$L6"]}],"$L7"]}],["$L8","$L9"],"$La"]}],"loading":null,"isPartial":false}
+5:["$","div",null,{"className":"blog-content","children":[["$","blockquote","blockquote-0",{"children":["\n",["$","p","p-0",{"children":"Choosing the wrong rendering strategy is one of the most expensive architectural mistakes you can make — it affects performance, SEO, infrastructure cost, and developer experience. Here's everything you need to know to choose the right one."}],"\n"]}],"\n",["$","h2","h2-0",{"id":"what-is-a-rendering-strategy","children":"What is a Rendering Strategy?"}],"\n",["$","p","p-0",{"children":["A rendering strategy defines ",["$","strong","strong-0",{"children":"where and when"}]," your HTML is generated. Every web application has to answer:"]}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Where does the HTML come from — the server, the client, or a CDN?"}],"\n",["$","li","li-1",{"children":"When is it generated — at build time, at request time, or in the browser?"}],"\n"]}],"\n",["$","p","p-1",{"children":"The answer to those two questions determines your performance characteristics, your infrastructure requirements, and the kinds of content your app can support."}],"\n",["$","p","p-2",{"children":"There are five major strategies in modern frontend development:"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Strategy"}],["$","th","th-1",{"children":"Full Name"}],["$","th","th-2",{"children":"Where"}],["$","th","th-3",{"children":"When"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"SSG"}]}],["$","td","td-1",{"children":"Static Site Generation"}],["$","td","td-2",{"children":"Server (build)"}],["$","td","td-3",{"children":"Build time"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"ISR"}]}],["$","td","td-1",{"children":"Incremental Static Regeneration"}],["$","td","td-2",{"children":"Server (build + runtime)"}],["$","td","td-3",{"children":"Build time + on demand"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"SSR"}]}],["$","td","td-1",{"children":"Server-Side Rendering"}],["$","td","td-2",{"children":"Server (runtime)"}],["$","td","td-3",{"children":"Each request"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"CSR"}]}],["$","td","td-1",{"children":"Client-Side Rendering"}],["$","td","td-2",{"children":"Browser"}],["$","td","td-3",{"children":"Runtime"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"PPR"}]}],["$","td","td-1",{"children":"Partial Pre-Rendering"}],["$","td","td-2",{"children":"Server + Browser"}],["$","td","td-3",{"children":"Build time + Runtime"}]]}]]}]]}],"\n",["$","hr","hr-0",{}],"\n",["$","h2","h2-1",{"id":"the-critical-rendering-path-a-quick-baseline","children":"The Critical Rendering Path — A Quick Baseline"}],"\n",["$","p","p-3",{"children":"Before comparing strategies, it helps to understand what the browser is doing. To show a pixel on screen, the browser must:"}],"\n",["$","$Lb","pre-0,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"HTML received → Parse DOM → Fetch CSS/JS → Build CSSOM → Render tree → Paint\n"}],"position":{"start":{"line":29,"column":1,"offset":1397},"end":{"line":31,"column":4,"offset":1483}}},"children":"HTML received → Parse DOM → Fetch CSS/JS → Build CSSOM → Render tree → Paint\n"}],"\n",["$","p","p-4",{"children":["Every rendering strategy is essentially an optimization of ",["$","em","em-0",{"children":"when"}]," and ",["$","em","em-1",{"children":"how much"}]," of this work is done ahead of time. The more pre-work done before the user's request, the faster the first paint."]}],"\n",["$","hr","hr-1",{}],"\n",["$","h2","h2-2",{"id":"1-ssg-static-site-generation","children":"1. SSG — Static Site Generation"}],"\n",["$","h3","h3-0",{"id":"how-it-works","children":"How it works"}],"\n",["$","p","p-5",{"children":["The entire application is rendered to HTML ",["$","strong","strong-0",{"children":"at build time"}]," — before any user requests it. The resulting static HTML files are deployed to a CDN and served instantly to any user anywhere in the world."]}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f","\n","$L50","\n","$L51","\n","$L52","\n","$L53","\n","$L54","\n","$L55","\n","$L56","\n","$L57","\n","$L58","\n","$L59","\n","$L5a","\n","$L5b","\n","$L5c","\n","$L5d","\n","$L5e","\n","$L5f","\n","$L60","\n","$L61","\n","$L62","\n","$L63","\n","$L64","\n","$L65","\n","$L66","\n","$L67","\n","$L68","\n","$L69","\n","$L6a","\n","$L6b","\n","$L6c","\n","$L6d","\n","$L6e","\n","$L6f","\n","$L70","\n","$L71","\n","$L72","\n","$L73","\n","$L74","\n","$L75","\n","$L76","\n","$L77","\n","$L78","\n","$L79","\n","$L7a","\n","$L7b","\n","$L7c","\n","$L7d","\n","$L7e","\n","$L7f","\n","$L80","\n","$L81","\n","$L82","\n","$L83","\n","$L84","\n","$L85","\n","$L86","\n","$L87","\n","$L88","\n","$L89"]}]
+6:["$","$L8a",null,{"previousPost":{"title":"DumbPhobia#008 SOLID Principles","date":"Apr 6, 2026","category":"journal","categories":[],"tags":["frontend"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-06-dumbphobia-8-solid-principles","excerpt":"SOLID is an acronym for five design principles that make software easier to understand, extend, and maintain. Coined by Robert...","image":"/assets/post-covers/dumbphobia-solid.jpg","imageAlt":"DumbPhobia#008 SOLID Principles cover image","primaryTag":"frontend","dateIso":"2026-04-05"},"nextPost":{"title":"DumbPhobia#006 30 React Hooks","date":"Apr 4, 2026","category":"journal","categories":[],"tags":["react","frontend"],"author":{"name":"An Doan","link":"https://anddoanf.github.io/"},"slug":"2026-04-04-dumbphobia-6-react-hooks","excerpt":"|  | Hook | Category |","image":"/assets/post-covers/dumbphobia-react.jpg","imageAlt":"DumbPhobia#006 30 React Hooks cover image","primaryTag":"react","dateIso":"2026-04-03"},"hrefBase":"/blog"}]
+7:["$","$L8b",null,{"headings":[{"text":"What is a Rendering Strategy?","id":"what-is-a-rendering-strategy","level":2},{"text":"The Critical Rendering Path — A Quick Baseline","id":"the-critical-rendering-path-a-quick-baseline","level":2},{"text":"1. SSG — Static Site Generation","id":"1-ssg-static-site-generation","level":2},{"text":"How it works","id":"how-it-works","level":3},{"text":"Implementation (Next.js)","id":"implementation-next-js","level":3},{"text":"Performance profile","id":"performance-profile","level":3},{"text":"Use cases","id":"use-cases","level":3},{"text":"Pros","id":"pros","level":3},{"text":"Cons","id":"cons","level":3},{"text":"When to use SSG","id":"when-to-use-ssg","level":3},{"text":"2. ISR — Incremental Static Regeneration","id":"2-isr-incremental-static-regeneration","level":2},{"text":"How it works","id":"how-it-works-2","level":3},{"text":"Implementation (Next.js)","id":"implementation-next-js-2","level":3},{"text":"Time-based vs. on-demand revalidation","id":"time-based-vs-on-demand-revalidation","level":3},{"text":"Performance profile","id":"performance-profile-2","level":3},{"text":"Use cases","id":"use-cases-2","level":3},{"text":"Pros","id":"pros-2","level":3},{"text":"Cons","id":"cons-2","level":3},{"text":"When to use ISR","id":"when-to-use-isr","level":3},{"text":"3. SSR — Server-Side Rendering","id":"3-ssr-server-side-rendering","level":2},{"text":"How it works","id":"how-it-works-3","level":3},{"text":"Implementation (Next.js)","id":"implementation-next-js-3","level":3},{"text":"How SSR differs from SSG/ISR","id":"how-ssr-differs-from-ssg-isr","level":3},{"text":"The hydration step","id":"the-hydration-step","level":3},{"text":"Performance profile","id":"performance-profile-3","level":3},{"text":"Use cases","id":"use-cases-3","level":3},{"text":"Pros","id":"pros-3","level":3},{"text":"Cons","id":"cons-3","level":3},{"text":"When to use SSR","id":"when-to-use-ssr","level":3},{"text":"4. CSR — Client-Side Rendering","id":"4-csr-client-side-rendering","level":2},{"text":"How it works","id":"how-it-works-4","level":3},{"text":"Implementation","id":"implementation","level":3},{"text":"The CSR loading waterfall","id":"the-csr-loading-waterfall","level":3},{"text":"Performance profile","id":"performance-profile-4","level":3},{"text":"Use cases","id":"use-cases-4","level":3},{"text":"Pros","id":"pros-4","level":3},{"text":"Cons","id":"cons-4","level":3},{"text":"When to use CSR","id":"when-to-use-csr","level":3},{"text":"5. PPR — Partial Pre-Rendering","id":"5-ppr-partial-pre-rendering","level":2},{"text":"How it works","id":"how-it-works-5","level":3},{"text":"Implementation (Next.js 14+)","id":"implementation-next-js-14","level":3},{"text":"How PPR compares to streaming SSR","id":"how-ppr-compares-to-streaming-ssr","level":3},{"text":"Performance profile","id":"performance-profile-5","level":3},{"text":"Use cases","id":"use-cases-5","level":3},{"text":"Pros","id":"pros-5","level":3},{"text":"Cons","id":"cons-5","level":3},{"text":"When to use PPR","id":"when-to-use-ppr","level":3},{"text":"Comparing All Five Strategies","id":"comparing-all-five-strategies","level":2},{"text":"Performance comparison","id":"performance-comparison","level":3},{"text":"Feature comparison","id":"feature-comparison","level":3},{"text":"Decision Framework","id":"decision-framework","level":2},{"text":"Mixing Strategies in One Application","id":"mixing-strategies-in-one-application","level":2},{"text":"Common Mistakes","id":"common-mistakes","level":2},{"text":"Quick Reference Card","id":"quick-reference-card","level":2}]}]
+8:["$","script","script-0",{"src":"/_next/static/chunks/d4e3c61aba719a0d.js","async":true}]
+9:["$","script","script-1",{"src":"/_next/static/chunks/442da1eed316cf3b.js","async":true}]
+a:["$","$L8c",null,{"children":["$","$8d",null,{"name":"Next.MetadataOutlet","children":"$@8e"}]}]
+c:["$","$Lb","pre-1,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Build time:\r\n  Source code + data → [Build process] → Static HTML/CSS/JS files → CDN\r\n\r\nRequest time:\r\n  User requests page → CDN serves pre-built HTML → Browser displays instantly\n"}],"position":{"start":{"line":43,"column":1,"offset":1955},"end":{"line":49,"column":4,"offset":2145}}},"children":"Build time:\r\n  Source code + data → [Build process] → Static HTML/CSS/JS files → CDN\r\n\r\nRequest time:\r\n  User requests page → CDN serves pre-built HTML → Browser displays instantly\n"}]
+d:["$","h3","h3-1",{"id":"implementation-next-js","children":"Implementation (Next.js)"}]
+e:["$","$Lb","pre-2,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// Page is generated at build time\r\nexport default function BlogPost({ post }) {\r\n  return (\r\n    <article>\r\n      <h1>{post.title}</h1>\r\n      <p>{post.content}</p>\r\n    </article>\r\n  );\r\n}\r\n\r\n// Tell Next.js which paths to pre-render\r\nexport async function generateStaticParams() {\r\n  const posts = await getPosts();\r\n  return posts.map(post => ({ slug: post.slug }));\r\n}\r\n\r\n// Fetch data at build time\r\nexport async function generateMetadata({ params }) {\r\n  const post = await getPost(params.slug);\r\n  return { title: post.title };\r\n}\n"}],"position":{"start":{"line":53,"column":1,"offset":2181},"end":{"line":75,"column":4,"offset":2739}}},"children":"// Page is generated at build time\r\nexport default function BlogPost({ post }) {\r\n  return (\r\n    <article>\r\n      <h1>{post.title}</h1>\r\n      <p>{post.content}</p>\r\n    </article>\r\n  );\r\n}\r\n\r\n// Tell Next.js which paths to pre-render\r\nexport async function generateStaticParams() {\r\n  const posts = await getPosts();\r\n  return posts.map(post => ({ slug: post.slug }));\r\n}\r\n\r\n// Fetch data at build time\r\nexport async function generateMetadata({ params }) {\r\n  const post = await getPost(params.slug);\r\n  return { title: post.title };\r\n}\n"}]
+f:["$","h3","h3-2",{"id":"performance-profile","children":"Performance profile"}]
+10:["$","$Lb","pre-3,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"First Contentful Paint (FCP)    → Excellent — HTML is pre-built and CDN-cached\r\nTime to First Byte (TTFB)       → Excellent — served from edge, no server processing\r\nLargest Contentful Paint (LCP)  → Excellent — content is in the initial HTML\r\nInteraction to Next Paint (INP) → Depends on client-side JS hydration\r\nTime to Interactive (TTI)       → Depends on JS bundle size\n"}],"position":{"start":{"line":79,"column":1,"offset":2770},"end":{"line":85,"column":4,"offset":3154}}},"children":"First Contentful Paint (FCP)    → Excellent — HTML is pre-built and CDN-cached\r\nTime to First Byte (TTFB)       → Excellent — served from edge, no server processing\r\nLargest Contentful Paint (LCP)  → Excellent — content is in the initial HTML\r\nInteraction to Next Paint (INP) → Depends on client-side JS hydration\r\nTime to Interactive (TTI)       → Depends on JS bundle size\n"}]
+11:["$","h3","h3-3",{"id":"use-cases","children":"Use cases"}]
+12:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"Marketing and landing pages"}],"\n",["$","li","li-1",{"children":"Documentation sites (like React docs, MDN)"}],"\n",["$","li","li-2",{"children":"Blogs and editorial content"}],"\n",["$","li","li-3",{"children":"Product listing pages where content changes infrequently"}],"\n",["$","li","li-4",{"children":"Portfolio sites"}],"\n"]}]
+13:["$","h3","h3-4",{"id":"pros","children":"Pros"}]
+14:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Fastest possible load time"}]," — HTML is pre-built and edge-cached"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"No server required"}]," — can deploy to any static host (Vercel, Netlify, GitHub Pages, S3)"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Infinitely scalable"}]," — CDN handles all traffic, no origin server under load"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Excellent SEO"}]," — full HTML in the initial response, no JS required for crawlers"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Maximum reliability"}]," — no runtime failures, no database timeouts"]}],"\n"]}]
+15:["$","h3","h3-5",{"id":"cons","children":"Cons"}]
+16:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Stale content"}]," — data is baked in at build time; changing it requires a rebuild"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Long build times"}]," at scale — thousands of pages means a slow build pipeline"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Not suitable for personalized content"}]," — everyone gets the same HTML"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"No access to request-time data"}]," — can't read cookies, headers, or user sessions at render time"]}],"\n"]}]
+17:["$","h3","h3-6",{"id":"when-to-use-ssg","children":"When to use SSG"}]
+18:["$","$Lb","pre-4,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"✓ Content changes rarely (daily or less)\r\n✓ Content is the same for every user (not personalized)\r\n✓ Maximum performance and SEO are the top priorities\r\n✓ You want to minimize infrastructure costs\r\n✗ Content changes frequently (use ISR or SSR instead)\r\n✗ Content is user-specific or personalized\n"}],"position":{"start":{"line":112,"column":1,"offset":4162},"end":{"line":119,"column":4,"offset":4467}}},"children":"✓ Content changes rarely (daily or less)\r\n✓ Content is the same for every user (not personalized)\r\n✓ Maximum performance and SEO are the top priorities\r\n✓ You want to minimize infrastructure costs\r\n✗ Content changes frequently (use ISR or SSR instead)\r\n✗ Content is user-specific or personalized\n"}]
+19:["$","hr","hr-2",{}]
+1a:["$","h2","h2-3",{"id":"2-isr-incremental-static-regeneration","children":"2. ISR — Incremental Static Regeneration"}]
+1b:["$","h3","h3-7",{"id":"how-it-works-2","children":"How it works"}]
+1c:["$","p","p-6",{"children":["ISR extends SSG by adding the ability to ",["$","strong","strong-0",{"children":"regenerate individual static pages after deploy"}]," without rebuilding the entire site. Pages are still served from a CDN cache, but the cache is invalidated and regenerated on a schedule or on demand."]}]
+1d:["$","$Lb","pre-5,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Build time:\r\n  Source code + data → Static HTML files → CDN\r\n\r\nRequest time (cache hit):\r\n  User requests page → CDN serves cached HTML → (background: check if stale)\r\n\r\nRequest time (cache miss or stale):\r\n  User requests page → CDN serves old cached HTML → Server regenerates → CDN updates cache\n"}],"position":{"start":{"line":129,"column":1,"offset":4791},"end":{"line":138,"column":4,"offset":5098}}},"children":"Build time:\r\n  Source code + data → Static HTML files → CDN\r\n\r\nRequest time (cache hit):\r\n  User requests page → CDN serves cached HTML → (background: check if stale)\r\n\r\nRequest time (cache miss or stale):\r\n  User requests page → CDN serves old cached HTML → Server regenerates → CDN updates cache\n"}]
+1e:["$","p","p-7",{"children":"The key behavior: the first user after expiry still gets the old page (stale-while-revalidate), while the new version is being generated in the background. The next user gets the fresh version."}]
+1f:["$","h3","h3-8",{"id":"implementation-next-js-2","children":"Implementation (Next.js)"}]
+20:["$","$Lb","pre-6,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// Revalidate this page every 60 seconds\r\nexport const revalidate = 60;\r\n\r\nexport default function ProductPage({ product }) {\r\n  return (\r\n    <main>\r\n      <h1>{product.name}</h1>\r\n      <p>Price: ${product.price}</p>\r\n      <p>Stock: {product.stock}</p>\r\n    </main>\r\n  );\r\n}\r\n\r\n// On-demand revalidation — trigger from a webhook or CMS\r\n// app/api/revalidate/route.ts\r\nimport { revalidatePath } from 'next/cache';\r\n\r\nexport async function POST(request: Request) {\r\n  const { path, secret } = await request.json();\r\n  if (secret !== process.env.REVALIDATION_SECRET) {\r\n    return Response.json({ error: 'Unauthorized' }, { status: 401 });\r\n  }\r\n  revalidatePath(path);\r\n  return Response.json({ revalidated: true });\r\n}\n"}],"position":{"start":{"line":144,"column":1,"offset":5331},"end":{"line":170,"column":4,"offset":6072}}},"children":"// Revalidate this page every 60 seconds\r\nexport const revalidate = 60;\r\n\r\nexport default function ProductPage({ product }) {\r\n  return (\r\n    <main>\r\n      <h1>{product.name}</h1>\r\n      <p>Price: ${product.price}</p>\r\n      <p>Stock: {product.stock}</p>\r\n    </main>\r\n  );\r\n}\r\n\r\n// On-demand revalidation — trigger from a webhook or CMS\r\n// app/api/revalidate/route.ts\r\nimport { revalidatePath } from 'next/cache';\r\n\r\nexport async function POST(request: Request) {\r\n  const { path, secret } = await request.json();\r\n  if (secret !== process.env.REVALIDATION_SECRET) {\r\n    return Response.json({ error: 'Unauthorized' }, { status: 401 });\r\n  }\r\n  revalidatePath(path);\r\n  return Response.json({ revalidated: true });\r\n}\n"}]
+21:["$","h3","h3-9",{"id":"time-based-vs-on-demand-revalidation","children":"Time-based vs. on-demand revalidation"}]
+22:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Mode"}],["$","th","th-1",{"children":"How it works"}],["$","th","th-2",{"children":"Best for"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Time-based"}]}],["$","td","td-1",{"children":"Page regenerates after N seconds"}],["$","td","td-2",{"children":"Acceptable staleness, no CMS integration"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"On-demand"}]}],["$","td","td-1",{"children":"Webhook triggers regeneration on content change"}],["$","td","td-2",{"children":"CMS-driven content, zero acceptable staleness"}]]}]]}]]}]
+23:["$","h3","h3-10",{"id":"performance-profile-2","children":"Performance profile"}]
+24:["$","$Lb","pre-7,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"First Contentful Paint (FCP)    → Excellent — still served from CDN cache\r\nTime to First Byte (TTFB)       → Excellent — CDN edge serving\r\nLargest Contentful Paint (LCP)  → Excellent\r\nData freshness                  → Good — stale-while-revalidate, up to N seconds stale\n"}],"position":{"start":{"line":181,"column":1,"offset":6416},"end":{"line":186,"column":4,"offset":6696}}},"children":"First Contentful Paint (FCP)    → Excellent — still served from CDN cache\r\nTime to First Byte (TTFB)       → Excellent — CDN edge serving\r\nLargest Contentful Paint (LCP)  → Excellent\r\nData freshness                  → Good — stale-while-revalidate, up to N seconds stale\n"}]
+25:["$","h3","h3-11",{"id":"use-cases-2","children":"Use cases"}]
+26:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"E-commerce product pages (prices and stock change, but not per-request)"}],"\n",["$","li","li-1",{"children":"News articles (publish once, rarely edited)"}],"\n",["$","li","li-2",{"children":"CMS-driven content (regenerate on webhook from headless CMS)"}],"\n",["$","li","li-3",{"children":"Event pages and listings"}],"\n",["$","li","li-4",{"children":"Any SSG use case where content changes more than once a day"}],"\n"]}]
+27:["$","h3","h3-12",{"id":"pros-2","children":"Pros"}]
+28:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Near-SSG performance"}]," — still served from CDN cache"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Fresh content without full rebuilds"}]," — update one page without touching others"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"On-demand revalidation"}]," — CMS webhooks trigger regeneration immediately"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Scales like SSG"}]," — CDN absorbs traffic, not your origin server"]}],"\n"]}]
+29:["$","h3","h3-13",{"id":"cons-2","children":"Cons"}]
+2a:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Stale-while-revalidate behavior"}]," — first user after expiry gets old content"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"More complex than SSG"}]," — requires understanding of cache invalidation"]}],"\n",["$","li","li-2",{"children":["$","strong","strong-0",{"children":"Still not suitable for personalized content"}]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"On-demand revalidation requires a server endpoint"}]," — not purely static anymore"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Revalidation latency"}]," — there's still a window where content is stale"]}],"\n"]}]
+2b:["$","h3","h3-14",{"id":"when-to-use-isr","children":"When to use ISR"}]
+2c:["$","$Lb","pre-8,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"✓ Content changes periodically (hourly, daily) but not per-request\r\n✓ You want SSG performance but can't afford stale data for long\r\n✓ You have a headless CMS with webhook support\r\n✓ E-commerce catalog with frequently changing prices or inventory\r\n✗ Content must be completely fresh on every request (use SSR)\r\n✗ Content is personalized per user (use SSR or CSR)\n"}],"position":{"start":{"line":213,"column":1,"offset":7707},"end":{"line":220,"column":4,"offset":8079}}},"children":"✓ Content changes periodically (hourly, daily) but not per-request\r\n✓ You want SSG performance but can't afford stale data for long\r\n✓ You have a headless CMS with webhook support\r\n✓ E-commerce catalog with frequently changing prices or inventory\r\n✗ Content must be completely fresh on every request (use SSR)\r\n✗ Content is personalized per user (use SSR or CSR)\n"}]
+2d:["$","hr","hr-3",{}]
+2e:["$","h2","h2-4",{"id":"3-ssr-server-side-rendering","children":"3. SSR — Server-Side Rendering"}]
+2f:["$","h3","h3-15",{"id":"how-it-works-3","children":"How it works"}]
+30:["$","p","p-8",{"children":["The HTML is generated ",["$","strong","strong-0",{"children":"on the server for every incoming request"}],". The server fetches the latest data, renders the full HTML, and sends it to the client. The client receives a fully-formed page with real, up-to-date content."]}]
+31:["$","$Lb","pre-9,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Request time (every request):\r\n  User requests page\r\n    → Server receives request (reads cookies, headers, session)\r\n    → Server fetches fresh data from database/API\r\n    → Server renders HTML with that data\r\n    → Server sends full HTML to client\r\n    → Browser displays content\r\n    → Client-side JS hydrates for interactivity\n"}],"position":{"start":{"line":230,"column":1,"offset":8376},"end":{"line":239,"column":4,"offset":8716}}},"children":"Request time (every request):\r\n  User requests page\r\n    → Server receives request (reads cookies, headers, session)\r\n    → Server fetches fresh data from database/API\r\n    → Server renders HTML with that data\r\n    → Server sends full HTML to client\r\n    → Browser displays content\r\n    → Client-side JS hydrates for interactivity\n"}]
+32:["$","h3","h3-16",{"id":"implementation-next-js-3","children":"Implementation (Next.js)"}]
+33:["$","$Lb","pre-10,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"// This component runs on the server on every request\r\nexport default async function Dashboard({ searchParams }) {\r\n  // Access request-time data — user session, query params\r\n  const session = await getSession();\r\n  if (!session) redirect('/login');\r\n\r\n  // Fetch fresh, personalized data\r\n  const [user, feed, notifications] = await Promise.all([\r\n    getUser(session.userId),\r\n    getFeed(session.userId, searchParams.cursor),\r\n    getNotifications(session.userId),\r\n  ]);\r\n\r\n  return (\r\n    <main>\r\n      <h1>Welcome back, {user.displayName}</h1>\r\n      <NotificationBadge count={notifications.unread} />\r\n      <NewsFeed posts={feed.posts} nextCursor={feed.nextCursor} />\r\n    </main>\r\n  );\r\n}\n"}],"position":{"start":{"line":243,"column":1,"offset":8752},"end":{"line":265,"column":4,"offset":9470}}},"children":"// This component runs on the server on every request\r\nexport default async function Dashboard({ searchParams }) {\r\n  // Access request-time data — user session, query params\r\n  const session = await getSession();\r\n  if (!session) redirect('/login');\r\n\r\n  // Fetch fresh, personalized data\r\n  const [user, feed, notifications] = await Promise.all([\r\n    getUser(session.userId),\r\n    getFeed(session.userId, searchParams.cursor),\r\n    getNotifications(session.userId),\r\n  ]);\r\n\r\n  return (\r\n    <main>\r\n      <h1>Welcome back, {user.displayName}</h1>\r\n      <NotificationBadge count={notifications.unread} />\r\n      <NewsFeed posts={feed.posts} nextCursor={feed.nextCursor} />\r\n    </main>\r\n  );\r\n}\n"}]
+34:["$","h3","h3-17",{"id":"how-ssr-differs-from-ssg-isr","children":"How SSR differs from SSG/ISR"}]
+35:["$","$Lb","pre-11,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"SSG:  Build time  → data fetched once → HTML cached forever\r\nISR:  Build time  → data fetched once → HTML cached for N seconds\r\nSSR:  Request time → data fetched fresh → HTML never cached (or short TTL)\n"}],"position":{"start":{"line":269,"column":1,"offset":9510},"end":{"line":273,"column":4,"offset":9722}}},"children":"SSG:  Build time  → data fetched once → HTML cached forever\r\nISR:  Build time  → data fetched once → HTML cached for N seconds\r\nSSR:  Request time → data fetched fresh → HTML never cached (or short TTL)\n"}]
+36:["$","h3","h3-18",{"id":"the-hydration-step","children":"The hydration step"}]
+37:["$","p","p-9",{"children":["SSR sends pre-rendered HTML, which the user sees immediately. But the page is initially non-interactive — it's static HTML. React then downloads and runs the JavaScript bundle to ",["$","strong","strong-0",{"children":"hydrate"}]," the page, attaching event listeners and making it interactive."]}]
+38:["$","$Lb","pre-12,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"User sees content (SSR HTML)   →  JS downloads  →  JS hydrates  →  Interactive\r\n        |                                                                |\r\n   ~100-300ms                                                     ~500-2000ms\r\n   (fast, great FCP)                                          (depends on bundle size)\n"}],"position":{"start":{"line":279,"column":1,"offset":10009},"end":{"line":284,"column":4,"offset":10340}}},"children":"User sees content (SSR HTML)   →  JS downloads  →  JS hydrates  →  Interactive\r\n        |                                                                |\r\n   ~100-300ms                                                     ~500-2000ms\r\n   (fast, great FCP)                                          (depends on bundle size)\n"}]
+39:["$","p","p-10",{"children":["This gap between visible content and interactivity is called the ",["$","strong","strong-0",{"children":"hydration gap"}]," — a key SSR challenge."]}]
+3a:["$","h3","h3-19",{"id":"performance-profile-3","children":"Performance profile"}]
+3b:["$","$Lb","pre-13,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"First Contentful Paint (FCP)    → Good — full HTML in first response\r\nTime to First Byte (TTFB)       → Slower — server must process before responding\r\nLargest Contentful Paint (LCP)  → Good — content in initial HTML\r\nTime to Interactive (TTI)       → Depends on JS bundle and hydration time\r\nServer load                     → High — every request hits the server\n"}],"position":{"start":{"line":290,"column":1,"offset":10480},"end":{"line":296,"column":4,"offset":10853}}},"children":"First Contentful Paint (FCP)    → Good — full HTML in first response\r\nTime to First Byte (TTFB)       → Slower — server must process before responding\r\nLargest Contentful Paint (LCP)  → Good — content in initial HTML\r\nTime to Interactive (TTI)       → Depends on JS bundle and hydration time\r\nServer load                     → High — every request hits the server\n"}]
+3c:["$","h3","h3-20",{"id":"use-cases-3","children":"Use cases"}]
+3d:["$","ul","ul-7",{"children":["\n",["$","li","li-0",{"children":"Authenticated dashboards and user feeds"}],"\n",["$","li","li-1",{"children":"Personalized pages (recommendations, account settings)"}],"\n",["$","li","li-2",{"children":"Pages that require access to cookies, auth tokens, or session data"}],"\n",["$","li","li-3",{"children":"Real-time or highly dynamic content"}],"\n",["$","li","li-4",{"children":"E-commerce checkout and cart pages"}],"\n",["$","li","li-5",{"children":"Search results pages"}],"\n"]}]
+3e:["$","h3","h3-21",{"id":"pros-3","children":"Pros"}]
+3f:["$","ul","ul-8",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Always fresh data"}]," — fetched on every request, never stale"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Access to request context"}]," — cookies, headers, auth tokens, IP address"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Full personalization"}]," — every user gets their own rendered HTML"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Good SEO"}]," — full HTML in the initial response (unlike CSR)"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"No client-side data fetching waterfalls"}]," — server fetches in parallel"]}],"\n"]}]
+40:["$","h3","h3-22",{"id":"cons-3","children":"Cons"}]
+41:["$","ul","ul-9",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Slower TTFB"}]," — server must do work before responding"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"High server load"}]," — every page view hits the server"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Hydration gap"}]," — page is visually ready but not interactive until JS loads"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Hydration errors"}]," — server and client render must match exactly"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Expensive to scale"}]," — more traffic = more server capacity needed"]}],"\n",["$","li","li-5",{"children":[["$","strong","strong-0",{"children":"Not CDN-cacheable by default"}]," — dynamic responses can't be edge-cached"]}],"\n"]}]
+42:["$","h3","h3-23",{"id":"when-to-use-ssr","children":"When to use SSR"}]
+43:["$","$Lb","pre-14,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"✓ Content is personalized per user\r\n✓ You need access to cookies, auth tokens, or request headers\r\n✓ Data changes on every request or must be completely fresh\r\n✓ SEO matters AND content is dynamic\r\n✗ Content is the same for all users (use SSG/ISR instead)\r\n✗ Interactivity is more important than initial load (consider CSR)\r\n✗ You can't afford server infrastructure (use SSG/ISR)\n"}],"position":{"start":{"line":326,"column":1,"offset":11968},"end":{"line":334,"column":4,"offset":12357}}},"children":"✓ Content is personalized per user\r\n✓ You need access to cookies, auth tokens, or request headers\r\n✓ Data changes on every request or must be completely fresh\r\n✓ SEO matters AND content is dynamic\r\n✗ Content is the same for all users (use SSG/ISR instead)\r\n✗ Interactivity is more important than initial load (consider CSR)\r\n✗ You can't afford server infrastructure (use SSG/ISR)\n"}]
+44:["$","hr","hr-4",{}]
+45:["$","h2","h2-5",{"id":"4-csr-client-side-rendering","children":"4. CSR — Client-Side Rendering"}]
+46:["$","h3","h3-24",{"id":"how-it-works-4","children":"How it works"}]
+47:["$","p","p-11",{"children":["The server sends a minimal HTML shell — essentially an empty ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"<div id=\"root\">","position":{"start":{"line":342,"column":62,"offset":12486},"end":{"line":342,"column":79,"offset":12503}}}],"position":{"start":{"line":342,"column":62,"offset":12486},"end":{"line":342,"column":79,"offset":12503}}},"children":"<div id=\"root\">"}]," — and the browser does all the rendering work. JavaScript downloads, executes, fetches data from APIs, and renders the UI entirely in the browser."]}]
+48:["$","$Lb","pre-15,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Request time:\r\n  User requests page\r\n    → Server sends empty HTML shell + JS bundle links\r\n    → Browser downloads and parses HTML (sees blank page)\r\n    → Browser downloads JS bundle\r\n    → JavaScript executes, React initializes\r\n    → React fetches data from API\r\n    → React renders UI with data\r\n    → User sees content\n"}],"position":{"start":{"line":344,"column":1,"offset":12654},"end":{"line":354,"column":4,"offset":12988}}},"children":"Request time:\r\n  User requests page\r\n    → Server sends empty HTML shell + JS bundle links\r\n    → Browser downloads and parses HTML (sees blank page)\r\n    → Browser downloads JS bundle\r\n    → JavaScript executes, React initializes\r\n    → React fetches data from API\r\n    → React renders UI with data\r\n    → User sees content\n"}]
+49:["$","h3","h3-25",{"id":"implementation","children":"Implementation"}]
+4a:["$","$Lb","pre-16,code-0",{"className":"language-tsx","node":{"type":"element","tagName":"code","properties":{"className":["language-tsx"]},"children":[{"type":"text","value":"// The HTML file the server sends\r\n// <div id=\"root\"></div>  ← this is all the server sends\r\n\r\n// React takes over from here\r\nfunction App() {\r\n  return (\r\n    <BrowserRouter>\r\n      <Routes>\r\n        <Route path=\"/\" element={<HomePage />} />\r\n        <Route path=\"/dashboard\" element={<Dashboard />} />\r\n      </Routes>\r\n    </BrowserRouter>\r\n  );\r\n}\r\n\r\n// Data fetching happens client-side\r\nfunction Dashboard() {\r\n  const { data, isLoading } = useQuery({\r\n    queryKey: ['dashboard'],\r\n    queryFn: () => api.get('/dashboard'),\r\n  });\r\n\r\n  if (isLoading) return <DashboardSkeleton />;\r\n  return <DashboardLayout data={data} />;\r\n}\n"}],"position":{"start":{"line":358,"column":1,"offset":13014},"end":{"line":384,"column":4,"offset":13660}}},"children":"// The HTML file the server sends\r\n// <div id=\"root\"></div>  ← this is all the server sends\r\n\r\n// React takes over from here\r\nfunction App() {\r\n  return (\r\n    <BrowserRouter>\r\n      <Routes>\r\n        <Route path=\"/\" element={<HomePage />} />\r\n        <Route path=\"/dashboard\" element={<Dashboard />} />\r\n      </Routes>\r\n    </BrowserRouter>\r\n  );\r\n}\r\n\r\n// Data fetching happens client-side\r\nfunction Dashboard() {\r\n  const { data, isLoading } = useQuery({\r\n    queryKey: ['dashboard'],\r\n    queryFn: () => api.get('/dashboard'),\r\n  });\r\n\r\n  if (isLoading) return <DashboardSkeleton />;\r\n  return <DashboardLayout data={data} />;\r\n}\n"}]
+4b:["$","h3","h3-26",{"id":"the-csr-loading-waterfall","children":"The CSR loading waterfall"}]
+4c:["$","p","p-12",{"children":"CSR has an inherent sequential loading problem:"}]
+4d:["$","$Lb","pre-17,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"1. Request HTML         → receive empty shell\r\n2. Download JS bundle   → wait for network\r\n3. Parse and execute JS → CPU work\r\n4. Fetch data from API  → wait for network again\r\n5. Render UI            → user finally sees something\n"}],"position":{"start":{"line":390,"column":1,"offset":13748},"end":{"line":396,"column":4,"offset":13988}}},"children":"1. Request HTML         → receive empty shell\r\n2. Download JS bundle   → wait for network\r\n3. Parse and execute JS → CPU work\r\n4. Fetch data from API  → wait for network again\r\n5. Render UI            → user finally sees something\n"}]
+4e:["$","p","p-13",{"children":["Each step blocks the next. On slow connections or low-end devices, this results in a significant delay before the user sees anything — the ",["$","strong","strong-0",{"children":"white screen of death"}],"."]}]
+4f:["$","h3","h3-27",{"id":"performance-profile-4","children":"Performance profile"}]
+50:["$","$Lb","pre-18,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"First Contentful Paint (FCP)    → Poor — blank screen until JS loads\r\nTime to First Byte (TTFB)       → Excellent — server sends HTML immediately\r\nLargest Contentful Paint (LCP)  → Poor — content requires JS execution + API call\r\nTime to Interactive (TTI)       → Good — once rendered, already interactive\r\nSEO                             → Poor — crawlers see empty HTML\r\nServer load                     → Very low — server just serves static files\n"}],"position":{"start":{"line":402,"column":1,"offset":14188},"end":{"line":409,"column":4,"offset":14647}}},"children":"First Contentful Paint (FCP)    → Poor — blank screen until JS loads\r\nTime to First Byte (TTFB)       → Excellent — server sends HTML immediately\r\nLargest Contentful Paint (LCP)  → Poor — content requires JS execution + API call\r\nTime to Interactive (TTI)       → Good — once rendered, already interactive\r\nSEO                             → Poor — crawlers see empty HTML\r\nServer load                     → Very low — server just serves static files\n"}]
+51:["$","h3","h3-28",{"id":"use-cases-4","children":"Use cases"}]
+52:["$","ul","ul-10",{"children":["\n",["$","li","li-0",{"children":"Authenticated applications where SEO is not a concern (dashboards, admin tools, SaaS products behind login)"}],"\n",["$","li","li-1",{"children":"Highly interactive, stateful UIs (rich text editors, design tools, data visualization dashboards)"}],"\n",["$","li","li-2",{"children":"Applications with real-time data that updates constantly"}],"\n",["$","li","li-3",{"children":"Internal tools and B2B applications"}],"\n",["$","li","li-4",{"children":"Progressive Web Apps (PWAs)"}],"\n"]}]
+53:["$","h3","h3-29",{"id":"pros-4","children":"Pros"}]
+54:["$","ul","ul-11",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Simplest to develop"}]," — no server-client boundary to reason about"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Rich interactivity"}]," — full client-side state management without hydration constraints"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Minimal server infrastructure"}]," — just a CDN for static files"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Instant subsequent navigation"}]," — client-side routing is seamless after initial load"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"No hydration issues"}]," — rendering only happens once, on the client"]}],"\n"]}]
+55:["$","h3","h3-30",{"id":"cons-4","children":"Cons"}]
+56:["$","ul","ul-12",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Worst initial load performance"}]," — blank screen until JS executes"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Poor SEO"}]," — search crawlers typically see empty HTML"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"JavaScript-dependent"}]," — broken experience if JS fails or is blocked"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Data fetching waterfalls"}]," — serial network requests compound delay"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Large bundle sizes"}]," hit users hard on slow connections"]}],"\n"]}]
+57:["$","h3","h3-31",{"id":"when-to-use-csr","children":"When to use CSR"}]
+58:["$","$Lb","pre-19,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"✓ Application is behind authentication (SEO irrelevant)\r\n✓ Highly interactive UI where rich client-side state is needed\r\n✓ Internal tools, dashboards, admin panels\r\n✓ You want to minimize server infrastructure\r\n✗ SEO is important (use SSG, ISR, or SSR instead)\r\n✗ First load performance is critical\r\n✗ Users are on slow or unreliable networks\n"}],"position":{"start":{"line":437,"column":1,"offset":15793},"end":{"line":445,"column":4,"offset":16145}}},"children":"✓ Application is behind authentication (SEO irrelevant)\r\n✓ Highly interactive UI where rich client-side state is needed\r\n✓ Internal tools, dashboards, admin panels\r\n✓ You want to minimize server infrastructure\r\n✗ SEO is important (use SSG, ISR, or SSR instead)\r\n✗ First load performance is critical\r\n✗ Users are on slow or unreliable networks\n"}]
+59:["$","hr","hr-5",{}]
+5a:["$","h2","h2-6",{"id":"5-ppr-partial-pre-rendering","children":"5. PPR — Partial Pre-Rendering"}]
+5b:["$","h3","h3-32",{"id":"how-it-works-5","children":"How it works"}]
+5c:["$","p","p-14",{"children":["PPR is the newest strategy, introduced in Next.js 14+. It combines the best of SSG and SSR on the same page: ",["$","strong","strong-0",{"children":"static parts are pre-rendered and CDN-cached at build time, while dynamic holes are streamed from the server at request time"}],"."]}]
+5d:["$","p","p-15",{"children":["The browser receives a static HTML shell instantly from the CDN. The dynamic parts are streamed in as they become available — wrapped in ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"<Suspense>","position":{"start":{"line":455,"column":138,"offset":16592},"end":{"line":455,"column":150,"offset":16604}}}],"position":{"start":{"line":455,"column":138,"offset":16592},"end":{"line":455,"column":150,"offset":16604}}},"children":"<Suspense>"}]," boundaries."]}]
+5e:["$","$Lb","pre-20,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Build time:\r\n  Static shell → pre-rendered → CDN cached\r\n\r\nRequest time:\r\n  User requests page\r\n    → CDN serves static shell instantly (fast TTFB)\r\n    → Server streams dynamic parts as they resolve\r\n    → Browser progressively renders dynamic content\r\n    → Full page interactive after hydration\n"}],"position":{"start":{"line":457,"column":1,"offset":16620},"end":{"line":467,"column":4,"offset":16927}}},"children":"Build time:\r\n  Static shell → pre-rendered → CDN cached\r\n\r\nRequest time:\r\n  User requests page\r\n    → CDN serves static shell instantly (fast TTFB)\r\n    → Server streams dynamic parts as they resolve\r\n    → Browser progressively renders dynamic content\r\n    → Full page interactive after hydration\n"}]
+5f:["$","$Lb","pre-21,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Timeline:\r\n  0ms    → CDN sends static shell (header, layout, skeleton UI)\r\n  50ms   → Browser paints static content\r\n  200ms  → Server resolves user data → streams personalized section\r\n  400ms  → Server resolves feed data → streams feed content\r\n  600ms  → All dynamic content loaded → page fully interactive\n"}],"position":{"start":{"line":469,"column":1,"offset":16931},"end":{"line":476,"column":4,"offset":17251}}},"children":"Timeline:\r\n  0ms    → CDN sends static shell (header, layout, skeleton UI)\r\n  50ms   → Browser paints static content\r\n  200ms  → Server resolves user data → streams personalized section\r\n  400ms  → Server resolves feed data → streams feed content\r\n  600ms  → All dynamic content loaded → page fully interactive\n"}]
+60:["$","h3","h3-33",{"id":"implementation-next-js-14","children":"Implementation (Next.js 14+)"}]
+8f:T4ff,// Enable PPR for this route
+export const experimental_ppr = true;
+
+import { Suspense } from 'react';
+
+// Static shell — pre-rendered at build time
+export default function Page() {
+  return (
+    <main>
+      {/* Static — pre-rendered, served from CDN instantly */}
+      <Header />
+      <HeroSection />
+      <NavigationBar />
+
+      {/* Dynamic — streamed from server at request time */}
+      <Suspense fallback={<UserGreetingSkeleton />}>
+        <UserGreeting />       {/* reads user session → dynamic */}
+      </Suspense>
+
+      <Suspense fallback={<FeedSkeleton />}>
+        <PersonalizedFeed />   {/* reads user preferences → dynamic */}
+      </Suspense>
+
+      <Suspense fallback={<RecommendationsSkeleton />}>
+        <Recommendations />    {/* ML recommendations → dynamic */}
+      </Suspense>
+
+      {/* Static — pre-rendered */}
+      <Footer />
+    </main>
+  );
+}
+
+// This component runs dynamically on the server per request
+async function UserGreeting() {
+  const user = await getCurrentUser(); // reads cookies
+  return <h2>Welcome back, {user.name}!</h2>;
+}
+
+// This component is pre-rendered at build time
+function HeroSection() {
+  return <div className="hero">Discover something new today</div>;
+}
+90:T4ff,// Enable PPR for this route
+export const experimental_ppr = true;
+
+import { Suspense } from 'react';
+
+// Static shell — pre-rendered at build time
+export default function Page() {
+  return (
+    <main>
+      {/* Static — pre-rendered, served from CDN instantly */}
+      <Header />
+      <HeroSection />
+      <NavigationBar />
+
+      {/* Dynamic — streamed from server at request time */}
+      <Suspense fallback={<UserGreetingSkeleton />}>
+        <UserGreeting />       {/* reads user session → dynamic */}
+      </Suspense>
+
+      <Suspense fallback={<FeedSkeleton />}>
+        <PersonalizedFeed />   {/* reads user preferences → dynamic */}
+      </Suspense>
+
+      <Suspense fallback={<RecommendationsSkeleton />}>
+        <Recommendations />    {/* ML recommendations → dynamic */}
+      </Suspense>
+
+      {/* Static — pre-rendered */}
+      <Footer />
+    </main>
+  );
+}
+
+// This component runs dynamically on the server per request
+async function UserGreeting() {
+  const user = await getCurrentUser(); // reads cookies
+  return <h2>Welcome back, {user.name}!</h2>;
+}
+
+// This component is pre-rendered at build time
+function HeroSection() {
+  return <div className="hero">Discover something new today</div>;
+}
+61:["$","$Lb","pre-22,code-0",{"className":"language-typescript","node":{"type":"element","tagName":"code","properties":{"className":["language-typescript"]},"children":[{"type":"text","value":"$8f"}],"position":{"start":{"line":480,"column":1,"offset":17291},"end":{"line":524,"column":4,"offset":18575}}},"children":"$90"}]
+62:["$","h3","h3-34",{"id":"how-ppr-compares-to-streaming-ssr","children":"How PPR compares to streaming SSR"}]
+63:["$","p","p-16",{"children":["PPR is often confused with ",["$","strong","strong-0",{"children":"streaming SSR"}]," — they're related but different:"]}]
+64:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{}],["$","th","th-1",{"children":"Streaming SSR"}],["$","th","th-2",{"children":"PPR"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Static shell source"}],["$","td","td-1",{"children":"Generated server-side per request"}],["$","td","td-2",{"children":"Pre-built, CDN-cached"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"TTFB"}],["$","td","td-1",{"children":"Depends on server"}],["$","td","td-2",{"children":"Near-instant (CDN)"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Dynamic parts"}],["$","td","td-1",{"children":"Streamed from server"}],["$","td","td-2",{"children":"Streamed from server"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":"Cacheability"}],["$","td","td-1",{"children":"Limited"}],["$","td","td-2",{"children":"Static shell is fully cached"}]]}]]}]]}]
+65:["$","p","p-17",{"children":"PPR gets the CDN caching benefits of SSG for the static shell, while streaming SSR still generates the shell server-side on each request."}]
+66:["$","h3","h3-35",{"id":"performance-profile-5","children":"Performance profile"}]
+67:["$","$Lb","pre-23,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"First Contentful Paint (FCP)    → Excellent — static shell from CDN instantly\r\nTime to First Byte (TTFB)       → Excellent — CDN serves static shell\r\nLargest Contentful Paint (LCP)  → Excellent (if LCP element is in static shell)\r\nTime to Interactive (TTI)       → Good — hydration of streamed parts\r\nPersonalization                 → Full — dynamic holes are per-request\r\nSEO                             → Excellent — full content eventually rendered\n"}],"position":{"start":{"line":541,"column":1,"offset":19173},"end":{"line":548,"column":4,"offset":19634}}},"children":"First Contentful Paint (FCP)    → Excellent — static shell from CDN instantly\r\nTime to First Byte (TTFB)       → Excellent — CDN serves static shell\r\nLargest Contentful Paint (LCP)  → Excellent (if LCP element is in static shell)\r\nTime to Interactive (TTI)       → Good — hydration of streamed parts\r\nPersonalization                 → Full — dynamic holes are per-request\r\nSEO                             → Excellent — full content eventually rendered\n"}]
+68:["$","h3","h3-36",{"id":"use-cases-5","children":"Use cases"}]
+69:["$","ul","ul-13",{"children":["\n",["$","li","li-0",{"children":"High-performance e-commerce (static product layout, dynamic price/stock/recommendations)"}],"\n",["$","li","li-1",{"children":"News and media platforms (static article, dynamic comments/reactions)"}],"\n",["$","li","li-2",{"children":"Authenticated home feeds (static shell, dynamic personalized feed)"}],"\n",["$","li","li-3",{"children":"Any page that has a mix of static and personalized content"}],"\n",["$","li","li-4",{"children":"Applications where both maximum performance and personalization are required"}],"\n"]}]
+6a:["$","h3","h3-37",{"id":"pros-5","children":"Pros"}]
+6b:["$","ul","ul-14",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Best of SSG and SSR combined"}]," — static speed + dynamic content"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Instant static shell from CDN"}]," — fastest possible perceived load"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Progressive rendering"}]," — content streams in as it's ready, no blank screen"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Granular control"}]," — decide per ",["$","$Lb","code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"<Suspense>","position":{"start":{"line":563,"column":37,"offset":20303},"end":{"line":563,"column":49,"offset":20315}}}],"position":{"start":{"line":563,"column":37,"offset":20303},"end":{"line":563,"column":49,"offset":20315}}},"children":"<Suspense>"}]," boundary what's static vs. dynamic"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Great SEO"}]," — content is server-rendered, not client-side JS"]}],"\n"]}]
+6c:["$","h3","h3-38",{"id":"cons-5","children":"Cons"}]
+6d:["$","ul","ul-15",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Most complex strategy"}]," — requires understanding of Suspense, streaming, and hydration"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Framework-dependent"}]," — currently Next.js 14+ only (experimental)"]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Suspense boundary design"}]," — requires careful component architecture"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Harder to test"}]," — static and dynamic parts behave differently in tests"]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Debugging is harder"}]," — interleaved static/dynamic rendering is non-trivial to trace"]}],"\n"]}]
+6e:["$","h3","h3-39",{"id":"when-to-use-ppr","children":"When to use PPR"}]
+6f:["$","$Lb","pre-24,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"✓ Page has a clear mix of static layout and dynamic/personalized content\r\n✓ Both performance (LCP) and personalization are non-negotiable\r\n✓ You're using Next.js 14+ and willing to use experimental features\r\n✓ E-commerce, media, or high-traffic authenticated apps\r\n✗ Entirely static content (use SSG — simpler)\r\n✗ Entirely dynamic/personalized content (use SSR — simpler)\r\n✗ You need broad framework support beyond Next.js right now\n"}],"position":{"start":{"line":576,"column":1,"offset":20861},"end":{"line":584,"column":4,"offset":21303}}},"children":"✓ Page has a clear mix of static layout and dynamic/personalized content\r\n✓ Both performance (LCP) and personalization are non-negotiable\r\n✓ You're using Next.js 14+ and willing to use experimental features\r\n✓ E-commerce, media, or high-traffic authenticated apps\r\n✗ Entirely static content (use SSG — simpler)\r\n✗ Entirely dynamic/personalized content (use SSR — simpler)\r\n✗ You need broad framework support beyond Next.js right now\n"}]
+70:["$","hr","hr-6",{}]
+71:["$","h2","h2-7",{"id":"comparing-all-five-strategies","children":"Comparing All Five Strategies"}]
+72:["$","h3","h3-40",{"id":"performance-comparison","children":"Performance comparison"}]
+73:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Metric"}],["$","th","th-1",{"children":"SSG"}],["$","th","th-2",{"children":"ISR"}],["$","th","th-3",{"children":"SSR"}],["$","th","th-4",{"children":"CSR"}],["$","th","th-5",{"children":"PPR"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"TTFB"}]}],["$","td","td-1",{"children":"⚡ Excellent"}],["$","td","td-2",{"children":"⚡ Excellent"}],["$","td","td-3",{"children":"🟡 Moderate"}],["$","td","td-4",{"children":"⚡ Excellent"}],["$","td","td-5",{"children":"⚡ Excellent"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"FCP"}]}],["$","td","td-1",{"children":"⚡ Excellent"}],["$","td","td-2",{"children":"⚡ Excellent"}],["$","td","td-3",{"children":"🟢 Good"}],["$","td","td-4",{"children":"🔴 Poor"}],["$","td","td-5",{"children":"⚡ Excellent"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"LCP"}]}],["$","td","td-1",{"children":"⚡ Excellent"}],["$","td","td-2",{"children":"⚡ Excellent"}],["$","td","td-3",{"children":"🟢 Good"}],["$","td","td-4",{"children":"🔴 Poor"}],["$","td","td-5",{"children":"⚡ Excellent"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"TTI"}]}],["$","td","td-1",{"children":"🟡 Moderate"}],["$","td","td-2",{"children":"🟡 Moderate"}],["$","td","td-3",{"children":"🟡 Moderate"}],["$","td","td-4",{"children":"🟢 Good"}],["$","td","td-5",{"children":"🟡 Moderate"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"INP"}]}],["$","td","td-1",{"children":"🟢 Good"}],["$","td","td-2",{"children":"🟢 Good"}],["$","td","td-3",{"children":"🟢 Good"}],["$","td","td-4",{"children":"🟢 Good"}],["$","td","td-5",{"children":"🟢 Good"}]]}]]}]]}]
+74:["$","h3","h3-41",{"id":"feature-comparison","children":"Feature comparison"}]
+75:["$","table","table-4",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Feature"}],["$","th","th-1",{"children":"SSG"}],["$","th","th-2",{"children":"ISR"}],["$","th","th-3",{"children":"SSR"}],["$","th","th-4",{"children":"CSR"}],["$","th","th-5",{"children":"PPR"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Fresh data"}]}],["$","td","td-1",{"children":"❌ Build time only"}],["$","td","td-2",{"children":"🟡 Periodic / on-demand"}],["$","td","td-3",{"children":"✅ Every request"}],["$","td","td-4",{"children":"✅ Every request"}],["$","td","td-5",{"children":"✅ Dynamic parts"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Personalization"}]}],["$","td","td-1",{"children":"❌"}],["$","td","td-2",{"children":"❌"}],["$","td","td-3",{"children":"✅ Full"}],["$","td","td-4",{"children":"✅ Full"}],["$","td","td-5",{"children":"✅ Dynamic parts"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"SEO"}]}],["$","td","td-1",{"children":"✅"}],["$","td","td-2",{"children":"✅"}],["$","td","td-3",{"children":"✅"}],["$","td","td-4",{"children":"❌"}],["$","td","td-5",{"children":"✅"}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"CDN cacheable"}]}],["$","td","td-1",{"children":"✅ Full"}],["$","td","td-2",{"children":"✅ Full"}],["$","td","td-3",{"children":"❌"}],["$","td","td-4",{"children":"✅ Static files"}],["$","td","td-5",{"children":"✅ Static shell"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Server required"}]}],["$","td","td-1",{"children":"❌"}],["$","td","td-2",{"children":"🟡 For revalidation"}],["$","td","td-3",{"children":"✅"}],["$","td","td-4",{"children":"❌"}],["$","td","td-5",{"children":"✅ For dynamic parts"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Build time cost"}]}],["$","td","td-1",{"children":"🟡 High at scale"}],["$","td","td-2",{"children":"🟢 Low"}],["$","td","td-3",{"children":"✅ None"}],["$","td","td-4",{"children":"✅ None"}],["$","td","td-5",{"children":"🟢 Low"}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":["$","strong","strong-0",{"children":"Complexity"}]}],["$","td","td-1",{"children":"🟢 Low"}],["$","td","td-2",{"children":"🟡 Medium"}],["$","td","td-3",{"children":"🟡 Medium"}],["$","td","td-4",{"children":"🟢 Low"}],["$","td","td-5",{"children":"🔴 High"}]]}]]}]]}]
+76:["$","hr","hr-7",{}]
+77:["$","h2","h2-8",{"id":"decision-framework","children":"Decision Framework"}]
+78:["$","p","p-18",{"children":"Use this flowchart to choose the right strategy for any given page:"}]
+79:["$","$Lb","pre-25,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Is the content the same for every user?\r\n│\r\n├── YES → Does it change frequently?\r\n│          │\r\n│          ├── NO (rarely changes)\r\n│          │    → SSG\r\n│          │\r\n│          └── YES (changes hourly/daily)\r\n│               → ISR (time-based or on-demand)\r\n│\r\n└── NO (personalized per user)\r\n     │\r\n     ├── Does the page have a significant static layout?\r\n     │    │\r\n     │    ├── YES → Use PPR\r\n     │    │         (static shell from CDN + dynamic parts streamed)\r\n     │    │\r\n     │    └── NO (mostly dynamic)\r\n     │         → SSR\r\n     │\r\n     └── Is SEO required?\r\n          │\r\n          ├── YES → SSR (or PPR)\r\n          │\r\n          └── NO (behind auth, internal tool)\r\n               → CSR\n"}],"position":{"start":{"line":618,"column":1,"offset":22562},"end":{"line":645,"column":4,"offset":23278}}},"children":"Is the content the same for every user?\r\n│\r\n├── YES → Does it change frequently?\r\n│          │\r\n│          ├── NO (rarely changes)\r\n│          │    → SSG\r\n│          │\r\n│          └── YES (changes hourly/daily)\r\n│               → ISR (time-based or on-demand)\r\n│\r\n└── NO (personalized per user)\r\n     │\r\n     ├── Does the page have a significant static layout?\r\n     │    │\r\n     │    ├── YES → Use PPR\r\n     │    │         (static shell from CDN + dynamic parts streamed)\r\n     │    │\r\n     │    └── NO (mostly dynamic)\r\n     │         → SSR\r\n     │\r\n     └── Is SEO required?\r\n          │\r\n          ├── YES → SSR (or PPR)\r\n          │\r\n          └── NO (behind auth, internal tool)\r\n               → CSR\n"}]
+7a:["$","hr","hr-8",{}]
+7b:["$","h2","h2-9",{"id":"mixing-strategies-in-one-application","children":"Mixing Strategies in One Application"}]
+7c:["$","p","p-19",{"children":["Modern frameworks let you choose a strategy ",["$","strong","strong-0",{"children":"per page or per route"}]," — and you should. A single app might use all five:"]}]
+7d:["$","$Lb","pre-26,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"Marketing site      /               → SSG\r\nBlog posts          /blog/:slug     → SSG\r\nNews articles       /news/:slug     → ISR (revalidate every 5 min)\r\nSearch results      /search         → SSR (query-dependent)\r\nProduct pages       /products/:id   → ISR (price/stock changes)\r\nCheckout            /checkout       → SSR (cart + auth + real-time stock)\r\nUser dashboard      /dashboard      → PPR (static shell + dynamic feed)\r\nAdmin panel         /admin/*        → CSR (authenticated, SEO irrelevant)\r\nChat feature        /messages       → CSR (real-time, no SSR needed)\n"}],"position":{"start":{"line":653,"column":1,"offset":23456},"end":{"line":663,"column":4,"offset":24037}}},"children":"Marketing site      /               → SSG\r\nBlog posts          /blog/:slug     → SSG\r\nNews articles       /news/:slug     → ISR (revalidate every 5 min)\r\nSearch results      /search         → SSR (query-dependent)\r\nProduct pages       /products/:id   → ISR (price/stock changes)\r\nCheckout            /checkout       → SSR (cart + auth + real-time stock)\r\nUser dashboard      /dashboard      → PPR (static shell + dynamic feed)\r\nAdmin panel         /admin/*        → CSR (authenticated, SEO irrelevant)\r\nChat feature        /messages       → CSR (real-time, no SSR needed)\n"}]
+7e:["$","hr","hr-9",{}]
+7f:["$","h2","h2-10",{"id":"common-mistakes","children":"Common Mistakes"}]
+80:["$","p","p-20",{"children":[["$","strong","strong-0",{"children":"Defaulting to SSR for everything:"}],"\r\nSSR seems \"safe\" because it's always fresh, but it's expensive. Static or ISR pages serve faster at lower cost."]}]
+81:["$","p","p-21",{"children":[["$","strong","strong-0",{"children":"Using CSR for public, SEO-sensitive pages:"}],"\r\nA public product page rendered entirely in JavaScript will never rank as well as a server-rendered equivalent."]}]
+82:["$","p","p-22",{"children":[["$","strong","strong-0",{"children":"Ignoring the hydration gap in SSR:"}],"\r\nSSR gives you fast FCP but not fast TTI. A large JavaScript bundle means users see the page but can't interact with it for several seconds."]}]
+83:["$","p","p-23",{"children":[["$","strong","strong-0",{"children":"Not using ISR when you should:"}],"\r\nTeams building with SSG often do full rebuilds when a single page changes. ISR eliminates this — only the affected page regenerates."]}]
+84:["$","p","p-24",{"children":[["$","strong","strong-0",{"children":"Over-engineering with PPR too early:"}],"\r\nPPR is powerful but complex. If a page can be handled cleanly by SSR or SSG, use the simpler option."]}]
+85:["$","hr","hr-10",{}]
+86:["$","h2","h2-11",{"id":"quick-reference-card","children":"Quick Reference Card"}]
+91:T5b3,SSG — Static Site Generation
+  ├─ When:  Build time
+  ├─ Where: CDN (fully cached)
+  ├─ Data:  Fetched at build, baked into HTML
+  ├─ Best:  Marketing, docs, blogs, public catalogs
+  └─ Avoid: Personalized or frequently-changing content
+
+ISR — Incremental Static Regeneration
+  ├─ When:  Build time + background regeneration
+  ├─ Where: CDN (cached with expiry)
+  ├─ Data:  Refreshed periodically or on webhook
+  ├─ Best:  E-commerce, CMS content, news articles
+  └─ Avoid: Data that must be completely fresh per request
+
+SSR — Server-Side Rendering
+  ├─ When:  Every request
+  ├─ Where: Origin server
+  ├─ Data:  Fetched fresh on every request
+  ├─ Best:  Auth pages, personalized dashboards, search
+  └─ Avoid: High-traffic static content (use SSG/ISR)
+
+CSR — Client-Side Rendering
+  ├─ When:  In the browser after JS loads
+  ├─ Where: Browser
+  ├─ Data:  Fetched client-side via API calls
+  ├─ Best:  Authenticated apps, admin tools, SPAs
+  └─ Avoid: Public pages where SEO or FCP matters
+
+PPR — Partial Pre-Rendering
+  ├─ When:  Build time (shell) + request time (dynamic parts)
+  ├─ Where: CDN (shell) + server (dynamic holes)
+  ├─ Data:  Static content pre-baked, dynamic content streamed
+  ├─ Best:  Mixed pages needing both speed and personalization
+  └─ Avoid: Simple pages that fit cleanly into SSG or SSR
+92:T5b3,SSG — Static Site Generation
+  ├─ When:  Build time
+  ├─ Where: CDN (fully cached)
+  ├─ Data:  Fetched at build, baked into HTML
+  ├─ Best:  Marketing, docs, blogs, public catalogs
+  └─ Avoid: Personalized or frequently-changing content
+
+ISR — Incremental Static Regeneration
+  ├─ When:  Build time + background regeneration
+  ├─ Where: CDN (cached with expiry)
+  ├─ Data:  Refreshed periodically or on webhook
+  ├─ Best:  E-commerce, CMS content, news articles
+  └─ Avoid: Data that must be completely fresh per request
+
+SSR — Server-Side Rendering
+  ├─ When:  Every request
+  ├─ Where: Origin server
+  ├─ Data:  Fetched fresh on every request
+  ├─ Best:  Auth pages, personalized dashboards, search
+  └─ Avoid: High-traffic static content (use SSG/ISR)
+
+CSR — Client-Side Rendering
+  ├─ When:  In the browser after JS loads
+  ├─ Where: Browser
+  ├─ Data:  Fetched client-side via API calls
+  ├─ Best:  Authenticated apps, admin tools, SPAs
+  └─ Avoid: Public pages where SEO or FCP matters
+
+PPR — Partial Pre-Rendering
+  ├─ When:  Build time (shell) + request time (dynamic parts)
+  ├─ Where: CDN (shell) + server (dynamic holes)
+  ├─ Data:  Static content pre-baked, dynamic content streamed
+  ├─ Best:  Mixed pages needing both speed and personalization
+  └─ Avoid: Simple pages that fit cleanly into SSG or SSR
+87:["$","$Lb","pre-27,code-0",{"node":{"type":"element","tagName":"code","properties":{},"children":[{"type":"text","value":"$91"}],"position":{"start":{"line":688,"column":1,"offset":24921},"end":{"line":723,"column":4,"offset":26279}}},"children":"$92"}]
+88:["$","hr","hr-11",{}]
+89:["$","blockquote","blockquote-1",{"children":["\n",["$","p","p-0",{"children":"No single rendering strategy wins across all dimensions. The best frontend architects don't pick one — they pick the right one for each route, based on the content's freshness requirements, personalization needs, SEO importance, and performance targets. That's the judgment that separates senior engineers from the rest."}],"\n"]}]
+8e:null
