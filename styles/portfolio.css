@@ -819,9 +819,10 @@ transform: scale(1.1);
   width: 100%;
   max-width: 100%;
   min-width: 0;
-  /* Keep adjacent slides hidden while leaving room for the elevated card shadow. */
-  overflow: visible;
-  clip-path: inset(-5rem -4rem);
+  /* Keep adjacent slides from widening the page while allowing vertical shadows. */
+  overflow-x: clip;
+  overflow-y: visible;
+  overflow-clip-margin: 4rem;
   touch-action: pan-y;
   user-select: none;
 }
