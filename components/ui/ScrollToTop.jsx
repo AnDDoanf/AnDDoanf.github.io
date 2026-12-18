@@ -2,7 +2,10 @@
 
 import { useEffect, useState } from "react";
 
+import { useI18n } from "@/components/i18n/I18nProvider";
+
 export default function ScrollToTop() {
+  const { t } = useI18n();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -26,8 +29,8 @@ export default function ScrollToTop() {
       type="button"
       className={`scroll-to-top ${visible ? "show" : ""}`}
       onClick={scrollToTop}
-      aria-label="Scroll to top"
-      title="Scroll to top"
+      aria-label={t("ui.scrollToTop")}
+      title={t("ui.scrollToTop")}
     >
       <i className="bi bi-arrow-up" aria-hidden="true" />
     </button>

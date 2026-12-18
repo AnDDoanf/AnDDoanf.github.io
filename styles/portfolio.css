@@ -819,9 +819,9 @@ transform: scale(1.1);
   width: 100%;
   max-width: 100%;
   min-width: 0;
-  /* Allow the full hover shadow to paint beyond the visible cards. */
-  overflow: clip;
-  overflow-clip-margin: 4rem;
+  /* Keep adjacent slides hidden while leaving room for the elevated card shadow. */
+  overflow: visible;
+  clip-path: inset(-5rem -4rem);
   touch-action: pan-y;
   user-select: none;
 }

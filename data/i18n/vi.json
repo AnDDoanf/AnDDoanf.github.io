@@ -25,7 +25,8 @@
     "closeNavigation": "Đóng điều hướng",
     "openNavigation": "Mở điều hướng",
     "collapseNavigation": "Thu gọn điều hướng",
-    "expandNavigation": "Mở rộng điều hướng"
+    "expandNavigation": "Mở rộng điều hướng",
+    "scrollToTop": "Cuộn lên đầu trang"
   },
   "theme": {
     "choose": "Chọn giao diện",

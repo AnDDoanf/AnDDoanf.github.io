@@ -32,19 +32,21 @@ function PostNavigatorCard({
         isPrevious ? "is-previous" : "is-next"
       }`}
     >
-      <span className="post-navigation-label">
+      <span className="post-navigation-icon" aria-hidden="true">
         <i
           className={`bi ${
             isPrevious ? "bi-arrow-left" : "bi-arrow-right"
           }`}
-          aria-hidden="true"
         />
-        {label}
       </span>
 
-      <span className="post-navigation-title">{post.title}</span>
-
-      <span className="post-navigation-meta">{post.date}</span>
+      <span className="post-navigation-copy">
+        <span className="post-navigation-label">{label}</span>
+        <span className="post-navigation-title">{post.title}</span>
+        <time className="post-navigation-meta" dateTime={post.dateIso}>
+          {post.date}
+        </time>
+      </span>
     </Link>
   );
 }

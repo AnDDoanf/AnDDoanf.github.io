@@ -25,7 +25,8 @@
     "closeNavigation": "Close navigation",
     "openNavigation": "Open navigation",
     "collapseNavigation": "Collapse navigation",
-    "expandNavigation": "Expand navigation"
+    "expandNavigation": "Expand navigation",
+    "scrollToTop": "Scroll to top"
   },
   "theme": {
     "choose": "Choose theme",

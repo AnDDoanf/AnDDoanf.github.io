@@ -104,8 +104,8 @@ export default function RootLayout({
         <I18nProvider>
           {children}
           <CommandPalette items={searchItems as any} />
+          <ScrollToTop />
         </I18nProvider>
-        <ScrollToTop />
       </body>
     </html>
   );

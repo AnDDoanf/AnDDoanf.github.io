@@ -57,13 +57,18 @@ export default async function BlogPostPage({ params }) {
   const post = getPostContent(slug);
   const posts = getPostMetadata("data/blog_posts");
   const currentIndex = posts.findIndex((entry) => entry.slug === slug);
+  const currentPost = currentIndex >= 0 ? posts[currentIndex] : null;
+  const categoryPosts = currentPost
+    ? posts.filter((entry) => entry.category === currentPost.category)
+    : [];
+  const categoryIndex = categoryPosts.findIndex((entry) => entry.slug === slug);
 
   const headings = extractHeadings(post.content);
   const resolveHeadingId = createHeadingIdResolver(headings);
-  const previousPost = currentIndex > 0 ? posts[currentIndex - 1] : null;
+  const previousPost = categoryIndex > 0 ? categoryPosts[categoryIndex - 1] : null;
   const nextPost =
-    currentIndex >= 0 && currentIndex < posts.length - 1
-      ? posts[currentIndex + 1]
+    categoryIndex >= 0 && categoryIndex < categoryPosts.length - 1
+      ? categoryPosts[categoryIndex + 1]
       : null;
 
   return (
